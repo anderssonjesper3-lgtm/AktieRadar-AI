@@ -1766,8 +1766,30 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "complete_as_of_report",
+        "checked_on": "2026-11-28",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://investors-media.lime-technologies.com/wp-content/uploads/2026/03/Annual_report_2025-1.pdf",
+          "https://www.lime-technologies.com/en/contact-us/",
+          "https://investors.lime-technologies.com/en/financials/"
+        ],
+        "note": "All 12 subsidiaries in official 2025 annual report note 16.1 p.88, direct and indirect holdings, 100% except Sports admin in Scandinavia AB (85%). Names as printed in official English translation; German name includes parenthetical Userlike as printed, exact registry spelling not independently confirmed. Former names Userlike UG and Plan Plan Internet B.V. excluded. Current contact page corroborates Lime Technologies Sweden AB and operating locations, not individual ownership. Current IR page confirms Mid Cap. Post-2025 ownership and any additional entities not independently verified."
+      },
+      "subsidiaries": [
+        "Lime Connect (Userlike) GmbH",
+        "Lime Technologies Sweden AB",
+        "Lime Technologies Norway AS",
+        "Lime Technologies Finland OY",
+        "Lime Technologies Denmark A/S",
+        "Hysminai AB",
+        "Lime Intenz AB",
+        "Lime Technologies Gävle AB",
+        "Lime Technologies Netherlands BV",
+        "Lime Technologies Germany GmbH",
+        "Sports admin in Scandinavia AB",
+        "Lime Sportadmin Netherlands BV"
+      ]
     },
     {
       "name": "Linc",

@@ -3933,8 +3933,27 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-11-29",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf",
+          "https://www.xvivogroup.com/contact/"
+        ],
+        "note": "2025 annual report notes 16 and 18: ten entities reported as 100% direct or indirect holdings. Note 16 duplicates XVIVO Services Inc. for Denver ID 99-4926432 and Philadelphia ID 83-4562983; Denver name XVIVO Digital Services Inc supported by note 18 and current official contact page. Contact page also corroborates operational presence of XVIVO Perfusion Inc, XVIVO B.V. and XVIVO Srl, not current legal ownership. All ownership percentages historical; 2026 ownership changes not independently verified. Distributors excluded."
+      },
+      "subsidiaries": [
+        "XVIVO Perfusion Inc.",
+        "XVIVO Perfusion SAS",
+        "XVIVO Perfusion Pacific Pty Ltd",
+        "XVIVO Holding B.V.",
+        "XVIVO B.V.",
+        "Shanghai XVIVO Life Technology Co. Ltd.",
+        "XVIVO Latin America Ltda",
+        "XVIVO Services Inc.",
+        "XVIVO S.r.l.",
+        "XVIVO Digital Services Inc"
+      ]
     },
     {
       "name": "Öresund",

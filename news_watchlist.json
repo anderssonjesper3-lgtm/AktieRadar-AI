@@ -1056,8 +1056,37 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-11-29",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://mb.cision.com/Main/11919/4331263/4023671.pdf",
+          "https://www.tobiidynavox.com/pages/locations",
+          "https://dynavoxgroup.com/blogs/financial-reports/dynavox-group-publishes-annual-report-2025"
+        ],
+        "note": "19 names from note A12, page 145, all 100% direct or indirect at 2025 year-end. Current locations page corroborates German legal name and operating presence, not current legal ownership of all entities. Acapela Group France and Cenomy omitted pending full legal suffix verification. RehaMedia limited partnership dissolved in 2025, excluded. Italian 2026 acquisition not verified. No post-year-end ownership independently verified."
+      },
+      "subsidiaries": [
+        "Tobii Dynavox AS",
+        "Tobii Assistive Technology Inc",
+        "Tobii Dynavox LLC",
+        "DynaVox International Holdings Inc.",
+        "Eye Response Technologies, Inc.",
+        "Tobii Dynavox, Canada Inc.",
+        "Tobii Dynavox Ltd.",
+        "TD Acapela Group Germany GmbH",
+        "Tobii Dynavox (Suzhou) Co., Ltd",
+        "Tobii Dynavox Trading (Suzhou) Co., Ltd",
+        "Acapela Group Babel Technologies SA",
+        "Acapela Group Sweden AB",
+        "Obear Technologies Ltd",
+        "Tobii Dynavox Aps.",
+        "Rehadapt GmbH",
+        "REHA LLC",
+        "Tobii Dynavox Pty Ltd",
+        "Link Assistive New Zealand Ltd",
+        "Tobii Dynavox GmbH"
+      ]
     },
     {
       "name": "Eastnine",

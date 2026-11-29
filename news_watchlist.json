@@ -1318,8 +1318,30 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-11-29",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://attachment.news.eu.nasdaq.com/a8e6bb96a9e9885609d0e071246ad4256",
+          "https://www.fmmattssongroup.com/bolagsstyrning/"
+        ],
+        "note": "2025 annual report p. 15 and note 18 p. 133 identify 12 subsidiaries, nine direct holdings; group states 100% group ownership. Current governance page corroborates names and registration numbers but includes Bristan Group Ltd absent from 2025 report; excluded pending clarification. Ostnor Asia Ltd and Ostnor (Asia) Ltd are documented variants of one entity. Aqualla and Hot Bath use note 18 spelling. Belgium direct parent share footnote is 0.007%; group ownership is distinct. Current individual ownership not independently verified; current webpage may contain stale entries."
+      },
+      "subsidiaries": [
+        "FM Mattsson Norway AS",
+        "FM Mattsson Finland Oy",
+        "FM Mattsson Germany GmbH",
+        "Ostnor Asia Ltd",
+        "FM Mattsson Denmark ApS",
+        "Hot Bath B.V.",
+        "Hotbath Srl",
+        "Aqualla Brassware Limited",
+        "Aqua Invent i Lomma AB",
+        "FM Mattsson Belgium NV",
+        "FM Mattsson Netherlands B.V.",
+        "Guangzhou Ostnor Sanitary Ware Ltd",
+        "Ostnor (Asia) Ltd"
+      ]
     },
     {
       "name": "Genova Property Group",

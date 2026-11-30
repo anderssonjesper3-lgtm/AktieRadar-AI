@@ -4029,8 +4029,51 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-11-30",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://storage.mfn.se/681a95dc-6a1e-48a0-9953-fc051b05b63c/vbg-group-annual-report-2025.pdf",
+          "https://www.vbggroup.com/en/investors/financial-reports/"
+        ],
+        "note": "Note 21, page 130, English annual report: 34 names with 100% equity and votes, direct and indirect holdings. Rathi Transpower GmbH omitted because duplicate 50% rows require clarification; Brazilian Italytec entity omitted pending spelling verification (report says Italytelc). Current official website confirms three divisions and brands, not individual legal ownership. No post-2025 ownership independently confirmed; not exhaustive."
+      },
+      "subsidiaries": [
+        "VBG Group Truck Equipment AB",
+        "VBG Group Sales AS",
+        "VBG Group Sales A/S",
+        "VBG Group Sales Ltd",
+        "Onspot of North America, Inc.",
+        "VBG Group Truck Equipment NV",
+        "VBG Group Truck Equipment GmbH",
+        "European Trailer Systems GmbH",
+        "European Trailer Systems s. r. o.",
+        "Ledson Lights AB",
+        "Ringfeder Power Transmission GmbH",
+        "Ringfeder Power Transmission India Pvt. Ltd.",
+        "Ringfeder Power Transmission Australia Pty Ltd.",
+        "Ringfeder Power Transmission s r. o.",
+        "Kunshan Ringfeder Power Transmission Co. Ltd.",
+        "Ringfeder Power Transmission Sp. z o.o.",
+        "M.A.T. Malmedie Antriebstechnik GmbH",
+        "Malmedie Inc.",
+        "Ringfeder Power Transmission USA Corp.",
+        "Carlyle Johnson Machine Co., LLC",
+        "Regent Controls, LLC",
+        "Centritec Seals, LLC",
+        "Artic Tool & Engineering Co, LLC",
+        "Henfel Industria Metalurgica Ltda.",
+        "Mobile Climate Control Group Holding AB",
+        "Mobile Climate Control Service AB",
+        "Mobile Climate Control China Holding AB",
+        "Mobile Climate Control Manufacturing Co., Ltd.",
+        "Mobile Climate Control Trading Co., Ltd.",
+        "Mobile Climate Control Corp.",
+        "Mobile Climate Control Inc.",
+        "Mobile Climate Control Sp. z o.o",
+        "Mobile Climate Control Thermal Systems India Pvt. Ltd.",
+        "Mobile Climate Control GmbH"
+      ]
     },
     {
       "name": "VEF",

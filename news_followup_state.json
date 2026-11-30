@@ -4085,6 +4085,17 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": 0.51,
+        "relative_volume": 1.05,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
       }
     }
   },
@@ -4167,6 +4178,17 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": -1.19,
+        "relative_volume": 0.05,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
       }
     }
   },
@@ -4236,6 +4258,17 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": -1.24,
+        "relative_volume": 0.39,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
       }
     }
   },
@@ -4305,6 +4338,17 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": 0.51,
+        "relative_volume": 1.05,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
       }
     }
   },
@@ -4386,6 +4430,17 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": 0.51,
+        "relative_volume": 1.05,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
       }
     }
   },
@@ -4469,6 +4524,17 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": -1.19,
+        "relative_volume": 0.05,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
       }
     }
   },
@@ -4531,7 +4597,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": -4.93,
+        "relative_volume": 3.08,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:5c87239b0bad300d7c58a1f7": {
     "first_seen": "2026-11-30T15:28:29.853891+00:00",
@@ -4595,7 +4682,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:25:00+01:00",
+        "age_minutes": 9.0,
+        "interval_minutes": 5,
+        "change_pct": -4.93,
+        "relative_volume": 3.08,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:c2131f9d26f6477ac09fbd24": {
     "first_seen": "2026-11-30T15:28:29.853891+00:00",
@@ -4644,6 +4752,523 @@
       "news_score": null,
       "confidence": "Låg",
       "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T17:00:00+01:00",
+        "age_minutes": 34.0,
+        "interval_minutes": 15,
+        "change_pct": -4.58,
+        "relative_volume": 0.15,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T16:33:57.538409+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:4fc2b427a3ec88c774a927e7": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Sleep Cycle",
+      "title": "Sleep Cycle offentliggör prospekt med anledning av upptagande till handel på Nasdaq Stockholm av aktier emitterade som vederlag för förvärvet av Audiowell AB",
+      "description": "",
+      "url": "https://mfn.se/a/sleep-cycle/sleep-cycle-offentliggor-prospekt-med-anledning-av-upptagande-till-handel-pa-nasdaq-stockholm-av-aktier-emitterade-som-vederlag-for-forvarvet-av-audiowell-ab",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:4fc2b427a3ec88c774a927e7",
+      "detected_at": "2026-11-30T16:33:21.211353+00:00",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Sleep Cycle offentliggör prospekt med anledning av upptagande till handel på Nasdaq Stockholm av aktier emitterade som vederlag för förvärvet av Audiowell AB 2026-11-30 17:30:00 Den extra bolagsstämman i Sleep Cycle AB (publ) (”Sleep Cycle” eller ”Bolaget”) beslutade den 11 november 2026 om en nyemission av 92 042 212 aktier till Audiowell Group AB med betalning genom apportegendom i form av samtliga aktier i Audiowell AB (”Transaktionen”). Det prospekt som Bolaget har upprättat med anledning av upptagande till handel på Nasdaq Stockholm av de aktier som har emitterats som vederlag i Transaktionen har idag den 30 november 2026 godkänts och registrerats av Finansinspektionen. Den extra bolagsstämman i Sleep Cycle beslutade den 11 november 2026 om en nyemission av 92 042 212 aktier till Audiowell Group AB med betalning genom apportegendom i form av samtliga aktier i Audiowell AB. Det prospekt som Bolaget har upprättat med anledning av att de aktier som har emitterats i enlighet med stämmans beslut tas upp till handel på Nasdaq Stockholm finns nu tillgängligt på Sleep Cycles hemsida, https://investors.sleepcycle.com/se . Prospektet kommer även att finnas tillgängligt på Finansinspektionens hemsida, www.fi.se . De nya aktierna förväntas tas upp till handel på Nasdaq Stockholm omkring den 1 december 2026 under Bolagets befintliga ticker SLEEP. För mer information, vänligen kontakta: Gustav Forssell | VD gustav@sleepcycle.com Om Sleep Cycle Sleep Cycle strävar efter att göra hälsosam sömn tillgänglig för alla. Vår app hjälper användare att utveckla goda sömnvanor, identifiera potentiella sömnproblem och få värdefulla insikter om sina sömnmönster. Med hjälp av patenterad ljudteknologi och över 4 miljarder sömnsessioner erbjuder Sleep Cycle noggrannhet och personliga rekommendationer. Som en del av sitt bredare partnerskapsprogram erbjuder Sleep Cycle företagspartners, inklusive appkampanjer, skräddarsydda SDK-lösningar och ett omfattande databasbibliotek, vilket gör det möjligt för företag att utöka erbjudanden med sömnlösningar och insikter. Sleep Cycle är noterat på Nasdaq Stockholm under tickern SLEEP, med huvudkontor i Göteborg, Sverige. Viktig information Detta pressmeddelande utgör inte ett erbjudande att teckna, förvärva eller på annat sätt handla med aktier eller andra värdepapper i Sleep Cycle i någon jurisdiktion. Prospektet har upprättats enbart med anledning av upptagande till handel av de nya aktierna på Nasdaq Stockholm. Varken de nya aktierna eller några andra aktier i Bolaget har registrerats eller kommer att registreras enligt den vid var tid gällande amerikanska Securities Act från 1933 (” U.S. Securities Act ”) och får inte erbjudas, säljas eller på annat sätt överlåtas i USA utan att registrering sker eller att ett undantag från registreringskraven i U.S. Securities Act är tillämpligt. Bifogade filer Sleep Cycle Prospectus 2026 11 30 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Sleep Cycle offentliggör prospekt med anledning av upptagande till handel på Nasdaq Stockholm av aktier emitterade som vederlag för förvärvet av Audiowell AB 2026-11-30 17:30:00 Den extra bolagsstämman i Sleep Cycle AB (publ) (”Sleep Cycle” eller ”Bolaget”) beslutade den 11 november 2026 om en nyemission av 92 042 212 aktier till Audiowell Group AB med betalning genom apportegendom i form av samtliga aktier i Audiowell AB (”Transaktionen”).",
+          "Det prospekt som Bolaget har upprättat med anledning av upptagande till handel på Nasdaq Stockholm av de aktier som har emitterats som vederlag i Transaktionen har idag den 30 november 2026 godkänts och registrerats av Finansinspektionen.",
+          "Den extra bolagsstämman i Sleep Cycle beslutade den 11 november 2026 om en nyemission av 92 042 212 aktier till Audiowell Group AB med betalning genom apportegendom i form av samtliga aktier i Audiowell AB.",
+          "Det prospekt som Bolaget har upprättat med anledning av att de aktier som har emitterats i enlighet med stämmans beslut tas upp till handel på Nasdaq Stockholm finns nu tillgängligt på Sleep Cycles hemsida, https://investors.sleepcycle.com/se ."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2908,
+      "company_profile": {
+        "totalRevenue": 211216992,
+        "marketCap": 493758688,
+        "operatingMargins": 0.17445,
+        "totalCash": 75165000,
+        "totalDebt": 5008000,
+        "industry": "Software - Application",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Sleep Cycle AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SLEEP.ST/",
+        "symbol": "SLEEP.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 60,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:2908e0d1e1fb9457009a5fc2": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "Antal aktier och röster i Nanologica AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/a/nanologica/antal-aktier-och-roster-i-nanologica-ab-publ-6",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:2908e0d1e1fb9457009a5fc2",
+      "detected_at": "2026-11-30T16:33:22.188181+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Antal aktier och röster i Nanologica AB (publ) 2026-11-30 16:38:00 Antalet registrerade aktier och röster i Nanologica AB har under november månad ändrats till följd av registrering av emissioner som styrelsen beslutade om den 23 oktober 2026 samt den 21 november 2026 med stöd av bemyndigande från årsstämman den 21 maj 2026. Registreringarna innebär att antalet aktier och röster i Nanologica under november har ökat med 525 801 480 från 328 769 842 till 854 571 322. Aktiekapitalet har ökat med 10 516 029,60 SEK från 6 575 396,84 SEK till 17 091 426,44 SEK. Per den 30 november 2026 uppgick det totala antalet aktier och röster i Nanologica AB till 854 571 322. För ytterligare information, vänligen kontakta Johanna Westerberg Director IR, Communications and Marketing johanna.westerberg@nanologica.com +46 72 211 21 90 Om Nanologica AB (publ) Nanologica är en svensk life science-koncern som erbjuder avancerade lösningar för utveckling, tillverkning och rening av läkemedel. Genom att kombinera expertis inom materialvetenskap, nanoteknologi och kemisk processutveckling med kontraktsutveckling och tillverkningstjänster stödjer Nanologica värdekedjan från tidig utveckling till kommersiell produktion av läkemedel. Koncernen har särskild styrka inom komplexa molekyler och peptidbaserade läkemedel. Koncernen har cirka 70 anställda och har sitt huvudkontor i Södertälje. Nanologicas aktie (ticker: NICA) är noterad på Nasdaq Stockholms huvudmarknad sedan 2022. För mer information, vänligen besök www.nanologica.com . Denna information är sådan information som Nanologica AB (publ) är skyldigt att offentliggöra enligt lagen om handel med finansiella instrument. Informationen lämnades för offentliggörande den 2026-11-30 16:38 CET. Bifogade filer Antal aktier och röster i Nanologica AB (publ) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Antal aktier och röster i Nanologica AB (publ) 2026-11-30 16:38:00 Antalet registrerade aktier och röster i Nanologica AB har under november månad ändrats till följd av registrering av emissioner som styrelsen beslutade om den 23 oktober 2026 samt den 21 november 2026 med stöd av bemyndigande från årsstämman den 21 maj 2026.",
+          "Registreringarna innebär att antalet aktier och röster i Nanologica under november har ökat med 525 801 480 från 328 769 842 till 854 571 322.",
+          "Per den 30 november 2026 uppgick det totala antalet aktier och röster i Nanologica AB till 854 571 322.",
+          "Bifogade filer Antal aktier och röster i Nanologica AB (publ) Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1812,
+      "company_profile": {
+        "totalRevenue": 129477000,
+        "marketCap": 55397724,
+        "operatingMargins": 0.12269,
+        "totalCash": 19061000,
+        "totalDebt": 53632000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Aktiekapitalet har ökat med 10 516 029,60 SEK från 6 575 396,84 SEK till 17 091 426,44 SEK."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:365ddb51b584883c0264ce53": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Keo Capital",
+      "title": "Förändring av det totala antalet aktier och röster i KEO Capital",
+      "description": "",
+      "url": "https://mfn.se/a/keo-capital/forandring-av-det-totala-antalet-aktier-och-roster-i-keo-capital",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:365ddb51b584883c0264ce53",
+      "detected_at": "2026-11-30T16:33:22.587673+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Förändring av det totala antalet aktier och röster i KEO Capital 2026-11-30 16:30:00 Antalet aktier i KEO Capital AB (publ) (”KEO Capital”) uppgår per den 30 november 2026 till 358 125 949 aktier. Varje aktie motsvarar en röst och det totala antalet röster i KEO Capital uppgår därmed per den 30 november 2026 till 358 125 949. Ökningen av antal aktier och röster har föranletts av att 5 468 083 aktier har tecknats genom utnyttjande av teckningsoptioner av serie 2026/2029 i samband med att deltagare har utnyttjat aktieoptioner inom ramen för de aktieprogram som beslutades på den extra bolagsstämman den 28 januari 2026 som en del av förvärvet av KEO World. Teckningsoptionerna emitterades för att säkerställa leverans av aktier enligt aktieprogrammen. Kontakter Pablo Ribas, VD KEO Capital | Miles Molyneaux, CFO | Roberto Marchiori, COO | Jakob Sintring, Head of IR Telefon: +46 8 611 05 11, E-mail: IR@keocapital.com Om KEO Capital KEO Capital AB (publ) är en noterad, teknikdriven leverantör av finansiella lösningar fokuserad på att förbättra likviditet, säkerhet, transparens och effektivitet inom B2B-leverantörsfinansiering (supply chain financing) samt hantering av företagsresor och utlägg. KEO Capital driver ett enhetligt digitalt ekosystem som möjliggör för köpare och leverantörer att interagera genom kompletterande lösningar avsedda att täcka hela spektrumet av företagens leverantörsskulder. KEO Capitals energiverksamhet, inklusive ägarandelen om 40 procent i PetroUrdaneta, innehas genom KEO Energy och avses avskiljas från Bolaget, varefter KEO Capital uteslutande kommer att fokusera på sin fintechverksamhet. Aktierna är noterade på Nasdaq Stockholm (KEOC). För mer information, besök Bolagets webbplats https://keocapital.com/ . Denna information är sådan information som KEO Capital är skyldigt att offentliggöra enligt lagen om handel med finansiella instrument. Informationen lämnades för offentliggörande den 2026-11-30 16:30 CET. Bifogade filer Förändring av det totala antalet aktier och röster i KEO Capital Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Förändring av det totala antalet aktier och röster i KEO Capital 2026-11-30 16:30:00 Antalet aktier i KEO Capital AB (publ) (”KEO Capital”) uppgår per den 30 november 2026 till 358 125 949 aktier.",
+          "Ökningen av antal aktier och röster har föranletts av att 5 468 083 aktier har tecknats genom utnyttjande av teckningsoptioner av serie 2026/2029 i samband med att deltagare har utnyttjat aktieoptioner inom ramen för de aktieprogram som beslutades på den extra bolagsstämman den 28 januari 2026 som en del av förvärvet av KEO World.",
+          "Teckningsoptionerna emitterades för att säkerställa leverans av aktier enligt aktieprogrammen.",
+          "Bifogade filer Förändring av det totala antalet aktier och röster i KEO Capital Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: Teckningsoptionerna emitterades för att säkerställa leverans av aktier enligt aktieprogrammen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2050,
+      "company_profile": {
+        "totalRevenue": 8722000,
+        "marketCap": 1696747904,
+        "operatingMargins": -8.28503,
+        "totalCash": null,
+        "totalDebt": 15000000,
+        "industry": "Software - Application",
+        "financialCurrency": "USD",
+        "currency": "SEK",
+        "longName": "Keo Capital AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/KEOC.ST/",
+        "symbol": "KEOC.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Teckningsoptionerna emitterades för att säkerställa leverans av aktier enligt aktieprogrammen."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [
+        "Teckningsoptionerna emitterades för att säkerställa leverans av aktier enligt aktieprogrammen.",
+        "Kontakter Pablo Ribas, VD KEO Capital | Miles Molyneaux, CFO | Roberto Marchiori, COO | Jakob Sintring, Head of IR Telefon: +46 8 611 05 11, E-mail: IR@keocapital.com Om KEO Capital KEO Capital AB (publ) är en noterad, teknikdriven leverantör av finansiella lösningar fokuserad på att förbättra likviditet, säkerhet, transparens och effektivitet inom B2B-leverantörsfinansiering (supply chain financing) samt hantering av företagsresor och utlägg."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:46ffd4419dc840cd30be3e02": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Storytel",
+      "title": "Återköp av aktier i Storytel under vecka 48, 2026",
+      "description": "",
+      "url": "https://mfn.se/a/storytel/aterkop-av-aktier-i-storytel-under-vecka-48-2026",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:46ffd4419dc840cd30be3e02",
+      "detected_at": "2026-11-30T16:33:23.810100+00:00",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Kapitalåterföring kan gynna kvarvarande ägare men minskar likviditeten.",
+      "risk": "Kontrollera pris, finansiering och omfattning.",
+      "article_status": "ok",
+      "article_text": "Återköp av aktier i Storytel under vecka 48, 2026 2026-11-30 16:30:00 Under perioden 23 november 2026 till 27 november 2026 har Storytel AB (publ) (LEI-kod 549300I1FSPPI9HHU419) återköpt sammanlagt 170 840 egna B-aktier (ISIN SE0007439443) inom ramen för det återköpsprogram styrelsen beslutat om den 25 augusti 2026 enligt följande: Datum Aggregerad daglig volym (antal aktier) Viktat genomsnittspris per dag (SEK) Totalt dagligt transaktionsvärde (SEK) 23 november 2026 34 236 129,6251 4 437 845 24 november 2026 34 264 131,7403 4 513 950 25 november 2026 35 000 132,7784 4 647 244 26 november 2026 34 340 135,5003 4 653 080 27 november 2026 33 000 137,7621 4 546 149 Återköpen är en del av det återköpsprogram om högst 2,4 miljoner B-aktier till ett värde av högst 300 miljoner kronor som Storytel tillkännagav den 25 augusti 2026 och som löper under perioden 26 augusti 2026 fram till och med den 31 december 2026. Återköpen har genomförts i enlighet med EU:s marknadsmissbruksförordning (EU) nr 596/2014 (\"MAR\") och Kommissionens delegerade förordning (EU) nr 2016/1052 (\"Safe Harbour-förordningen\"). Samtliga förvärv har genomförts på Nasdaq Stockholm av Skandinaviska Enskilda Banken AB (publ) för Storytels räkning. Efter återköpen ovan innehar Storytel 2 236 071 egna B-aktier. Det totala antalet aktier utgivna av Storytel uppgår för närvarande till 77 717 350 aktier fördelade på 481 A-aktier och 77 716 869 B-aktier. För ytterligare information, vänligen kontakta: Stefan Wård, CFO & IR, Storytel Group Tel: +46 73 182 01 43 Email: stefan.ward@storytel.com Åsa Barsness, Chief People and Communications Officer, Storytel Group Tel: +46 70 382 36 86 Email: asa.barsness@storytel.com Om Storytel Group Vi är ett storytelling-bolag. Grundat i vårt syfte - \"Vi leder framtidens berättande och berör världen med berättelser\" - inspirerar och underhåller Storytel Group människor över hela världen genom att förena innovation med tradition. Vi väcker berättelser till liv i olika format, för alla att upptäcka. När som helst. Var som helst. Storytel Group är verksamma inom två affärsområden: Streaming och Publishing. Inom streaming erbjuder koncernen ett av världens mest omfattande digitala bibliotek med över 2 miljoner ljud- och e-bokstitlar på 55 språk. Streamingtjänsten når över 2,8 miljoner abonnenter via framstående varumärken som Storytel, Mofibo och Audiobooks.com. Affärsområdet Publishing skapar högkvalitativt innehåll av hyllade författare inom en mängd olika genrer genom välrenommerade förlag som Norstedts Förlagsgrupp, Lind & Co, People's, Gummerus, Bokfabriken, Overamstel Publishers och Storyside. Storytel Group har sitt huvudkontor i Stockholm. Besök www.storytelgroup.com för mer information. Bifogade filer Återköp av aktier i Storytel under vecka 48, 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Återköp av aktier i Storytel under vecka 48, 2026 2026-11-30 16:30:00 Under perioden 23 november 2026 till 27 november 2026 har Storytel AB (publ) (LEI-kod 549300I1FSPPI9HHU419) återköpt sammanlagt 170 840 egna B-aktier (ISIN SE0007439443) inom ramen för det återköpsprogram styrelsen beslutat om den 25 augusti 2026 enligt följande: Datum Aggregerad daglig volym (antal aktier) Viktat genomsnittspris per dag (SEK) Totalt dagligt transaktionsvärde (SEK) 23 november 2026 34 236 129,6251 4 437 845 24 november 2026 34 264 131,7403 4 513 950 25 november 2026 35 000 132,7784 4 647 244 26 november 2026",
+          "Efter återköpen ovan innehar Storytel 2 236 071 egna B-aktier.",
+          "Det totala antalet aktier utgivna av Storytel uppgår för närvarande till 77 717 350 aktier fördelade på 481 A-aktier och 77 716 869 B-aktier.",
+          "Inom streaming erbjuder koncernen ett av världens mest omfattande digitala bibliotek med över 2 miljoner ljud- och e-bokstitlar på 55 språk."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Kapitalåterföring. Kapitalåterföring kan gynna kvarvarande ägare men minskar likviditeten.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2799,
+      "company_profile": {
+        "totalRevenue": 4326834176,
+        "marketCap": 10523210752,
+        "operatingMargins": 0.12561,
+        "totalCash": 681699968,
+        "totalDebt": 666099968,
+        "industry": "Publishing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Storytel AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/STORY-B.ST/",
+        "symbol": "STORY-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Återköp av aktier i Storytel under vecka 48, 2026 2026-11-30 16:30:00 Under perioden 23 november 2026 till 27 november 2026 har Storytel AB (publ) (LEI-kod 549300I1FSPPI9HHU419) återköpt sammanlagt 170 840 egna B-aktier (ISIN SE0007439443) inom ramen för det återköpsprogram styrelsen beslutat om den 25 augusti 2026 enligt följande: Datum Aggregerad daglig volym (antal aktier) Viktat genomsnittspris per dag (SEK) Totalt dagligt transaktionsvärde (SEK) 23 november 2026 34 236 129,6251 4 437 845 24 november 2026 34 264 131,7403 4 513 950 25 november 2026 35 000 132,7784 4 647 244 26 november 2026 34 340 135,5003 4 653 080 27 november 2026 33 000 137,7621 4 546 149 Återköpen är en del av det återköpsprogram om högst 2,4 miljoner B-aktier till ett värde av högst 300 miljoner kronor som Storytel tillkännagav den 25 augusti 2026 och som löper under perioden 26 augusti 2026 fram till och med den 31 december 2026.",
+        "Inom streaming erbjuder koncernen ett av världens mest omfattande digitala bibliotek med över 2 miljoner ljud- och e-bokstitlar på 55 språk.",
+        "Streamingtjänsten når över 2,8 miljoner abonnenter via framstående varumärken som Storytel, Mofibo och Audiobooks.com."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Kapitalåterföring",
+      "news_score": 55,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:e3111a55de536def7b77dbbd": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Sleep Cycle",
+      "title": "Sleep Cycle publishes prospectus in connection with the admission to trading on Nasdaq Stockholm of shares issued as consideration for the acquisition of Audiowell AB",
+      "description": "",
+      "url": "https://mfn.se/a/sleep-cycle/sleep-cycle-publishes-prospectus-in-connection-with-the-admission-to-trading-on-nasdaq-stockholm-of-shares-issued-as-consideration-for-the-acquisition-of-audiowell-ab",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:e3111a55de536def7b77dbbd",
+      "detected_at": "2026-11-30T16:33:20.701939+00:00",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Sleep Cycle publishes prospectus in connection with the admission to trading on Nasdaq Stockholm of shares issued as consideration for the acquisition of Audiowell AB 2026-11-30 17:30:00 The extraordinary general meeting of Sleep Cycle AB (publ) (“Sleep Cycle” or the “Company”) resolved on 11 November 2026 on a new issue of 92,042,212 shares to Audiowell Group AB, with payment made through a non-cash contribution in the form of all shares in Audiowell AB (the “Transaction”). The prospectus prepared by the Company in connection with the admission to trading on Nasdaq Stockholm of the shares issued as consideration in the Transaction was approved and registered by the Swedish Financial Supervisory Authority today, 30 November 2026. On 11 November 2026, the extraordinary general meeting of Sleep Cycle resolved to issue 92,042,212 new shares to Audiowell Group AB, with payment made through a non-cash contribution in the form of all shares in Audiowell AB. The prospectus prepared by the Company in connection with the admission to trading on Nasdaq Stockholm of the shares issued in accordance with the resolution of the meeting is now available on Sleep Cycle’s website, https://investors.sleepcycle.com . The prospectus will also be available on the Swedish Financial Supervisory Authority’s website, www.fi.se . The new shares are expected to be admitted to trading on Nasdaq Stockholm on or around 1 December 2026, under the Company’s existing ticker symbol, SLEEP. For more information, please contact: Gustav Forssell | CEO gustav@sleepcycle.com About Sleep Cycle Sleep Cycle is dedicated to making healthy sleep accessible to everyone. Our app helps users to build hero habits, identify potential sleep issues, and gain valuable insights into their sleep patterns. Leveraging patented sound technology and over 4 billion analyzed sleep sessions, Sleep Cycle provides great accuracy and personalized guidance. As part of its broader partnership program, Sleep Cycle offers company partnerships including in-app promotions, tailored SDK solutions, and an extensive data library, enabling businesses to expand their offerings with sleep solutions and insights. Sleep Cycle is listed on Nasdaq Stockholm under the ticker SLEEP, with its headquarters in Gothenburg, Sweden. Important Information This press release does not constitute an offer to subscribe for, acquire, or otherwise trade in shares or other securities of Sleep Cycle in any jurisdiction. The prospectus has been prepared solely in connection with the admission to trading of the new shares on Nasdaq Stockholm. Neither the new shares nor any other shares in the Company have been or will be registered under the U.S. Securities Act of 1933, as amended ( “U.S. Securities Act ”), and may not be offered, sold, or otherwise transferred in the United States without registration or an applicable exemption from the registration requirements of the U.S. Securities Act. Attachments Sleep Cycle Prospectus 2026 11 30 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Sleep Cycle publishes prospectus in connection with the admission to trading on Nasdaq Stockholm of shares issued as consideration for the acquisition of Audiowell AB 2026-11-30 17:30:00 The extraordinary general meeting of Sleep Cycle AB (publ) (“Sleep Cycle” or the “Company”) resolved on 11 November 2026 on a new issue of 92,042,212 shares to Audiowell Group AB, with payment made through a non-cash contribution in the form of all shares in Audiowell AB (the “Transaction”).",
+          "The prospectus prepared by the Company in connection with the admission to trading on Nasdaq Stockholm of the shares issued as consideration in the Transaction was approved and registered by the Swedish Financial Supervisory Authority today, 30 November 2026.",
+          "On 11 November 2026, the extraordinary general meeting of Sleep Cycle resolved to issue 92,042,212 new shares to Audiowell Group AB, with payment made through a non-cash contribution in the form of all shares in Audiowell AB.",
+          "The prospectus prepared by the Company in connection with the admission to trading on Nasdaq Stockholm of the shares issued in accordance with the resolution of the meeting is now available on Sleep Cycle’s website, https://investors.sleepcycle.com ."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3001,
+      "company_profile": {
+        "totalRevenue": 211216992,
+        "marketCap": 493758688,
+        "operatingMargins": 0.17445,
+        "totalCash": 75165000,
+        "totalDebt": 5008000,
+        "industry": "Software - Application",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Sleep Cycle AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SLEEP.ST/",
+        "symbol": "SLEEP.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 60,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:d3a0588261190d8a13cda4b8": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "Number of Shares and Votes in Nanologica AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/a/nanologica/number-of-shares-and-votes-in-nanologica-ab-publ-6",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:d3a0588261190d8a13cda4b8",
+      "detected_at": "2026-11-30T16:33:21.738784+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "risk": "Kontrollera rabatt, utspädning och kapitalbehov.",
+      "article_status": "ok",
+      "article_text": "Number of Shares and Votes in Nanologica AB (publ) 2026-11-30 16:38:00 The number of registered shares and votes in Nanologica AB changed during November as a result of the registration of share issues resolved upon by the Board of Directors on 23 October 2026 and 21 November 2026 pursuant to the authorisation granted by the Annual General Meeting on 21 May 2026. As a result of the registrations, the number of shares and votes in Nanologica increased during November by 525,801,480, from 328,769,842 to 854,571,322. The share capital increased by SEK 10,516,029.60, from SEK 6,575,396.84 to SEK 17,091,426.44. As of 30 November 2026, the total number of shares and votes in Nanologica AB amounted to 854,571,322. For further information, please contact Johanna Westerberg Director IR, Communications and Marketing johanna.westerberg@nanologica.com +46 72 211 21 90 About Nanologica AB (publ) Nanologica is a Swedish life science group that offers advanced solutions for the development, manufacture and purification of pharmaceuticals. By combining expertise in materials science, nanotechnology and chemical process development with contract development and manufacturing services, Nanologica supports the value chain from early development to commercial production of pharmaceuticals. The Group has particular strength in complex molecules and peptide-based drugs. The Group has appx. 70 employees and is headquartered in Södertälje, Sweden. Nanologica's share (ticker: NICA) has been listed on Nasdaq Stockholm's main market since 2022. For more information, please visit www.nanologica.com . This information is information that Nanologica AB (publ) is obliged to make public pursuant to the Financial Instruments Trading Act. The information was submitted for publication at 2026-11-30 16:38 CET. Attachments Number of Shares and Votes in Nanologica AB (publ) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Number of Shares and Votes in Nanologica AB (publ) 2026-11-30 16:38:00 The number of registered shares and votes in Nanologica AB changed during November as a result of the registration of share issues resolved upon by the Board of Directors on 23 October 2026 and 21 November 2026 pursuant to the authorisation granted by the Annual General Meeting on 21 May 2026.",
+          "As a result of the registrations, the number of shares and votes in Nanologica increased during November by 525,801,480, from 328,769,842 to 854,571,322.",
+          "As of 30 November 2026, the total number of shares and votes in Nanologica AB amounted to 854,571,322.",
+          "By combining expertise in materials science, nanotechnology and chemical process development with contract development and manufacturing services, Nanologica supports the value chain from early development to commercial production of pharmaceuticals."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1878,
+      "company_profile": {
+        "totalRevenue": 129477000,
+        "marketCap": 55397724,
+        "operatingMargins": 0.12269,
+        "totalCash": 19061000,
+        "totalDebt": 53632000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Number of Shares and Votes in Nanologica AB (publ) 2026-11-30 16:38:00 The number of registered shares and votes in Nanologica AB changed during November as a result of the registration of share issues resolved upon by the Board of Directors on 23 October 2026 and 21 November 2026 pursuant to the authorisation granted by the Annual General Meeting on 21 May 2026.",
+        "The share capital increased by SEK 10,516,029.60, from SEK 6,575,396.84 to SEK 17,091,426.44.",
+        "By combining expertise in materials science, nanotechnology and chemical process development with contract development and manufacturing services, Nanologica supports the value chain from early development to commercial production of pharmaceuticals."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Emission",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c0125829516012f11dd0788b": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Keo Capital",
+      "title": "Change in the total number of shares and votes in KEO Capital",
+      "description": "",
+      "url": "https://mfn.se/a/keo-capital/change-in-the-total-number-of-shares-and-votes-in-keo-capital",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c0125829516012f11dd0788b",
+      "detected_at": "2026-11-30T16:33:22.999624+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Change in the total number of shares and votes in KEO Capital 2026-11-30 16:30:00 As of 30 November 2026, the total number of shares in KEO Capital AB (publ) (“KEO Capital”) amounts to 358,125,949 shares. Each share carries one vote, and the total number of votes in KEO Capital as of 30 November 2026 thus amounts to 358,125,949. The increase in the number of shares and votes is a result of 5,468,083 shares being subscribed for through the exercise of warrants of series 2026/2029 in connection with participants exercising stock options under the stock option programs resolved upon at the extraordinary general meeting in January 2026 as part of the acquisition of KEO World. The warrants were issued to secure delivery of shares under the stock option programs. Contacts Pablo Ribas, CEO KEO Capital | Miles Molyneaux, CFO | Roberto Marchiori, COO | Jakob Sintring, Head of IR Phone: +46 8 611 05 11, E-mail: IR@keocapital.com About KEO Capital KEO Capital AB (publ) is a listed technology-driven financial solutions provider focused on improving liquidity, security, transparency, and efficiency in B2B supply chain financing and corporate travel and expense management. KEO Capital operates a unified digital ecosystem that enables buyers and suppliers to interact through complementary solutions designed to address the full spectrum of corporate payables. KEO Capital’s energy activities, including its 40 percent equity interest in PetroUrdaneta, are held through KEO Energy and are intended to be separated from the Company, following which KEO Capital will focus exclusively on its fintech business. The shares are listed on Nasdaq Stockholm (KEOC). For more information, please visit the Company’s website https://keocapital.com/ . This information is information that KEO Capital is obliged to make public pursuant to the Financial Instruments Trading Act. The information was submitted for publication at 2026-11-30 16:30 CET. Attachments Change in the total number of shares and votes in KEO Capital Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Change in the total number of shares and votes in KEO Capital 2026-11-30 16:30:00 As of 30 November 2026, the total number of shares in KEO Capital AB (publ) (“KEO Capital”) amounts to 358,125,949 shares.",
+          "The increase in the number of shares and votes is a result of 5,468,083 shares being subscribed for through the exercise of warrants of series 2026/2029 in connection with participants exercising stock options under the stock option programs resolved upon at the extraordinary general meeting in January 2026 as part of the acquisition of KEO World.",
+          "The warrants were issued to secure delivery of shares under the stock option programs.",
+          "The shares are listed on Nasdaq Stockholm (KEOC)."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: The warrants were issued to secure delivery of shares under the stock option programs.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2026,
+      "company_profile": {
+        "totalRevenue": 8722000,
+        "marketCap": 1696747904,
+        "operatingMargins": -8.28503,
+        "totalCash": null,
+        "totalDebt": 15000000,
+        "industry": "Software - Application",
+        "financialCurrency": "USD",
+        "currency": "SEK",
+        "longName": "Keo Capital AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/KEOC.ST/",
+        "symbol": "KEOC.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "The warrants were issued to secure delivery of shares under the stock option programs."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [
+        "The warrants were issued to secure delivery of shares under the stock option programs.",
+        "Contacts Pablo Ribas, CEO KEO Capital | Miles Molyneaux, CFO | Roberto Marchiori, COO | Jakob Sintring, Head of IR Phone: +46 8 611 05 11, E-mail: IR@keocapital.com About KEO Capital KEO Capital AB (publ) is a listed technology-driven financial solutions provider focused on improving liquidity, security, transparency, and efficiency in B2B supply chain financing and corporate travel and expense management."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:1c33d9225ae7777d95caf4b7": {
+    "first_seen": "2026-11-30T16:33:57.538409+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Storytel",
+      "title": "Repurchase of shares in Storytel during week 48, 2026",
+      "description": "",
+      "url": "https://mfn.se/a/storytel/repurchase-of-shares-in-storytel-during-week-48-2026",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:1c33d9225ae7777d95caf4b7",
+      "detected_at": "2026-11-30T16:33:23.398233+00:00",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Kapitalåterföring kan gynna kvarvarande ägare men minskar likviditeten.",
+      "risk": "Kontrollera pris, finansiering och omfattning.",
+      "article_status": "ok",
+      "article_text": "Repurchase of shares in Storytel during week 48, 2026 2026-11-30 16:30:00 During the period 23 November 2026 - 27 November 2026, Storytel AB (publ) (LEI code 549300I1FSPPI9HHU419) repurchased a total of 170,840 own B-shares (ISIN SE0007439443) in accordance with the share buyback program resolved upon by the board of directors on 25 August 2026 as follows: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 23 November 2026 34,236 129.6251 4,437,845 24 November 2026 34,264 131.7403 4,513,950 25 November 2026 35,000 132.7784 4,647,244 26 November 2026 34,340 135.5003 4,653,080 27 November 2026 33,000 137.7621 4,546,149 The repurchases form part of the share buyback program of up to 2.4 million B-shares to a value of up to SEK 300 million announced by Storytel on 25 August 2026, running during the period from 26 August 2026 until 31 December 2026. The repurchases have been conducted in accordance with the EU Market Abuse Regulation (EU) No 596/2014 (\"MAR\") and the Commission Delegated Regulation (EU) No 2016/1052 (\"Safe Harbour Regulation\"). All acquisitions have been made on Nasdaq Stockholm by Skandinaviska Enskilda Banken AB (publ) on behalf of Storytel. Following the repurchases above, Storytel holds 2,236,071 own B-shares. The total number of shares issued by Storytel currently amounts to 77,717,350 shares divided on 481 A-shares and 77,716,869 B-shares. For more information, please contact: Stefan Wård, CFO & IR, Storytel Group Tel: +46 73 182 01 43 Email: stefan.ward@storytel.com Åsa Barsness, Chief People and Communications Officer, Storytel Group Tel: +46 70 382 36 86 Email: asa.barsness@storytel.com About Storytel Group We are a storytelling company. Driven by our purpose - \"Leading the future of storytelling, we move the world through stories\" - Storytel Group inspires and entertains people around the world by blending innovation with tradition. We bring stories to life across various formats for everyone to discover. Anytime. Anywhere. Storytel Group leads by operating through its two primary business areas: Streaming and Publishing. The Streaming division provides one of the world's most extensive digital libraries, with over 2 million audiobook and e-book titles available in 55 languages. This service reaches more than 2.8 million subscribers through the Group's prominent brands, including Storytel, Mofibo, and Audiobooks.com. The Publishing business area produces high-quality content from acclaimed authors across a wide range of genres through renowned publishing houses such as Norstedts Publishing Group, Lind & Co, People's, Gummerus, Bokfabriken, Overamstel Publishers, and Storyside. Storytel Group is headquartered in Stockholm, Sweden. Please visit www.storytelgroup.com for more information. Attachments Repurchase of shares in Storytel during week 48, 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Repurchase of shares in Storytel during week 48, 2026 2026-11-30 16:30:00 During the period 23 November 2026 - 27 November 2026, Storytel AB (publ) (LEI code 549300I1FSPPI9HHU419) repurchased a total of 170,840 own B-shares (ISIN SE0007439443) in accordance with the share buyback program resolved upon by the board of directors on 25 August 2026 as follows: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 23 November 2026 34,236 129.6251 4,437,845 24 November 2026 34,264 131.7403 4,513,950 25 November 2026 35,000 132.",
+          "Following the repurchases above, Storytel holds 2,236,071 own B-shares.",
+          "The total number of shares issued by Storytel currently amounts to 77,717,350 shares divided on 481 A-shares and 77,716,869 B-shares.",
+          "The Streaming division provides one of the world's most extensive digital libraries, with over 2 million audiobook and e-book titles available in 55 languages."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Kapitalåterföring. Kapitalåterföring kan gynna kvarvarande ägare men minskar likviditeten.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2907,
+      "company_profile": {
+        "totalRevenue": 4326834176,
+        "marketCap": 10523210752,
+        "operatingMargins": 0.12561,
+        "totalCash": 681699968,
+        "totalDebt": 666099968,
+        "industry": "Publishing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Storytel AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/STORY-B.ST/",
+        "symbol": "STORY-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Repurchase of shares in Storytel during week 48, 2026 2026-11-30 16:30:00 During the period 23 November 2026 - 27 November 2026, Storytel AB (publ) (LEI code 549300I1FSPPI9HHU419) repurchased a total of 170,840 own B-shares (ISIN SE0007439443) in accordance with the share buyback program resolved upon by the board of directors on 25 August 2026 as follows: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 23 November 2026 34,236 129.6251 4,437,845 24 November 2026 34,264 131.7403 4,513,950 25 November 2026 35,000 132.7784 4,647,244 26 November 2026 34,340 135.5003 4,653,080 27 November 2026 33,000 137.7621 4,546,149 The repurchases form part of the share buyback program of up to 2.4 million B-shares to a value of up to SEK 300 million announced by Storytel on 25 August 2026, running during the period from 26 August 2026 until 31 December 2026.",
+        "The Streaming division provides one of the world's most extensive digital libraries, with over 2 million audiobook and e-book titles available in 55 languages.",
+        "This service reaches more than 2.8 million subscribers through the Group's prominent brands, including Storytel, Mofibo, and Audiobooks.com."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Kapitalåterföring",
+      "news_score": 55,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },

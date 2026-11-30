@@ -1712,8 +1712,53 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-11-30",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://storage.mfn.se/0783a1bb-87b5-4f62-99ac-6492e19c2595/hanza-ar-2025-interaktiv.pdf#page=141",
+          "https://hanza.com/investor/pressreleases/hanza-completes-acquisition-of-bmk-in-germany-and-carries-out-share-issue-in-kind-of-approximately-17-million-shares/",
+          "https://hanza.com/investor/pressreleases/hanza-completes-acquisition-and-takes-ownership-of-five-factories-from-fortaco/"
+        ],
+        "note": "34 names from note 33 pp 141–142, direct and indirect holdings at 2025-12-31, using eight renamed entities explicitly identified in note 33 rather than their former names. Abu Dhabi 90%, others 100%; dormant entities included as historical holdings. Spectrum Technology AB excluded (associate 42.3%). BMK Group GmbH acquisition of 100% confirmed 2026-01-07; its subsidiaries not yet verified. Fortaco five factory acquisition completed 2026-11-02 but legal entities not verified, omitted. Individual current ownership not independently confirmed; partial mapping."
+      },
+      "subsidiaries": [
+        "HANZA Operations AB",
+        "HANZA Germany GmbH",
+        "Milectria Oü",
+        "HANZA Mechanics Heinävesi Oy",
+        "HANZA Electronics Ronneby AB",
+        "HANZA KA Åtvidaberg AB",
+        "HANZA Tech Solutions GmbH",
+        "HANZA Electric (Suzhou) Co. Ltd.",
+        "HANZA Electronics Årjäng AB",
+        "HANZA Mechanics Årjäng AB",
+        "HANZA Shared Service Center AB",
+        "HANZA Mechanics Tartu AS",
+        "HANZA Shared Service Tartu OÜ",
+        "HANZA Electronics Brzeg Dolny Sp. Z.o.o",
+        "HANZA Fastigheter AB",
+        "HANZA Mechanics Narva AS",
+        "HANZA Mechanics Kunovice s.r.o",
+        "HANZA Alfaram Finland Oy",
+        "HANZA Mechanics Iisalmi Oy",
+        "HANZA Tarkon Sweden AB",
+        "HANZA Mechanics Töcksfors AB",
+        "HANZA Assembly Zabreh s.r.o",
+        "HANZA Mechanics Joensuu Oy",
+        "HANZA Electronics Mönchengladbach GmbH",
+        "HANZA Assembly Remscheid GmbH",
+        "HANZA Electronics Prabuty Sp. Z.o.o",
+        "HANZA Oulu Oy",
+        "HANZA Mechanics Tallinn AS",
+        "HANZA Mechanics Oulainen Oy",
+        "HANZA Mechanics Seinäjoki Oy",
+        "HANZA Assembly Pärnu Oü",
+        "HANZA Assembly Abu Dhabi LLC",
+        "HANZA Assembly Parola Oy",
+        "HANZA Kanungin Karhu Oy",
+        "BMK Group GmbH"
+      ]
     },
     {
       "name": "Heba Fastighets",

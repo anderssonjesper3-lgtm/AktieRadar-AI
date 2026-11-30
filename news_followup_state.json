@@ -4617,6 +4617,11 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
       }
     }
   },
@@ -4702,6 +4707,11 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
       }
     }
   },
@@ -4775,6 +4785,11 @@
       },
       "50": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 99.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
       }
     }
   },
@@ -4835,7 +4850,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:2908e0d1e1fb9457009a5fc2": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -4896,7 +4917,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:365ddb51b584883c0264ce53": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -4960,7 +4987,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:46ffd4419dc840cd30be3e02": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -5023,7 +5056,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:e3111a55de536def7b77dbbd": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -5082,7 +5121,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:d3a0588261190d8a13cda4b8": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -5145,7 +5190,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:c0125829516012f11dd0788b": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -5209,7 +5260,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
   },
   "NEWS:1c33d9225ae7777d95caf4b7": {
     "first_seen": "2026-11-30T16:33:57.538409+00:00",
@@ -5268,6 +5325,629 @@
       "news_type": "Kapitalåterföring",
       "news_score": 55,
       "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 69.1,
+        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+      }
+    }
+  },
+  "NEWS:b64e96989f3e30672bbf409d": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Synsam",
+      "title": "Repurchase of shares in Synsam during November 23, 2026 – November 27, 2026 (week 48)",
+      "description": "Synsam AB (publ) (LEI code: 5493000TMEGW9DHNOQ70) (\"Synsam\" or the \"Company\") has during November 23, 2026, to November 27, 2026, repurchased in total 99,927 own shares (ISIN code: SE0016829709) as part of the share buy-back program initiated by the board of directors of Synsam in order to adjust the Company's capital structure. The repurchases form part of the share buy-back program of maximum MSEK 200 announced by Synsam on May 28, 2026, and which runs during the period from June 1, 2026, until February 26, 2027. The share buy-back program is being carried out in accordance with the EU",
+      "url": "https://news.cision.com/synsam-group/r/repurchase-of-shares-in-synsam-during-november-23--2026---november-27--2026--week-48-,c4430852",
+      "published": "2026-11-30 17:10:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:b64e96989f3e30672bbf409d",
+      "detected_at": "2026-11-30T17:38:20.981914+00:00",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Kapitalåterföring kan gynna kvarvarande ägare men minskar likviditeten.",
+      "risk": "Kontrollera pris, finansiering och omfattning.",
+      "article_status": "ok",
+      "article_text": "Repurchase of shares in Synsam during November 23, 2026 – November 27, 2026 (week 48) Mon, Nov 30, 2026 18:10 CET Report this content Synsam AB (publ) (LEI code: 5493000TMEGW9DHNOQ70) (\"Synsam\" or the \"Company\") has during November 23, 2026, to November 27, 2026, repurchased in total 99,927 own shares (ISIN code: SE0016829709) as part of the share buy-back program initiated by the board of directors of Synsam in order to adjust the Company's capital structure. The repurchases form part of the share buy-back program of maximum MSEK 200 announced by Synsam on May 28, 2026, and which runs during the period from June 1, 2026, until February 26, 2027. The share buy-back program is being carried out in accordance with the EU Market Abuse Regulation (EU) No 596/2014 (\"MAR\") and the Commission Delegated Regulation (EU) 2016/1052 (the \"Safe Harbour Regulation\"). The purpose of the share buy-back program is to adjust the Company's capital structure by reducing its share capital. Shares in Synsam have been repurchased in accordance with the following: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 2026-11-23 20 000 60,575255 1 211 505 2026-11-24 19 927 60,411361 1 203 817 2026-11-25 20 000 60,777255 1 215 545 2026-11-26 20 000 60,497160 1 209 943 2026-11-27 20 000 59,856090 1 197 122 All repurchases have been carried out on Nasdaq Stockholm by DNB Carnegie Investment Bank AB (publ) on behalf of Synsam. Following the above listed repurchases, Synsam's holding of own shares as per November 27, 2026, amounts to 5,633,292 shares. The total number of outstanding shares in Synsam is 145,313,746. A full breakdown of the transactions pursuant to article 5.3 of MAR and article 2.3 of the Safe Harbour Regulation is attached to this announcement. For further information, please contact: Per Hedblom, CFO Synsam Group E-mail: per.hedblom@synsam.com Telephone: +46 (0)8-619 28 60 Website: www.synsamgroup.com Synsam Group is a leading optician group in the Nordic region, with a differentiated and affordable subscription offering. Synsam Group offers a wide range of products and services for eye health and eye fashion, catering to the customer’s different lifestyles and needs. The group has approximately 5,600 employees, net sales of approximately SEK 7.5 billion (rolling twelve months until September 2026) and approximately 600 stores in the Nordics, operating under the brands Synsam, Synsam Outlet and Profil Optik in Denmark. Through digitalization, subscription services and other innovative concepts, Synsam Group is at the forefront of innovation in the Nordic optical retail market across multiple dimensions including customer journey, product offering and ESG. Synsam Group’s share is traded on Nasdaq Stockholm (SYNSAM). www.synsamgroup.com",
+      "article_facts": {
+        "excerpts": [
+          "Repurchase of shares in Synsam during November 23, 2026 – November 27, 2026 (week 48) Mon, Nov 30, 2026 18:10 CET Report this content Synsam AB (publ) (LEI code: 5493000TMEGW9DHNOQ70) (\"Synsam\" or the \"Company\") has during November 23, 2026, to November 27, 2026, repurchased in total 99,927 own shares (ISIN code: SE0016829709) as part of the share buy-back program initiated by the board of directors of Synsam in order to adjust the Company's capital structure.",
+          "The repurchases form part of the share buy-back program of maximum MSEK 200 announced by Synsam on May 28, 2026, and which runs during the period from June 1, 2026, until February 26, 2027.",
+          "Shares in Synsam have been repurchased in accordance with the following: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 2026-11-23 20 000 60,575255 1 211 505 2026-11-24 19 927 60,411361 1 203 817 2026-11-25 20 000 60,777255 1 215 545 2026-11-26 20 000 60,497160 1 209 943 2026-11-27 20 000 59,856090 1 197 122 All repurchases have been carried out on Nasdaq Stockholm by DNB Carnegie Investment Bank AB (publ) on behalf of Synsam.",
+          "Following the above listed repurchases, Synsam's holding of own shares as per November 27, 2026, amounts to 5,633,292 shares."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Kapitalåterföring. Kapitalåterföring kan gynna kvarvarande ägare men minskar likviditeten. Ekonomiskt underlag ur originaltexten: The group has approximately 5,600 employees, net sales of approximately SEK 7.5 billion (rolling twelve months until September 2026) and approximately 600 stores in the Nordics, operating under the brands Synsam, Synsam Outlet and Profil Optik in Denmark.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2845,
+      "company_profile": {
+        "totalRevenue": 7509000192,
+        "marketCap": 8219086336,
+        "operatingMargins": 0.122650005,
+        "totalCash": 546000000,
+        "totalDebt": 3651000064,
+        "industry": "Medical Instruments & Supplies",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Synsam AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SYNSAM.ST/",
+        "symbol": "SYNSAM.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Repurchase of shares in Synsam during November 23, 2026 – November 27, 2026 (week 48) Mon, Nov 30, 2026 18:10 CET Report this content Synsam AB (publ) (LEI code: 5493000TMEGW9DHNOQ70) (\"Synsam\" or the \"Company\") has during November 23, 2026, to November 27, 2026, repurchased in total 99,927 own shares (ISIN code: SE0016829709) as part of the share buy-back program initiated by the board of directors of Synsam in order to adjust the Company's capital structure.",
+        "The repurchases form part of the share buy-back program of maximum MSEK 200 announced by Synsam on May 28, 2026, and which runs during the period from June 1, 2026, until February 26, 2027.",
+        "Shares in Synsam have been repurchased in accordance with the following: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 2026-11-23 20 000 60,575255 1 211 505 2026-11-24 19 927 60,411361 1 203 817 2026-11-25 20 000 60,777255 1 215 545 2026-11-26 20 000 60,497160 1 209 943 2026-11-27 20 000 59,856090 1 197 122 All repurchases have been carried out on Nasdaq Stockholm by DNB Carnegie Investment Bank AB (publ) on behalf of Synsam.",
+        "The group has approximately 5,600 employees, net sales of approximately SEK 7.5 billion (rolling twelve months until September 2026) and approximately 600 stores in the Nordics, operating under the brands Synsam, Synsam Outlet and Profil Optik in Denmark."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [
+        "The group has approximately 5,600 employees, net sales of approximately SEK 7.5 billion (rolling twelve months until September 2026) and approximately 600 stores in the Nordics, operating under the brands Synsam, Synsam Outlet and Profil Optik in Denmark."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Kapitalåterföring",
+      "news_score": 55,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c8c6f242aa8ad1811208b5be": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Sivers Semiconductors",
+      "title": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+      "description": "Focus shifts to conversion of strong USD1.6B pipeline. USD 175M (11%) of pipeline moved to product and ramp start status with USD 16.4M in disclosed orders Kista, Sweden – November 30, 2026 – Sivers Semiconductors AB (STO:SIVE), a global leader in photonics and wireless technologies, today announced its interim results for the third quarter of 2026, highlighting continued progress in its transition toward a product-driven business. Sivers continues to advance its transformation toward a scalable, profitable, product-driven business model. Of the",
+      "url": "https://news.cision.com/sivers-semiconductors/r/sivers-semiconductors-reports-q3-2026-results-and-reaffirms-q4-2026-revenue-inflection,c4431239",
+      "published": "2026-11-30 17:09:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:c8c6f242aa8ad1811208b5be",
+      "detected_at": "2026-11-30T17:38:21.625667+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Framtida intäkter är ännu inte säkerställda.",
+      "risk": "Kontrollera bindande villkor.",
+      "article_status": "ok",
+      "article_text": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection Mon, Nov 30, 2026 18:09 CET Report this content Focus shifts to conversion of strong USD1.6B pipeline. USD 175M (11%) of pipeline moved to product and ramp start status with USD 16.4M in disclosed orders Kista, Sweden – November 30, 2026 – Sivers Semiconductors AB (STO:SIVE), a global leader in photonics and wireless technologies, today announced its interim results for the third quarter of 2026, highlighting continued progress in its transition toward a product-driven business. Sivers continues to advance its transformation toward a scalable, profitable, product-driven business model. Of the company's USD 1.6B opportunity pipeline at the end of October 2026, approximately USD 175M (11% of pipeline) has progressed to design-win/ramp-start or production stages supported by USD 16.4M in disclosed first orders, with another USD 345M (21% of pipeline) in evaluation and design-in. Sixteen key customer programs are in focus and account for approximately 75% of the total pipeline, spanning both photonics and wireless technologies. Financial Highlights: NRE revenue recognition timing moved from over-time to point-in-time for most projects. Comparative figures have been restated Net sales SEK 30.8M (93.0), down 67% year-over-year, with few NRE milestones in Q3 2026 compared to Q3 2025 Product/HW revenue SEK 21.0M (29.2). Product/HW revenue represented 68% of net sales Adjusted EBITDA SEK -49.5M (-23.6), reflecting fewer NRE milestones in the quarter and continued investments in product development, the organization, and U.S. listing readiness Profit/loss before depreciation and amortization (EBITDA) amounted to SEK -61.8M (-33.4) Operating profit/loss (EBIT) was SEK -82.0M (-51.0) Profit/loss after tax amounted to SEK -52.0M (-57.4) Cash flow from operating activities was SEK -83.8M (17.5) Earnings per share before and after dilution were SEK -0.15 (-0.21). Equity per share amounted to SEK 4.71 (3.27) Cash and cash equivalents amounted to SEK 631.1M at the end of the period, with no bank debt. Strategic and Operational Highlights After the Period: Announced a USD 3.4M program with SemiNex to develop next-generation InP light sources for AI data center applications. Announced a roughly USD 30M strategic investment to expand photonics manufacturing capacity in Glasgow, Scotland, supporting anticipated AI data center demand and future production ramps. Strengthened the company's capital structure through the conversion of Bootstrap Europe's USD 12M loan into equity and the exercise of its outstanding warrants. Announced senior business and engineering leadership appointments, including Marc Pegulu and David Clark, supporting the company's next phase of commercial growth. Production execution: Advanced four customer programs, LiDAR, SemiNex, Tachyon Networks, and ALL.SPACE, supported by a combined USD 16.4M in previously disclosed production orders. Manufacturing activities are underway, with product deliveries scheduled across Q4 2026 and 2027. LiDAR: Received a USD 1.8M production order from a strategic LiDAR customer, with manufacturing underway and deliveries starting Q4 2026. Jabil: Continued progress with Jabil on next-generation 1.6T optical connectivity, with beta builds on track for December 2026 and customer qualification activities expected to begin in Q1 2027. Global distribution and customer engagement: Signed a worldwide distribution agreement with WT Microelectronics. Six potential pluggable module customers are engaged, with three in advanced product evaluation stage. \"After years of technology development and customer engagement, we are now seeing that work translate into production orders, with manufacturing underway in both our photonics and wireless businesses,\" said Vickram Vathulya, President and CEO of Sivers Semiconductors. \"But winning customer programs is only the beginning. The real opportunity is building a business that can deliver at scale. As AI infrastructure drives growing demand for advanced optical technologies, we are investing in the capacity to meet that demand. Our expansion of photonics manufacturing in Glasgow is an important step in that direction. Our total production capacity (in-house and foundry partners) can support up to USD 2B annually at full output, representing a significant fraction of global demand in that time frame. We have tremendous customer interest and engagement, including blue-chip, brand name customers and hyperscalers. We are entering a new chapter for Sivers with a steadfast focus on driving conversion of our impressive USD 1.6B opportunity pipeline to production. 2027 will be an important year in making that vision a reality.\" An online presentation of the Q3 Interim Report will be held at 18:30 (CET) on November 30, 2026. Register for the webinar at: https://events.q4inc.com/attendee/675660712 * The opportunity pipeline consists of identified customer opportunities with estimated revenue potential over the period 2027–2031. The pipeline is non-binding and subject to timing changes, customer decisions and other uncertainties. This disclosure contains information that Sivers Semiconductors is obliged to make public pursuant to the EU Market Abuse Regulation (EU nr 596/2014). The information was submitted for publication through the contact person set out on November 30, 2026, 18:00 CET. Company Contact Heine Thorsgaard CFO ir@sivers-semiconductors.com",
+      "article_facts": {
+        "excerpts": [
+          "LiDAR: Received a USD 1.8M production order from a strategic LiDAR customer, with manufacturing underway and deliveries starting Q4 2026."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Avsiktsförklaring. Framtida intäkter är ännu inte säkerställda.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5490,
+      "company_profile": {
+        "totalRevenue": 277857984,
+        "marketCap": 3824817664,
+        "operatingMargins": -1.0155799,
+        "totalCash": 62700000,
+        "totalDebt": 181800000,
+        "industry": "Semiconductors",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Sivers Semiconductors AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SIVE.ST/",
+        "symbol": "SIVE.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection Mon, Nov 30, 2026 18:09 CET Report this content Focus shifts to conversion of strong USD1.6B pipeline.",
+        "USD 175M (11%) of pipeline moved to product and ramp start status with USD 16.4M in disclosed orders Kista, Sweden – November 30, 2026 – Sivers Semiconductors AB (STO:SIVE), a global leader in photonics and wireless technologies, today announced its interim results for the third quarter of 2026, highlighting continued progress in its transition toward a product-driven business.",
+        "Of the company's USD 1.6B opportunity pipeline at the end of October 2026, approximately USD 175M (11% of pipeline) has progressed to design-win/ramp-start or production stages supported by USD 16.4M in disclosed first orders, with another USD 345M (21% of pipeline) in evaluation and design-in.",
+        "Financial Highlights: NRE revenue recognition timing moved from over-time to point-in-time for most projects.",
+        "Comparative figures have been restated Net sales SEK 30.8M (93.0), down 67% year-over-year, with few NRE milestones in Q3 2026 compared to Q3 2025 Product/HW revenue SEK 21.0M (29.2).",
+        "Product/HW revenue represented 68% of net sales Adjusted EBITDA SEK -49.5M (-23.6), reflecting fewer NRE milestones in the quarter and continued investments in product development, the organization, and U.S.",
+        "listing readiness Profit/loss before depreciation and amortization (EBITDA) amounted to SEK -61.8M (-33.4) Operating profit/loss (EBIT) was SEK -82.0M (-51.0) Profit/loss after tax amounted to SEK -52.0M (-57.4) Cash flow from operating activities was SEK -83.8M (17.5) Earnings per share before and after dilution were SEK -0.15 (-0.21).",
+        "Equity per share amounted to SEK 4.71 (3.27) Cash and cash equivalents amounted to SEK 631.1M at the end of the period, with no bank debt.",
+        "Strategic and Operational Highlights After the Period: Announced a USD 3.4M program with SemiNex to develop next-generation InP light sources for AI data center applications.",
+        "Announced a roughly USD 30M strategic investment to expand photonics manufacturing capacity in Glasgow, Scotland, supporting anticipated AI data center demand and future production ramps.",
+        "Strengthened the company's capital structure through the conversion of Bootstrap Europe's USD 12M loan into equity and the exercise of its outstanding warrants.",
+        "Production execution: Advanced four customer programs, LiDAR, SemiNex, Tachyon Networks, and ALL.SPACE, supported by a combined USD 16.4M in previously disclosed production orders."
+      ],
+      "contract_evidence": [
+        "Comparative figures have been restated Net sales SEK 30.8M (93.0), down 67% year-over-year, with few NRE milestones in Q3 2026 compared to Q3 2025 Product/HW revenue SEK 21.0M (29.2).",
+        "\"After years of technology development and customer engagement, we are now seeing that work translate into production orders, with manufacturing underway in both our photonics and wireless businesses,\" said Vickram Vathulya, President and CEO of Sivers Semiconductors.",
+        "2027 will be an important year in making that vision a reality.\" An online presentation of the Q3 Interim Report will be held at 18:30 (CET) on November 30, 2026."
+      ],
+      "economic_evidence": [
+        "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection Mon, Nov 30, 2026 18:09 CET Report this content Focus shifts to conversion of strong USD1.6B pipeline.",
+        "Financial Highlights: NRE revenue recognition timing moved from over-time to point-in-time for most projects.",
+        "Comparative figures have been restated Net sales SEK 30.8M (93.0), down 67% year-over-year, with few NRE milestones in Q3 2026 compared to Q3 2025 Product/HW revenue SEK 21.0M (29.2).",
+        "Product/HW revenue represented 68% of net sales Adjusted EBITDA SEK -49.5M (-23.6), reflecting fewer NRE milestones in the quarter and continued investments in product development, the organization, and U.S.",
+        "listing readiness Profit/loss before depreciation and amortization (EBITDA) amounted to SEK -61.8M (-33.4) Operating profit/loss (EBIT) was SEK -82.0M (-51.0) Profit/loss after tax amounted to SEK -52.0M (-57.4) Cash flow from operating activities was SEK -83.8M (17.5) Earnings per share before and after dilution were SEK -0.15 (-0.21).",
+        "Register for the webinar at: https://events.q4inc.com/attendee/675660712 * The opportunity pipeline consists of identified customer opportunities with estimated revenue potential over the period 2027–2031."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Avsiktsförklaring",
+      "news_score": 40,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:a13b7342c8ca49f67dcddd96": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Karnov Group",
+      "title": "Karnov Group expands in Norway and intends to combine Karnov’s AI platform with best-in-class proprietary legal content",
+      "description": "Karnov Group AB (publ) (“Karnov Group”) today expands its footprint in Norway. Karnov Group Norway AS (“Karnov Norway”) has signed an agreement to acquire the entire share capital and voting rights of the Norwegian legal information business Juridika AS (“Juridika”). Further, Karnov Norway will assume ownership of DIBkunnskap AS (“DIB”) from its parent company Karnov Group through an issue in kind. Together, these companies will form the new business group Verdicta (“Verdicta”). Karnov Group will be the majority shareholder of Verdicta and consolidate Verdicta in the Group’s financial",
+      "url": "https://news.cision.com/karnov-group/r/karnov-group-expands-in-norway-and-intends-to-combine-karnov-s-ai-platform-with-best-in-class-propri,c4431100",
+      "published": "2026-11-30 16:45:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:a13b7342c8ca49f67dcddd96",
+      "detected_at": "2026-11-30T17:38:22.221708+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Karnov Group expands in Norway and intends to combine Karnov’s AI platform with best-in-class proprietary legal content Mon, Nov 30, 2026 17:45 CET Report this content Karnov Group AB (publ) (“Karnov Group”) today expands its footprint in Norway. Karnov Group Norway AS (“Karnov Norway”) has signed an agreement to acquire the entire share capital and voting rights of the Norwegian legal information business Juridika AS (“Juridika”). Further, Karnov Norway will assume ownership of DIBkunnskap AS (“DIB”) from its parent company Karnov Group through an issue in kind. Together, these companies will form the new business group Verdicta (“Verdicta”). Karnov Group will be the majority shareholder of Verdicta and consolidate Verdicta in the Group’s financial statements. Verdicta intends to create new offerings to a broader customer base by combining the expert-authored content of Juridika and Karnov Norway with the compliance tools for accounting, auditing, HR, and company law of DIB with Karnov Group’s trusted AI platform. The Transaction in brief Karnov Group’s mission-critical value to legal professionals sits in its proprietary expert-authored legal content, which is a recognised authoritative legal source in European civil law markets. Courts, law firms and corporate legal teams rely on Karnov’s content for their legal decisions. Karnov Group has a strong track-record from geographical expansion and integration within its core offering of legal information solutions. The Company’s strategy for geographic expansion is to acquire and develop best-in-class positions with proprietary legal content and long-lasting customer relationships, in civil law markets, where Karnov Group can enhance customer value. Examples of this is the acquisition of Swedish Norstedts Juridik in 2018, Norwegian DIBkunnskap in 2021, Spanish Aranzadi LA LEY and French Lamy Liaisons in 2022 and Danish Schultz’ Legal Information business in 2024. Verdicta would expand Karnov to a supplier of legal information solutions in Norway and across all Scandinavian jurisdictions. Karnov Group previously owned 40% of the shares in Karnov Norway. Karnov Norway has assumed ownership of DIB through an issue in kind and a new holding company has been formed, Verdicta AS. Karnov Group will own 60% of the shares in Verdicta. Verdicta will be consolidated in Karnov Group’s financial statements. Karnov Norway provides expert-authored commentaries and other legal literature on the most important legal sources in Norway. Juridika has hundreds of contracted legal experts and covers a significant proportion of legal sources in Norway. Karnov Norway acquires Juridika for an enterprise value of NOK 350 million. Karnov Norway finances the acquisition of Juridika through a NOK 325 million senior loan from Nordea Danmark, Filial af Nordea Bank Abp, Finland and NOK 25 million worth of equity in Verdicta. In 2025, Verdicta had pro forma net sales of NOK 291 m and an EBITDA of NOK 77 m. Verdicta’s organic growth in Online Legal was double-digit, driven by both Karnov Norway and Juridika. Consistent with the criteria that underlies the Company’s strategy for geographic expansion, by combining the proprietary legal content from Karnov Norway and Juridika with the compliance tools for accounting, auditing, HR, and company law of DIB and Karnov Group’s trusted AI platform, the parties expect to create a basis for further development of Verdicta with strong customer offerings. Pontus Bodelsson, President and CEO of Karnov Group, comments: “Access to expert-authored legal content is a prerequisite for building AI tools that legal professionals can trust in European civil law markets. Karnov’s ambition is to offer the Norwegian market the absolute best legal information solutions, with premium proprietary legal content. Verdicta reinforces our ability to deliver exactly that and establishes a strong platform for Karnov's continued expansion in Scandinavia.” Hans-Petter Nygård, CEO of Karnov Norway, comments: “We are proud to welcome Juridika and DIB to Karnov Norway. Our ambition is to build on the quality, expertise and strong products that already exist, while continuing to develop them to create even more value, knowledge and efficiency for Norwegian legal professionals and their clients.” Background and rationale for Verdicta For more than 150 years, Karnov Group's legal content has been the foundation for legal work in its European markets. This content is proprietary, authored by more than 7,000 legal experts, and has become deeply embedded in how legal professionals substantiate and defend their decisions. With AI becoming part of how legal work gets done, the quality and reliability of the output depends entirely on the authority of what's feeding it. AI tools without access to expert-authored legal content risk an inherent liability gap in civil law systems. This dependency on trusted legal sources is central to Karnov Group's strategy, and makes ownership of proprietary legal information assets increasingly strategic as legal AI adoption accelerates. Karnov Group has a strong track-record from geographical expansion and integration within its core offering of legal information solutions. The Company’s strategy for geographic expansion is to acquire and develop market-leading positions with proprietary legal content and long-lasting customer relationships, in civil law geographies, where Karnov Group can enhance customer value, evident by the acquisition of Swedish Norstedts Juridik in 2018, Norwegian DIBkunnskap in 2021, Spanish Aranzadi LA LEY and French Lamy Liaisons in 2022 and Danish Schultz’ Legal Information business in 2024. In Norway, Karnov Group has built its presence since 2020 through its minority investment in Karnov Norway, establishing an important foothold in Scandinavia. Juridika’s history as a legal publisher dates back to 1950 and it is a renowned legal publisher on the Norwegian market. Juridika has hundreds of legal experts providing in-depth legal commentaries, and the commentaries are widely referenced in the Norwegian legal system. Verdicta represents an opportunity to expand Karnov Group's position as a provider of legal information services in Norway and Scandinavia, consistent with the Company’s criteria for attractive geographic expansion. Karnov Group will own two high-quality legal content assets in the market and can create new attractive offerings, creating significant customer value for Norwegian legal professionals. The transaction further provides Karnov Group with the opportunity to launch its AI platform in Norway, building on a market-proven approach already deployed in Karnov Group’s core markets. Structure of Verdicta Verdicta will be a holding company owning Karnov Norway. Karnov Group previously owned 40% of the shares in Karnov Norway. Karnov Norway has assumed ownership of DIB through an issue in kind. Karnov Norway will own Juridika and DIB and its subsidiaries. Through the issue in kind, Karnov Group will own approximately 60% of the shares in Verdicta. Below follows an overview of the intended ownership structure of Verdicta. Shareholder Votes & Capital (%) Karnov Group AB (publ) 59.96% Strawberry Stories AS 25.53% Aschehoug Holding AS 2.06% Other shareholders (<10) 12.45% Financing Karnov Norway finances the acquisition of Juridika through a NOK 325 million senior loan from Nordea Danmark, Filial af Nordea Bank Abp, Finland and NOK 25 million worth of equity in Verdicta. Closing conditions Closing of the Transaction is subject to completion of the carve-out of Juridika from Aschehoug AS and remains subject to customary closing conditions and any applicable regulatory requirements. Closing of the Transaction is envisaged to occur upon completion of the carve-out. Advisers Deloitte AS has acted as financial adviser and Bech-Bruun Advokatpartnerselskab has acted as legal adviser to Karnov Group in connection with the Transaction. The Board of Directors continues its evaluation to maximise shareholder value As announced in August and November this year, the Board of Directors continues to evaluate all options available to maximise shareholder value. The evaluation is progressing together with the Company’s financial adviser, Goldman Sachs. No decision has been made, and no timeline has been set. The Board wishes to emphasise that this evaluation runs in parallel with, and does not affect, the continued execution of the Company’s strategy. For more information, please contact: Erik Berggren, Head of Investor Relations Telephone: +46 707 597 668 Email: erik.berggren@karnovgroup.com This press release contains inside information that Karnov Group AB (publ) is obliged to make public pursuant to the EU Market Abuse Regulation. This information was submitted for publication, through the agency of the contact persons set out above, on 30 November 2026 at 17:45 CET. Karnov Group clears the path to justice, providing mission critical knowledge and workflow solutions to European legal professionals. With content provided by over 7,000 well-renowned authors and experts, Karnov Group delivers knowledge and insights, enabling more than 400,000 users to make better decisions, faster - every day. With offices in Sweden, Denmark, Norway, France, Spain and Portugal, Karnov Group employs around 1,100 people. The Karnov share is listed on Nasdaq Stockholm, Mid Cap segment under the ticker \"KAR\". For more information, please visit www.karnovgroup.com",
+      "article_facts": {
+        "excerpts": [
+          "Karnov Group previously owned 40% of the shares in Karnov Norway.",
+          "Karnov Group will own 60% of the shares in Verdicta.",
+          "Karnov Norway acquires Juridika for an enterprise value of NOK 350 million.",
+          "Karnov Norway finances the acquisition of Juridika through a NOK 325 million senior loan from Nordea Danmark, Filial af Nordea Bank Abp, Finland and NOK 25 million worth of equity in Verdicta."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: In 2025, Verdicta had pro forma net sales of NOK 291 m and an EBITDA of NOK 77 m.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 9493,
+      "company_profile": {
+        "totalRevenue": 2548999936,
+        "marketCap": 8239944192,
+        "operatingMargins": 0.45551,
+        "totalCash": 105500000,
+        "totalDebt": 2183200000,
+        "industry": "Specialty Business Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Karnov Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/KAR.ST/",
+        "symbol": "KAR.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Karnov Norway acquires Juridika for an enterprise value of NOK 350 million.",
+        "Karnov Norway finances the acquisition of Juridika through a NOK 325 million senior loan from Nordea Danmark, Filial af Nordea Bank Abp, Finland and NOK 25 million worth of equity in Verdicta.",
+        "Shareholder Votes & Capital (%) Karnov Group AB (publ) 59.96% Strawberry Stories AS 25.53% Aschehoug Holding AS 2.06% Other shareholders (<10) 12.45% Financing Karnov Norway finances the acquisition of Juridika through a NOK 325 million senior loan from Nordea Danmark, Filial af Nordea Bank Abp, Finland and NOK 25 million worth of equity in Verdicta."
+      ],
+      "contract_evidence": [
+        "Our ambition is to build on the quality, expertise and strong products that already exist, while continuing to develop them to create even more value, knowledge and efficiency for Norwegian legal professionals and their clients.” Background and rationale for Verdicta For more than 150 years, Karnov Group's legal content has been the foundation for legal work in its European markets.",
+        "The Board of Directors continues its evaluation to maximise shareholder value As announced in August and November this year, the Board of Directors continues to evaluate all options available to maximise shareholder value."
+      ],
+      "economic_evidence": [
+        "In 2025, Verdicta had pro forma net sales of NOK 291 m and an EBITDA of NOK 77 m.",
+        "Shareholder Votes & Capital (%) Karnov Group AB (publ) 59.96% Strawberry Stories AS 25.53% Aschehoug Holding AS 2.06% Other shareholders (<10) 12.45% Financing Karnov Norway finances the acquisition of Juridika through a NOK 325 million senior loan from Nordea Danmark, Filial af Nordea Bank Abp, Finland and NOK 25 million worth of equity in Verdicta."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:acd1c3368344db5e76159d53": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Annexin Pharmaceuticals",
+      "title": "Annexin bekräftar positiva kliniska proof-of-concept-data inom diabetesretinopati från fas 2a-studien NEXUS",
+      "description": "",
+      "url": "https://mfn.se/a/annexin-pharmaceuticals/annexin-bekraftar-positiva-kliniska-proof-of-concept-data-inom-diabetesretinopati-fran-fas-2a-studien-nexus",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:acd1c3368344db5e76159d53",
+      "detected_at": "2026-11-30T17:38:24.139973+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Annexin bekräftar positiva kliniska proof-of-concept-data inom diabetesretinopati från fas 2a-studien NEXUS 2026-11-30 18:30:00 Annexin Pharmaceuticals AB (publ) meddelar idag att kohorten med diabetesretinopati (DR) i Fas 2-proof-of-concept-studien NEXUS har uppfyllt de protokollstipulerade kriterierna för effektsignal (signal-of-effect). Behandling med läkemedelskandidaten vanexin tolererades väl och åtföljdes av tecken på mikrovaskulär stabilisering – inklusive förbättrad kapillär genomblödning och samtidiga bilaterala effekter – hos tre utvärderade patienter. Uppföljning till och med dag 120 påvisade varierande duration över utvärderade parametrar, vilket stöder vidare utvärdering av upprepad dosering i framtida kliniska studier. Data är föremål för slutlig kvalitetskontroll och stängning av databasen. I oktober 2026 meddelade Annexin att patientrekryteringen slutförts i NEXUS-studien, omfattande nio patienter med retinal venocklusion (RVO) och tre patienter med DR. Studien utvärderade vanexin (4 mg/dag administrerat som en 30-minuters intravenös infusion under fem dagar) hos tre patienter som representerar olika stadier av diabetesretinopati: mild icke-proliferativ (NPDR), måttlig NPDR samt proliferativ sjukdom (PDR). Patienterna följdes till och med dag 120. Hos de tre deltagarna, behandlade på The Retina Clinic London med Professor Paulo-Eduardo Stanga som huvudprövare, var behandling med vanexin associerad med stabila värden på Diabetic Retinopathy Severity Scale (DRSS) — ett standardiserat mått på svårighetsgrad avseende retinopatin— vilket indikerar att sjukdomsstadiet inte förvärrades. Detta åtföljdes av bevarad retinal struktur i det centrala området som ansvarar för detaljseendet, minskat vaskulärt läckage och minskade retinala blödningar, förbättrad retinal kapillär genomblödning, förbättrad eller bevarad retinal känslighet samt bevarad synskärpa. ”Ett av de största otillfredsställda medicinska behoven vid behandling av diabetesretinopati är möjligheten att åtgärda den bakomliggande försämringen av näthinnans mikrocirkulation, snarare än att huvudsakligen behandla dess konsekvenser”, säger professor Paulo-Eduardo Stanga, huvudprövare i NEXUS-studien samt grundare av och medicinsk chef vid The Retina Clinic London, London, Storbritannien. ”Som läkare tycker jag att den tidiga förbättringen av blodflödet i näthinnans kapillärer, i kombination med minskat kärlläckage och bevarad synfunktion, är särskilt uppmuntrande. Även om dessa resultat kommer från en liten explorativ patientgrupp, utgör möjligheten att förbättra näthinnans blodflöde och samtidigt behandla båda ögonen genom systemisk administrering ett mycket intressant behandlingskoncept. Att påverka det underliggande sjukdomsförloppet, snarare än att enbart behandla konsekvenserna av kärlskador i näthinnan, bör vara en viktig behandlingsambition vid diabetesretinopati. Dessa preliminära observationer ger starka skäl för fortsatta kliniska studier av vanexin, inklusive att undersöka vilken roll upprepad dosering skulle kunna spela för att uppnå denna ambition”, fortsätter professor Stanga. ”Det är särskilt framträdande hur samstämmigt de observerade signalerna harmonierar med den förväntade verkningsmekanismen för vanexin”, säger Anna Frostegård, Chief Scientific and Medical Officer på Annexin Pharmaceuticals. ”Både avseende bilddiagnostik, synfunktionstester och biomarkörer pekar fynden i samma riktning: snabb förbättring av retinal kapillär genomblödning, minskat vaskulärt läckage och blödning samt bevarad synfunktion. Denna samstämmighet är helt i linje med att vanexin verkar för att skydda skadade kärl och återställa blodflödet i näthinnans känsliga kapillärträd. Att observera flera månaders vaskulär stabilisering följt av en förväntad avklingning mot dag 120 ger oss dessutom en tydlig biologisk rational för att utvärdera upprepade behandlingsomgångar i kommande fas 2-sudier”, fortsätter Anna Frostegård. ”Dessa resultat representerar en viktig milstolpe för Annexin Pharmaceuticals. Även om optimal behandlingsregim och potentiella doseringsintervall kräver ytterligare utvärdering i större studier, stärker dessa proof-of-concept-data vår position och förstärker det strategiska värdet för vanexins utvecklingsprogram inom retinala kärlsjukdomar”, säger Anders Haegerstrand, VD för Annexin Pharmaceuticals. Viktiga resultat Gynnsam säkerhet och tolerabilitet: Samtliga 5-dagars intravenösa infusioner slutfördes utan behandlingsbegränsande biverkningar, dosavbrott eller infusionsrelaterade reaktioner. Proof of concept uppnått: Samtliga tre patienter uppfyllde de protokollstipulerade kriterierna för effektsignal, vilket innebär att kohorten uppfyllde studiens proof-of-concept-milstolpe. Snabb förbättring av retinal kapillär genomblödning: OCTA påvisade förbättrat kapillärt blodflöde hos de tre patienterna så tidigt som vid Dag 5, vilket kvarstod vid Dag 30, inklusive en ökning av blodflödet i det djupa kapillära plexat med mer än 160 procent hos patienten med PDR. Markant minskning av läckage: Hos patienten med måttlig NPDR påvisade fluoresceinangiografi en initial bilateral minskning av vaskulärt läckage med cirka 40 procent vid dag 30, vilken nådde cirka 70–80 procents minskning vid efterföljande besök. Samtidiga bilaterala effekter via systemisk IV-tillförsel: Systemisk administrering exponerar båda ögonen för vanexin. Bilaterala vaskulära och funktionella förbättringar var mest framträdande hos en patient med NPDR medan de övriga två uppvisade kvantifierade perfusionsförbättringar i det studerade ögat tillsammans med stabila fynd i det andra ögat. Flera månaders duration med förväntad avklingning: Effekterna kvarstod i flera månader efter att läkemedlet eliminerats ur cirkulationen innan de gradvis avtog mellan dag 90 och dag 120 Patienten med PDR fick en anti-VEGF-behandling för pre-existerande kärlnybildning. En patient med NPDR rapporterade lindring av diabetesrelaterad neuropatisk smärta och att smärtan delvis återkom efter 2–3 månader. Kommande kliniska och regulatoriska milstolpar: 30-dagars uppföljningsdata inom RVO efter initial anti-VEGF-behandling (december 2026) Rapportering av initiala resultat från samtliga tre RVO-patienter som erhöll en initial anti-VEGF-behandling vid 30 dagar efter initial behandling, med fokus på säkerhet, tolerabilitet och effektsignaler. Regulatoriskt Type C-möte med FDA för att diskutera vanexins kliniska utvecklingsprogram inom RVO (Q1 2027) Mötet planeras att äga rum tidigt i det första kvartalet 2027 för att diskutera det fortsatta kliniska utvecklingsprogrammet, inklusive studiedesign och behandlingsstrategi inför fas 2b och fas 3. Slutförande av NEXUS-studien (LPO) (Q1 2027) Den sista patienten slutför 120-dagars uppföljningsperioden (last patient out, LPO), varefter den slutliga studieanalysen påbörjas. Topline-data förväntas rapporteras i slutet av det första kvartalet. Om NEXUS-studien Annexins Fas 2a/proof of concept-studie NEXUS har en adaptiv design och inkluderar patienter med diabetesretinopati (DR), där det finns en tydlig påverkan på näthinnans blodkärl och blodförsörjning, såväl som nydiagnostiserade RVO-patienter. Det är en öppen studie utan placebogrupp eller jämförelse med annan behandling. Studien genomförs vid The Retina Clinic London i Storbritannien, med professor Paulo-Eduardo Stanga som huvudprövare, som inkluderat både DR och RVO patienter, och från maj 2026 även vid STZ eye trial, Ögonkliniken vid Universitetssjukhuset i Tübingen i Tyskland, med dr Immanuel P. Seitz som huvudprövare, som enbart inkluderat RVO patienter. Studien är adaptiv och planerades initialt att omfatta tre patienter med DR respektive RVO, följt av en dataanalys. Efter denna dataanalys stödde säkerhet, tolerabilitet och effektsignaler en minskning från 5 till 3 dagars vanexinbehandling och, enligt nyligen genomförd ändring, även inkludering av patienter som har fått en initial anti-VEGF-behandling. Patienterna behandlas med vanexin och följs upp med detaljerade undersökningar upp till 30 dagar och följs därefter mer sällan upp till 120 dagar efter den första vanexinbehandlingen. Både standardiserade och högt avancerade bildanalyser, funktionella och anatomiska ögonundersökningar, utförs månatligen under fyra månader efter vanexinbehandling. Utvärdering görs av säkerhet, tolerabilitet och eventuella effektsignaler som kan relateras till vanexin. Utöver standardiserade tester av bästa korrigerade synskärpa (BCVA), graden av diabetesorsakad näthinneskada, svullnad i näthinnan och behovet av anti-VEGF-injektioner, genomförs objektiva funktionstester och analyser av blodflöde och kärlförändringar. Patientrekryteringen slutfördes i oktober 2026 med 12 patienter, nio med RVO och tre med DR. De regulatoriska godkännandena medger inkludering av upp till 18 patienter. Om diabetesretinopati (DR) DR är en allvarlig ögonsjukdom och en av de vanligaste orsakerna till synnedsättning och blindhet hos personer med diabetes. En betydande andel av patienterna drabbas av synförlust under sitt yrkesverksamma liv. Sjukdomen uppstår när höga blodsockernivåer skadar de små blodkärlen i näthinnan, vilket leder till läckage, syrebrist och bildning av nya, sköra blodkärl. Dagens behandlingar inkluderar anti-VEGF-injektioner, laserbehandling och kirurgi, men dessa är ofta kostsamma, kräver upprepade ingrepp och ger inte alltid tillräcklig effekt eftersom de inte riktar sig mot förlusten av blodflöde i näthinnan. Det finns därför ett stort behov av nya, mer effektiva och långsiktigt verksamma behandlingsalternativ. Globalt uppskattas över 100 miljoner människor leva med DR, och med en ökande förekomst av diabetes förväntas antalet drabbade stiga kraftigt. Om retinal venocklusion (RVO) RVO är en kärlsjukdom i ögat där blodflödet i näthinnans vener plötsligt blockeras. Sjukdomen leder ofta till allvarlig synnedsättning eller blindhet och behov av långvarig behandling. Dagens standardbehandling för RVO består av injektioner direkt i ögat, vanligtvis en gång var fjärde till åttonde vecka, för att behandla svullnad av makula, det centrala området på näthinnan som vi använder för att se detaljer och skilja mellan ansikten, men har ingen effekt på själva blockeringen av blodkärlen som är orsaken till RVO. Källor uppger att förekomsten av RVO i världen är mellan 16 och 28 miljoner drabbade människor. De flesta patienter får endast ett öga påverkat. Vissa patienter kan dock få en andra ocklusion i samma öga eller en ocklusion i det andra ögat. För mer information, vänligen kontakta: Anders Haegerstrand, VD Tfn: +46 (0)70 575 50 37 Mail: anders.haegerstrand@annexinpharma.com Om Annexin Pharmaceuticals AB (publ) Annexin Pharmaceuticals är ett bioteknikföretag i klinisk fas med verksamhet inom de terapeutiska områdena oftalmologi och onkologi. Företaget utvecklar vanexin (tidigare ANXV), ett rekombinant humant Annexin A5-protein, som ett first-in-class biologiskt läkemedel med potentiellt sjukdomsmodifierande verkningsmekanismer. Vanexin-programmet befinner sig för närvarande i fas 2 inom oftalmologi för retinal venocklusion (RVO) och diabetesretinopati (DR), samt i preklinisk fas inom onkologi. Bolaget är baserat i Stockholm och noterat på Nasdaq First North Growth Market under kortnamnet ANNX. Redeye Nordic Growth AB är företagets certifierade rådgivare. Bifogade filer Annexin bekräftar positiva kliniska proof-of-concept-data inom diabetesretinopati från fas 2a-studien NEXUS Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Globalt uppskattas över 100 miljoner människor leva med DR, och med en ökande förekomst av diabetes förväntas antalet drabbade stiga kraftigt.",
+          "Källor uppger att förekomsten av RVO i världen är mellan 16 och 28 miljoner drabbade människor."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 11463,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 87617728,
+        "operatingMargins": 0.0,
+        "totalCash": 14436000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Annexin Pharmaceuticals AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/ANNX.ST/",
+        "symbol": "ANNX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Globalt uppskattas över 100 miljoner människor leva med DR, och med en ökande förekomst av diabetes förväntas antalet drabbade stiga kraftigt.",
+        "Källor uppger att förekomsten av RVO i världen är mellan 16 och 28 miljoner drabbade människor."
+      ],
+      "contract_evidence": [
+        "Uppföljning till och med dag 120 påvisade varierande duration över utvärderade parametrar, vilket stöder vidare utvärdering av upprepad dosering i framtida kliniska studier.",
+        "Flera månaders duration med förväntad avklingning: Effekterna kvarstod i flera månader efter att läkemedlet eliminerats ur cirkulationen innan de gradvis avtog mellan dag 90 och dag 120 Patienten med PDR fick en anti-VEGF-behandling för pre-existerande kärlnybildning."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:649e5bd65fd069be5d8668c9": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Actic",
+      "title": "Actic Groups valberedning inför årsstämma 2027",
+      "description": "",
+      "url": "https://mfn.se/a/actic-group/actic-groups-valberedning-infor-arsstamma-2027",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:649e5bd65fd069be5d8668c9",
+      "detected_at": "2026-11-30T17:38:24.670055+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Actic Groups valberedning inför årsstämma 2027 2026-11-30 18:30:00 Inför årsstämman 2027 har bolagets största ägare utsett ledamöter till valberedningen. Enligt den instruktion för valberedningsarbetet som antogs på årsstämman den 12 maj 2026 ska valberedningen bestå av representanter för de fyra största aktieägarna per 31 augusti samt styrelsens ordförande. De fyra ägarna som är representerade i valberedningen innehar totalt cirka 80 procent av antalet aktier och röster i bolaget. Efter att de största ägarna, som valt att antaga rätten att utsett sina representanter, består valberedningen av följande ledamöter: Johan Ahldin, utsedd av Pure Zen AB Göran Carlson, utsedd av Axel H. Ågren Placering AB Anders Algotsson, utsedd av AFA Försäkring Morten Christoffer Egge, utsedd av MTB Eiendomsutvikling AS Olav Thorstad, i egenskap av styrelsens ordförande Valberedningens förslag kommer att presenteras i kallelsen till årsstämman 2027, som kommer att hållas den 12 maj, och på www.acticgroup.com. För att valberedningen ska ha möjlighet att överväga inkomna förslag med tillräcklig omsorg, ska förslag lämnas in senast den 10 mars 2027. Valberedningens förslag kommer att presenteras i kallelsen till årsstämman 2027 samt på bolagets hemsida. Aktieägarna i Actic uppmanas att skicka förslag till valberedningen via e-post till ir@actic.se . eller post till Actic Group AB (publ), Att: Bolagsstämma 2027, Box 1805, 171 21 Solna. För ytterligare information vänligen kontakta: Olav Thorstad, Styrelseordförande, olav.thorstad@actic.se Om Actic och vår marknad ACTIC´s fokus ligger på att skapa ett friskare samhälle genom att inspirera och engagera alla människor till en bättre hälsa och ökat välmående. Som en av marknadens ledande aktör inom träning och hälsa erbjuder Actic ett brett utbud av tillgänglig och inspirerande träning i en inkluderande miljö! Hos Actic tränar du i trygga lokaler med generösa öppettider och dessutom finns tillgång till både gruppträning, gym, bad och utomhusträning. Actic – träning för livet Bifogade filer Actic Groups valberedning inför årsstämma 2027 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "De fyra ägarna som är representerade i valberedningen innehar totalt cirka 80 procent av antalet aktier och röster i bolaget."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2103,
+      "company_profile": {
+        "totalRevenue": 724710016,
+        "marketCap": 525656896,
+        "operatingMargins": 0.12125,
+        "totalCash": 53180000,
+        "totalDebt": 792864000,
+        "industry": "Leisure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Actic Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ATIC.ST/",
+        "symbol": "ATIC.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:aa18a39d33be0a4d3a0112d6": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Boozt",
+      "title": "Boozt slår rekord under Black Friday och höjer utsikterna för 2026",
+      "description": "",
+      "url": "https://mfn.se/a/boozt/boozt-slar-rekord-under-black-friday-och-hojer-utsikterna-for-2026",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:aa18a39d33be0a4d3a0112d6",
+      "detected_at": "2026-11-30T17:38:25.220687+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Boozt slår rekord under Black Friday och höjer utsikterna för 2026 2026-11-30 18:02:00 Boozt hade sin bästa Black Friday någonsin, driven av en stark kommersiell exekvering och baserad på det bredaste och mest premiuminriktade sortimentet i bolagets historia. Med stöd av den tillväxtacceleration som har byggts upp under hela 2026 presterade Boozt starkt under mycket kampanjintensiva marknadsförhållanden i november. Under Black Friday-veckan ökade försäljningen i samtliga kategorier och på samtliga större marknader. Boozt genomförde en omfattande marknadsföringssatsning offline och online för att ta tillvara på det starka momentumet och möjligheten att värva ett rekordantal nya kunder och bygga nya lojala kundrelationer på lång sikt. Cirka 150 000 nya kunder handlade hos Boozt.com och Booztlet.com under Black Friday-veckan, jämfört med cirka 110 000 föregående år. Lagret i Ängelholm hanterade högtrycket smidigt och packade rekordmånga 272 000 artiklar enbart på Black Friday (jämfört med 215 000 föregående år). “Vi gick in i Black Friday med vår starkaste lagerposition någonsin, och kunderna svarade. De kom för varumärkena och inspirationen, inte bara för priset. Våra team levererade när det betydde som mest. Med ett fortsatt tillväxtmomentum och en mycket sund lagerposition har vi goda förutsättningar att avsluta året starkt med ännu en bra månad i december”, säger Hermann Haraldsson, grundare och koncernchef för Boozt. Höjda utsikter för 2026 Efter en stark november höjer Boozt sina utsikter för 2026. Nettoomsättningstillväxten förväntas nu uppgå till cirka 15 % i SEK och cirka 14 % i lokal valuta (tidigare 9-12 %, i den övre delen av intervallet). Den justerade rörelsemarginalen förväntas uppgå till cirka 7,0 % (tidigare 6,5-7,0 %, i den övre delen av intervallet). Uppdaterade utsikter 2026 Tidigare utsikter 2026 Utfall helår 2025 Omsättningstillväxt (lokal valuta) Cirka 14 % 9-12 % 3 % Justerad rörelsemarginal Cirka 7,0 % 6,5-7,0 % 5,7 % Utsikterna förutsätter att valutakurserna ligger kvar på nuvarande nivåer under resten av 2026. För mer information kontakta: Magnus Thorstholm Jensen / IR-direktör/ Tel: +45 30 50 44 02 / E-post: matj@boozt.com Ask Christian Riis / Kommunikationsdirektör / Tel: +45 53 62 54 60 / E-post: askr@boozt.com Denna information är sådan information som Boozt är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-11-30 18:02 CET. Bifogade filer Boozt slår rekord under Black Friday och höjer utsikterna för 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2604,
+      "company_profile": {
+        "totalRevenue": 8812999680,
+        "marketCap": 9998893056,
+        "operatingMargins": 0.055710003,
+        "totalCash": 338000000,
+        "totalDebt": 1040000000,
+        "industry": "Apparel Retail",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Boozt AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/BOOZT.ST/",
+        "symbol": "BOOZT.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Nettoomsättningstillväxten förväntas nu uppgå till cirka 15 % i SEK och cirka 14 % i lokal valuta (tidigare 9-12 %, i den övre delen av intervallet)."
+      ],
+      "contract_evidence": [
+        "Cirka 150 000 nya kunder handlade hos Boozt.com och Booztlet.com under Black Friday-veckan, jämfört med cirka 110 000 föregående år.",
+        "Lagret i Ängelholm hanterade högtrycket smidigt och packade rekordmånga 272 000 artiklar enbart på Black Friday (jämfört med 215 000 föregående år)."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:0b6e6d90cdb30e197227b00f": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Annexin Pharmaceuticals",
+      "title": "Annexin Pharmaceuticals (publ)",
+      "description": "",
+      "url": "https://mfn.se/all/a/annexin-pharmaceuticals",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:0b6e6d90cdb30e197227b00f",
+      "detected_at": "2026-11-30T17:38:22.918071+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 87617728,
+        "operatingMargins": 0.0,
+        "totalCash": 14436000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Annexin Pharmaceuticals AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/ANNX.ST/",
+        "symbol": "ANNX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:8cd5fc5e83b89c33fb153510": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Annexin Pharmaceuticals",
+      "title": "Annexin confirms positive clinical proof-of-concept data in diabetic retinopathy from the Phase 2a study NEXUS",
+      "description": "",
+      "url": "https://mfn.se/a/annexin-pharmaceuticals/annexin-confirms-positive-clinical-proof-of-concept-data-in-diabetic-retinopathy-from-the-phase-2a-study-nexus",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:8cd5fc5e83b89c33fb153510",
+      "detected_at": "2026-11-30T17:38:23.590816+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Annexin confirms positive clinical proof-of-concept data in diabetic retinopathy from the Phase 2a study NEXUS 2026-11-30 18:30:00 Annexin Pharmaceuticals AB (publ) today announces that the diabetic retinopathy (DR) cohort in the Phase 2 proof-of-concept study NEXUS has met the protocol-defined signal-of-effect criteria. Treatment with the drug candidate vanexin was well tolerated and was accompanied by signs of microvascular stabilization – including improved capillary perfusion and concurrent bilateral effects – across three evaluated patients. Follow-up through Day 120 revealed differing durability across evaluated parameters, supporting repeat-dosing exploration in future clinical studies. The data is pending final quality control and database lock. In October 2026, Annexin announced the completion of patient enrolment in the NEXUS study, comprising nine patients with retinal vein occlusion (RVO) and three patients with DR. The study evaluated vanexin (4 mg/day administered as a 30-minute intravenous infusion for five days) in three patients representing different stages of diabetic retinopathy: mild non-proliferative (NPDR), moderate NPDR, and proliferative disease (PDR). Patients were followed through Day 120. Across the three participants, treated at The Retina Clinic London with Professor Paulo-Eduardo Stanga as Principal Investigator, vanexin treatment was associated with stable Diabetic Retinopathy Severity Scale (DRSS) scores – standardized measure of overall retinopathy severity – indicating no worsening of disease stage. This was accompanied by preserved retinal structure in the central area responsible for detailed vision, reduced vascular leakage and retinal hemorrhagic burden, improved retinal capillary perfusion, improved or preserved retinal sensitivity, and preserved visual acuity. “One of the greatest unmet needs in the management of diabetic retinopathy is the ability to address the underlying impairment of the retinal microcirculation, rather than primarily treating its consequences,” says Professor Paulo-Eduardo Stanga, Principal Investigator, NEXUS study, and Founder and Chief Medical Officer at The Retina Clinic London, London, UK. “As a clinician, I find the early improvement in retinal capillary perfusion, accompanied by reduced vascular leakage and preservation of visual function, particularly encouraging. Although these findings are from a small exploratory cohort, the potential to improve retinal perfusion and simultaneously treat both eyes through systemic administration represents an exciting therapeutic concept. Disease modification, rather than simply managing the consequences of retinal vascular damage, should be an important therapeutic ambition in diabetic retinopathy. These preliminary observations provide a compelling rationale for further clinical investigation of vanexin, including the potential role of repeat dosing in achieving this ambition,” Professor Stanga continues. “What stands out is how consistently the observed signals align with the expected mechanism of action of vanexin,” says Anna Frostegård, Chief Scientific and Medical Officer of Annexin Pharmaceuticals. “Across ocular imaging, vision tests and biomarkers, the findings point in the same direction. This convergence is entirely consistent with vanexin acting to shield damaged vessels and restore blood flow in the delicate retinal capillary structures. Observing several months of vascular stability followed by expected waning towards Day 120 also gives us a clear biological rationale to explore repeat treatment courses in subsequent Phase 2 studies,” Anna Frostegård continues. “These results represent an important milestone for Annexin Pharmaceuticals. While the optimal treatment regimen and potential retreatment schedules warrant further investigation in larger studies, these proof-of-concept data significantly strengthen our position and reinforce the strategic value proposition of the vanexin development program in retinal vascular diseases,” says Anders Haegerstrand, CEO of Annexin Pharmaceuticals. Key findings Favourable safety and tolerability: All 5-day intravenous infusions were completed with no treatment-limiting adverse events, dose interruptions, or infusion-related reactions. Proof of concept fulfilled: All three patients met protocol-defined signal-of-effect criteria, fulfilling the cohort proof-of-concept milestone. Rapid improvement in retinal capillary perfusion: OCTA revealed improved capillary blood flow across the three patients as early as Day 5 and persisting through at least Day 30, including a >160% flow increase in the deep capillary plexus in the patient with PDR. Marked leakage reduction: In the patient with moderate NPDR, fluorescein angiography demonstrated a ~40% bilateral reduction in vascular leakage by Day 30, reaching ~70–80% reductions at subsequent visits. Concurrent bilateral effects via systemic IV : Systemic administration exposes both eyes to vanexin. Bilateral vascular and functional improvements were most prominent in a NPDR patient while the other two exhibited quantified perfusion improvements in the study eye alongside stable fellow eyes. Multi-month durability with expected waning : Effects outlasted circulating drug levels by months before gradually waning between Days 90 and 120. The PDR patient received an anti-VEGF treatment for pre-existing neovascularization in the PDR patient. One NPDR who self-reported alleviation of diabetes related pain, has also reported partial return of neuropathic pain after 2–3 months. Upcoming clinical and regulatory milestones: 30-day follow-up data in RVO following initial anti-VEGF treatment (December 2026) Reporting of initial results from all three RVO patients that received an initial anti VEGF treatment at 30 days after initial treatment, focusing on safety, tolerability and signals of effect. Regulatory Type C meeting at FDA to discuss vanexin clinical development programme in RVO (Q1 2027) The meeting is planned to take place in early Q1 2027 to discuss the continued clinical development program, including study design and treatment strategy for Phase 2b and Phase 3. Completion of the NEXUS study (LPO) (Q1 2027) The final patient completes the 120-day follow-up period (last patient out, LPO), after which the final study analysis will begin. Topline data are expected to be reported by the end of the first quarter. About the NEXUS study Annexin's Phase 2a/proof of concept study NEXUS has an adaptive design and includes patients with diabetic retinopathy (DR), where there is a clear impact on retinal blood vessels and blood supply, as well as newly diagnosed RVO patients. It is an open-label study without a placebo group or comparison with another treatment. The study is being conducted at The Retina Clinic London, UK, with Professor Paulo-Eduardo Stanga as Principal Investigator, enrolling both DR and RVO patients, and from May 2026 also at STZ eye trial, Department for Ophthalmology, University Hospital Tübingen, Germany, with Dr Immanuel P. Seitz as Principal Investigator, enrolling only RVO patients. The study is adaptive and initially planned to include three patients with DR and RVO respectively, followed by a data analysis. After this data analysis, safety, tolerability and effect signals supported a reduction from 5 to 3 days of vanexin treatments and as recently amended, also including patients who have received an initial anti-VEGF treatment. Patients are treated with vanexin and followed up with detailed assessments up to 30 days and thereafter followed less frequently up to 120 days after the first vanexin treatment. Both standard and high-advanced image analyses, functional and anatomical ophthalmological assessments, are performed at least monthly for four months following vanexin treatment. Evaluation is made of safety, tolerability and any signals of effect that may be related to vanexin. In addition to standardized tests of best corrected visual acuity (BCVA), the degree of diabetes-caused retinal damage, swelling of the retina and the need for anti-VEGF injections, objective functional tests and analyses of blood flow and vascular changes are performed. Enrolment was completed in October 2026 with 12 patients, nine with RVO and three with DR. The regulatory approvals allow for enrolment of up to 18 patients. About diabetic retinopathy (DR) DR is a serious eye disease and one of the leading causes of vision loss and blindness in people with diabetes. A significant proportion of patients suffer from vision loss during their working life. The disease occurs when high blood sugar levels damage the small blood vessels in the retina, leading to leakage, lack of oxygen and the formation of new, fragile blood vessels. Today's treatments include anti-VEGF injections, laser treatment, and surgery, but these are often costly, require repeated interventions, and do not always provide sufficient effect as they do not target the loss of blood flow in the retina. Therefore, there is a great need for new, more effective and long-term effective treatment options. Globally, it is estimated that over 100 million people are living with DR, and with an increasing prevalence of diabetes, the number of people affected is expected to rise sharply. About Retinal Vein Occlusion (RVO) RVO is a vascular disease of the eye in which blood flow in the retinal veins is acutely blocked. The disease often leads to severe visual impairment or blindness and the need for long-term treatment. Today's standard treatment for RVO consists of injections directly into the eye, usually once every 4 to 8 weeks, to treat swelling of the macula, the central area of the retina that we use to see details and distinguish between faces, but has no effect on the actual blockage of blood vessels that is the cause of RVO. Sources put the prevalence of RVO in the world at between 16 and 28 million people being affected. Most patients only have one eye affected. However, some patients may have a second occlusion in the same eye or an occlusion in the other eye. For further information, please contact: Anders Haegerstrand, CEO Phone: +46 (0)70 575 50 37 Mail: anders.haegerstrand@annexinpharma.com About Annexin Pharmaceuticals AB Annexin Pharmaceuticals is a clinical stage biotechnology company active in the therapeutic areas ophthalmology and oncology. The company develops vanexin (previously ANXV), a recombinant human Annexin A5 protein, as a first-in-class biologic with potentially disease-modifying mechanisms of action. The vanexin program is currently in Phase 2 in ophthalmology for retinal vein occlusion (RVO) and diabetic retinopathy (DR) and in pre-clinical stage in oncology. The company is based in Stockholm and listed on Nasdaq First North Growth Market Sweden under the ticker ANNX. Redeye Nordic Growth AB is the company's Certified Adviser. Attachments Annexin confirms positive clinical proof-of-concept data in diabetic retinopathy from the Phase 2a study NEXUS Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Globally, it is estimated that over 100 million people are living with DR, and with an increasing prevalence of diabetes, the number of people affected is expected to rise sharply.",
+          "Sources put the prevalence of RVO in the world at between 16 and 28 million people being affected."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 11041,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 87617728,
+        "operatingMargins": 0.0,
+        "totalCash": 14436000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Annexin Pharmaceuticals AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/ANNX.ST/",
+        "symbol": "ANNX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Globally, it is estimated that over 100 million people are living with DR, and with an increasing prevalence of diabetes, the number of people affected is expected to rise sharply.",
+        "Sources put the prevalence of RVO in the world at between 16 and 28 million people being affected."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:08bf85c402cabe7088621a16": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Boozt",
+      "title": "Boozt achieves a record Black Friday and upgrades the outlook for 2026",
+      "description": "",
+      "url": "https://mfn.se/a/boozt/boozt-achieves-a-record-black-friday-and-upgrades-the-outlook-for-2026",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:08bf85c402cabe7088621a16",
+      "detected_at": "2026-11-30T17:38:25.838178+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Boozt achieves a record Black Friday and upgrades the outlook for 2026 2026-11-30 18:02:00 Boozt had its best Black Friday ever, driven by strong commercial execution and based on the widest and most premium assortment in its history. Supported by the growth acceleration that has been building throughout 2026, Boozt performed strongly in highly promotional market conditions throughout November. During the Black Friday week, sales grew in all categories and all major markets. Boozt executed a significant offline and online marketing push to capitalise on the strong momentum and the opportunity to acquire a record number of new customers and build new long-term loyal customer relationships. Around 150,000 new customers shopped at Boozt.com and Booztlet.com during the Black Friday week, compared with around 110,000 last year. The fulfilment centre in Ängelholm handled the peak smoothly and packed a record 272,000 items on Black Friday alone (compared with 215,000 last year). “We went into Black Friday with the strongest inventory position in our history, and customers responded. They came for the brands and the inspiration, not only the price. Our teams delivered when it mattered most. With continued growth momentum and a very healthy inventory position, we are positioned to finish the year strongly with another great month in December,” says Hermann Haraldsson, Founder and Group CEO of Boozt. Upgraded outlook for 2026 Following a strong November, Boozt upgrades its outlook for 2026. Net revenue growth is now expected to be around 15% in reported currency and around 14% in constant currency (previously 9-12%, high end of the range). The adjusted EBIT margin is expected to be around 7.0% (previously 6.5-7.0%, high end of the range). Updated outlook 2026 Previous outlook 2026 Reported FY 2025 Revenue growth (constant currency) Around 14% 9-12% 3% Adjusted EBIT margin Around 7.0% 6.5-7.0% 5.7% The outlook assumes exchange rates stay at current levels for the rest of 2026. For additional information, please contact: Magnus Thorstholm Jensen /Investor Relations / Phone: +45 30 50 44 02 / Email: matj@boozt.com Ask Christian Riis / Media Relations / Phone: +45 53 62 54 60 / Email: askr@boozt.com This information is information that Boozt is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, at 2026-11-30 18:02 CET. Attachments Boozt achieves a record Black Friday and upgrades the outlook for 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2559,
+      "company_profile": {
+        "totalRevenue": 8812999680,
+        "marketCap": 9998893056,
+        "operatingMargins": 0.055710003,
+        "totalCash": 338000000,
+        "totalDebt": 1040000000,
+        "industry": "Apparel Retail",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Boozt AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/BOOZT.ST/",
+        "symbol": "BOOZT.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Net revenue growth is now expected to be around 15% in reported currency and around 14% in constant currency (previously 9-12%, high end of the range).",
+        "Updated outlook 2026 Previous outlook 2026 Reported FY 2025 Revenue growth (constant currency) Around 14% 9-12% 3% Adjusted EBIT margin Around 7.0% 6.5-7.0% 5.7% The outlook assumes exchange rates stay at current levels for the rest of 2026."
+      ],
+      "contract_evidence": [
+        "Around 150,000 new customers shopped at Boozt.com and Booztlet.com during the Black Friday week, compared with around 110,000 last year.",
+        "The fulfilment centre in Ängelholm handled the peak smoothly and packed a record 272,000 items on Black Friday alone (compared with 215,000 last year).",
+        "With continued growth momentum and a very healthy inventory position, we are positioned to finish the year strongly with another great month in December,” says Hermann Haraldsson, Founder and Group CEO of Boozt."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:1ebed759fc296485338216c2": {
+    "first_seen": "2026-11-30T17:39:04.502853+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Enea",
+      "title": "Buybacks of Shares in Enea During the Period November 23-27, 2026",
+      "description": "",
+      "url": "https://mfn.se/a/enea/buybacks-of-shares-in-enea-during-the-period-november-23-27-2026",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:1ebed759fc296485338216c2",
+      "detected_at": "2026-11-30T17:38:26.371255+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Buybacks of Shares in Enea During the Period November 23-27, 2026 2026-11-30 18:00:00 During the period November 23-27, 2026, Enea AB (publ) has repurchased in total 17,500 own shares (ISIN: SE0009697220) within the framework of the authorization from the Annual General Meeting 2026 to repurchase own shares. The purpose of the repurchase program is to enable the company to adapt its capital structure to its capital needs over time, thereby contributing to increased shareholder value. The repurchases are part of the share buyback program of up to SEK 20 million that was announced on November 10, 2026. The program, which runs during the period November 16, 2026, up to and including the day before the Annual General Meeting 2027, is being carried out in accordance with the EU Market Abuse Regulation (MAR) and Commission Delegated Regulation 2016/1052 (the so-called Safe Harbour Regulation). The shares have been repurchased as follows: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 11/23/2026 3,500 49.9556 174,844.50 11/24/2026 3,500 50.7390 177,586.60 11/25/2026 3,500 50.5506 176,927.00 11/26/2026 3,500 50.9237 178,232.80 11/27/2026 3,500 51.4561 180,096.50 All the repurchases have been carried out on Nasdaq Stockholm by DNB Carnegie on behalf of Enea. The total number of shares in Enea amounts to 19,247,962, all of which are ordinary shares with 1 vote each. Following the above repurchases, Enea holds a total of 496,600 ordinary shares as of November 27, 2026. The number of outstanding shares, excluding the own shares, is 18,751,362. For more information please contact: Sophie Reinius, CFO Phone: +46 8 507 140 00 E-mail: ir@enea.com About Enea Enea is a global specialist in advanced telecom and cybersecurity software, with a vision to make the world's communication safer and more efficient. Through continuous innovation, Enea's solutions help secure, optimize, and monetize communication services. The company serves over 300 customers in more than 100 countries, including telecom operators, communication platform providers, cybersecurity vendors, and government organizations. Every day, more than 3 billion people rely on Enea software for seamless connectivity between people, businesses, and connected devices. Enea is headquartered in Stockholm, Sweden, and the company is listed on Nasdaq Stockholm. To learn more, visit www.enea.com Attachments Buybacks of Shares in Enea During the Period November 23-27, 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Buybacks of Shares in Enea During the Period November 23-27, 2026 2026-11-30 18:00:00 During the period November 23-27, 2026, Enea AB (publ) has repurchased in total 17,500 own shares (ISIN: SE0009697220) within the framework of the authorization from the Annual General Meeting 2026 to repurchase own shares.",
+          "The repurchases are part of the share buyback program of up to SEK 20 million that was announced on November 10, 2026.",
+          "The shares have been repurchased as follows: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 11/23/2026 3,500 49.9556 174,844.50 11/24/2026 3,500 50.7390 177,586.60 11/25/2026 3,500 50.5506 176,927.00 11/26/2026 3,500 50.9237 178,232.80 11/27/2026 3,500 51.4561 180,096.50 All the repurchases have been carried out on Nasdaq Stockholm by DNB Carnegie on behalf of Enea.",
+          "The total number of shares in Enea amounts to 19,247,962, all of which are ordinary shares with 1 vote each."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2539,
+      "company_profile": {
+        "totalRevenue": 881390976,
+        "marketCap": 975980800,
+        "operatingMargins": 0.19072,
+        "totalCash": 108400000,
+        "totalDebt": 311000000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Enea AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ENEA.ST/",
+        "symbol": "ENEA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Buybacks of Shares in Enea During the Period November 23-27, 2026 2026-11-30 18:00:00 During the period November 23-27, 2026, Enea AB (publ) has repurchased in total 17,500 own shares (ISIN: SE0009697220) within the framework of the authorization from the Annual General Meeting 2026 to repurchase own shares.",
+        "The repurchases are part of the share buyback program of up to SEK 20 million that was announced on November 10, 2026.",
+        "The shares have been repurchased as follows: Date Aggregated daily volume (number of shares) Weighted average share price per day (SEK) Total daily transaction value (SEK) 11/23/2026 3,500 49.9556 174,844.50 11/24/2026 3,500 50.7390 177,586.60 11/25/2026 3,500 50.5506 176,927.00 11/26/2026 3,500 50.9237 178,232.80 11/27/2026 3,500 51.4561 180,096.50 All the repurchases have been carried out on Nasdaq Stockholm by DNB Carnegie on behalf of Enea."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"

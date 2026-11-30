@@ -3355,6 +3355,20 @@
       },
       "35": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T13:45:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": -0.51,
+        "relative_volume": 3.69,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T12:47:41.388799+00:00"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -3430,6 +3444,20 @@
         "status": "Kontrolltillfälle missat"
       },
       "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T13:45:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": -7.19,
+        "relative_volume": 2.43,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T12:47:41.388799+00:00"
+      },
+      "65": {
         "status": "Kontrolltillfälle missat"
       }
     }
@@ -3507,6 +3535,20 @@
       },
       "35": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T13:45:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": -7.19,
+        "relative_volume": 2.43,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T12:47:41.388799+00:00"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -3569,7 +3611,25 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-11-30T13:20:00+01:00",
+        "age_minutes": 27.7,
+        "interval_minutes": 5,
+        "change_pct": -2.72,
+        "relative_volume": 7.2,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T12:47:41.388799+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:94d6211dd6fbde89ca77924c": {
     "first_seen": "2026-11-30T11:46:06.701577+00:00",
@@ -3617,7 +3677,25 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-11-30T13:20:00+01:00",
+        "age_minutes": 27.7,
+        "interval_minutes": 5,
+        "change_pct": -2.72,
+        "relative_volume": 7.2,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T12:47:41.388799+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:64112effd698932b1a8d6fd5": {
     "first_seen": "2026-11-30T11:46:06.701577+00:00",
@@ -3684,6 +3762,154 @@
       "analysis_version": "2.1",
       "news_type": "Bolagsstämma",
       "news_score": 15,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-11-30T13:20:00+01:00",
+        "age_minutes": 27.7,
+        "interval_minutes": 5,
+        "change_pct": -2.72,
+        "relative_volume": 7.2,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T12:47:41.388799+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:c6210f07f73eac2edf388ac0": {
+    "first_seen": "2026-11-30T12:47:41.388799+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "SpectrumOne",
+      "title": "SpectrumOne’s associated company Cloud Explorers AB approved for listing on Spotlight Stock Market",
+      "description": "SpectrumOne AB (publ) (“SpectrumOne” or the “Company”) announces that its associated company, Cloud Explorers AB (publ) (“Cloud Explorers”), has today received approval for listing on Spotlight Stock Market. The first day of trading is scheduled for 2 December 2026. The listing of Cloud Explorers represents another important milestone in SpectrumOne’s strategy of investing in, developing and listing technology companies with significant growth potential. Cloud Explorers develops and provides PRISM Analytics, a cloud-based platform for search, graph analytics, geospatial analytics and",
+      "url": "https://news.cision.com/spectrumone/r/spectrumone-s-associated-company-cloud-explorers-ab-approved-for-listing-on-spotlight-stock-market,c4430984",
+      "published": "2026-11-30 12:20:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:c6210f07f73eac2edf388ac0",
+      "detected_at": "2026-11-30T12:47:18.186471+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "SpectrumOne’s associated company Cloud Explorers AB approved for listing on Spotlight Stock Market Mon, Nov 30, 2026 13:20 CET Report this content SpectrumOne AB (publ) (“SpectrumOne” or the “Company”) announces that its associated company, Cloud Explorers AB (publ) (“Cloud Explorers”), has today received approval for listing on Spotlight Stock Market. The first day of trading is scheduled for 2 December 2026. The listing of Cloud Explorers represents another important milestone in SpectrumOne’s strategy of investing in, developing and listing technology companies with significant growth potential. Cloud Explorers develops and provides PRISM Analytics, a cloud-based platform for search, graph analytics, geospatial analytics and AI-assisted analytics. PRISM is used by customers in law enforcement, business intelligence, finance and other data-intensive sectors, both directly and through partners. For further information regarding the listing, please refer to the press release published by Cloud Explorers and the Company Description, which will be available on Cloud Explorers’ website and at www.spotlightstockmarket.com. For further information, please contact: Lennart Gillberg Interim CEO, SpectrumOne AB (publ) +46 70 748 86 00, lennart.gillberg@telia.com Certified Adviser Bergs Securities AB +46 8 408 933 50 www.bergssecurities.se About SpectrumOne AB SpectrumOne AB (publ) is an investment and active ownership company focused on creating long-term shareholder value through the development of its portfolio companies. SpectrumOne invests in and actively supports companies with strong growth and value-creation potential, primarily within technology and digital businesses. As an active owner, SpectrumOne works alongside its portfolio companies on strategy, financing, business development and structural initiatives, with the objective of supporting their development and making their underlying value visible over time. The portfolio currently includes significant holdings in Observit AB, Qbim AB, Cloud Explorers AB and Health Impact Alliance.",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2072,
+      "company_profile": {
+        "totalRevenue": 729000,
+        "marketCap": 63871512,
+        "operatingMargins": -10.05487,
+        "totalCash": 1156000,
+        "totalDebt": 13837000,
+        "industry": "Software - Application",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "SpectrumOne AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SPEONE.ST/",
+        "symbol": "SPEONE.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "SpectrumOne’s associated company Cloud Explorers AB approved for listing on Spotlight Stock Market Mon, Nov 30, 2026 13:20 CET Report this content SpectrumOne AB (publ) (“SpectrumOne” or the “Company”) announces that its associated company, Cloud Explorers AB (publ) (“Cloud Explorers”), has today received approval for listing on Spotlight Stock Market."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:8eade2370414c4513206d51b": {
+    "first_seen": "2026-11-30T12:47:41.388799+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Fastator",
+      "title": "AB Fastator (publ) – Delårsrapport januari–september 2026",
+      "description": "",
+      "url": "https://mfn.se/a/fastator/ab-fastator-publ-delarsrapport-januari-september-2026",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:8eade2370414c4513206d51b",
+      "detected_at": "2026-11-30T12:47:18.782072+00:00",
+      "direction": "Oklar",
+      "importance": "Medel",
+      "economic_case": "Resultat och prognos behöver jämföras med tidigare period och förväntningar.",
+      "risk": "Kontrollera kassaflöde, marginal och engångsposter.",
+      "article_status": "ok",
+      "article_text": "AB Fastator (publ) – Delårsrapport januari–september 2026 2026-11-30 13:00:00 Fastators totalresultat för tredje kvartalet uppgick till −1 178,2 MSEK (−79,5). I resultatet ingår en negativ värdeförändring om 969,6 MSEK avseende innehavet i Företagsparken och fordran på CAL Investments. Innehavet och fordran värderades till sammanlagt 250 MSEK per den 30 september 2026. Värdeförändringen påverkar inte kassaflödet. Fastators likviditet är ansträngd och styrelsen prioriterar att stärka den. Kvartalet juli–september 2026 · Summa intäkter uppgick till 30,8 MSEK (52,0). · Resultat från intressebolag och joint ventures uppgick till −969,9 MSEK (−2,9). · Värdeförändringar av förvaltningsfastigheter i dotterbolag uppgick till −190,4 MSEK (−6,0). · Kvartalets totalresultat uppgick till −1 178,2 MSEK (−79,5). · Resultat per aktie efter utspädning uppgick till −3,48 SEK (−1,01). Perioden januari–september 2026 · Summa intäkter uppgick till 116,6 MSEK (169,8). · Periodens totalresultat uppgick till 294,0 MSEK (−195,7). I totalresultatet ingår en positiv engångseffekt från rekapitaliseringen om 1 556,8 MSEK. Exklusive engångseffekten uppgick totalresultatet till −1 262,8 MSEK (−195,7). · Resultat per aktie efter utspädning uppgick till 0,72 SEK (−2,49). Exklusive engångseffekten uppgick resultatet per aktie efter utspädning till −4,00 SEK (−2,49). · Soliditeten vid periodens slut uppgick till 23,1 procent (3,1). · Substansvärdet uppgick till 189,2 MSEK (−297,3 per den 31 december 2025). Substansvärdet per stamaktie efter utspädning uppgick till −3,24 SEK (−3,83 per den 31 december 2025). Substansvärdet per stamaktie är negativt eftersom preferenskapitalet om 1 307 MSEK reducerar substansvärdet för stamaktieägarna. · Räntebärande skulder uppgick till 522,8 MSEK och räntebärande nettoskuld till 443,2 MSEK. Motsvarande belopp per den 31 december 2025 var 2 473,0 MSEK respektive 1 739,1 MSEK. · Koncernens likvida medel uppgick till 45,0 MSEK (63,9 per den 31 december 2025). Vd har ordet ”Fastator har gått igenom en svår period. Med en ny styrelse, realistiska värderingar och ett tydligt fokus på kassaflöde och transparens är min ambition att vi steg för steg ska återvinna marknadens förtroende och skapa värde för samtliga aktieägare.” Thomas Johnsson, tillförordnad vd Väsentliga händelser under kvartalet · Bolagsverket utsåg den 24 augusti en särskild granskare. Granskningen pågår. · Aktieägare representerande cirka 22,9 procent av aktierna och rösterna begärde den 21 september en extra bolagsstämma. Väsentliga händelser efter kvartalets utgång · Fastator meddelade den 7 oktober att värdet på fastigheterna i Point Properties behövde justeras ned med cirka 150 MSEK i delårsrapporten. Värderingen utgår nu från bedömda transaktionspriser. · Den 8 oktober meddelades att vd Oscar Stibeck lämnar sin befattning. Håkan Brown tillträdde som tillförordnad CFO den 26 oktober. · Den 10 oktober meddelades att bolagets revisor PwC frånträder sitt uppdrag. Arbetet med att utse en ny revisor pågår. · Vid den extra bolagsstämman den 9 november valdes Michael Derk till styrelseordförande och Thomas Johnsson till styrelseledamot. Thomas Johnsson utsågs samma dag till tillförordnad vd. · Fastator har anlitat Mangold för att utreda en notering av bolagets preferensaktier. · Point Properties Portfolio 1 har inlett ett skriftligt förfarande med begäran om att förlänga obligationslånets löptid till den 30 december 2026. Delårsrapporten beskriver en väsentlig osäkerhetsfaktor som kan leda till betydande tvivel om koncernens förmåga att fortsätta verksamheten. Styrelsen bedömer att förutsättningarna för att upprätta delårsrapporten enligt antagandet om fortsatt drift är uppfyllda. Per den 30 september 2026 uppfylldes inte åtagandet om belåningsgrad i Fastators obligationsvillkor, se vidare i rapporten. Delårsrapporten har inte varit föremål för översiktlig granskning av bolagets revisor. Rapporten bifogas och finns på fastator.se. För ytterligare information, vänligen kontakta : Thomas Johnsson, tf vd E.post: ir@fastator.se Om Fastator Aktiebolaget Fastator (publ) är ett investmentbolag specialiserat på fastighetssektorn. Fastators affärsidé är att starta och investera i fastighetsrelaterade bolag där vi genom aktivt ägarskap bidrar till en långsiktig värdeutveckling. Fastators aktie handlas på Nasdaq Stockholm Main Market. Denna information är sådan information som Fastator är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-11-30 13:00 CET. Bifogade filer Fastator Q3 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "AB Fastator (publ) – Delårsrapport januari–september 2026 2026-11-30 13:00:00 Fastators totalresultat för tredje kvartalet uppgick till −1 178,2 MSEK (−79,5).",
+          "I resultatet ingår en negativ värdeförändring om 969,6 MSEK avseende innehavet i Företagsparken och fordran på CAL Investments.",
+          "Innehavet och fordran värderades till sammanlagt 250 MSEK per den 30 september 2026.",
+          "Kvartalet juli–september 2026 · Summa intäkter uppgick till 30,8 MSEK (52,0)."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Rapport. Resultat och prognos behöver jämföras med tidigare period och förväntningar. Ekonomiskt underlag ur originaltexten: Med en ny styrelse, realistiska värderingar och ett tydligt fokus på kassaflöde och transparens är min ambition att vi steg för steg ska återvinna marknadens förtroende och skapa värde för samtliga aktieägare.” Thomas Johnsson, tillförordnad vd Väsentliga händelser under kvartalet · Bolagsverket utsåg den 24 augusti en särskild granskare.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 4641,
+      "company_profile": {
+        "totalRevenue": 193826000,
+        "marketCap": 100760848,
+        "operatingMargins": -0.13986,
+        "totalCash": 70145000,
+        "totalDebt": 519564000,
+        "industry": "Real Estate Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Aktiebolaget Fastator (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/FASTAT.ST/",
+        "symbol": "FASTAT.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "AB Fastator (publ) – Delårsrapport januari–september 2026 2026-11-30 13:00:00 Fastators totalresultat för tredje kvartalet uppgick till −1 178,2 MSEK (−79,5).",
+        "I resultatet ingår en negativ värdeförändring om 969,6 MSEK avseende innehavet i Företagsparken och fordran på CAL Investments.",
+        "Innehavet och fordran värderades till sammanlagt 250 MSEK per den 30 september 2026.",
+        "Kvartalet juli–september 2026 · Summa intäkter uppgick till 30,8 MSEK (52,0).",
+        "· Resultat från intressebolag och joint ventures uppgick till −969,9 MSEK (−2,9).",
+        "· Värdeförändringar av förvaltningsfastigheter i dotterbolag uppgick till −190,4 MSEK (−6,0).",
+        "· Kvartalets totalresultat uppgick till −1 178,2 MSEK (−79,5).",
+        "· Resultat per aktie efter utspädning uppgick till −3,48 SEK (−1,01).",
+        "Perioden januari–september 2026 · Summa intäkter uppgick till 116,6 MSEK (169,8).",
+        "· Periodens totalresultat uppgick till 294,0 MSEK (−195,7).",
+        "I totalresultatet ingår en positiv engångseffekt från rekapitaliseringen om 1 556,8 MSEK.",
+        "Exklusive engångseffekten uppgick totalresultatet till −1 262,8 MSEK (−195,7)."
+      ],
+      "contract_evidence": [
+        "· Point Properties Portfolio 1 har inlett ett skriftligt förfarande med begäran om att förlänga obligationslånets löptid till den 30 december 2026."
+      ],
+      "economic_evidence": [
+        "Med en ny styrelse, realistiska värderingar och ett tydligt fokus på kassaflöde och transparens är min ambition att vi steg för steg ska återvinna marknadens förtroende och skapa värde för samtliga aktieägare.” Thomas Johnsson, tillförordnad vd Väsentliga händelser under kvartalet · Bolagsverket utsåg den 24 augusti en särskild granskare."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Rapport",
+      "news_score": 60,
       "confidence": "Medel",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",

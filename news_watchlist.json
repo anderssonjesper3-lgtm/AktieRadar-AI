@@ -1932,8 +1932,19 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "complete_as_of_report",
+        "checked_on": "2026-11-30",
+        "as_of": "2026-09-16",
+        "sources": [
+          "https://www.fi.se/en/our-registers/fis-marknadsregister/prospekt/prospektregistret/GetFile?id=26-18278",
+          "https://storage.mfn.se/8adc819c-249e-4963-b93c-d4381c089169/linjemontage-interim-report-q2-2026-2027-en.pdf"
+        ],
+        "note": "Official prospectus approved 2026-09-16, organizational structure p.58, lists both directly wholly owned subsidiaries. Audited annual financial statements included in prospectus, note 22 p.F40, confirm Linjemontage AS 100% at 2026-03-31 and 2025-03-31; Indian entity confirmed by later prospectus. Croatian and Norwegian branches excluded as not separate subsidiaries. April–September interim report reviewed; no independent confirmation of ownership after prospectus date. Complete as of prospectus only."
+      },
+      "subsidiaries": [
+        "Linjemontage AS",
+        "LM Operation Center India Private Limited"
+      ]
     },
     {
       "name": "Logistea",

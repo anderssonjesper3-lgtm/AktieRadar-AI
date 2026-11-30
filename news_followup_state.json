@@ -2115,9 +2115,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 44.2,
-        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+        "status": "OK",
+        "bar_end": "2026-11-30T12:10:00+01:00",
+        "age_minutes": 36.1,
+        "interval_minutes": 5,
+        "change_pct": 1.46,
+        "relative_volume": 0.11,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -2424,9 +2442,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 134.2,
-        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+        "status": "OK",
+        "bar_end": "2026-11-30T12:10:00+01:00",
+        "age_minutes": 36.1,
+        "interval_minutes": 5,
+        "change_pct": 6.9,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -2738,9 +2774,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 44.2,
-        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+        "status": "OK",
+        "bar_end": "2026-11-30T12:10:00+01:00",
+        "age_minutes": 36.1,
+        "interval_minutes": 5,
+        "change_pct": 1.46,
+        "relative_volume": 0.11,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -2958,9 +3012,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 134.2,
-        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+        "status": "OK",
+        "bar_end": "2026-11-30T12:10:00+01:00",
+        "age_minutes": 36.1,
+        "interval_minutes": 5,
+        "change_pct": 6.9,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -3016,9 +3088,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 134.2,
-        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+        "status": "OK",
+        "bar_end": "2026-11-30T12:10:00+01:00",
+        "age_minutes": 36.1,
+        "interval_minutes": 5,
+        "change_pct": 6.9,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -3248,7 +3338,25 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-11-30T12:45:00+01:00",
+        "age_minutes": 1.1,
+        "interval_minutes": 5,
+        "change_pct": -0.26,
+        "relative_volume": 0.24,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:579491aa4d62330b220ba3ac": {
     "first_seen": "2026-11-30T10:44:13.676459+00:00",
@@ -3306,7 +3414,25 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-11-30T12:45:00+01:00",
+        "age_minutes": 1.1,
+        "interval_minutes": 5,
+        "change_pct": -7.6,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:7b7cb7122a46bc8ba48d3108": {
     "first_seen": "2026-11-30T10:44:13.676459+00:00",
@@ -3360,6 +3486,205 @@
       "news_type": "Förvärv",
       "news_score": 49,
       "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-11-30T12:45:00+01:00",
+        "age_minutes": 1.1,
+        "interval_minutes": 5,
+        "change_pct": -7.6,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T11:46:06.701577+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:b29947a73e756451d98a3ce6": {
+    "first_seen": "2026-11-30T11:46:06.701577+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "KOMMUNIKÉ FRÅN EXTRA BOLAGSSTÄMMA I NANOLOGICA AB (PUBL)",
+      "description": "",
+      "url": "https://mfn.se/a/nanologica/kommunike-fran-extra-bolagsstamma-i-nanologica-ab-publ-3",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:b29947a73e756451d98a3ce6",
+      "detected_at": "2026-11-30T11:45:52.700728+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "KOMMUNIKÉ FRÅN EXTRA BOLAGSSTÄMMA I NANOLOGICA AB (PUBL) 2026-11-30 12:06:00 Nanologica AB (publ) höll idag, den 30 november 2026, extra bolagsstämma i Stockholm. Vid stämman fattades följande beslut. Godkännande av närståendetransaktion Stämman beslutade, i enlighet med styrelsens förslag, att godkänna toppgarantiavtalet med T&M Participation AB, ett bolag som kontrolleras av styrelseordföranden Thomas Eldered, samt den ersättning som utgår för den lämnade garantin. Garantiersättningen uppgår till 3 500 000 kronor, motsvarande 14 procent av det garanterade beloppet om 25 000 000 kronor. För att ersättningen ska kunna utgå i form av units fattade stämman även beslut om riktad emission enligt nedan. Riktad emission av units till T&M Participation AB Stämman beslutade, i enlighet med styrelsens förslag, om en riktad emission av högst 2 083 333 units till T&M Participation AB som betalning av ovanstående garantiersättning. Varje unit består av tio aktier. Emissionen omfattar därmed högst 20 833 330 nya aktier och innebär en ökning av aktiekapitalet med högst 416 666,60 kronor. Teckningskursen är 1,68 kronor per unit, motsvarande 0,168 kronor per aktie. Betalning ska ske genom kvittning av T&M Participation AB:s fordran på garantiersättning. Antagande av ny bolagsordning Stämman beslutade, i enlighet med styrelsens förslag, att anta två alternativa bolagsordningar med ändrade gränser för aktiekapitalet och antalet aktier. Styrelsen bemyndigades att vid Bolagsverket registrera det alternativ som är mest ändamålsenligt med hänsyn till företrädesemissionen. Alternativ A innebär att aktiekapitalet ska uppgå till lägst 6 560 000 kronor och högst 26 240 000 kronor, medan antalet aktier ska vara lägst 328 000 000 och högst 1 312 000 000. Alternativ B innebär att aktiekapitalet ska uppgå till lägst 16 700 000 kronor och högst 66 800 000 kronor, medan antalet aktier ska vara lägst 835 000 000 och högst 3 340 000 000. För ytterligare information, vänligen kontakta: Johanna Westerberg, Director IR, Communications and Marketing Tel: +46 72 211 21 90 eller e-post: ir@nanologica.com Om Nanologica AB (publ) Nanologica är en svensk life science-koncern som erbjuder avancerade lösningar för utveckling, tillverkning och rening av läkemedel. Genom att kombinera expertis inom materialvetenskap, nanoteknologi och kemisk processutveckling med kontraktsutveckling och tillverkningstjänster stödjer Nanologica värdekedjan från tidig utveckling till kommersiell produktion av läkemedel. Koncernen har särskild styrka inom komplexa molekyler och peptidbaserade läkemedel. Koncernen har cirka 70 anställda och har sitt huvudkontor i Södertälje. Nanologicas aktie (ticker: NICA) är noterad på Nasdaq Stockholms huvudmarknad sedan 2022. För mer information, vänligen besök www.nanologica.com . För ytterligare information, vänligen kontakta Johanna Westerberg Director IR, Communications and Marketing johanna.westerberg@nanologica.com +46 72 211 21 90 Om Nanologica AB (publ) Nanologica är en svensk life science-koncern som erbjuder avancerade lösningar för utveckling, tillverkning och rening av läkemedel. Genom att kombinera expertis inom materialvetenskap, nanoteknologi och kemisk processutveckling med kontraktsutveckling och tillverkningstjänster stödjer Nanologica värdekedjan från tidig utveckling till kommersiell produktion av läkemedel. Koncernen har särskild styrka inom komplexa molekyler och peptidbaserade läkemedel. Koncernen har cirka 70 anställda och har sitt huvudkontor i Södertälje. Nanologicas aktie (ticker: NICA) är noterad på Nasdaq Stockholms huvudmarknad sedan 2022. För mer information, vänligen besök www.nanologica.com . Bifogade filer KOMMUNIKÉ FRÅN EXTRA BOLAGSSTÄMMA I NANOLOGICA AB (PUBL) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Varje unit består av tio aktier.",
+          "Emissionen omfattar därmed högst 20 833 330 nya aktier och innebär en ökning av aktiekapitalet med högst 416 666,60 kronor.",
+          "Antagande av ny bolagsordning Stämman beslutade, i enlighet med styrelsens förslag, att anta två alternativa bolagsordningar med ändrade gränser för aktiekapitalet och antalet aktier.",
+          "Alternativ A innebär att aktiekapitalet ska uppgå till lägst 6 560 000 kronor och högst 26 240 000 kronor, medan antalet aktier ska vara lägst 328 000 000 och högst 1 312 000 000."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3744,
+      "company_profile": {
+        "totalRevenue": 129477000,
+        "marketCap": 52603176,
+        "operatingMargins": 0.12269,
+        "totalCash": 19061000,
+        "totalDebt": 53632000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Godkännande av närståendetransaktion Stämman beslutade, i enlighet med styrelsens förslag, att godkänna toppgarantiavtalet med T&M Participation AB, ett bolag som kontrolleras av styrelseordföranden Thomas Eldered, samt den ersättning som utgår för den lämnade garantin."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:94d6211dd6fbde89ca77924c": {
+    "first_seen": "2026-11-30T11:46:06.701577+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "Nanologica AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/all/a/nanologica",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:94d6211dd6fbde89ca77924c",
+      "detected_at": "2026-11-30T11:45:52.098107+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 129477000,
+        "marketCap": 52603176,
+        "operatingMargins": 0.12269,
+        "totalCash": 19061000,
+        "totalDebt": 53632000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:64112effd698932b1a8d6fd5": {
+    "first_seen": "2026-11-30T11:46:06.701577+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING 2026 OF NANOLOGICA AB (PUBL)",
+      "description": "",
+      "url": "https://mfn.se/a/nanologica/bulletin-from-the-extraordinary-general-meeting-2026-of-nanologica-ab-publ",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:64112effd698932b1a8d6fd5",
+      "detected_at": "2026-11-30T11:45:52.394930+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING 2026 OF NANOLOGICA AB (PUBL) 2026-11-30 12:06:00 Nanologica AB (publ) held an Extraordinary General Meeting in Stockholm today, 30 November 2026. The following resolutions were adopted at the meeting. Approval of related-party transaction The Extraordinary General Meeting resolved, in accordance with the Board of Directors’ proposal, to approve the top guarantee agreement with T&M Participation AB, a company controlled by the Chairman of the Board, Thomas Eldered, and the fee payable for the guarantee. The guarantee fee amounts to SEK 3,500,000, corresponding to 14 per cent of the guaranteed amount of SEK 25,000,000. To enable the fee to be paid in units, the meeting also resolved on the directed issue described below. Directed issue of units to T&M Participation AB The Extraordinary General Meeting resolved, in accordance with the Board of Directors’ proposal, on a directed issue of up to 2,083,333 units to T&M Participation AB in payment of the guarantee fee described above. Each unit consists of ten ordinary shares. The issue therefore comprises up to 20,833,330 new shares and will increase the share capital by up to SEK 416,666.60. The subscription price is SEK 1.68 per unit, corresponding to SEK 0.168 per share. Payment shall be made by way of set-off against T&M Participation AB’s claim for the guarantee fee. Adoption of new articles of association The Extraordinary General Meeting resolved, in accordance with the Board of Directors’ proposal, to adopt two alternative versions of the articles of association, amending the limits for the share capital and the number of shares. The Board of Directors was authorised to register with the Swedish Companies Registration Office the alternative most appropriate in light of the rights issue. Under Alternative A, the share capital shall be no less than SEK 6,560,000 and no more than SEK 26,240,000, and the number of shares shall be no less than 328,000,000 and no more than 1,312,000,000. Under Alternative B, the share capital shall be no less than SEK 16,700,000 and no more than SEK 66,800,000, and the number of shares shall be no less than 835,000,000 and no more than 3,340,000,000. For further information, please contact: Johanna Westerberg, Director IR, Communications and Marketing Ph: +46 72 211 21 90 or e-mail: ir@nanologica.com About Nanologica AB (publ) Nanologica is a Swedish life science group offering advanced solutions for the development, manufacture and purification of pharmaceutical substances. By combining expertise in materials science, nanotechnology, and chemical process development, with contract development and manufacturing services, Nanologica supports the pharmaceutical value chain from early development to commercial production. The Group has particular strength in complex molecules and peptide-based drugs. The Group has approximately 70 employees and is headquartered in Södertälje, Sweden. Nanologica's share (ticker: NICA) has been listed on Nasdaq Stockholm's main market since 2022. For further information, please visit www.nanologica.com . For further information, please contact Johanna Westerberg Director IR, Communications and Marketing johanna.westerberg@nanologica.com +46 72 211 21 90 About Nanologica AB (publ) Nanologica is a Swedish life science group that offers advanced solutions for the development, manufacture and purification of pharmaceuticals. By combining expertise in materials science, nanotechnology and chemical process development with contract development and manufacturing services, Nanologica supports the value chain from early development to commercial production of pharmaceuticals. The Group has particular strength in complex molecules and peptide-based drugs. The Group has appx. 70 employees and is headquartered in Södertälje, Sweden. Nanologica's share (ticker: NICA) has been listed on Nasdaq Stockholm's main market since 2022. For more information, please visit www.nanologica.com . Attachments BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING 2026 OF NANOLOGICA AB (PUBL) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Each unit consists of ten ordinary shares.",
+          "The issue therefore comprises up to 20,833,330 new shares and will increase the share capital by up to SEK 416,666.60.",
+          "Adoption of new articles of association The Extraordinary General Meeting resolved, in accordance with the Board of Directors’ proposal, to adopt two alternative versions of the articles of association, amending the limits for the share capital and the number of shares.",
+          "Under Alternative A, the share capital shall be no less than SEK 6,560,000 and no more than SEK 26,240,000, and the number of shares shall be no less than 328,000,000 and no more than 1,312,000,000."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 4096,
+      "company_profile": {
+        "totalRevenue": 129477000,
+        "marketCap": 52603176,
+        "operatingMargins": 0.12269,
+        "totalCash": 19061000,
+        "totalDebt": 53632000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Approval of related-party transaction The Extraordinary General Meeting resolved, in accordance with the Board of Directors’ proposal, to approve the top guarantee agreement with T&M Participation AB, a company controlled by the Chairman of the Board, Thomas Eldered, and the fee payable for the guarantee.",
+        "The guarantee fee amounts to SEK 3,500,000, corresponding to 14 per cent of the guaranteed amount of SEK 25,000,000.",
+        "The issue therefore comprises up to 20,833,330 new shares and will increase the share capital by up to SEK 416,666.60.",
+        "The subscription price is SEK 1.68 per unit, corresponding to SEK 0.168 per share.",
+        "Under Alternative A, the share capital shall be no less than SEK 6,560,000 and no more than SEK 26,240,000, and the number of shares shall be no less than 328,000,000 and no more than 1,312,000,000.",
+        "Under Alternative B, the share capital shall be no less than SEK 16,700,000 and no more than SEK 66,800,000, and the number of shares shall be no less than 835,000,000 and no more than 3,340,000,000.",
+        "By combining expertise in materials science, nanotechnology, and chemical process development, with contract development and manufacturing services, Nanologica supports the pharmaceutical value chain from early development to commercial production.",
+        "By combining expertise in materials science, nanotechnology and chemical process development with contract development and manufacturing services, Nanologica supports the value chain from early development to commercial production of pharmaceuticals."
+      ],
+      "contract_evidence": [
+        "The guarantee fee amounts to SEK 3,500,000, corresponding to 14 per cent of the guaranteed amount of SEK 25,000,000."
+      ],
+      "economic_evidence": [
+        "The guarantee fee amounts to SEK 3,500,000, corresponding to 14 per cent of the guaranteed amount of SEK 25,000,000."
+      ],
+      "analysis_version": "2.1",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Medel",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"

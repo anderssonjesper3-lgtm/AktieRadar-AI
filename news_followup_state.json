@@ -1950,7 +1950,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:25:00+01:00",
+        "age_minutes": 19.2,
+        "interval_minutes": 5,
+        "change_pct": -0.61,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:460b531afddf1c16e1a1f823": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2009,7 +2033,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:40:00+01:00",
+        "age_minutes": 4.2,
+        "interval_minutes": 5,
+        "change_pct": 1.41,
+        "relative_volume": 0.48,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:2dd1eab785fcc81f26235392": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2065,7 +2113,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 44.2,
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      }
+    }
   },
   "NEWS:fa7787960447611221fc5c47": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2124,7 +2178,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:05:00+01:00",
+        "age_minutes": 39.2,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.26,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:bff71fb1b6f33c5e2a21a3fa": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2182,7 +2260,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:35:00+01:00",
+        "age_minutes": 9.2,
+        "interval_minutes": 5,
+        "change_pct": -11.56,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:a9822d1c9b45f2ac972b81de": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2244,7 +2346,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:15:00+01:00",
+        "age_minutes": 29.2,
+        "interval_minutes": 5,
+        "change_pct": -2.93,
+        "relative_volume": 0.04,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:c45e4703b8cdd1d8223d71df": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2296,7 +2422,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 134.2,
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      }
+    }
   },
   "NEWS:f5d000fa88ae685dbceb9e2a": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2353,7 +2485,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:40:00+01:00",
+        "age_minutes": 4.2,
+        "interval_minutes": 5,
+        "change_pct": -1.93,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:7f96dacafc498217ac8c72e1": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2415,7 +2571,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:15:00+01:00",
+        "age_minutes": 29.2,
+        "interval_minutes": 5,
+        "change_pct": -0.77,
+        "relative_volume": 0.07,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:5042c8c7d947da86f5c5edd2": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2474,7 +2654,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:40:00+01:00",
+        "age_minutes": 4.2,
+        "interval_minutes": 5,
+        "change_pct": 1.41,
+        "relative_volume": 0.48,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:a470f54ba3a42b9a222f9d6e": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2532,7 +2736,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 44.2,
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      }
+    }
   },
   "NEWS:d4aeb74bfbffe56d6500818b": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2593,7 +2803,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:05:00+01:00",
+        "age_minutes": 39.2,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.26,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:b912b489d1d2356819066cb2": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2650,7 +2884,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:35:00+01:00",
+        "age_minutes": 9.2,
+        "interval_minutes": 5,
+        "change_pct": -11.56,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:637126d170df9f8fa311de25": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2698,7 +2956,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 134.2,
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      }
+    }
   },
   "NEWS:b4ec21e1b09f519f65bea114": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2750,7 +3014,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 134.2,
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      }
+    }
   },
   "NEWS:4870ba71a581b759d2a96f2b": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2808,7 +3078,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:40:00+01:00",
+        "age_minutes": 4.2,
+        "interval_minutes": 5,
+        "change_pct": -1.93,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:1e10db6f2191d4bc185d1412": {
     "first_seen": "2026-11-30T09:17:46.311041+00:00",
@@ -2865,6 +3159,206 @@
       "analysis_version": "2.1",
       "news_type": "Bolagsstämma",
       "news_score": 15,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T11:15:00+01:00",
+        "age_minutes": 29.2,
+        "interval_minutes": 5,
+        "change_pct": -0.77,
+        "relative_volume": 0.07,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T10:44:13.676459+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:8a0f27285642143393a76147": {
+    "first_seen": "2026-11-30T10:44:13.676459+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Gentoo Media",
+      "title": "Gentoo Media - Notification of trade",
+      "description": "MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), on 27th November 2026 acquired 28 100 shares in Gentoo Media at an average price of SEK 4,00 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 688 132 shares, representing 16,84% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 131 158 shares. For further information, please contact: Sebastian Mortensen, Investor Relations,",
+      "url": "https://news.cision.com/gentoo-media-inc/r/gentoo-media---notification-of-trade,c4430948",
+      "published": "2026-11-30 09:46:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:8a0f27285642143393a76147",
+      "detected_at": "2026-11-30T10:43:51.766025+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "En insynsaffär förändrar normalt inte bolagets intäkter direkt.",
+      "risk": "Kontrollera köpare, säljare, belopp och transaktionstyp.",
+      "article_status": "ok",
+      "article_text": "Gentoo Media - Notification of trade Mon, Nov 30, 2026 10:46 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), on 27th November 2026 acquired 28 100 shares in Gentoo Media at an average price of SEK 4,00 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 688 132 shares, representing 16,84% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 131 158 shares. For further information, please contact: Sebastian Mortensen, Investor Relations, sebastian.mortensen@g2m.com About Gentoo Media Gentoo Media is a leading iGaming affiliate connecting operators with high-value players through premium lead generation and compliance solutions. Its portfolio includes AskGamblers, Time2Play, CasinoTopsOnline, WSN and Casinomeister—sites trusted by millions worldwide. Gentoo Media Inc. is listed on Nasdaq Stockholm under the ticker G2M. Visit www.gentoomedia.com to learn more. This information is disclosed pursuant to Article 19 of Regulation (EU) No 596/2014 (the Market Abuse Regulation) and Chapter 4 of the Swedish Financial Instruments Trading Act.",
+      "article_facts": {
+        "excerpts": [
+          "Gentoo Media - Notification of trade Mon, Nov 30, 2026 10:46 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), on 27th November 2026 acquired 28 100 shares in Gentoo Media at an average price of SEK 4,00 per share.",
+          "Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 688 132 shares, representing 16,84% of the total outstanding shares and voting rights in Gentoo Media Inc.",
+          "Total holdings by close associates of Mateusz Juroszek now stand at 29 131 158 shares."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Insynsanmälan: texten indikerar aktieköp. Kontrollera originalet. En insynsaffär påverkar normalt inte bolagets intäkter direkt.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1281,
+      "company_profile": {
+        "totalRevenue": 93259000,
+        "marketCap": 871533120,
+        "operatingMargins": 0.34397,
+        "totalCash": 2130000,
+        "totalDebt": 110877000,
+        "industry": "Gambling",
+        "financialCurrency": "EUR",
+        "currency": "SEK",
+        "longName": "Gentoo Media Inc.",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/G2M.ST/",
+        "symbol": "G2M.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Gentoo Media - Notification of trade Mon, Nov 30, 2026 10:46 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), on 27th November 2026 acquired 28 100 shares in Gentoo Media at an average price of SEK 4,00 per share."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Insynsaffär",
+      "news_score": 25,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:579491aa4d62330b220ba3ac": {
+    "first_seen": "2026-11-30T10:44:13.676459+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Episurf Medical",
+      "title": "Förändring av antal aktier och röster i Episurf",
+      "description": "",
+      "url": "https://mfn.se/a/episurf-medical/forandring-av-antal-aktier-och-roster-i-episurf",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:579491aa4d62330b220ba3ac",
+      "detected_at": "2026-11-30T10:43:53.002579+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Förändring av antal aktier och röster i Episurf 2026-11-30 10:30:00 Till följd av, i enlighet med tidigare offentliggjord information, konverteringen av konvertibler till 1 591 075 927 B-aktier genomförd den 30 oktober 2026 och registrerad den 5 november 2026 samt den riktade emissionen av 2 446 621 333 B-aktier beslutad den 18 november 2026 och den riktade emissionen av ytterligare 4 000 000 000 B-aktier beslutad den 18 november 2026, har antalet aktier och röster i Episurf AB (”Episurf”) förändrats. Genom ovan nämnda förändringar uppgår det totala antalet aktier i Episurf per den 30 november 2026 till 24 318 276 000, varav 473 357 är A-aktier och 24 317 802 643 är B-aktier, och det totala antalet röster i Episurf uppgår till 24 319 222 714. DETTA PRESSMEDDELANDE HAR OFFENTLIGGJORTS PÅ SVENSKA OCH ENGELSKA. VID EN EVENTUELL AVVIKELSE MELLAN SPRÅKVERSIONERNA SKA DEN SVENSKSPRÅKIGA VERSIONEN ÄGA FÖRETRÄDE. För mer information, vänligen kontakta: Jens Andersson, vd, Episurf Medical Tel: +46 (0) 768 55 67 02 Email: jens.andersson@episurf.se För mer information, vänligen kontakta: Jonathan Tillander, IR, Episurf Medical Tel: +46 (0) 076 80 22 E-post: jonathan.tillander@episurf.se Om Episurf AB Episurf är ett fastighetsbolag med exponering mot en diversifierad portfölj av fastighetstillgångar. Bolaget har som mål att skapa värdetillväxt genom förvärv och förvaltning av nordiska fastigheter. Bolaget har även en medicinteknisk verksamhet som bygger på det individanpassade implantatet Episealer® och tillhörande kirurgiska instrument, vilka används för att behandla broskskador i leder. Episurf Medicals huvudkontor ligger i Stockholm, Sverige. Denna information är sådan information som Episurf är skyldigt att offentliggöra enligt lagen om handel med finansiella instrument. Informationen lämnades för offentliggörande den 2026-11-30 10:30 CET. Bifogade filer Förändring av antal aktier och röster i Episurf Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Förändring av antal aktier och röster i Episurf 2026-11-30 10:30:00 Till följd av, i enlighet med tidigare offentliggjord information, konverteringen av konvertibler till 1 591 075 927 B-aktier genomförd den 30 oktober 2026 och registrerad den 5 november 2026 samt den riktade emissionen av 2 446 621 333 B-aktier beslutad den 18 november 2026 och den riktade emissionen av ytterligare 4 000 000 000 B-aktier beslutad den 18 november 2026, har antalet aktier och röster i Episurf AB (”Episurf”) förändrats.",
+          "Genom ovan nämnda förändringar uppgår det totala antalet aktier i Episurf per den 30 november 2026 till 24 318 276 000, varav 473 357 är A-aktier och 24 317 802 643 är B-aktier, och det totala antalet röster i Episurf uppgår till 24 319 222 714.",
+          "Bifogade filer Förändring av antal aktier och röster i Episurf Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1936,
+      "company_profile": {
+        "totalRevenue": 81700000,
+        "marketCap": 781467776,
+        "operatingMargins": -0.06732,
+        "totalCash": 457900000,
+        "totalDebt": 2382200064,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Episurf Medical AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EPIS-B.ST/",
+        "symbol": "EPIS-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:7b7cb7122a46bc8ba48d3108": {
+    "first_seen": "2026-11-30T10:44:13.676459+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Episurf Medical",
+      "title": "Change in number of shares and votes in Episurf",
+      "description": "",
+      "url": "https://mfn.se/a/episurf-medical/change-in-number-of-shares-and-votes-in-episurf",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:7b7cb7122a46bc8ba48d3108",
+      "detected_at": "2026-11-30T10:43:52.475408+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Change in number of shares and votes in Episurf 2026-11-30 10:30:00 As a result of, in accordance with previously announced information, the conversion of convertibles into 1,591,075,927 Class B shares completed on 30 October 2026 and registered on 5 November 2026 as well as the directed issue of 2,446,621,333 Class B shares resolved on 18 November 2026 and the additional directed issue of 4,000,000,000 Class B shares resolved on 18 November 2026, the number of shares and votes in Episurf AB (“Episurf”) has changed. Through the above-mentioned changes, the total number of shares in Episurf as of 30 November 2026 amounts to 24,318,276,000, of which 473,357 are Class A shares and 24,317,802,643 are Class B shares, and the total number of votes in Episurf amounts to 24,319,222,714. THIS PRESS RELEASE HAS BEEN PUBLISHED IN SWEDISH AND IN ENGLISH. IN THE EVENT OF ANY DISCREPANCIES BETWEEN THE LANGUAGE VERSIONS, THE SWEDISH VERSION SHALL PREVAIL. For further information, please contact: Jens Andersson, CEO, Episurf Medical AB Tel: +46 (0) 768 55 67 02 Email: jens.andersson@episurf.se Jonathan Tillander, IR, Episurf Medical Tel: +46 (0) 076 80 22 Email: jonathan.tillander@episurf.se About Episurf AB Episurf is a real estate company with exposure to a diversified portfolio of property assets. The company aims to create value growth through the acquisition and management of Nordic properties. The company also has a medical technology business based on the individualised Episealer® implant and associated surgical instruments, which are used to treat cartilage damage in joints. Episurf's head office is located in Stockholm, Sweden. This information is information that Episurf is obliged to make public pursuant to the Financial Instruments Trading Act. The information was submitted for publication at 2026-11-30 10:30 CET. Attachments Change in number of shares and votes in Episurf Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Change in number of shares and votes in Episurf 2026-11-30 10:30:00 As a result of, in accordance with previously announced information, the conversion of convertibles into 1,591,075,927 Class B shares completed on 30 October 2026 and registered on 5 November 2026 as well as the directed issue of 2,446,621,333 Class B shares resolved on 18 November 2026 and the additional directed issue of 4,000,000,000 Class B shares resolved on 18 November 2026, the number of shares and votes in Episurf AB (“Episurf”) has changed.",
+          "Through the above-mentioned changes, the total number of shares in Episurf as of 30 November 2026 amounts to 24,318,276,000, of which 473,357 are Class A shares and 24,317,802,643 are Class B shares, and the total number of votes in Episurf amounts to 24,319,222,714.",
+          "Attachments Change in number of shares and votes in Episurf Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1911,
+      "company_profile": {
+        "totalRevenue": 81700000,
+        "marketCap": 781467776,
+        "operatingMargins": -0.06732,
+        "totalCash": 457900000,
+        "totalDebt": 2382200064,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Episurf Medical AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EPIS-B.ST/",
+        "symbol": "EPIS-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
       "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",

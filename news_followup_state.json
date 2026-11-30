@@ -3628,6 +3628,20 @@
       },
       "35": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T14:55:00+01:00",
+        "age_minutes": 19.0,
+        "interval_minutes": 5,
+        "change_pct": -2.72,
+        "relative_volume": 7.84,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T14:14:00.469722+00:00"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -3693,6 +3707,20 @@
         "status": "Kontrolltillfälle missat"
       },
       "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T14:55:00+01:00",
+        "age_minutes": 19.0,
+        "interval_minutes": 5,
+        "change_pct": -2.72,
+        "relative_volume": 7.84,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T14:14:00.469722+00:00"
+      },
+      "65": {
         "status": "Kontrolltillfälle missat"
       }
     }
@@ -3784,6 +3812,20 @@
       },
       "35": {
         "status": "Kontrolltillfälle missat"
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T14:55:00+01:00",
+        "age_minutes": 19.0,
+        "interval_minutes": 5,
+        "change_pct": -2.72,
+        "relative_volume": 7.84,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T14:14:00.469722+00:00"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -3839,7 +3881,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T15:00:00+01:00",
+        "age_minutes": 14.0,
+        "interval_minutes": 5,
+        "change_pct": 4.35,
+        "relative_volume": 0.01,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T14:14:00.469722+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:8eade2370414c4513206d51b": {
     "first_seen": "2026-11-30T12:47:41.388799+00:00",
@@ -3911,6 +3977,369 @@
       "news_type": "Rapport",
       "news_score": 60,
       "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-11-30T15:10:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": -8.45,
+        "relative_volume": 4.63,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T14:14:00.469722+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:ce183aa23299bf8ebea1c15b": {
+    "first_seen": "2026-11-30T14:14:00.469722+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Storytel",
+      "title": "Förändrat antal aktier och röster i Storytel",
+      "description": "",
+      "url": "https://mfn.se/a/storytel/forandrat-antal-aktier-och-roster-i-storytel",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:ce183aa23299bf8ebea1c15b",
+      "detected_at": "2026-11-30T14:13:36.067015+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Förändrat antal aktier och röster i Storytel 2026-11-30 15:00:00 Under november 2026 har 76 945 nya B-aktier tecknats i Storytel AB (publ) (”Storytel”) genom utnyttjande av teckningsoptioner inom ramen för Storytels incitamentsprogram LTIP 2022/2026:1 och 315 417 nya B-aktier inom ramen för incitamentsprogram LTIP 2022/2026:2. Vidare har antalet röster i Storytel förändrats till följd av att sammanlagt 154 A-aktier har omvandlats till B-aktier. Omvandlingen har skett med stöd av § 7 i bolagsordningen, vilken ger A-aktieägare rätt att begära omvandling av A-aktier till B-aktier. Till följd av händelserna ovan har det totala antalet aktier och röster i Storytel ökat under november 2026. Per den 30 november 2026 uppgår det totala antalet aktier och röster till 77 717 350 aktier och 77 721 679 röster fördelade på 481 A-aktier medförande 4 810 röster och 77 716 869 B-aktier medförande 77 716 869 röster. För ytterligare information, vänligen kontakta: Stefan Wård, CFO & IR, Storytel Group Tel: +46 73 182 01 43 Email: stefan.ward@storytel.com Åsa Barsness, Chief People and Communications Officer, Storytel Group Tel: +46 70 382 36 86 Email: asa.barsness@storytel.com Om Storytel Group Vi är ett storytelling-bolag. Grundat i vårt syfte - \"Vi leder framtidens berättande och berör världen med berättelser\" - inspirerar och underhåller Storytel Group människor över hela världen genom att förena innovation med tradition. Vi väcker berättelser till liv i olika format, för alla att upptäcka. När som helst. Var som helst. Storytel Group är verksamma inom två affärsområden: Streaming och Publishing. Inom streaming erbjuder koncernen ett av världens mest omfattande digitala bibliotek med över 2 miljoner ljud- och e-bokstitlar på 55 språk. Streamingtjänsten når över 2,8 miljoner abonnenter via framstående varumärken som Storytel, Mofibo och Audiobooks.com. Affärsområdet Publishing skapar högkvalitativt innehåll av hyllade författare inom en mängd olika genrer genom välrenommerade förlag som Norstedts Förlagsgrupp, Lind & Co, People's, Gummerus, Bokfabriken, Overamstel Publishers och Storyside. Storytel Group har sitt huvudkontor i Stockholm. Besök www.storytelgroup.com för mer information. Denna information är sådan information som Storytel AB (publ) är skyldigt att offentliggöra enligt lagen om handel med finansiella instrument. Informationen lämnades för offentliggörande den 2026-11-30 15:00 CET. Bifogade filer Förändrat antal aktier och röster i Storytel Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Förändrat antal aktier och röster i Storytel 2026-11-30 15:00:00 Under november 2026 har 76 945 nya B-aktier tecknats i Storytel AB (publ) (”Storytel”) genom utnyttjande av teckningsoptioner inom ramen för Storytels incitamentsprogram LTIP 2022/2026:1 och 315 417 nya B-aktier inom ramen för incitamentsprogram LTIP 2022/2026:2.",
+          "Vidare har antalet röster i Storytel förändrats till följd av att sammanlagt 154 A-aktier har omvandlats till B-aktier.",
+          "Omvandlingen har skett med stöd av § 7 i bolagsordningen, vilken ger A-aktieägare rätt att begära omvandling av A-aktier till B-aktier.",
+          "Till följd av händelserna ovan har det totala antalet aktier och röster i Storytel ökat under november 2026."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2490,
+      "company_profile": {
+        "totalRevenue": 4326834176,
+        "marketCap": 10583731200,
+        "operatingMargins": 0.12561,
+        "totalCash": 681699968,
+        "totalDebt": 666099968,
+        "industry": "Publishing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Storytel AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/STORY-B.ST/",
+        "symbol": "STORY-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Inom streaming erbjuder koncernen ett av världens mest omfattande digitala bibliotek med över 2 miljoner ljud- och e-bokstitlar på 55 språk.",
+        "Streamingtjänsten når över 2,8 miljoner abonnenter via framstående varumärken som Storytel, Mofibo och Audiobooks.com."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:1326fc8b1cff9f6563003fb0": {
+    "first_seen": "2026-11-30T14:14:00.469722+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nyorda",
+      "title": "NYORDA återköp av egna aktier",
+      "description": "",
+      "url": "https://mfn.se/a/nyorda/nyorda-aterkop-av-egna-aktier-16",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:1326fc8b1cff9f6563003fb0",
+      "detected_at": "2026-11-30T14:13:37.219372+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "NYORDA återköp av egna aktier 2026-11-30 14:00:00 NYORDA Aktiebolag (publ) (”NYORDA” eller ”Bolaget”) har under perioden 23 november - 27 november 2026 återköpt sammanlagt 86.422 stamaktier inom ramen för det återköpsprogram som styrelsen har lanserat med det bemyndigande som erhölls på årsstämman den 5 juni 2026. Återköpsprogrammet, som NYORDA offentliggjorde den 15 juni 2026, genomförs i enlighet med EU:s marknadsmissbruksförordning (EU) nr 596/2014 (”MAR”) och Kommissionens delegerade förordning (EU) nr 2016/1052 (”Safe Harbourförordningen”). Datum Aggregerad daglig volym (antal aktier) Viktat genomsnittspris per dag (SEK) Transaktionsvärde per dag (SEK) 23.11.2026 15.681 6,46754 101.417 24.11.2026 17.036 6,50293 110.784 25.11.2026 17.120 6,46273 110.642 26.11.2026 18.072 6,42571 116.125 27.11.2026 18.513 6,49136 120.175 Samtliga förvärv har genomförts på Nasdaq Stockholm för NYORDA’s räkning av Mangold Fondkommission AB som fattar sina handelsbeslut avseende tidpunkt för förvärven av aktier oberoende av NYORDA. Efter ovanstående förvärv uppgick NYORDA’s innehav av egna aktier per den 27 november 2026 till 5.969.192 aktier fördelat på 1.759.952 stamaktier och 4.209.240 C-aktier. Det totala antalet aktier i NYORDA uppgår till 65.445.838 fördelat på 61.236.598 stamaktier och 4.209.240 C-aktier och det totala antalet röster uppgår till 65.445.838. Sedan den 15 juni 2026 till och med den 27 november 2026 har sammanlagt 556.633 stamaktier återköpts inom ramen för programmet. Sammanlagt får återköp ske av högst 1.132.025 stamaktier. För mer information kontakta: Matthias Stadelmeyer, VD NYORDA Mobil: +46 8 405 08 00 Email: ir@nyorda.com Informationen lämnades, genom ovanstående kontaktpersons försorg, för offentliggörande 2026-11-30 14:00 CET Om NYORDA AB NYORDA AB, tidigare Tradedoubler AB, är ett svenskt publikt aktiebolag noterat på Nasdaq Stockholm. NYORDA är koncernvarumärket som samlar Tradedoubler, Metapic, Appiness, Bridge Retail Media och EmnaAI. NYORDA finns för att hjälpa varumärken att växa i en ny era av digital upptäckt. I takt med att sök, sociala medier, e-handel, appar, retail media och AI-drivna miljöer förändrar hur konsumenter hittar, jämför och väljer varumärken, samlar NYORDA specialistverksamheter som hjälper varumärken att öka sin synlighet, stärka sin relevans och skapa mätbar tillväxt. Bifogade filer NYORDA återköp av egna aktier Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "NYORDA återköp av egna aktier 2026-11-30 14:00:00 NYORDA Aktiebolag (publ) (”NYORDA” eller ”Bolaget”) har under perioden 23 november - 27 november 2026 återköpt sammanlagt 86.422 stamaktier inom ramen för det återköpsprogram som styrelsen har lanserat med det bemyndigande som erhölls på årsstämman den 5 juni 2026.",
+          "Datum Aggregerad daglig volym (antal aktier) Viktat genomsnittspris per dag (SEK) Transaktionsvärde per dag (SEK) 23.11.2026 15.681 6,46754 101.417 24.11.2026 17.036 6,50293 110.784 25.11.2026 17.120 6,46273 110.642 26.11.2026 18.072 6,42571 116.125 27.11.2026 18.513 6,49136 120.175 Samtliga förvärv har genomförts på Nasdaq Stockholm för NYORDA’s räkning av Mangold Fondkommission AB som fattar sina handelsbeslut avseende tidpunkt för förvärven av aktier oberoende av NYORDA.",
+          "Efter ovanstående förvärv uppgick NYORDA’s innehav av egna aktier per den 27 november 2026 till 5.969.192 aktier fördelat på 1.759.952 stamaktier och 4.209.240 C-aktier.",
+          "Det totala antalet aktier i NYORDA uppgår till 65.445.838 fördelat på 61.236.598 stamaktier och 4.209.240 C-aktier och det totala antalet röster uppgår till 65.445.838."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2404,
+      "company_profile": {
+        "totalRevenue": 2265894912,
+        "marketCap": 393116256,
+        "operatingMargins": 0.00275,
+        "totalCash": 63175000,
+        "totalDebt": 65892000,
+        "industry": "Advertising Agencies",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nyorda AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NYOR.ST/",
+        "symbol": "NYOR.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Datum Aggregerad daglig volym (antal aktier) Viktat genomsnittspris per dag (SEK) Transaktionsvärde per dag (SEK) 23.11.2026 15.681 6,46754 101.417 24.11.2026 17.036 6,50293 110.784 25.11.2026 17.120 6,46273 110.642 26.11.2026 18.072 6,42571 116.125 27.11.2026 18.513 6,49136 120.175 Samtliga förvärv har genomförts på Nasdaq Stockholm för NYORDA’s räkning av Mangold Fondkommission AB som fattar sina handelsbeslut avseende tidpunkt för förvärven av aktier oberoende av NYORDA."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:9dfe7c3d61e3e145bb6ae66c": {
+    "first_seen": "2026-11-30T14:14:00.469722+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Neobo Fastigheter",
+      "title": "Neobo Fastigheter AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/all/a/neobofastigheter",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:9dfe7c3d61e3e145bb6ae66c",
+      "detected_at": "2026-11-30T14:13:34.450730+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 936000000,
+        "marketCap": 2409660928,
+        "operatingMargins": 0.47009,
+        "totalCash": 97000000,
+        "totalDebt": 6880999936,
+        "industry": "Real Estate Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Neobo Fastigheter AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NEOBO.ST/",
+        "symbol": "NEOBO.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:b144fe76199bd34670760b1a": {
+    "first_seen": "2026-11-30T14:14:00.469722+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Storytel",
+      "title": "Storytel AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/all/a/storytel",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:b144fe76199bd34670760b1a",
+      "detected_at": "2026-11-30T14:13:34.954676+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 4326834176,
+        "marketCap": 10583731200,
+        "operatingMargins": 0.12561,
+        "totalCash": 681699968,
+        "totalDebt": 666099968,
+        "industry": "Publishing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Storytel AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/STORY-B.ST/",
+        "symbol": "STORY-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:b8757f82febf90b732e74a3e": {
+    "first_seen": "2026-11-30T14:14:00.469722+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Storytel",
+      "title": "Changed number of shares and votes in Storytel",
+      "description": "",
+      "url": "https://mfn.se/a/storytel/changed-number-of-shares-and-votes-in-storytel",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:b8757f82febf90b732e74a3e",
+      "detected_at": "2026-11-30T14:13:35.519631+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Changed number of shares and votes in Storytel 2026-11-30 15:00:00 During November 2026, 76,945 new B-shares were subscribed for in Storytel AB (publ) (“Storytel”) through the exercise of warrants under Storytel’s incentive program LTIP 2022/2026:1 and 315,417 new B-shares under the incentive program LTIP 2022/2026:2. Furthermore, the number of votes in Storytel has changed as a result of a total of 154 A-shares having been converted into B-shares. The conversion has taken place pursuant to the provision in section 7 of the articles of association, which allows holders of A-shares to request the conversion of A-shares into B-shares. As a result of the events above, the total number of shares and votes in Storytel increased during November 2026. As of 30 November 2026, the total number of shares and votes amounts to 77,717,350 shares and 77,721,679 votes divided into 481 A-shares carrying 4,810 votes and 77,716,869 B-shares carrying 77,716,869 votes. For more information, please contact: Stefan Wård, CFO & IR, Storytel Group Tel: +46 73 182 01 43 Email: stefan.ward@storytel.com Åsa Barsness, Chief People and Communications Officer, Storytel Group Tel: +46 70 382 36 86 Email: asa.barsness@storytel.com About Storytel Group We are a storytelling company. Driven by our purpose - \"Leading the future of storytelling, we move the world through stories\" - Storytel Group inspires and entertains people around the world by blending innovation with tradition. We bring stories to life across various formats for everyone to discover. Anytime. Anywhere. Storytel Group leads by operating through its two primary business areas: Streaming and Publishing. The Streaming division provides one of the world's most extensive digital libraries, with over 2 million audiobook and e-book titles available in 55 languages. This service reaches more than 2.8 million subscribers through the Group's prominent brands, including Storytel, Mofibo, and Audiobooks.com. The Publishing business area produces high-quality content from acclaimed authors across a wide range of genres through renowned publishing houses such as Norstedts Publishing Group, Lind & Co, People's, Gummerus, Bokfabriken, Overamstel Publishers, and Storyside. Storytel Group is headquartered in Stockholm, Sweden. Please visit www.storytelgroup.com for more information. This information is information that Storytel AB (publ) is obliged to make public pursuant to the Financial Instruments Trading Act. The information was submitted for publication at 2026-11-30 15:00 CET. Attachments Changed number of shares and votes in Storytel Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Changed number of shares and votes in Storytel 2026-11-30 15:00:00 During November 2026, 76,945 new B-shares were subscribed for in Storytel AB (publ) (“Storytel”) through the exercise of warrants under Storytel’s incentive program LTIP 2022/2026:1 and 315,417 new B-shares under the incentive program LTIP 2022/2026:2.",
+          "Furthermore, the number of votes in Storytel has changed as a result of a total of 154 A-shares having been converted into B-shares.",
+          "The conversion has taken place pursuant to the provision in section 7 of the articles of association, which allows holders of A-shares to request the conversion of A-shares into B-shares.",
+          "As a result of the events above, the total number of shares and votes in Storytel increased during November 2026."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2613,
+      "company_profile": {
+        "totalRevenue": 4326834176,
+        "marketCap": 10583731200,
+        "operatingMargins": 0.12561,
+        "totalCash": 681699968,
+        "totalDebt": 666099968,
+        "industry": "Publishing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Storytel AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/STORY-B.ST/",
+        "symbol": "STORY-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "The Streaming division provides one of the world's most extensive digital libraries, with over 2 million audiobook and e-book titles available in 55 languages.",
+        "This service reaches more than 2.8 million subscribers through the Group's prominent brands, including Storytel, Mofibo, and Audiobooks.com."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:b4b21eb596fceef08c04deac": {
+    "first_seen": "2026-11-30T14:14:00.469722+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nyorda",
+      "title": "NYORDA buy-backs of own shares",
+      "description": "",
+      "url": "https://mfn.se/a/nyorda/nyorda-buy-backs-of-own-shares-16",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:b4b21eb596fceef08c04deac",
+      "detected_at": "2026-11-30T14:13:36.697788+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "NYORDA buy-backs of own shares 2026-11-30 14:00:00 NYORDA Aktiebolag (publ) (“NYORDA” or the “Company”) has, during the period November 23 – November 27, 2026, repurchased a total of 86,422 ordinary shares within the framework of the share buyback program launched by the Board of Directors under the authorization granted at the Annual General Meeting on June 5, 2026. The buyback program, which NYORDA announced on June 15, 2026, is carried out in accordance with the EU Market Abuse Regulation (EU) No. 596/2014 (“MAR”) and the Commission Delegated Regulation (EU) No. 2016/1052 (the “Safe Harbour Regulation”). Date Aggregated daily volume (number of shares) Volume-weighted average price per day (SEK) Transaction value per day (SEK) 23.11.2026 15,681 6.46754 101,417 24.11.2026 17,036 6.50293 110,784 25.11.2026 17,120 6.46273 110,642 26.11.2026 18,072 6.42571 116,125 27.11.2026 18,513 6.49136 120,175 All acquisitions have been carried out on Nasdaq Stockholm on behalf of NYORDA by Mangold Fondkommission AB, which makes its trading decisions regarding the timing of share purchases independently of NYORDA. Following the above acquisitions, NYORDA’s holding of treasury shares as of November 27, 2026, amounted to 5,969,192 shares whereof 1,759,952 ordinary shares and 4,209,240 C-shares. The total number of shares in NYORDA amounts to 65,445,838 whereof 61,236,598 ordinary shares and 4,209,240 C-shares and the total number of votes amounts to 65,445,838. From June 15, 2026, up to and including November 27, 2026, a total of 556,633 ordinary shares have been repurchased within the framework of the program. In total, a maximum of 1,132,025 ordinary shares may be repurchased. For further information, please contact: Matthias Stadelmeyer, CEO NYORDA Phone: +46 8 405 08 00 Email: ir@nyorda.com The information was submitted for publication, through the agency of the contact person set out above, 2026-11-30 14:00 CET About NYORDA AB NYORDA AB, formerly Tradedoubler AB, is a Swedish public limited liability company listed on Nasdaq Stockholm. NYORDA is the umbrella group brand for Tradedoubler, Metapic, Appiness, Bridge Retail Media and EmnaAI. NYORDA exists to help brands grow in a new era of digital discovery. As search, social, commerce, apps, retail media and AI-powered environments reshape how consumers find, compare and choose brands, NYORDA brings together specialist businesses that help brands increase visibility, strengthen relevance and drive measurable growth. Together, the Group’s businesses support brands across affiliate and partner marketing, influencer marketing, app marketing, retail media and AI-driven search visibility. NYORDA is driving the future of brand discovery by helping brands grow across a changing digital marketing ecosystem. Attachments NYORDA buy-backs of own shares Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "NYORDA buy-backs of own shares 2026-11-30 14:00:00 NYORDA Aktiebolag (publ) (“NYORDA” or the “Company”) has, during the period November 23 – November 27, 2026, repurchased a total of 86,422 ordinary shares within the framework of the share buyback program launched by the Board of Directors under the authorization granted at the Annual General Meeting on June 5, 2026.",
+          "Date Aggregated daily volume (number of shares) Volume-weighted average price per day (SEK) Transaction value per day (SEK) 23.11.2026 15,681 6.46754 101,417 24.11.2026 17,036 6.50293 110,784 25.11.2026 17,120 6.46273 110,642 26.11.2026 18,072 6.42571 116,125 27.11.2026 18,513 6.49136 120,175 All acquisitions have been carried out on Nasdaq Stockholm on behalf of NYORDA by Mangold Fondkommission AB, which makes its trading decisions regarding the timing of share purchases independently of NYORDA.",
+          "Following the above acquisitions, NYORDA’s holding of treasury shares as of November 27, 2026, amounted to 5,969,192 shares whereof 1,759,952 ordinary shares and 4,209,240 C-shares.",
+          "The total number of shares in NYORDA amounts to 65,445,838 whereof 61,236,598 ordinary shares and 4,209,240 C-shares and the total number of votes amounts to 65,445,838."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2838,
+      "company_profile": {
+        "totalRevenue": 2265894912,
+        "marketCap": 393116256,
+        "operatingMargins": 0.00275,
+        "totalCash": 63175000,
+        "totalDebt": 65892000,
+        "industry": "Advertising Agencies",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nyorda AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NYOR.ST/",
+        "symbol": "NYOR.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "NYORDA buy-backs of own shares 2026-11-30 14:00:00 NYORDA Aktiebolag (publ) (“NYORDA” or the “Company”) has, during the period November 23 – November 27, 2026, repurchased a total of 86,422 ordinary shares within the framework of the share buyback program launched by the Board of Directors under the authorization granted at the Annual General Meeting on June 5, 2026.",
+        "Date Aggregated daily volume (number of shares) Volume-weighted average price per day (SEK) Transaction value per day (SEK) 23.11.2026 15,681 6.46754 101,417 24.11.2026 17,036 6.50293 110,784 25.11.2026 17,120 6.46273 110,642 26.11.2026 18,072 6.42571 116,125 27.11.2026 18,513 6.49136 120,175 All acquisitions have been carried out on Nasdaq Stockholm on behalf of NYORDA by Mangold Fondkommission AB, which makes its trading decisions regarding the timing of share purchases independently of NYORDA."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"

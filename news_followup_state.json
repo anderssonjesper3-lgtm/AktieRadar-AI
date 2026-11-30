@@ -4065,7 +4065,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T16:25:00+01:00",
+        "age_minutes": 3.5,
+        "interval_minutes": 5,
+        "change_pct": 0.51,
+        "relative_volume": 1.35,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T15:28:29.853891+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:1326fc8b1cff9f6563003fb0": {
     "first_seen": "2026-11-30T14:14:00.469722+00:00",
@@ -4126,7 +4147,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T16:25:00+01:00",
+        "age_minutes": 3.5,
+        "interval_minutes": 5,
+        "change_pct": -1.79,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T15:28:29.853891+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:9dfe7c3d61e3e145bb6ae66c": {
     "first_seen": "2026-11-30T14:14:00.469722+00:00",
@@ -4174,7 +4216,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T16:25:00+01:00",
+        "age_minutes": 3.5,
+        "interval_minutes": 5,
+        "change_pct": -1.52,
+        "relative_volume": 0.42,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T15:28:29.853891+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:b144fe76199bd34670760b1a": {
     "first_seen": "2026-11-30T14:14:00.469722+00:00",
@@ -4222,7 +4285,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T16:25:00+01:00",
+        "age_minutes": 3.5,
+        "interval_minutes": 5,
+        "change_pct": 0.51,
+        "relative_volume": 1.35,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T15:28:29.853891+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:b8757f82febf90b732e74a3e": {
     "first_seen": "2026-11-30T14:14:00.469722+00:00",
@@ -4282,7 +4366,28 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T16:25:00+01:00",
+        "age_minutes": 3.5,
+        "interval_minutes": 5,
+        "change_pct": 0.51,
+        "relative_volume": 1.35,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T15:28:29.853891+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:b4b21eb596fceef08c04deac": {
     "first_seen": "2026-11-30T14:14:00.469722+00:00",
@@ -4341,6 +4446,204 @@
       "news_score": 49,
       "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-11-30T16:25:00+01:00",
+        "age_minutes": 3.5,
+        "interval_minutes": 5,
+        "change_pct": -1.79,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-11-30T15:28:29.853891+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:c5160b8a9ffee18062ba33bd": {
+    "first_seen": "2026-11-30T15:28:29.853891+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Episurf Medical",
+      "title": "Episurf erhåller Nasdaq Stockholms godkännande efter förnyad börsgranskning",
+      "description": "",
+      "url": "https://mfn.se/a/episurf-medical/episurf-erhaller-nasdaq-stockholms-godkannande-efter-fornyad-borsgranskning",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c5160b8a9ffee18062ba33bd",
+      "detected_at": "2026-11-30T15:28:13.610234+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Episurf erhåller Nasdaq Stockholms godkännande efter förnyad börsgranskning 2026-11-30 16:25:00 Episurf AB (publ) (\"Episurf\" eller \"Bolaget\") har erhållit Nasdaq Stockholm AB:s (”Nasdaq”) godkännande efter förnyad börsgranskning. Granskningen har genomförts mot bakgrund av att Nasdaq bedömt att Episurfs verksamhet genomgått en genomgripande förändring till följd av Bolagets förvärv av fastigheter den 30 december 2025 enligt Nasdaqs regelverk för emittenter (\"Nasdaqs regelverk\"). Den 30 december 2025 beslutade Episurf att bilda ett nytt strategiskt affärsben genom förvärv av fastighetstillgångar. Den 22 augusti 2026 beslutade Bolaget vidare att avveckla Bolagets medicintekniska verksamhet och påskynda Bolagets transformation till ett renodlat fastighetsbolag. Sedan den 30 december 2025 har Episurf successivt förvärvat fastigheter och per dagen för detta pressmeddelande uppgår Episurf-koncernens signerade fastighetsbestånd till 325 fastigheter[1] till ett marknadsvärde om cirka 5 982 MSEK. Mot bakgrund av den genomgripande verksamhetsförändring som Episurf har genomgått enligt Nasdaqs regelverk har Nasdaq genomfört en förnyad börsgranskning av Episurf i syfte att säkerställa att Bolaget fortsatt uppfyller noteringskraven enligt Nasdaqs regelverk. Nasdaq har lämnat besked om att Episurf fortsatt uppfyller noteringskraven och godkänt att Episurfs aktier fortsatt handlas på Nasdaq Stockholm. I samband med Nasdaqs förnyade granskning har en så kallad bolagsbeskrivning tagits fram, vilken kommer finnas tillgänglig på Episurfs webbplats. [1] Med signerat fastighetsbestånd avses fastigheter som Episurf vid tidpunkten för detta pressmeddelande har förvärvats eller för vilka avtal om direkt eller indirekt förvärv har ingåtts, oavsett om tillträde har skett. För mer information, vänligen kontakta: Jens Andersson, vd, Episurf Tel: +46 (0) 768 55 67 02 Email: jens.andersson@episurf.se Om Episurf AB Episurf är ett fastighetsbolag med exponering mot en diversifierad portfölj av fastighetstillgångar. Bolaget har som mål att skapa värdetillväxt genom förvärv och förvaltning av nordiska fastigheter. Bolaget har även en medicinteknisk verksamhet som bygger på det individanpassade implantatet Episealer® och tillhörande kirurgiska instrument, vilka används för att behandla broskskador i leder. Episurfs huvudkontor ligger i Stockholm, Sverige. Denna information är sådan information som Episurf är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-11-30 16:25 CET. Bifogade filer Episurf erhåller Nasdaq Stockholms godkännande efter förnyad börsgranskning Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Sedan den 30 december 2025 har Episurf successivt förvärvat fastigheter och per dagen för detta pressmeddelande uppgår Episurf-koncernens signerade fastighetsbestånd till 325 fastigheter[1] till ett marknadsvärde om cirka 5 982 MSEK.",
+          "Nasdaq har lämnat besked om att Episurf fortsatt uppfyller noteringskraven och godkänt att Episurfs aktier fortsatt handlas på Nasdaq Stockholm."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2700,
+      "company_profile": {
+        "totalRevenue": 81700000,
+        "marketCap": 792864192,
+        "operatingMargins": -0.06732,
+        "totalCash": 457900000,
+        "totalDebt": 2382200064,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Episurf Medical AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EPIS-B.ST/",
+        "symbol": "EPIS-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Episurf erhåller Nasdaq Stockholms godkännande efter förnyad börsgranskning 2026-11-30 16:25:00 Episurf AB (publ) (\"Episurf\" eller \"Bolaget\") har erhållit Nasdaq Stockholm AB:s (”Nasdaq”) godkännande efter förnyad börsgranskning.",
+        "Sedan den 30 december 2025 har Episurf successivt förvärvat fastigheter och per dagen för detta pressmeddelande uppgår Episurf-koncernens signerade fastighetsbestånd till 325 fastigheter[1] till ett marknadsvärde om cirka 5 982 MSEK.",
+        "Bifogade filer Episurf erhåller Nasdaq Stockholms godkännande efter förnyad börsgranskning Källa MFN"
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:5c87239b0bad300d7c58a1f7": {
+    "first_seen": "2026-11-30T15:28:29.853891+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Episurf Medical",
+      "title": "Episurf receives Nasdaq Stockholm's approval after renewed listing review",
+      "description": "",
+      "url": "https://mfn.se/a/episurf-medical/episurf-receives-nasdaq-stockholms-approval-after-renewed-listing-review",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:5c87239b0bad300d7c58a1f7",
+      "detected_at": "2026-11-30T15:28:13.232497+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Episurf receives Nasdaq Stockholm's approval after renewed listing review 2026-11-30 16:25:00 Episurf AB (publ) (\"Episurf\" or the \"Company\") has received Nasdaq Stockholm AB's (\"Nasdaq\") approval after a renewed listing review. The review has been carried out in light of Nasdaq's assessment that Episurf's operations have undergone a substantial change as a result of the Company's acquisition of real estate assets on 30 December 2025 according to Nasdaq's Rulebook for Issuers of Shares (\"Nasdaq's Rulebook\"). On 30 December 2025, Episurf resolved to form a new strategic business segment through the acquisition of real estate assets. On 22 August 2026, the Company further resolved to wind down the Company's medical technology activities and accelerate the Company's transformation into a pure-play property company. Since 30 December 2025, Episurf has gradually acquired properties and, as of the date of this press release, the Episurf group's signed property portfolio comprises 325 properties[1] with a market value of approximately SEK 5,982 million. In light of the substantial change of operations that Episurf has undergone according to Nasdaq's Rulebook, Nasdaq has conducted a renewed listing review of Episurf in order to ensure that the Company continues to meet the listing requirements under Nasdaq's Rulebook. Nasdaq has concluded that Episurf continues to meet the listing requirements and has approved that Episurf's shares continue to be traded on Nasdaq Stockholm. In connection with Nasdaq's review, a so-called company description (in Swedish) has been produced, which will be available on Episurf's website. [1] Signed property portfolio refers to properties that, as of the date of this press release, have been acquired by Episurf or for which agreements regarding a direct or indirect acquisition have been made, irrespective of whether closing has occurred. For further information, please contact: Jens Andersson, CEO, Episurf Medical AB Tel: +46 (0) 768 55 67 02 Email: jens.andersson@episurf.se About Episurf AB Episurf is a real estate company with exposure to a diversified portfolio of property assets. The company aims to create value growth through the acquisition and management of Nordic properties. The company also has a medical technology business based on the individualised Episealer® implant and associated surgical instruments, which are used to treat cartilage damage in joints. Episurf's head office is located in Stockholm, Sweden. This information is information that Episurf is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, at 2026-11-30 16:25 CET. Attachments Episurf receives Nasdaq Stockholm's approval after renewed listing review Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "The review has been carried out in light of Nasdaq's assessment that Episurf's operations have undergone a substantial change as a result of the Company's acquisition of real estate assets on 30 December 2025 according to Nasdaq's Rulebook for Issuers of Shares (\"Nasdaq's Rulebook\").",
+          "Since 30 December 2025, Episurf has gradually acquired properties and, as of the date of this press release, the Episurf group's signed property portfolio comprises 325 properties[1] with a market value of approximately SEK 5,982 million.",
+          "In light of the substantial change of operations that Episurf has undergone according to Nasdaq's Rulebook, Nasdaq has conducted a renewed listing review of Episurf in order to ensure that the Company continues to meet the listing requirements under Nasdaq's Rulebook.",
+          "Nasdaq has concluded that Episurf continues to meet the listing requirements and has approved that Episurf's shares continue to be traded on Nasdaq Stockholm."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2823,
+      "company_profile": {
+        "totalRevenue": 81700000,
+        "marketCap": 792864192,
+        "operatingMargins": -0.06732,
+        "totalCash": 457900000,
+        "totalDebt": 2382200064,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Episurf Medical AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EPIS-B.ST/",
+        "symbol": "EPIS-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Episurf receives Nasdaq Stockholm's approval after renewed listing review 2026-11-30 16:25:00 Episurf AB (publ) (\"Episurf\" or the \"Company\") has received Nasdaq Stockholm AB's (\"Nasdaq\") approval after a renewed listing review.",
+        "Since 30 December 2025, Episurf has gradually acquired properties and, as of the date of this press release, the Episurf group's signed property portfolio comprises 325 properties[1] with a market value of approximately SEK 5,982 million.",
+        "In light of the substantial change of operations that Episurf has undergone according to Nasdaq's Rulebook, Nasdaq has conducted a renewed listing review of Episurf in order to ensure that the Company continues to meet the listing requirements under Nasdaq's Rulebook.",
+        "Attachments Episurf receives Nasdaq Stockholm's approval after renewed listing review Källa MFN"
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.1",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c2131f9d26f6477ac09fbd24": {
+    "first_seen": "2026-11-30T15:28:29.853891+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "KB Components",
+      "title": "Analyst Group intervjuar KB Components VD Magnus Andersson",
+      "description": "",
+      "url": "https://mfn.se/a/analyst-group/analyst-group-intervjuar-kb-components-vd-magnus-andersson",
+      "published": "2026-11-30 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c2131f9d26f6477ac09fbd24",
+      "detected_at": "2026-11-30T15:28:13.988237+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Analyst Group intervjuar KB Components VD Magnus Andersson 2026-11-30 15:56:00 Vi har intervjuat Magnus Andersson, VD för KB Components. I intervjun berättar Magnus bland annat om var bolaget står idag, strategin framåt samt varför bolaget är en intressant investering. Läs intervjun här Om Analyst Group: Ett av Nordens främsta analyshus med fokus på små och medelstora börsbolag. Läs mer om Analyst Group Det här ett pressmeddelande från Analyst Group angående publicering av intervju med KB Components. Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 515,
+      "company_profile": {
+        "totalRevenue": 2873910016,
+        "marketCap": 2212000000,
+        "operatingMargins": 0.049429998,
+        "totalCash": 139951008,
+        "totalDebt": 1337794944,
+        "industry": "Specialty Chemicals",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "KB Components AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/KBC.ST/",
+        "symbol": "KBC.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },

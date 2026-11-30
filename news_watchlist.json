@@ -2112,8 +2112,53 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-11-30",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://financialfilings.com/filings/medcap/annual-report-esef/2026/33011486/",
+          "https://medcap.se/om-oss/transaktionshistorik/"
+        ],
+        "note": "35 legal names from issuer's 2025 ESEF annual report rendered by FinancialFilings, note 19 p.94, direct and indirect holdings; Cardiolex 97%, Rehab Holding 85%, Assistive Tech Holding minority 0.08%. Surgicube-Toul Inc excluded as liquidated in 2025. Biopsafe ApS added from issuer transaction history confirming June 2026 acquisition. Current issuer website corroborates operating groups, not individual ongoing legal ownership; post-report ownership not independently verified, not exhaustive."
+      },
+      "subsidiaries": [
+        "Cardiolex Medical AB",
+        "Strässle & Co. Medizintechnik GmbH",
+        "Amedtec Medizintechnik Aue GmbH",
+        "Dunmedic AB",
+        "Inpac Holding AB",
+        "Inpac AB",
+        "MedCap Assistive Tech Holding AB",
+        "Abilia AB",
+        "Abilia AS",
+        "Abilia Ltd",
+        "AdderaCare AB",
+        "Cognita AS",
+        "Rehab Holding ApS",
+        "Danrehab A/S",
+        "Kompany AS",
+        "LivAssured BV",
+        "Picomed AS",
+        "Comai AB",
+        "ITS Design Ltd",
+        "Amajo AS",
+        "Erimed International AB",
+        "Huka B.V.",
+        "Kom i Kapp AB",
+        "Trident Industri AB",
+        "Swedelift AB",
+        "MedCap Surgical Holding AB",
+        "Surgicube International BV",
+        "Toul Meditech AB",
+        "Multi-ply Components Ltd",
+        "Unimedic Pharma Holding AB",
+        "Unimedic Pharma AB",
+        "Unimedic AB",
+        "XGX Pharma ApS",
+        "Fredrikstaden Pharma ApS",
+        "XGX Pharma UK Ltd",
+        "Biopsafe ApS"
+      ]
     },
     {
       "name": "MEKO",

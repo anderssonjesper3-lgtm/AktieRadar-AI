@@ -213,8 +213,19 @@
       "segment_effective": "2026-01-02",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "complete_as_of_report",
+        "checked_on": "2026-12-01",
+        "as_of": "2026-09-30",
+        "sources": [
+          "https://storage.mfn.se/c114f47c-5d66-4ab3-9e79-6d28dfffa200/vicore-annual-report-2025.pdf#page=50",
+          "https://storage.mfn.se/3098414f-1509-4dbc-ab9e-37cdd131c2fc/interim-report-q3-2026.pdf#page=15"
+        ],
+        "note": "Annual report 2025 parent note 9 and group note 23 establish both subsidiaries at 100% equity and voting rights as of 2025-12-31. Q3 2026 report published 2026-11-05 confirms both as the entire subsidiary scope at 2026-09-30 and uses the US name with comma. INIM Pharma AB merged into parent in 2025 and is excluded. Exact ownership percentages after 2025-12-31 and changes after 2026-09-30 not independently verified."
+      },
+      "subsidiaries": [
+        "Vicore Pharma AB",
+        "Vicore Pharma US, Inc."
+      ]
     },
     {
       "name": "Nelly Group",

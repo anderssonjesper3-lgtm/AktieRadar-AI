@@ -7127,7 +7127,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -7338,7 +7338,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -7404,7 +7404,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -9483,8 +9483,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 129.6,
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -9561,8 +9561,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 129.6,
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -9615,8 +9615,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 129.6,
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -9685,8 +9685,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 129.6,
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -9763,8 +9763,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 129.6,
-        "checked_at": "2026-12-01T18:39:34.777236+00:00"
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
       }
     }
   },
@@ -9830,7 +9830,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
+      }
+    }
   },
   "NEWS:82a9b0b39168b1cbd32018ba": {
     "first_seen": "2026-12-01T18:39:34.777236+00:00",
@@ -9911,7 +9917,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
+      }
+    }
   },
   "NEWS:c834ed52b27cfd7dc2351de0": {
     "first_seen": "2026-12-01T18:39:34.777236+00:00",
@@ -9979,7 +9991,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
+      }
+    }
   },
   "NEWS:756185f3a86ad2a9489ff97c": {
     "first_seen": "2026-12-01T18:39:34.777236+00:00",
@@ -10066,6 +10084,12 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 261.9,
+        "checked_at": "2026-12-01T20:51:55.180774+00:00"
+      }
+    }
   }
 }

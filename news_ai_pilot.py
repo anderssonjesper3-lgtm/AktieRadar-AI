@@ -374,7 +374,12 @@ def detailed_assessment(item, article, profile):
         (r'(?:appoints?|utser|tillsätter).{0,80}(?:ceo|vd)', 'VD-byte', 'Neutral', 30, 'Ledningsförändring utan fastställd direkt resultateffekt.', 'Kontrollera bakgrund och strategi.'),
         (r'kallelse till|notice of (?:an )?(?:extraordinary|annual) general meeting|förändrat antal aktier och röster', 'Rutinmeddelande', 'Neutral', 15, 'Administrativ information.', 'Kontrollera eventuella materiella beslut.'),
     ]
-    rules = specific + rules
+    negative = [
+        (r'profit warning|vinstvarning|withdraws guidance|drar tillbaka prognos', 'Vinstvarning', 'Negativ', 90, 'Försämrade resultatutsikter.', 'Kontrollera tidigare prognos och förväntningar.'),
+        (r'(?:loses|lost|termination of|terminated|förlorar|förlorat|uppsägning av).{0,80}(?:contract|avtal|order)', 'Förlorat avtal', 'Negativ', 80, 'Risk för lägre framtida intäkter.', 'Kontrollera avtalsvärde och ersättningsaffärer.'),
+        (r'insolvency|files for bankruptcy|ansöker om konkurs|företagsrekonstruktion', 'Finansiell kris', 'Negativ', 95, 'Allvarlig finansieringsrisk.', 'Handelsstopp och extrem volatilitet kan förekomma.'),
+    ]
+    rules = negative + specific + rules
     title_hits = [rule for rule in rules if re.search(rule[0], title)]
     body_hits = [rule for rule in rules if re.search(rule[0], body)]
     matched = next(iter(title_hits), None)
@@ -405,6 +410,13 @@ def detailed_assessment(item, article, profile):
     if kind in ('Order', 'Ramavtal') and re.search(r'non.binding|icke.bindande|subject to approval|villkorat|cancelled|avbeställ|not received', body):
         direction, score = 'Osäker', min(score, 40)
         risk += ' Originaltexten innehåller möjliga villkor eller motstridiga uppgifter.'
+    if kind == 'Rapport' and body:
+        distress = re.search(r'ansträngd likviditet|akut likviditetsbrist|material uncertainty related to going concern|severe liquidity constraints', body)
+        loss = re.search(r'miljardförlust|(?:nettoförlust|net loss|loss for the period|periodens resultat).{0,80}(?:minus|−|-\s*\d|miljard|billion)', body)
+        if distress and loss:
+            direction, score = 'Negativ', 90
+            case = 'Rapporten innehåller både förlust och tecken på finansiell stress.'
+            risk = 'Kontrollera finansiering, engångsposter och om informationen redan är känd.'
     comparison = item.get('order_comparison')
     if kind == 'Order' and direction == 'Positiv' and comparison:
         score = min(90, score + min(20, int(comparison['revenue_ratio_pct'])))
@@ -444,13 +456,13 @@ def detailed_assessment(item, article, profile):
                 risk += ' Inga tydliga ekonomiska avtalsuppgifter identifierades.'
         elif kind in ('Kapitalåterföring', 'Emission', 'Förvärv', 'Rapport') and economic_sentences:
             summary += ' Ekonomiskt underlag ur originaltexten: ' + economic_sentences[0][:350]
-    item['analysis_version'] = '2.2'
+    item['analysis_version'] = '2.3'
     return dict(news_type=kind, news_score=score, direction=direction,
                 importance='Hög' if score >= 70 else 'Medel' if score >= 50 else 'Låg eller osäker',
                 economic_case=case, risk=risk, summary_sv=summary,
                 confidence='Medel' if body and not body_match else 'Låg',
                 surprise='Ej bedömd – historik och konsensus saknas',
-                analysis_signal='VAKTA' if direction == 'Positiv' and score >= 70 else 'AVVAKTA')
+                analysis_signal=('VAKTA' if direction == 'Positiv' else 'BEAR – VAKTA') if direction in ('Positiv','Negativ') and score >= 70 and body and not body_match else 'AVVAKTA')
 
 def ai_assessment(item, article, profile):
     import os, json

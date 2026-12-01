@@ -4131,8 +4131,38 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-01",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://storage.mfn.se/dacced52-4bae-45ff-82b0-25bc20cac866/note-arsredovisning-och-hallbarhetsrapport-2025.pdf#page=124",
+          "https://www.note-ems.com/en/"
+        ],
+        "note": "Annual report 2025, parent company note 17, lists 10 direct and 11 indirect wholly owned subsidiaries. Official current website confirms ongoing manufacturing operations in relevant sectors but not individual legal ownership. Ownership and name changes after 2025-12-31 have not been independently verified; names are historical as of report date."
+      },
+      "subsidiaries": [
+        "NOTE Components AB",
+        "NOTE Herrljunga AB",
+        "NOTE Lund AB",
+        "NOTE Norrtelje AB",
+        "NOTE Torsby AB",
+        "NOTE Electronics (Dongguan) Co Ltd",
+        "NOTE Hyvinkää Oy",
+        "NOTE Pärnu OÜ",
+        "NOTE UK Holding Ltd",
+        "NOTE Sofia OOD",
+        "NOTE Stonehouse Ltd",
+        "NOTE Windsor Ltd",
+        "NOTE Basildon Ltd",
+        "iPRO Holding Ltd",
+        "Kasdon Holdings Ltd",
+        "iPRO Manufacturing Ltd",
+        "NOTE Haddenham Ltd",
+        "Speed Assembly Services Ltd",
+        "Kasdon Electronics Ltd",
+        "Clarydon Electronic Services Ltd",
+        "NOTE Herrljunga Fastighets AB"
+      ]
     },
     {
       "name": "SBB",

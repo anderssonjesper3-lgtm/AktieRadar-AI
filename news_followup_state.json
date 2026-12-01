@@ -4870,14 +4870,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 109.0,
-        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": 1.03,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5200,14 +5213,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 109.0,
-        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": 1.03,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -7101,7 +7127,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
       }
     }
   },
@@ -7312,7 +7338,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
       }
     }
   },
@@ -7378,7 +7404,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
       }
     }
   },
@@ -8600,7 +8626,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": -2.76,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:e8e5ba0d9552197a3484f975": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -8669,7 +8719,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": 1.09,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:db98c2b76cc6acfc2c881c23": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -8727,7 +8801,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:45:00+01:00",
+        "age_minutes": 0.7,
+        "interval_minutes": 5,
+        "change_pct": 1.74,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:71d91e86008ae49a2d24b889": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -8781,7 +8879,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:45:00+01:00",
+        "age_minutes": 0.7,
+        "interval_minutes": 5,
+        "change_pct": -14.44,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:a405a8e5d1f09c70e5ac1932": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -8846,7 +8968,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": 3.81,
+        "relative_volume": 0.02,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:2c335d31dd3c05d693b29f2e": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -8908,7 +9054,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": -1.53,
+        "relative_volume": 0.79,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:e2fd4dec219833a5da0dc8c0": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -8973,7 +9143,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:45:00+01:00",
+        "age_minutes": 0.7,
+        "interval_minutes": 5,
+        "change_pct": -14.44,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:41c2b5c0b413fa6b176ba451": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -9021,7 +9215,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": 3.81,
+        "relative_volume": 0.02,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:7eb4220a4db5d10e87f5294b": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -9092,7 +9310,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": 3.81,
+        "relative_volume": 0.02,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:f6f8f102daf2ebed8ec11e10": {
     "first_seen": "2026-12-01T12:33:57.529796+00:00",
@@ -9151,6 +9393,30 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T15:40:00+01:00",
+        "age_minutes": 5.7,
+        "interval_minutes": 5,
+        "change_pct": -1.53,
+        "relative_volume": 0.79,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T14:45:44.732982+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   }
 }

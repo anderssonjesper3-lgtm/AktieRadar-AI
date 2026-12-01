@@ -4619,9 +4619,15 @@
         "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 1.44,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
       }
     }
   },
@@ -4709,9 +4715,15 @@
         "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 1.44,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
       }
     }
   },
@@ -4787,9 +4799,15 @@
         "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 929.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": -2.41,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
       }
     }
   },
@@ -4858,8 +4876,8 @@
       },
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "age_minutes": 89.7,
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
       }
     }
   },
@@ -4924,14 +4942,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": 1.21,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -4999,14 +5030,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -3.85,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5073,14 +5117,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -0.29,
+        "relative_volume": 0.18,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5149,8 +5206,8 @@
       },
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "age_minutes": 89.7,
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
       }
     }
   },
@@ -5217,14 +5274,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": 1.21,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5292,14 +5362,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -3.85,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5366,14 +5449,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 69.1,
-        "checked_at": "2026-11-30T17:39:04.502853+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -0.29,
+        "relative_volume": 0.18,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5443,12 +5539,27 @@
     },
     "observations": {
       "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.09,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5532,12 +5643,27 @@
     },
     "observations": {
       "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 1.04,
+        "relative_volume": 0.29,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5610,12 +5736,27 @@
     },
     "observations": {
       "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 0.58,
+        "relative_volume": 0.01,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5680,14 +5821,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": -2.35,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5747,14 +5901,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 2.43,
+        "relative_volume": 1.24,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5815,14 +5982,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 2.77,
+        "relative_volume": 0.05,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5874,14 +6054,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": -2.35,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -5943,14 +6136,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": -2.35,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6013,14 +6219,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 2.77,
+        "relative_volume": 0.05,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6087,14 +6306,27 @@
     },
     "observations": {
       "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 131.3,
-        "checked_at": "2026-11-30T18:41:17.688733+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T10:55:00+01:00",
+        "age_minutes": 19.7,
+        "interval_minutes": 5,
+        "change_pct": -0.39,
+        "relative_volume": 2.89,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6173,14 +6405,27 @@
     },
     "observations": {
       "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 375.7,
-        "checked_at": "2026-11-30T22:45:43.161937+00:00"
+        "status": "Kontrolltillfälle missat"
       },
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 899.0,
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": 1.21,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6248,8 +6493,27 @@
     },
     "observations": {
       "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -0.1,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6323,8 +6587,27 @@
     },
     "observations": {
       "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:05:00+01:00",
+        "age_minutes": 9.7,
+        "interval_minutes": 5,
+        "change_pct": -2.2,
+        "relative_volume": 0.29,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6398,8 +6681,27 @@
     },
     "observations": {
       "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-01T07:29:00.051509+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 1.13,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -6455,7 +6757,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 1.72,
+        "relative_volume": 0.45,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:ab596aa52c6300df21bb040a": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6519,7 +6845,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -5.76,
+        "relative_volume": 0.15,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:3c702e56072d6300e6493418": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6579,7 +6929,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -5.76,
+        "relative_volume": 0.15,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:cc0f9afa3c4af75f1ca98a87": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6641,7 +7015,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 0.95,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:21c4025ac925e3e7ba577fe9": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6700,7 +7098,12 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "Kursdata saknas",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      }
+    }
   },
   "NEWS:9c3078d4207f2448eeb8bdb2": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6748,7 +7151,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": -5.76,
+        "relative_volume": 0.15,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:db54c8380065a435df79e663": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6810,7 +7237,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T11:10:00+01:00",
+        "age_minutes": 4.7,
+        "interval_minutes": 5,
+        "change_pct": 0.95,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:fb79a91a9ee1e8dd1de41596": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6858,7 +7309,12 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "Kursdata saknas",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      }
+    }
   },
   "NEWS:aca0ec431db4350a7297610a": {
     "first_seen": "2026-12-01T07:29:00.051509+00:00",
@@ -6916,6 +7372,811 @@
       "news_score": 49,
       "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "Kursdata saknas",
+        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+      }
+    }
+  },
+  "NEWS:f4a418d1c260f482ad1d5a64": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "MilDef",
+      "title": "MilDef strengthens Group Management Team to support continued growth and enhanced operational capabilities",
+      "description": "",
+      "url": "https://investors.mildef.com/mfn_news/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities/?lang=en",
+      "published": "2026-12-01 09:00:00+00:00",
+      "publication_precision": "approximate",
+      "id": "NEWS:f4a418d1c260f482ad1d5a64",
+      "detected_at": "2026-12-01T10:14:01.060548+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "unsupported source",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 2950099968,
+        "marketCap": 12103388160,
+        "operatingMargins": 0.16244,
+        "totalCash": 98100000,
+        "totalDebt": 710000000,
+        "industry": "Aerospace & Defense",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "MilDef Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/MILDEF.ST/",
+        "symbol": "MILDEF.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:41e84b724770e8862b99f4ed": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "EQL Pharma",
+      "title": "Mellozzan® has gained marketing approval in The United Arab Emirates (UAE)",
+      "description": "EQL has received its first non-European Marketing Authorization. Mellozzan tablets of 3mg and 5mg have been approved in the UAE. The product will be provided to patients by EQL's distribution partner Pharmalink. Furthermore, an application for the oral solution has been submitted in the UAE, and applications of Mellozzan tablets in additional GCC countries are planned over the coming months, with launches expected to follow sequentially, subject to regulatory approval. The GCC (Gulf Cooperation Council) consists of UAE, Saudi Arabia, Kuwait, Qatar, Oman and Bahrain. This is a region of 59",
+      "url": "https://news.cision.com/eql-pharma/r/mellozzan--has-gained-marketing-approval-in-the-united-arab-emirates--uae-,c4431398",
+      "published": "2026-12-01 08:07:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:41e84b724770e8862b99f4ed",
+      "detected_at": "2026-12-01T10:13:45.649419+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "risk": "Kontrollera nuvarande godkännande, ansökans omfattning och myndighetens kommande beslut.",
+      "article_status": "ok",
+      "article_text": "Mellozzan® has gained marketing approval in The United Arab Emirates (UAE) Tue, Dec 01, 2026 09:07 CET Report this content EQL has received its first non-European Marketing Authorization. Mellozzan tablets of 3mg and 5mg have been approved in the UAE. The product will be provided to patients by EQL's distribution partner Pharmalink. Furthermore , an application for the oral solution has been submitted in the UAE, and applications of Mellozzan tablets in additional GCC countries are planned over the coming months, with launches expected to follow sequentially, subject to regulatory approval. The GCC (Gulf Cooperation Council) consists of UAE, Saudi Arabia, Kuwait, Qatar, Oman and Bahrain. This is a region of 59 million people where the target is to be the first provider of pharma grade melatonin with the paediatric ADHD indication. EQL will be the Marketing Authorization Holder for Mellozzan in the GCC territory, making this a significant step in establishing EQL’s presence outside the European Union. For the commercial supply, a transfer price will be applied that generates market-wise margins for EQL. For the exclusive rights to sell and distribute both the Mellozzan tablets and oral solution in the GCC territories Pharmalink will pay EQL a six-figure EUR fee divided into four milestone payments. About Mellozzan ® Mellozzan® contains the sleep hormone melatonin and is indicated for children who have ADHD and suffer from sleep difficulties, where so-called sleep hygiene measures have not helped. Mellozzan® is also indicated for the short-term treatment of jet lag in adults. About EQL EQL Pharma AB specializes in developing and selling generics, i.e., drugs that are medically equivalent to original drugs. The company currently has 49 niche generics (i.e., generics with limited competition apart from the original drug) approved in the Nordic markets. In addition to these, there is a significant pipeline of additional niche generics for launch in 2027 and beyond. The business is currently focused entirely on prescription drugs, including hospital products, in the Nordics and selected European markets. EQL Pharma AB has its operations in Lund and is listed on NASDAQ Stockholm. EQL Pharma AB carries out extensive development work in collaboration with leading contract manufacturers and major pharmaceutical companies in the EU and Asia, among others. About Pharmalink Pharmalink is located in the UAE with approx. 1400 employees specialized in marketing, selling and distributing pharmaceuticals across the GCC region. Apart from supplying pharmaceuticals through their two large warehouses (approx. 9300m 2 ), Pharmalink also provides sales and marketing services with a 270 people strong sales force as well as more than 200 pharmacies in the two wholly owned pharmacy chains Medicina Pharmacy Group and Al Manara Pharmacy. For more information contact: Axel Schörling, CEO & President EQL Pharma AB (publ) Phone: +46 (0) 76 317 90 60 E-mail: axel.schorling@eqlpharma.com Web: www.eqlpharma.com EQL Pharma AB (publ) in short EQL Pharma AB specializes in developing and selling generics, i.e., drugs that are medically equivalent to original drugs. The company currently has 49 niche generics (i.e., generics with limited competition apart from the original drug) launched in the Nordic markets. In addition to these, there is a significant pipeline of additional niche generics for launch in 2026 and beyond. The business is currently focused entirely on prescription drugs, including hospital products, mainly in the Nordics and European markets. EQL Pharma AB has its operations in Lund and is listed on Nasdaq Stockholm stock market. EQL Pharma AB carries out extensive development work in collaboration with leading contract manufacturers and major pharmaceutical companies in the EU and Asia, among others.",
+      "article_facts": {
+        "excerpts": [
+          "This is a region of 59 million people where the target is to be the first provider of pharma grade melatonin with the paediatric ADHD indication.",
+          "EQL Pharma AB carries out extensive development work in collaboration with leading contract manufacturers and major pharmaceutical companies in the EU and Asia, among others.",
+          "EQL Pharma AB carries out extensive development work in collaboration with leading contract manufacturers and major pharmaceutical companies in the EU and Asia, among others."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Regulatorisk ansökan. En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3849,
+      "company_profile": {
+        "totalRevenue": 503199008,
+        "marketCap": 615692352,
+        "operatingMargins": 0.06471,
+        "totalCash": 52365000,
+        "totalDebt": 452492000,
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "EQL Pharma AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EQL.ST/",
+        "symbol": "EQL.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Mellozzan® has gained marketing approval in The United Arab Emirates (UAE) Tue, Dec 01, 2026 09:07 CET Report this content EQL has received its first non-European Marketing Authorization.",
+        "Furthermore , an application for the oral solution has been submitted in the UAE, and applications of Mellozzan tablets in additional GCC countries are planned over the coming months, with launches expected to follow sequentially, subject to regulatory approval.",
+        "This is a region of 59 million people where the target is to be the first provider of pharma grade melatonin with the paediatric ADHD indication.",
+        "EQL will be the Marketing Authorization Holder for Mellozzan in the GCC territory, making this a significant step in establishing EQL’s presence outside the European Union.",
+        "For the exclusive rights to sell and distribute both the Mellozzan tablets and oral solution in the GCC territories Pharmalink will pay EQL a six-figure EUR fee divided into four milestone payments.",
+        "EQL Pharma AB carries out extensive development work in collaboration with leading contract manufacturers and major pharmaceutical companies in the EU and Asia, among others.",
+        "EQL Pharma AB carries out extensive development work in collaboration with leading contract manufacturers and major pharmaceutical companies in the EU and Asia, among others."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Regulatorisk ansökan",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:fe68be61ba0717d5cd77bcb2": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Senzime",
+      "title": "Ny studie från Mayo Clinic visar överlägsen prestanda med EMG-baserad jämfört med AMG-baserad neuromuskulär monitorering vid robotkirurgi",
+      "description": "",
+      "url": "https://mfn.se/a/senzime/ny-studie-fran-mayo-clinic-visar-overlagsen-prestanda-med-emg-baserad-jamfort-med-amg-baserad-neuromuskular-monitorering-vid-robotkirurgi",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:fe68be61ba0717d5cd77bcb2",
+      "detected_at": "2026-12-01T10:13:46.809316+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Ny studie från Mayo Clinic visar överlägsen prestanda med EMG-baserad jämfört med AMG-baserad neuromuskulär monitorering vid robotkirurgi 2026-12-01 11:00:00 Uppsala | Senzime AB (publ) – En nyligen publicerad klinisk studie genomförd vid Mayo Clinic i USA visar överlägsen prestanda med Senzimes TetraGraph-system vid neuromuskulär monitorering under robotkirurgi. Studien visar att TetraGraphs elektromyografibaserade (EMG) teknologi ger signifikant högre mätnoggrannhet, precision och tillförlitlighet jämfört med konventionell acceleromyografibaserad (AMG) neuromuskulär monitorering, vilket belyser fördelarna med EMG-teknologi inom detta snabbt växande kirurgiska område. Studien, som publicerats i Anaesthesia Critical Care & Pain Medicine , utvärderade 3 733 mätningar på 40 patienter som genomgick robotkirurgi. Forskarna jämförde samtidigt Senzimes EMG-baserade TetraGraph-system med ett konventionellt AMG-baserat system för neuromuskulär monitorering hos patienter vars armar var placerade intill kroppen under operationsdukarna. Studiens huvudsakliga resultat visar signifikant högre mätnoggrannhet och precision med EMG jämfört med AMG, även efter normalisering av AMG-mätningarna. Studien visade även: 87 procent lägre andel misslyckade mätningar (3,6 procent jämfört med 27,7 procent). 71 procent lägre mätvariabilitet , mätt med repeterbarhetskoefficienten (0,10 jämfört med 0,35). EMG särskilt väl lämpad för robotkirurgi Robotkirurgi ställer särskilda krav på neuromuskulär monitorering. Dessa ingrepp kräver ofta djup neuromuskulär blockad för att optimera de kirurgiska förutsättningarna, samtidigt som patientens positionering ofta begränsar tummens rörelsefrihet och åtkomsten till patientens armar under ingreppet. Möjligheten att mäta muskelns respons oberoende av fysisk rörelse gör TetraGraphs EMG-teknologi särskilt väl lämpad för dessa kirurgiska ingrepp. TetraGraph är, såvitt Senzime känner till, fortsatt det enda portabla systemet för neuromuskulär monitorering som uteslutande baseras på EMG och har publicerad klinisk validering vid djup neuromuskulär blockad. ”I takt med att robotkirurgin snabbt utvecklas och expanderar globalt utvecklas vårt EMG-baserade TetraGraph-system hand i hand med denna förändring, med patientsäkerheten i centrum. TetraGraph hjälper anestesiteamet att skapa säkra och optimala operationsförhållanden för kirurgen genom att tillhandahålla korrekt och tillförlitlig information för att bekräfta avsedd nivå av djup neuromuskulär blockad. Studien stärker ytterligare vår kliniska evidens och befäster vår ambition att TetraGraph-teknologin ska vara standard vid robotkirurgi världen över”, kommenterar Philip Siberg, vd för Senzime. Skillnaden mellan EMG- och AMG-teknologi Både EMG- och AMG-teknologi mäter muskelns respons på elektrisk nervstimulering för att fastställa graden av neuromuskulär blockad. AMG mäter accelerationen vid fysisk rörelse, vanligtvis i tummen, och ger därmed ett indirekt mått på muskelns respons. EMG mäter däremot muskelns elektriska respons direkt. TetraGraph kombinerar EMG-teknologi med avancerad signalbehandling och egenutvecklade algoritmer utformade för att förbättra mätnoggrannhet, precision och tillförlitlighet. En central fördel med EMG är att teknologin inte är beroende av tummens fria rörelse för att genomföra mätningar. Forskarna drog slutsatsen att EMG-baserad monitorering kan vara att föredra i kliniska situationer där armarnas och händernas rörelsefrihet är begränsad, särskilt när tillförlitlig kvantitativ mätning krävs för att hantera neuromuskulär blockad. Om studien Estevez MA et al. Accuracy and Precision of Acceleromyography and Electromyography at the Adductor Pollicis Muscle in Restricted Thumb Movement Positions: An Observational Study. Anaesthesia Critical Care & Pain Medicine, 2026. https://doi.org/10.1016/j.accpm.2026.101960 För ytterligare information, vänligen kontakta: Philip Siberg, verkställande direktör Tel: +46 (0) 707 90 67 34, e-post: philip.siberg@senzime.com Om Senzime Senzime är ett ledande medicintekniskt företag i framkant på en marknad i snabb förändring, drivet av nya kliniska riktlinjer och ny teknik. Senzime utvecklar samt marknadsför precisionsbaserade övervakningssystem som förbättrar vården, minskar kostnader och ökar patientsäkerheten under operation. Huvudprodukten TetraGraph bygger på mångårig forskning och möjliggör noggrann övervakning av neuromuskulär transmission under operation. Systemet används i tusentals operationssalar världen över och hjälper till att säkerställa rätt dosering av muskelrelaxerande läkemedel samt ger förbättrade insikter för att trygga varje patients resa från anestesi till återhämtning. Senzime har sitt huvudkontor i Uppsala, Sverige, är noterat på Nasdaq Stockholm Main Market (SEZI) och kan även handlas på den amerikanska OTCQX-marknaden (SNZZF), och stöds av långsiktiga investerare. Mer information finns på senzime.com . Bifogade filer Ny studie från Mayo Clinic visar överlägsen prestanda med EMG-baserad jämfört med AMG-baserad neuromuskulär monitorering vid robotkirurgi Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5089,
+      "company_profile": {
+        "totalRevenue": 106351000,
+        "marketCap": 543177920,
+        "operatingMargins": -0.95695996,
+        "totalCash": 28715000,
+        "totalDebt": 20948000,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Senzime AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SEZI.ST/",
+        "symbol": "SEZI.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:0cf6cdc080486285adbed5e7": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Bubbleroom",
+      "title": "Bubbleroom lanserar direktförsäljning i Italien och i Frankrike som ett led i sin fortsatta geografiska expansion",
+      "description": "",
+      "url": "https://mfn.se/a/bubbleroom/bubbleroom-lanserar-direktforsaljning-i-italien-och-i-frankrike-som-ett-led-i-sin-fortsatta-geografiska-expansion",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:0cf6cdc080486285adbed5e7",
+      "detected_at": "2026-12-01T10:13:49.893884+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Resultat och prognos behöver jämföras med tidigare period och förväntningar.",
+      "risk": "Kontrollera kassaflöde, marginal och engångsposter.",
+      "article_status": "ok",
+      "article_text": "Bubbleroom lanserar direktförsäljning i Italien och i Frankrike som ett led i sin fortsatta geografiska expansion 2026-12-01 11:00:00 New Bubbleroom Sweden AB (”Bubbleroom” eller ”Bolaget”) fortsätter sin geografiska expansion och lanserar direktförsäljning via en egen e-handelssajt i Italien. Nästa marknad blir Frankrike, där lanseringen planeras till senare i december 2026. Etableringarna är en del av Bolagets tidigare kommunicerade expansionsplan. Etableringarna i Italien och Frankrike bygger dels vidare på insikter från försäljning via Zalando i Europa och dels på erfarenheter från tidigare lanseringar i Belgien, Nederländerna och Tyskland under 2025. I delårsrapporten för det tredje kvartalet 2026 redovisade Bubbleroom att dessa tre marknader gemensamt stod för över 10 procent av Bolagets bruttoomsättning under enskilda dagar i kvartalet. I oktober 2026 lanserade Bubbleroom även en egen e-handelssajt i Österrike. Bolagets skalbara tekniska plattform och ökade användning av AI skapar förutsättningar för att nå fler marknader på ett kostnadseffektivt sätt. ”Med Italien och den planerade lanseringen i Frankrike gör vi Bubbleroom tillgängligt för ännu fler kunder i Europa. Vi tar med oss erfarenheterna från våra tidigare etableringar och fortsätter att bygga vår internationella närvaro steg för steg. Vårt fokus är att expandera både kapital- och kostnadseffektivt och därigenom stärka bolagets långsiktigt lönsamma tillväxt”, säger Magnus Månsson, VD för Bubbleroom. Etableringarna i Österrike och Italien samt den planerade lanseringen i Frankrike följer Bubblerooms tidigare kommunicerade plan om tre nya marknader under det fjärde kvartalet 2026. Under det första halvåret 2027 planeras ytterligare lanseringar på fyra till sex nya marknader. För mer information kontakta Magnus Månsson, CEO magnus.mansson@bubbleroom.com +46 70-080 76 76 Andreas Malmström, CFO andreas.malmstrom@bubbleroom.com +46 76-898 41 02 Om oss Bubbleroom är ett svenskt modevarumärke för kvinnor som vill känna sig feminina, uttrycksfulla och spontana – med en självklar och bekymmersfri energi. Sedan 2005 har Bubbleroom designat mode med silhuett och passform i fokus, alltid med känsla för färg, variation och feminina uttryck. Med en stark position inom festmode har Bubbleroom utvecklats till ett etablerat varumärke med ett sortiment som rör sig mellan vardag och fest – for every moment. Sortimentet består främst av egendesignade produkter, kompletterat med utvalda externa varumärken och exklusiva designsamarbeten. Bubbleroom har sitt huvudkontor i Borås och säljer till kunder i Norden och delar av Europa genom egna digitala kanaler och partnerskap. Bolaget är noterat på Nasdaq First North Growth Market. Bolagets Certified Adviser är DNB Carnegie Investment Bank AB. Bifogade filer Bubbleroom lanserar direktförsäljning i Italien och i Frankrike som ett led i sin fortsatta geografiska expansion Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Rapport. Resultat och prognos behöver jämföras med tidigare period och förväntningar.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2920,
+      "company_profile": {
+        "totalRevenue": 466652000,
+        "marketCap": 193415200,
+        "operatingMargins": 0.02042,
+        "totalCash": 74782000,
+        "totalDebt": 0,
+        "industry": "Internet Retail",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "New Bubbleroom Sweden AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/BBROOM.ST/",
+        "symbol": "BBROOM.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Rapport",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c45b6281dbed50a06c4a4a38": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Fastator",
+      "title": "ANALYS Fastator: Slut på turbulensen med ny ledning och styrelse?",
+      "description": "",
+      "url": "https://mfn.se/a/analysguiden/analys-fastator-slut-pa-turbulensen-med-ny-ledning-och-styrelse",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c45b6281dbed50a06c4a4a38",
+      "detected_at": "2026-12-01T10:13:50.400406+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "ANALYS Fastator: Slut på turbulensen med ny ledning och styrelse? 2026-12-01 11:00:00 Fastators resultat tyngs av kraftiga värdejusteringar och revisorsavhopp. Ny styrelse och ledning fokuserar på likviditet och obligationsförlängning. Bolaget varnar för osäkerhet kring fortsatt drift. Analysguiden sätter motiverat värde under översyn. Ladda ner och läs den fullständiga analysen i PDF-format här: Om oss Detta är ett pressmeddelande från Analysguiden – Aktiespararnas uppdragsanalysverksamhet. Läs mer här: https://www.aktiespararna.se/analysguiden Bifogade filer ANALYS Fastator: Slut på turbulensen med ny ledning och styrelse? Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 642,
+      "company_profile": {
+        "totalRevenue": 193826000,
+        "marketCap": 90598648,
+        "operatingMargins": -0.13986,
+        "totalCash": 70145000,
+        "totalDebt": 519564000,
+        "industry": "Real Estate Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Aktiebolaget Fastator (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/FASTAT.ST/",
+        "symbol": "FASTAT.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:7451836061af75262a16bf14": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Infant Bacterial Therapeutics",
+      "title": "Mötesprotokollet från FDA efter IBT:s Pre-BLA-möte bekräftar företagets tidigare tolkning",
+      "description": "",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/motesprotokollet-fran-fda-efter-ibt-s-pre-bla-mote-bekraftar-foretagets-tidigare-tolkning",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:7451836061af75262a16bf14",
+      "detected_at": "2026-12-01T10:13:53.906742+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Mötesprotokollet från FDA efter IBT:s Pre-BLA-möte bekräftar företagets tidigare tolkning 2026-12-01 10:56:00 Infant Bacterial Therapeutics AB (publ) (”IBT”) meddelar att bolaget har mottagit det formella mötesprotokollet (meeting minutes) från den amerikanska läkemedelsmyndigheten FDA gällande det Pre-BLA-möte som ägde rum i Washington, D.C. den 29 oktober 2026. Protokollet bekräftar bolagets tidigare tolkning av mötesutfallet och IBT arbetar nu vidare med full kraft mot inlämnandet av en Biologics License Application (BLA) för läkemedelskandidaten IBP-9414. Efter det konstruktiva Pre-BLA-mötet med FDA i slutet av oktober har IBT nu mottagit myndighetens officiella mötesprotokoll. Återkopplingen i protokollet stämmer överens med bolagets bedömning direkt efter mötet och ger tydlig vägledning inför det slutgiltiga regulatoriska steget mot marknadsgodkännande i USA. – ”Det formella protokollet bekräftar vår bild av ett mycket konstruktivt möte i Washington, D.C. IBT har en tydlig väg framåt och hela organisationen arbetar nu enligt plan mot vårt nästa stora mål: att lämna in en BLA-ansökan för att kunna erbjuda IBP-9414 till för tidigt födda barn på den amerikanska marknaden” , säger Staffan Strömberg, vd för Infant Bacterial Therapeutics. Kontakter Staffan Strömberg, VD info@ibtherapeutics.com Om IBT Infant Bacterial Therapeutics AB (”IBT”) är ett publikt bolag med säte i Stockholm. Bolagets B-aktier är sedan den 10 september 2018 noterade på Nasdaq Stockholm (IBT B). IBT är ett läkemedelsföretag vars mission är att utveckla och marknadsföra läkemedel för sjukdomar som drabbar för tidigt födda barn. IBT:s huvudfokus är läkemedelskandidaten IBP-9414, en formulerad bakteriestam som finns naturligt i bröstmjölk. IBP-9414 förväntas bli den första produkten i den nya klassen av biologiska läkemedel som kallas ”Live Biotherapeutic Products” för för tidigt födda barn. Utvecklingen av IBP-9414 befinner sig för närvarande i slutfasen. I fas III-studien (“The Connection Study”) på för tidigt födda barn som avslutades i juli 2024,  uppvisade den grupp som behandlades med IBP-9414 en signifikant minskning av total dödlighet med 27 % jämfört med placebogruppen, vilket innebär att en utbredd användning av IBP-9414 skulle kunna rädda mer än 1 000 patienter årligen enbart i USA. Behandlingen har fått både beteckningen ”Breakthrough Therapy” (mars 2025) för gastrointestinal dödlighet och beteckningen ”Rare Paediatric Disease”, vilket återspeglar dess potential att tillgodose ett betydande icke tillfredsställt medicinskt behov. Portföljen innehåller även ytterligare läkemedelskandidater, IBP-1016, IBP-1118 och IBP-1122. IBP-1016 för behandling av gastroschisis, en livshotande och sällsynt sjukdom där barn föds med utanpåliggande gastrointestinala organ. IBP-1118 för att förebygga retinopati hos för tidigt födda barn (ROP), en av de vanligaste orsakerna till blindhet hos för tidigt födda barn, och IBP-1122 för att eliminera vancomycinresistenta enterokocker (VRE), som orsakar antibiotikaresistenta sjukhusinfektioner. Genom utvecklingen av dessa läkemedel kan IBT tillgodose medicinska behov där det inte finns tillräckliga behandlingar tillgängliga. Bifogade filer Mötesprotokollet från FDA efter IBT:s Pre-BLA-möte bekräftar företagets tidigare tolkning Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Bolagets B-aktier är sedan den 10 september 2018 noterade på Nasdaq Stockholm (IBT B)."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3301,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 963206528,
+        "operatingMargins": 0.0,
+        "totalCash": 82133000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Infant Bacterial Therapeutics AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
+        "symbol": "IBT-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "IBT har en tydlig väg framåt och hela organisationen arbetar nu enligt plan mot vårt nästa stora mål: att lämna in en BLA-ansökan för att kunna erbjuda IBP-9414 till för tidigt födda barn på den amerikanska marknaden” , säger Staffan Strömberg, vd för Infant Bacterial Therapeutics."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c370c84efb1f86de6284c653": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Tobii",
+      "title": "Tobii lanserar Tracker 6: nästa generations head- och eyetracking i 120 Hz för PC-spel",
+      "description": "",
+      "url": "https://mfn.se/a/tobii/tobii-lanserar-tracker-6-nasta-generations-head-och-eyetracking-i-120-hz-for-pc-spel",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c370c84efb1f86de6284c653",
+      "detected_at": "2026-12-01T10:13:54.704880+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Tobii lanserar Tracker 6: nästa generations head- och eyetracking i 120 Hz för PC-spel 2026-12-01 10:00:00 Tobii, världsledande inom eyetracking, lanserar i dag Tobii Tracker 6, nästa generation av head- och eyetracking för PC-spel. Tracker 6 är utvecklad för simulatorspelare som kräver snabb respons, precision och rörelsefrihet, och kombinerar huvud- och ögonspårning i 120 Hz, en betydligt större spårningsvolym och mer flexibla monteringsmöjligheter i en kompakt enhet. Tobii Tracker 6 finns tillgänglig från den 1 december på TobiiGaming.com, på Amazon och via auktoriserade partner och återförsäljare. Oavsett om man följer en motståndare i en luftstrid, kollar speglarna inför en kurva eller spanar mot himlen under slutinflygningen är förmågan att se sig omkring på ett naturligt sätt helt central för simulatorupplevelsen. Med Tobii Tracker 6 sköter spelaren det med huvud- och ögonrörelser, utan headset, kroppsburna sensorer eller någon extra fysisk kontroll. Huvudposition och blickdata uppdateras i 120 Hz, vilket gör spårningen i Tracker 6 jämn och responsiv. Headtracking med sex frihetsgrader (6DoF) låter spelaren vrida, vinkla och luta sig naturligt, och kameran i spelet följer med precis som när man rör huvudet i en riktig cockpit eller ett riktigt fordon. Mer än traditionell headtracking Genom att kombinera head- och eyetracking i en och samma enhet tar Tobii Tracker 6 kamerastyrningen ett steg längre än enbart huvudrörelser. Med Camera Boost ökar känsligheten i headtrackingen dynamiskt när spelaren tittar mot skärmens kant. Det gör att man kan se sig längre omkring i cockpiten med mindre huvudrörelser, samtidigt som blicken stannar på skärmen. I spel som stöds ger eyetrackingen även fler möjligheter, till exempel att välja mål med blicken. Byggd för din sim-setup Tobii Tracker 6 har en större spårningsvolym än Tobii Eye Tracker 5, vilket ger spelaren större frihet att placera sig framför stora bild- och TV-skärmar. Det kompakta aluminiumhöljet och det nya vinkeljusterbara fästet gör att enheten kan monteras ovanför eller under skärmen, och den passar både platta, böjda och flerskärmsuppsättningar. Med stöd för fler än 300 PC-spel ger Tracker 6 head- och eyetracking i en lång rad spelupplevelser. Vilka funktioner som finns och hur de ställs in varierar mellan spelen. ”Simulatorspelare lägger mycket tid och kraft på att bygga setups som tar dem närmare den verkliga upplevelsen”, säger Thomas Papa, Director of Product and Business Development på Tobii Gaming. ”Med Tobii Tracker 6 vill vi ge dem mer responsiv spårning, större rörelsefrihet och större flexibilitet i hur de bygger sina setups. Genom att kombinera head- och eyetracking utan att man behöver ha något på huvudet blir det en naturlig del av spelandet att se sig omkring, i stället för ännu en kontroll att hålla koll på.” ”Tobii har gett PC-spelare tillgång till eyetracking i mer än tio år, och Tobii Tracker 6 bygger på allt vi har lärt oss under resans gång. Den är mer responsiv än sin föregångare och passar i stort sett alla setups”, säger Gunnar Troili, Senior Vice President of Products and Solutions på Tobii. Viktiga funktioner i Tobii Tracker 6 Head- och eyetracking i 120 Hz. Jämn och responsiv kamerastyrning, med bildsampling, huvudposition och blickdata som uppdateras i 120 Hz Sex frihetsgrader. Vrid, vinkla och luta dig naturligt för att utforska cockpiten, kolla speglarna och se runt hinder Head- och eyetracking i en enhet. Ger utökad kamerastyrning och blickbaserade funktioner i spel som stöds, utan att man behöver ha något på huvudet Camera Boost. Se längre omkring i cockpiten med mindre huvudrörelser Större rörelsefrihet. En större spårningsvolym än Tobii Eye Tracker 5 ger mer flexibilitet för större skärmar och olika sittpositioner Anpassad för din setup. Montering ovanför eller under skärmen, vinkeljusterbart fäste och stöd för platta, böjda och flerskärmsuppsättningar. Eyetrackingen ställs in för en skärm. Kompatibel med befintliga monteringsplattor för Tobii Eye Tracker 5 och med Tobii Flex Mount Inget headset. Ingen laddning. En kompakt enhet, en kabel och Tobii Game Hub Pålitlig spårning i alla ljusförhållanden. Inbyggd nära-infraröd belysning på 850 nm ger stabil spårning i mörka rum och i blandat ljus Kompakt och gedigen konstruktion. Fräst och anodiserat aluminiumhölje som mäter bara 62 × 22,8 × 14 mm Enkel installation. Anslut via USB, välj monteringsposition och kalibrera i Tobii Game Hub Tobii Tracker 6 finns tillgänglig från den 1 december på TobiiGaming.com, på Amazon och via auktoriserade partner och återförsäljare. Mer information finns på https://gaming.tobii.com/product/tobii-tracker-6/ För ytterligare information, vänligen kontakta: Henrik Vikström, Interim Head of Communications, Tobii AB Tel: +46 (0)70 952 80 06 Email: henrik.vikstrom@tobii.com Om Tobii Tobii banar väg för en värld där människor och teknik bättre förstår mänskligt beteende. Som en global ledare inom eyetracking kombinerar vi vår teknik med computer vision för att skapa insikter om hur människor uppfattar sin omvärld, samspelar med den och reagerar på det de möter. Vi hjälper företag att förstå hur människor arbetar, lär sig och fattar beslut. Med vår teknik kan företag stärka produktiviteten, höja kvaliteten och effektivisera arbetsprocesser. Genom att synliggöra hur erfarna medarbetare utför olika arbetsmoment blir det lättare att dela expertkunskap och utveckla människors färdigheter. Våra lösningar ger också företag djupare insikter om mänskligt beteende som de kan använda för att utveckla bättre produkter och användarupplevelser. Som komplement till vår hårdvara för eyetracking och våra analysverktyg erbjuder vi expertstöd från studiedesign och datainsamling till analys och praktiskt användbara insikter. Inom näringslivet och akademin använder forskare vår teknik för att med hög precision mäta ögonrörelser och uppmärksamhet, studera mänskligt beteende och göra vetenskapliga upptäckter. Genom mjukvara för förar- och kupéövervakning hjälper vi fordonsindustrin att förbättra säkerheten och göra samspelet mellan människa och fordon mer intuitivt. Tillsammans gör vår teknik, våra verktyg och våra tjänster det möjligt att stärka företags konkurrenskraft, driva forskningen framåt och utveckla teknik som bättre förstår och samspelar med människor. Tobii grundades 2001 och har huvudkontor i Stockholm. Bolaget är noterat på Nasdaq Stockholm (TOBII). Bifogade filer Tobii lanserar Tracker 6: nästa generations head- och eyetracking i 120 Hz för PC-spel Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 6533,
+      "company_profile": {
+        "totalRevenue": 652000000,
+        "marketCap": 271911136,
+        "operatingMargins": -0.30828,
+        "totalCash": 29000000,
+        "totalDebt": 564000000,
+        "industry": "Computer Hardware",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Tobii AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/TOBII.ST/",
+        "symbol": "TOBII.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "Genom att kombinera head- och eyetracking utan att man behöver ha något på huvudet blir det en naturlig del av spelandet att se sig omkring, i stället för ännu en kontroll att hålla koll på.” ”Tobii har gett PC-spelare tillgång till eyetracking i mer än tio år, och Tobii Tracker 6 bygger på allt vi har lärt oss under resans gång."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:898bbdcbe855b0c9000aa7c6": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "MilDef",
+      "title": "MilDef förstärker koncernledningen för fortsatt tillväxt och ökad operationell förmåga",
+      "description": "",
+      "url": "https://mfn.se/a/mildef-group/mildef-forstarker-koncernledningen-for-fortsatt-tillvaxt-och-okad-operationell-formaga",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:898bbdcbe855b0c9000aa7c6",
+      "detected_at": "2026-12-01T10:13:59.971289+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "MilDef förstärker koncernledningen för fortsatt tillväxt och ökad operationell förmåga 2026-12-01 09:00:00 För att stödja MilDefs fortsatta tillväxt och strategiska utveckling har bolaget beslutat att utöka koncernledningen. Samtidigt övergår nuvarande Chief Technical Officer (CTO) till rollen som Chief Commercial Officer (CCO). MilDef har under de senaste åren genomgått en stark utveckling och är idag en betydligt större organisation med fler medarbetare, djupare kundrelationer och med en växande internationell närvaro. För att ytterligare stärka bolagets operativa kapacitet och strategiska ledning utökas koncernledningen med följande befattningar: Martin Karlsson, Chief Information Officer (CIO) Patrik Carlsson, Chief Risk Officer (CRO) Jennie Orton, Vice President Hardware Fredrik Sund, Vice President Systems - MilDef befinner sig i en expansiv fas med ökande internationell närvaro, växande kundengagemang och högre krav på såväl genomförandekraft som affärsmässig koordinering. Genom att bredda koncernledningen stärker vi vår förmåga att driva den fortsatta utvecklingen av bolaget, samtidigt som vi säkerställer att centrala verksamhetsområden är representerade där de strategiska besluten fattas, säger Daniel Ljunggren, VD och koncernchef för MilDef. Som en del av förändringen ersätts dagens CTO-funktion av två verksamhetsnära roller i Vice President Hardware och Vice President Systems, vilket säkerställer direkt representation för hårdvaru- och systemverksamheten i koncernledningen. Fredrik Persson, idag CTO och vice koncernchef, tillträder rollen som Chief Commercial Officer (CCO) samt vice koncernchef. I sin nya roll får han ett övergripande ansvar för att vidareutveckla MilDefs kommersiella strategi, stärka det globala affärsfokuset och öka samordningen mellan bolagets marknads-, försäljnings- och affärsutvecklingsaktiviteter. Informationen lämnades, genom nedanstående kontaktpersons försorg, för offentliggörande den 1 december 2026 kl. 09:00 CET. För ytterligare information, vänligen kontakta: Daniel Ljunggren, VD och Koncernchef Telefon: +46 70 668 00 15 E-post: daniel.ljunggren@mildef.com Olof Engvall, Head of IR & Communications Telefon: +46 735 41 45 73 E-post: olof.engvall@mildef.com MilDef - WE ARMOR IT. MilDef levererar robusta IT-lösningar, systemintegration och tjänster för försvarsindustrin. Våra system är beprövade i verkliga förhållanden och byggda för att hålla i varje detalj. Vi skyddar det som betyder mest: människor, utrustning och uppdrag. MilDef grundades 1997 och är listat på Nasdaq sedan 2021. Bifogade bilder Bastionen Daniel Ljunggren CEO & President Bifogade filer MilDef förstärker koncernledningen för fortsatt tillväxt och ökad operationell förmåga Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2735,
+      "company_profile": {
+        "totalRevenue": 2950099968,
+        "marketCap": 12103388160,
+        "operatingMargins": 0.16244,
+        "totalCash": 98100000,
+        "totalDebt": 710000000,
+        "industry": "Aerospace & Defense",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "MilDef Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/MILDEF.ST/",
+        "symbol": "MILDEF.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:06b80f9ec348fc891c186dbb": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Senzime",
+      "title": "New Mayo Clinic study demonstrates superior performance of EMG-based versus AMG-based neuromuscular monitoring in robotic surgery",
+      "description": "",
+      "url": "https://mfn.se/a/senzime/new-mayo-clinic-study-demonstrates-superior-performance-of-emg-based-versus-amg-based-neuromuscular-monitoring-in-robotic-surgery",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:06b80f9ec348fc891c186dbb",
+      "detected_at": "2026-12-01T10:13:46.430690+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "New Mayo Clinic study demonstrates superior performance of EMG-based versus AMG-based neuromuscular monitoring in robotic surgery 2026-12-01 11:00:00 Uppsala, Sweden | Senzime AB (publ) - A newly published clinical study from Mayo Clinic, USA, demonstrates significant advantages of electromyography (EMG)-based neuromuscular monitoring in robotic surgery. Using Senzime’s TetraGraph system, the researchers demonstrated significantly greater measurement accuracy, precision and reliability compared with conventional acceleromyography (AMG)-based monitoring. The findings highlight the advantages of EMG technology in meeting the specific clinical demands of this rapidly growing field of surgery. The study, recently published in Anaesthesia Critical Care & Pain Medicine , evaluated 3,733 measurements in 40 patients undergoing robotic surgery. The researchers simultaneously compared Senzime’s EMG-based TetraGraph system with a conventional AMG-based neuromuscular monitoring system in patients whose arms were tucked under surgical drapes. Key findings from the study demonstrate significantly greater measurement accuracy and precision with EMG compared with AMG, even after normalization of AMG measurements. The study also showed: 87 percent lower measurement failure rate (3.6% versus 27.7%). 71 percent lower measurement variability , as assessed by the coefficient of repeatability (0.10 versus 0.35). EMG particularly well suited for robotic surgery Robotic surgery places specific demands on neuromuscular monitoring. These procedures frequently require deep neuromuscular blockade to optimize surgical conditions, while patient positioning often restricts thumb movement and limits access to the patient’s arms throughout the procedure. The ability to measure muscle response independently of physical movement makes TetraGraph’s EMG technology particularly well suited to these surgical settings. TetraGraph remains, to Senzime’s knowledge, the only portable, EMG-only neuromuscular monitoring system with published clinical validation at deep levels of neuromuscular blockade. “As robotic surgery rapidly advances and expands globally, our EMG-powered TetraGraph system is evolving hand in hand with this transformation, with patient safety at its core. TetraGraph helps the anesthesia team establish safe and optimal surgical conditions for the surgeon by providing accurate and reliable information to confirm the intended level of deep neuromuscular blockade. This study further strengthens our clinical evidence base and reinforces our ambition for TetraGraph technology to be standard practice in robotic surgery worldwide,” comments Philip Siberg, CEO of Senzime. EMG versus AMG technology Both EMG and AMG technologies assess the muscle response to electrical nerve stimulation to determine the level of neuromuscular blockade. AMG measures the acceleration of physical movement, typically of the thumb, providing an indirect measure of muscle response. EMG, in contrast, directly measures the electrical response of the muscle. TetraGraph combines EMG technology with advanced signal processing and proprietary algorithms designed to enhance measurement accuracy, precision and reliability. A key advantage of EMG is that it does not rely on unrestricted thumb movement to obtain measurements. The researchers concluded that EMG-based monitoring may be preferred in clinical settings where upper extremity mobility is restricted, particularly when reliable quantitative assessment is needed to manage neuromuscular blockade. About the study Estevez MA et al. Accuracy and Precision of Acceleromyography and Electromyography at the Adductor Pollicis Muscle in Restricted Thumb Movement Positions: An Observational Study. Anaesthesia Critical Care & Pain Medicine, 2026. https://doi.org/10.1016/j.accpm.2026.101960 For further information, please contact: Philip Siberg, CEO of Senzime AB Phone: +46 (0) 707 90 67 34, e-mail: philip.siberg@senzime.com About Senzime Senzime is a leading medical device company at the forefront of a changing healthcare market, driven by new clinical guidelines and emerging technologies. Established in 1999, Senzime develops and markets precision-based monitoring systems that improve outcomes, reduce costs, and advance perioperative patient safety. The flagship solution is the TetraGraph® system, proven best-in-class for accurate monitoring of neuromuscular transmission during surgery and used in thousands of operating rooms across the globe. The system helps to secure precise dosing of paralytic drugs and provides enhanced insights to safeguard every patient's journey, from anesthesia to recovery. Headquartered in Uppsala, Sweden, Senzime is publicly traded on the Nasdaq Stockholm Main Market (SEZI), with cross-trading on the US OTCQX Market (SNZZF), and backed by long-term investors. More information is available at senzime.com . Attachments New Mayo Clinic study demonstrates superior performance of EMG-based versus AMG-based neuromuscular monitoring in robotic surgery Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5054,
+      "company_profile": {
+        "totalRevenue": 106351000,
+        "marketCap": 543177920,
+        "operatingMargins": -0.95695996,
+        "totalCash": 28715000,
+        "totalDebt": 20948000,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Senzime AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SEZI.ST/",
+        "symbol": "SEZI.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:2a47e5c7c294e7682aba0882": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Bubbleroom",
+      "title": "New Bubbleroom Sweden AB",
+      "description": "",
+      "url": "https://mfn.se/all/a/bubbleroom",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:2a47e5c7c294e7682aba0882",
+      "detected_at": "2026-12-01T10:13:47.202164+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 466652000,
+        "marketCap": 193415200,
+        "operatingMargins": 0.02042,
+        "totalCash": 74782000,
+        "totalDebt": 0,
+        "industry": "Internet Retail",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "New Bubbleroom Sweden AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/BBROOM.ST/",
+        "symbol": "BBROOM.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:756750e5a2297f64613005e4": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Infant Bacterial Therapeutics",
+      "title": "FDA Minutes from IBT's Pre-BLA Meeting Confirm Company's Previous Interpretation",
+      "description": "",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/fda-minutes-from-ibts-pre-bla-meeting-confirm-companys-previous-interpretation",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:756750e5a2297f64613005e4",
+      "detected_at": "2026-12-01T10:13:53.522132+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "risk": "Kontrollera nuvarande godkännande, ansökans omfattning och myndighetens kommande beslut.",
+      "article_status": "ok",
+      "article_text": "FDA Minutes from IBT's Pre-BLA Meeting Confirm Company's Previous Interpretation 2026-12-01 10:56:00 Infant Bacterial Therapeutics AB (publ) (“IBT”) today announced that the company has received the formal meeting minutes from the FDA regarding the Pre-BLA meeting that took place in Washington, D.C. on October 29, 2026. The minutes confirm the company's previous interpretation of the meeting outcome and IBT is now working full steam ahead towards the submission of a Biologics License Application (BLA) for the drug candidate IBP-9414. Following the constructive Pre-BLA meeting with the FDA at the end of October, IBT has now received the agency's official meeting minutes. The feedback in the minutes is consistent with the company's assessment immediately after the meeting and provides clear guidance for the final regulatory step towards market approval in the US. – “The formal minutes confirm our view of a very constructive meeting in Washington, D.C. IBT has a clear path forward and the entire organization is now working according to plan towards our next major goal: to submit a BLA application to be able to offer IBP-9414 to premature infants in the US market,” says Staffan Strömberg, CEO of Infant Bacterial Therapeutics. Contacts Staffan Strömberg, CEO info@ibtherapeutics.com About IBT Infant Bacterial Therapeutics AB (“IBT”) is a public company domiciled in Stockholm. The company’s Class B shares are listed on Nasdaq Stockholm (IBTB) since September 10, 2018. IBT is a pharmaceutical company whose mission is to develop and commercialize drugs for diseases affecting premature babies. IBT's main focus is the drug candidate IBP-9414, a formulated bacterial strain naturally found in human breast milk. IBP-9414, is expected to be the first product in the new class of biologics called \"Live Biotherapeutic Products\" for premature infants. The development of IBP-9414 is currently in its final stages. In the recent Phase III Connection study in premature infants that was completed in July 2024, the group treated with IBP-9414 demonstrated a significant 27% reduction in all-cause mortality compared with the placebo group, meaning that widespread use of IBP-9414 could save more than 1000 patients annually in the US alone. The therapy has received both Breakthrough Therapy Designation (March 2025) for gastrointestinal related mortality and Rare Paediatric Disease Designation, reflecting its potential to address a significant unmet medical need. The portfolio also includes additional drug candidates, IBP-1016, IBP-1118 and IBP-1122. IBP-1016, for the treatment of gastroschisis, a life-threatening and rare disorder in which children are born with externalized gastrointestinal organs. IBP-1118 to prevent retinopathy of prematurity (ROP), one of the leading causes of blindness in premature babies, and IBP-1122 to eliminate vancomycin-resistant enterococci (VRE), which cause antibiotic-resistant hospital infections. Through the development of these drugs, IBT can address medical needs where no sufficient treatments are available. Attachments FDA Minutes from IBT's Pre-BLA Meeting Confirm Company's Previous Interpretation Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "The company’s Class B shares are listed on Nasdaq Stockholm (IBTB) since September 10, 2018."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Regulatorisk ansökan. En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3172,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 963206528,
+        "operatingMargins": 0.0,
+        "totalCash": 82133000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Infant Bacterial Therapeutics AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
+        "symbol": "IBT-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "The feedback in the minutes is consistent with the company's assessment immediately after the meeting and provides clear guidance for the final regulatory step towards market approval in the US."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Regulatorisk ansökan",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:d46ddbf3427bd8ef780e444f": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Tobii",
+      "title": "Tobii launches Tracker 6: Next-generation 120 Hz head and eye tracking built for PC gaming",
+      "description": "",
+      "url": "https://mfn.se/a/tobii/tobii-launches-tracker-6-next-generation-120-hz-head-and-eye-tracking-built-for-pc-gaming",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:d46ddbf3427bd8ef780e444f",
+      "detected_at": "2026-12-01T10:13:54.334238+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Tobii launches Tracker 6: Next-generation 120 Hz head and eye tracking built for PC gaming 2026-12-01 10:00:00 Tobii, the global leader in eye tracking, today announced the launch of Tobii Tracker 6, its next generation of head and eye tracking for PC gaming. Designed for simulation players who demand responsiveness, precision and freedom of movement, Tracker 6 combines 120 Hz head and eye tracking, a significantly larger tracking volume and more flexible mounting options in a compact device. Tobii Tracker 6 is available from December 1 at TobiiGaming.com, on Amazon and through authorized partners and distributors. Whether tracking an opponent through a dogfight, checking mirrors before entering a corner or scanning the skies on final approach, being able to look around naturally is fundamental to the simulation experience. Tobii Tracker 6 puts that control into the player's head and eye movements, without the need for headgear, wearable sensors or an additional physical controller. With head pose and gaze signals updated at 120 Hz, Tracker 6 delivers smooth and responsive tracking. Six degrees of freedom (6DoF) head tracking lets players turn, tilt and lean naturally, moving the in-game camera as they would move their head inside a real cockpit or vehicle. Beyond traditional head tracking By combining head and eye tracking in a single device, Tobii Tracker 6 takes camera control beyond head movement alone. With Camera Boost, looking toward the edge of the screen dynamically increases head-tracking sensitivity, allowing players to look further around the cockpit with smaller physical head movements while keeping their eyes on the display. In supported games, eye tracking also enables additional interactions, such as gaze-based target selection. Built around your sim setup Tobii Tracker 6 features a larger tracking volume than Tobii Eye Tracker 5, giving players greater freedom to position themselves in front of larger monitors and TVs. Its compact aluminium housing and new angle-adjustable mount allow installation above or below the display, accommodating flat, curved and multi-display setups. With support for more than 300 PC games, Tracker 6 brings head and eye tracking to a broad range of gaming experiences, with features and setup requirements varying by title. “Simulation gamers invest significant time and effort into building setups that bring them closer to the real experience,” said Thomas Papa, Director of Product and Business Development at Tobii Gaming. “With Tobii Tracker 6, we wanted to give them more responsive tracking, greater freedom of movement and more flexibility in how they build their rigs. By combining head and eye tracking without anything to wear, we make looking around a natural part of playing, rather than another control to manage.” \"Tobii has brought eye tracking to PC gamers for more than a decade, and Tobii Tracker 6 builds on everything we have learned along the way. It is more responsive than its predecessor and fits almost any setup\", says Gunnar Troili, Senior Vice President of Products and Solutions at Tobii. Key features of Tobii Tracker 6 120 Hz head and eye tracking. Smooth, responsive camera control with image sampling, head pose and gaze signals updated at 120 Hz Six degrees of freedom. Turn, tilt and lean naturally to explore the cockpit, check mirrors and look around obstacles Head and eye tracking in one device. Unlock additional camera control and gaze-based interactions in supported games, without wearable equipment Camera Boost. Look further around the cockpit with smaller physical head movements Greater freedom of movement. A larger tracking volume than Tobii Eye Tracker 5 provides more flexibility for larger displays and seating positions Designed for your rig. Above- or below-display mounting, an angle-adjustable mount and compatibility with flat, curved and multi-display setups. Eye tracking is configured for one display. Compatible with existing Tobii Eye Tracker 5 mounting plates and Tobii Flex Mount No headgear. No charging. One compact device, one cable and Tobii Game Hub Reliable tracking across lighting conditions. Integrated 850 nm near-infrared illumination supports tracking in dark rooms and mixed lighting Compact, premium construction. Machined, anodized aluminium housing measuring just 62 × 22.8 × 14 mm Simple setup. Connect via USB, select the mounting position and calibrate in Tobii Game Hub Tobii Tracker 6 is available from December 1 at TobiiGaming.com, on Amazon and through authorized partners and distributors. For more information, visit https://gaming.tobii.com/product/tobii-tracker-6/ For additional information, please contact: Henrik Vikström, Interim Head of Communications, Tobii AB Tel: +46 (0)70 952 80 06 Email: henrik.vikstrom@tobii.com About Tobii Tobii shapes how people and technology understand human behavior. As a global leader in eye tracking, we combine our technology with expertise in computer vision to reveal how people perceive, engage with, and respond to the world around them. Companies use our solutions to evaluate products and experiences, develop skills, and build technology that understands human attention and intent. Commercial and academic researchers rely on our technology to precisely measure eye movements and attention, understand consumer behavior, and drive scientific discovery. Customers can combine our eye tracking hardware and research tools with expert insight services, from study design and data collection to analysis and actionable findings. Our eye tracking integrations and vehicle interior sensing empower companies to improve safety and make interactions with devices more intuitive. Together, these capabilities enable customers to advance science and apply insights into human behavior to create better products and experiences. Founded in 2001, Tobii is headquartered in Stockholm, Sweden, and listed on Nasdaq Stockholm (TOBII). Attachments Tobii launches Tracker 6: Next-generation 120 Hz head and eye tracking built for PC gaming Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 6054,
+      "company_profile": {
+        "totalRevenue": 652000000,
+        "marketCap": 271911136,
+        "operatingMargins": -0.30828,
+        "totalCash": 29000000,
+        "totalDebt": 564000000,
+        "industry": "Computer Hardware",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Tobii AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/TOBII.ST/",
+        "symbol": "TOBII.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:1491ea743da3fd68ba140c04": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Agtira",
+      "title": "ANALYS Agtira: Radar upp rekordkvartal",
+      "description": "",
+      "url": "https://mfn.se/a/analysguiden/analys-agtira-radar-upp-rekordkvartal",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:1491ea743da3fd68ba140c04",
+      "detected_at": "2026-12-01T10:13:58.411045+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "ANALYS Agtira: Radar upp rekordkvartal 2026-12-01 09:45:00 Agtira redovisar sitt hittills starkaste kvartal med en omsättningstillväxt på 35 procent, varav 13 procent organiskt. EBITDA steg till 6,7 mkr (–1,8) och nettoresultatet till 2,2 mkr (–8,9). EBIT om 2,7 mkr gynnades med 2,2 mkr av lägre goodwillavskrivningar. Investeringen i Påarp väntas tillföra 40 mkr i årlig omsättning vid full drift. Stärkt kassaflöde bidrog till lägre nettoskuld. Vi höjer EBIT-prognoserna med 8–12 mkr för 2026–2028p och justerar motiverat värde till 3,0 kronor. Ladda ner och läs den fullständiga analysen i PDF-format här: Om oss Detta är ett pressmeddelande från Analysguiden – Aktiespararnas uppdragsanalysverksamhet. Läs mer här: https://www.aktiespararna.se/analysguiden Bifogade filer ANALYS Agtira: Radar upp rekordkvartal Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 825,
+      "company_profile": {
+        "totalRevenue": 109879000,
+        "marketCap": 306606592,
+        "operatingMargins": -0.19608,
+        "totalCash": 21604000,
+        "totalDebt": 23040000,
+        "industry": "Farm Products",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Agtira AB",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/AGTIRA-B.ST/",
+        "symbol": "AGTIRA-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Investeringen i Påarp väntas tillföra 40 mkr i årlig omsättning vid full drift."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:e16679769ee42d78ae534ad1": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "MilDef",
+      "title": "MilDef Group",
+      "description": "",
+      "url": "https://mfn.se/all/a/mildef-group",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:e16679769ee42d78ae534ad1",
+      "detected_at": "2026-12-01T10:13:59.540796+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 2950099968,
+        "marketCap": 12103388160,
+        "operatingMargins": 0.16244,
+        "totalCash": 98100000,
+        "totalDebt": 710000000,
+        "industry": "Aerospace & Defense",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "MilDef Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/MILDEF.ST/",
+        "symbol": "MILDEF.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:fad6a43dd04a0f8a65ba4644": {
+    "first_seen": "2026-12-01T10:14:42.162738+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "MilDef",
+      "title": "MilDef strengthens Group Management Team to support continued growth and enhanced operational capabilities",
+      "description": "",
+      "url": "https://mfn.se/a/mildef-group/mildef-strengthens-group-management-team-to-support-continued-growth-and-enhanced-operational-capabilities",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:fad6a43dd04a0f8a65ba4644",
+      "detected_at": "2026-12-01T10:14:00.564644+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "MilDef strengthens Group Management Team to support continued growth and enhanced operational capabilities 2026-12-01 09:00:00 To support MilDef’s continued growth and strategic development, the company has decided to expand its Group Management Team. At the same time, the current Chief Technical Officer (CTO) will transition to the role of Chief Commercial Officer (CCO). MilDef has undergone significant development in recent years and is today a considerably larger organization, with more employees, stronger customer relationships and a growing international presence. To further strengthen the company’s operational capabilities and strategic leadership, the Group Management Team will be expanded to include the following positions: Martin Karlsson, Chief Information Officer (CIO) Patrik Carlsson, Chief Risk Officer (CRO) Jennie Orton, Vice President Hardware Fredrik Sund, Vice President Systems “MilDef is in a phase of rapid expansion, with an increasing international presence, growing customer engagement and higher demands on both operational execution and commercial coordination. By expanding our Group Management Team, we are strengthening our ability to drive the company’s continued development while ensuring that key business areas are represented where strategic decisions are made,” says Daniel Ljunggren, President and CEO of MilDef. As part of these changes, the current CTO function will be replaced by two roles with direct operational responsibility: Vice President Hardware and Vice President Systems. This will ensure direct representation of the hardware and systems businesses in the Group Management Team. Fredrik Persson, currently CTO and Deputy CEO, will assume the role of Chief Commercial Officer (CCO) and Deputy CEO. In his new role, he will have overall responsibility for further developing MilDef’s commercial strategy, strengthening the company’s global business focus and enhancing coordination across its marketing, sales and business development activities. The information was submitted for publication, through the agency of the contact persons set out below, 09:00 CET on December, 1, 2026. For more information, please contact: Daniel Ljunggren, CEO & President Phone: +46 70 668 00 15 Email: daniel.ljunggren@mildef.com Olof Engvall, Head of IR & Communications Phone: +46 735 41 45 73 Email: olof.engvall@mildef.com MilDef - WE ARMOR IT. MilDef provides rugged IT solutions, systems integration and services for the defense industry. Our systems are proven in real conditions and built to stand firm in every detail. We safeguard more than equipment, we safeguard the mission itself. MilDef was founded in 1997 and is listed on Nasdaq Stockholm since 2021. Image Attachments Bastionen Daniel Ljunggren CEO & President Attachments MilDef strengthens Group Management Team to support continued growth and enhanced operational capabilities Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2902,
+      "company_profile": {
+        "totalRevenue": 2950099968,
+        "marketCap": 12103388160,
+        "operatingMargins": 0.16244,
+        "totalCash": 98100000,
+        "totalDebt": 710000000,
+        "industry": "Aerospace & Defense",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "MilDef Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/MILDEF.ST/",
+        "symbol": "MILDEF.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "MilDef has undergone significant development in recent years and is today a considerably larger organization, with more employees, stronger customer relationships and a growing international presence."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },

@@ -4876,8 +4876,8 @@
       },
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 89.7,
-        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+        "age_minutes": 109.0,
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
       }
     }
   },
@@ -5206,8 +5206,8 @@
       },
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 89.7,
-        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+        "age_minutes": 109.0,
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
       }
     }
   },
@@ -7101,7 +7101,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
       }
     }
   },
@@ -7312,7 +7312,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
       }
     }
   },
@@ -7378,7 +7378,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-01T10:14:42.162738+00:00"
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
       }
     }
   },
@@ -7428,7 +7428,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 0.16,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:41e84b724770e8862b99f4ed": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7494,7 +7518,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 4.99,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:fe68be61ba0717d5cd77bcb2": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7546,7 +7594,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 2.98,
+        "relative_volume": 0.02,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:0cf6cdc080486285adbed5e7": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7600,7 +7672,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:05:00+01:00",
+        "age_minutes": 29.0,
+        "interval_minutes": 5,
+        "change_pct": -3.13,
+        "relative_volume": 0.23,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:c45b6281dbed50a06c4a4a38": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7652,7 +7748,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 3.79,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:7451836061af75262a16bf14": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7708,7 +7828,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 1.76,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:c370c84efb1f86de6284c653": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7762,7 +7906,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 18.34,
+        "relative_volume": 0.36,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:898bbdcbe855b0c9000aa7c6": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7814,7 +7982,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 1.06,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:06b80f9ec348fc891c186dbb": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7866,7 +8058,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 2.98,
+        "relative_volume": 0.02,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:2a47e5c7c294e7682aba0882": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7914,7 +8130,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:05:00+01:00",
+        "age_minutes": 29.0,
+        "interval_minutes": 5,
+        "change_pct": -3.13,
+        "relative_volume": 0.23,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:756750e5a2297f64613005e4": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -7972,7 +8212,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 1.76,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:d46ddbf3427bd8ef780e444f": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -8024,7 +8288,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 18.34,
+        "relative_volume": 0.36,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:1491ea743da3fd68ba140c04": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -8078,7 +8366,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:05:00+01:00",
+        "age_minutes": 29.0,
+        "interval_minutes": 5,
+        "change_pct": 1.76,
+        "relative_volume": 0.08,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:e16679769ee42d78ae534ad1": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -8126,7 +8438,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 1.06,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:fad6a43dd04a0f8a65ba4644": {
     "first_seen": "2026-12-01T10:14:42.162738+00:00",
@@ -8172,6 +8508,641 @@
       "analysis_evidence": [],
       "contract_evidence": [
         "MilDef has undergone significant development in recent years and is today a considerably larger organization, with more employees, stronger customer relationships and a growing international presence."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-01T13:30:00+01:00",
+        "age_minutes": 4.0,
+        "interval_minutes": 5,
+        "change_pct": 1.06,
+        "relative_volume": 0.06,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-01T12:33:57.529796+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:bf7e0be02e3c9dc09a6d92a6": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Gentoo Media",
+      "title": "Gentoo Media - Notification of trade",
+      "description": "MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 100 shares in Gentoo Media at an average price of SEK 3.977371 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 716 232 shares, representing 16,86% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 159 258 shares. For further information, please contact: Sebastian Mortensen, Investor Relations,",
+      "url": "https://news.cision.com/gentoo-media-inc/r/gentoo-media---notification-of-trade,c4431536",
+      "published": "2026-12-01 12:28:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:bf7e0be02e3c9dc09a6d92a6",
+      "detected_at": "2026-12-01T12:33:11.145462+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "En insynsaffär förändrar normalt inte bolagets intäkter direkt.",
+      "risk": "Kontrollera köpare, säljare, belopp och transaktionstyp.",
+      "article_status": "ok",
+      "article_text": "Gentoo Media - Notification of trade Tue, Dec 01, 2026 13:28 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 100 shares in Gentoo Media at an average price of SEK 3.977371 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 716 232 shares, representing 16,86% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 159 258 shares. For further information, please contact: Sebastian Mortensen, Investor Relations, sebastian.mortensen@g2m.com About Gentoo Media Gentoo Media is a leading iGaming affiliate connecting operators with high-value players through premium lead generation and compliance solutions. Its portfolio includes AskGamblers, Time2Play, CasinoTopsOnline, WSN and Casinomeister—sites trusted by millions worldwide. Gentoo Media Inc. is listed on Nasdaq Stockholm under the ticker G2M. Visit www.gentoomedia.com to learn more. This information is disclosed pursuant to Article 19 of Regulation (EU) No 596/2014 (the Market Abuse Regulation) and Chapter 4 of the Swedish Financial Instruments Trading Act.",
+      "article_facts": {
+        "excerpts": [
+          "Gentoo Media - Notification of trade Tue, Dec 01, 2026 13:28 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 100 shares in Gentoo Media at an average price of SEK 3.977371 per share.",
+          "Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 716 232 shares, representing 16,86% of the total outstanding shares and voting rights in Gentoo Media Inc.",
+          "Total holdings by close associates of Mateusz Juroszek now stand at 29 159 258 shares."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Insynsanmälan: texten indikerar aktieköp. Kontrollera originalet. En insynsaffär påverkar normalt inte bolagets intäkter direkt.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1273,
+      "company_profile": {
+        "totalRevenue": 93259000,
+        "marketCap": 843777280,
+        "operatingMargins": 0.34397,
+        "totalCash": 2130000,
+        "totalDebt": 110877000,
+        "industry": "Gambling",
+        "financialCurrency": "EUR",
+        "currency": "SEK",
+        "longName": "Gentoo Media Inc.",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/G2M.ST/",
+        "symbol": "G2M.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Gentoo Media - Notification of trade Tue, Dec 01, 2026 13:28 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 100 shares in Gentoo Media at an average price of SEK 3.977371 per share."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Insynsaffär",
+      "news_score": 25,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:e8e5ba0d9552197a3484f975": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "John Mattson",
+      "title": "John Mattson divests residential properties in Johanneshov",
+      "description": "John Mattson has today entered into an agreement to sell the properties Portalen 10 and Burspråket 5. The two neighboring properties are being acquired by a jointly formed tenant-owners’ association. The purchase price is based on an underlying property value of SEK 173.7 million. This is the fifth divestment of residential properties within one year. [Burspråksvägen 10-18_030.jpg][Burspråksvägen 11_044.jpg] Burspråksvägen 10-12 and Burspråksvägen 11 The two residential properties, located in Johanneshov, comprise 75 apartments with a total lettable area of 3,346 square metres, of which 3,",
+      "url": "https://news.cision.com/john-mattson-fastighetsforetagen-ab/r/john-mattson-divests-residential-properties-in-johanneshov,c4431399",
+      "published": "2026-12-01 12:20:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:e8e5ba0d9552197a3484f975",
+      "detected_at": "2026-12-01T12:33:11.605558+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "John Mattson divests residential properties in Johanneshov Tue, Dec 01, 2026 13:20 CET Report this content John Mattson has today entered into an agreement to sell the properties Portalen 10 and Burspråket 5. The two neighboring properties are being acquired by a jointly formed tenant-owners’ association. The purchase price is based on an underlying property value of SEK 173.7 million. This is the fifth divestment of residential properties within one year. ​​ ​Burspråksvägen 10-12 and Burspråksvägen 11 The two residential properties, located in Johanneshov, comprise 75 apartments with a total lettable area of 3,346 square metres, of which 3,217 square metres comprise residential space and 129 square metres comprise commercial premises. The properties’ rental value amounts to SEK 7.3 million. The purchase price is based on an underlying property value of SEK 173.7 million, which exceeds the carrying amount as of the third quarter of 2026 by approximately SEK 11 million, or 7%. The buyer will pay the stamp duty and no deduction will be made for deferred tax. The initial yield, based on the agreed property value and the properties’ forecast net operating income for 2026, is estimated at 2.9%. The estimated impact on earnings from the transaction amounts to approximately SEK 8.8 million after deductions for transaction costs and reversal of previously recognized deferred tax. The net liquidity effect amounts to approximately SEK 97.2 million. A realized change in value will be recognized in the fourth quarter of 2026. The divestment is being conducted as a co rporate transaction. “ ​ Through these conversions to tenant ownership, we continue to divest some of the company’s lowest-yielding assets, freeing up capital for further share buybacks and higher-return investments. The sale of these two properties is being completed at a premium to book value, demonstrating the value potential of our residential property portfolio in attractive locations in the Stockholm region and Uppsala. This is our fifth conversion process within one year, and we do not rule out further conversions in the future,” says Per Nilsson, CEO of John Mattson. The agreement is unconditional and John Mattson will transfer possession of the properties on 1 December 2026. Hedman Modée & Partners and Wigge & Partners acted as the seller’s advisers in the transaction. Lidingö, 1 December 2026 John Mattson Fastighetsföretagen AB (publ) For further information, please contact: ​ Per Nilsson, CEO, John Mattson +46 8 613 35 02, per.nilsson@johnmattson.se Daniel Fornbrandt, Head of Business Development, John Mattson +46 8 613 35 55, daniel.fornbrandt@johnmattson.se About John Mattson Fastighetsföretagen AB (publ) John Mattson is a residential property company with approximately 4,573 rental apartments and commercial premises in the Stockholm region: Lidingö, Sollentuna, Stockholm, Nacka and Upplands Väsby, as well as in Uppsala. The property value amounted to SEK 15.8 billion as of 30 September 2026. The company’s strategy focuses on property management, refurbishment, densification and acquisitions. Our vision is to create good living environments for generations to come. This means that we aim to provide a well-functioning everyday life for everyone through holistic property management and proximity to ou r tenants, as well as through the development of safe and attractive residential environments and local communities. John Mattson’s share is listed under the ticker JOMA on Nasdaq Stockholm Mid Cap. Read more at johnmattson.se.",
+      "article_facts": {
+        "excerpts": [
+          "The two neighboring properties are being acquired by a jointly formed tenant-owners’ association.",
+          "The purchase price is based on an underlying property value of SEK 173.7 million.",
+          "The properties’ rental value amounts to SEK 7.3 million.",
+          "The purchase price is based on an underlying property value of SEK 173.7 million, which exceeds the carrying amount as of the third quarter of 2026 by approximately SEK 11 million, or 7%."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3551,
+      "company_profile": {
+        "totalRevenue": 701800000,
+        "marketCap": 4077374208,
+        "operatingMargins": 0.65204,
+        "totalCash": 700000,
+        "totalDebt": 8014400000,
+        "industry": "Real Estate - Diversified",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "John Mattson Fastighetsföretagen AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/JOMA.ST/",
+        "symbol": "JOMA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "The purchase price is based on an underlying property value of SEK 173.7 million.",
+        "The properties’ rental value amounts to SEK 7.3 million.",
+        "The purchase price is based on an underlying property value of SEK 173.7 million, which exceeds the carrying amount as of the third quarter of 2026 by approximately SEK 11 million, or 7%.",
+        "The estimated impact on earnings from the transaction amounts to approximately SEK 8.8 million after deductions for transaction costs and reversal of previously recognized deferred tax.",
+        "The net liquidity effect amounts to approximately SEK 97.2 million.",
+        "The property value amounted to SEK 15.8 billion as of 30 September 2026."
+      ],
+      "contract_evidence": [
+        "This is the fifth divestment of residential properties within one year.",
+        "This is our fifth conversion process within one year, and we do not rule out further conversions in the future,” says Per Nilsson, CEO of John Mattson."
+      ],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:db98c2b76cc6acfc2c881c23": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Karnov Group",
+      "title": "Karnov Group assumes ownership of Juridika AS",
+      "description": "Karnov Group AB (publ) (“Karnov Group”) today announces that Karnov Group Norway AS (“Karnov Norway”) has completed the acquisition of Juridika AS (“Juridika”) and assumed full ownership of the company. Further, as previously announced Karnov Norway will assume ownership of DIBkunnskap AS (“DIB”) from its parent company Karnov Group through an issue in kind. Together, these companies will form the new business group Verdicta (“Verdicta”). Verdicta will be consolidated in the Group’s financial statements. On 30 November 2026, Karnov Norway signed an agreement to acquire 100% of the shares in",
+      "url": "https://news.cision.com/karnov-group/r/karnov-group-assumes-ownership-of-juridika-as,c4431521",
+      "published": "2026-12-01 10:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:db98c2b76cc6acfc2c881c23",
+      "detected_at": "2026-12-01T12:33:12.223471+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Karnov Group assumes ownership of Juridika AS Tue, Dec 01, 2026 11:30 CET Report this content Karnov Group AB (publ) (“Karnov Group”) today announces that Karnov Group Norway AS (“Karnov Norway”) has completed the acquisition of Juridika AS (“Juridika”) and assumed full ownership of the company. Further, as previously announced Karnov Norway will assume ownership of DIBkunnskap AS (“DIB”) from its parent company Karnov Group through an issue in kind. Together, these companies will form the new business group Verdicta (“Verdicta”). Verdicta will be consolidated in the Group’s financial statements. On 30 November 2026, Karnov Norway signed an agreement to acquire 100% of the shares in Juridika, a Norwegian provider of legal information solutions. Juridika’s history as a legal publisher dates back to 1950 and it is a renowned legal publisher on the Norwegian market. Juridika has hundreds of legal experts providing in-depth legal commentaries, and the commentaries are widely referenced in the Norwegian legal system. The acquisition is in line with Karnov Group’s strategy for geographic expansion: to acquire and develop best-in-class positions with proprietary legal content and long-lasting customer relationships, in civil law markets, where Karnov Group can enhance customer value. Verdicta represents an opportunity to expand Karnov Group's position as a provider of legal information services in Norway and Scandinavia, consistent with the Company’s criteria for attractive geographic expansion. Karnov Group will own two high-quality legal content assets in the market and can create new attractive offerings, creating significant customer value for Norwegian legal professionals. The transaction further provides Karnov Group with the opportunity to launch its AI platform in Norway, building on a market-proven approach already deployed in Karnov Group’s core markets. Advisers Deloitte AS has acted as financial adviser and Bech-Bruun Advokatpartnerselskab has acted as legal adviser to Karnov Group in connection with the transaction. The Board of Directors continues its evaluation to maximise shareholder value As announced in August and November this year, the Board of Directors continues to evaluate all options available to maximise shareholder value. The evaluation is progressing together with the Company’s financial adviser, Goldman Sachs. No decision has been made, and no timeline has been set. The Board wishes to emphasise that this evaluation runs in parallel with, and does not affect, the continued execution of the Company’s strategy. For more information, please contact: Erik Berggren, Head of Investor Relations Telephone: +46 707 597 668 Email: erik.berggren@karnovgroup.com This information was submitted for publication, through the agency of the contact persons set out above, on 1 December 2026 at 11:30 CET. Karnov Group clears the path to justice, providing mission critical knowledge and workflow solutions to European legal professionals. With content provided by over 7,000 well-renowned authors and experts, Karnov Group delivers knowledge and insights, enabling more than 400,000 users to make better decisions, faster - every day. With offices in Sweden, Denmark, Norway, France, Spain and Portugal, Karnov Group employs around 1,100 people. The Karnov share is listed on Nasdaq Stockholm, Mid Cap segment under the ticker \"KAR\". For more information, please visit www.karnovgroup.com",
+      "article_facts": {
+        "excerpts": [
+          "On 30 November 2026, Karnov Norway signed an agreement to acquire 100% of the shares in Juridika, a Norwegian provider of legal information solutions."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3441,
+      "company_profile": {
+        "totalRevenue": 2548999936,
+        "marketCap": 8325942784,
+        "operatingMargins": 0.45551,
+        "totalCash": 105500000,
+        "totalDebt": 2183200000,
+        "industry": "Specialty Business Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Karnov Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/KAR.ST/",
+        "symbol": "KAR.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "The Board of Directors continues its evaluation to maximise shareholder value As announced in August and November this year, the Board of Directors continues to evaluate all options available to maximise shareholder value."
+      ],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:71d91e86008ae49a2d24b889": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Alligator Bioscience",
+      "title": "Alligator Bioscience fastställer avstämningsdag för sammanläggning av stamaktier och påminner om omräkning av teckningsoptioner",
+      "description": "",
+      "url": "https://mfn.se/a/alligator-bioscience/alligator-bioscience-faststaller-avstamningsdag-for-sammanlaggning-av-stamaktier-och-paminner-om-omrakning-av-teckningsoptioner-1",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:71d91e86008ae49a2d24b889",
+      "detected_at": "2026-12-01T12:33:13.129154+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Alligator Bioscience fastställer avstämningsdag för sammanläggning av stamaktier och påminner om omräkning av teckningsoptioner 2026-12-01 13:00:00 Styrelsen i Alligator Bioscience AB (”Alligator Bioscience” eller ”Bolaget”) har beslutat att avstämningsdag för den sammanläggning av stamaktier som beslutades vid extra bolagsstämma den 27 november 2026 ska vara den 9 december 2026. Vidare kommer, såsom tidigare kommunicerats, omräkning av villkoren för Bolagets teckningsoptioner serie TO 15 och TO 16 att ske med anledning av sammanläggningen. Extra bolagsstämma i Alligator Bioscience beslutade den 27 november 2026 om sammanläggning av stamaktier (s.k. omvänd split), innebärande att tusen (1 000) befintliga stamaktier läggs samman till en (1) stamaktie. Styrelsen i Alligator Bioscience har, i enlighet med bolagsstämmans beslut, fastställt att avstämningsdag för sammanläggningen ska vara den 9 december 2026. Sista dag för handel i Alligator Biosciences stamaktie före sammanläggningen är den 7 december 2026 och första dag för handel i Alligator Biosciences stamaktie efter sammanläggningen är den 8 december 2026. Vid den extra bolagsstämman den 27 november 2026 beslutades även om en riktad emission (utjämningsemission) av 152 stamaktier för att åstadkomma ett jämnt kvotvärde efter genomförandet av sammanläggningen. Genom sammanläggningen minskar antalet stamaktier i Bolaget, som efter den riktade emissionen (utjämningsemissionen) uppgår till totalt 3 568 107 000 stycken, till totalt 3 568 107 stycken. Sammanläggningen innebär samtidigt att aktiens kvotvärde ökar från 0,005 kronor till 5 kronor. Till följd av sammanläggningen kommer Alligator Biosciences stamaktie att byta ISIN-kod. Från och med den 8 december 2026 handlas Alligator Biosciences stamaktie med den nya ISIN-koden SE0031315098. Om en aktieägares innehav av stamaktier inte motsvarar ett fullt antal nya stamaktier, kommer överskjutande stamaktier att övergå i Bolagets ägo på avstämningsdagen den 9 december 2026. Överskjutande stamaktier kommer därefter att försäljas på Bolagets bekostnad av Vator Securities AB, varvid berörda aktieägare kommer att erhålla sin andel av försäljningslikviden. Sammanläggningen sker automatiskt via Euroclear Sweden AB och aktieägare behöver inte vidta någon åtgärd. Omräkning av villkor för teckningsoptioner serie TO 15 och TO 16 Med anledning av sammanläggningen ovan kommer det, såsom tidigare kommunicerats, att genomföras en omräkning i enlighet med villkoren för Bolagets teckningsoptioner serie TO 15 och TO 16 avseende teckningskurs och antal stamaktier som varje teckningsoption ger rätt att teckna. Övriga villkor för teckningsoptionerna serie TO 15 och TO 16 kommer att kvarstå oförändrade, såsom tidpunkt för utnyttjande av teckningsoptionerna etc., och det totala antalet utestående teckningsoptioner ändras inte till följd av sammanläggningen och omräkningen. Den nya teckningskursen per stamaktie för teckningsoptioner serie TO 15 kommer att motsvara sjuttio (70) procent av den volymvägda genomsnittskursen för Bolagets stamaktie på Nasdaq Stockholm under perioden från och med den 16 december 2026 till och med den 4 januari 2027, dock lägst det högre av (i) aktiens kvotvärde om 5 kronor (tidigare 0,005 kronor) eller (ii) 0,01 kronor. Teckningskursen kommer därmed vara som lägst kvotvärdet om 5 kronor. Det nya antalet stamaktier som varje teckningsoption berättigar till teckning av uppgår efter omräkningen till 0,001 stamaktier (tidigare en (1) stamaktie). Teckning kan inte ske av del av stamaktie, vilket medför att det kommer att fordras tusen (1 000) teckningsoptioner serie TO 15 för teckning av en (1) ny stamaktie i Bolaget. Teckning av stamaktier med stöd av teckningsoptioner serie TO 15 sker under perioden från och med den 8 januari 2027 till och med den 22 januari 2027. Den nya teckningskursen per stamaktie för teckningsoptioner serie TO 16 kommer att motsvara sjuttio (70) procent av den volymvägda genomsnittskursen för Bolagets stamaktie på Nasdaq Stockholm under perioden från och med den 17 december 2027 till och med den 3 januari 2028, dock lägst det högre av (i) aktiens kvotvärde om 5 kronor (tidigare 0,005 kronor) eller (ii) 0,01 kronor. Teckningskursen kommer därmed vara som lägst kvotvärdet om 5 kronor. Det nya antalet stamaktier som varje teckningsoption berättigar till teckning av uppgår efter omräkningen till 0,001 stamaktier (tidigare en (1) stamaktie). Teckning kan inte ske av del av stamaktie, vilket medför att det kommer att fordras tusen (1 000) teckningsoptioner serie TO 16 för teckning av en (1) ny stamaktie i Bolaget. Teckning av stamaktier med stöd av teckningsoptioner serie TO 16 sker under perioden från och med den 7 januari 2028 till och med den 21 januari 2028. För ytterligare information, vänligen kontakta: Søren Bregenholt, vd E-post: soren.bregenholt@alligatorbioscience.com Telefon: 046 540 82 00 Informationen lämnades, genom ovanstående kontaktpersons försorg, för offentliggörande den 1 december 2026, kl. 13:00. Om Alligator Bioscience Alligator är ett bioteknikbolag med ekonomiska intressen, i form av milstolpsbetalningar och royalties på framtida försäljning, i två program: HLX22, en monoklonal anti-HER2-antikropp som utvecklas av Shanghai Henlius Biotech Inc., och mitazalimab, en monoklonal anti-CD40-antikropp, inklusive dess derivat, som utvecklas av Biossil, Inc. Alligator har även ett intresse i antikroppen ALG.APV-527, som utvecklas tillsammans med Aptevo Therapeutics Inc., samt i det bispecifika antikroppsformatet RUBY™. Alligator är noterat på Nasdaq Stockholm (ATORX) och har sitt huvudkontor i Lund, Sverige. Bifogade filer Alligator Bioscience fastställer avstämningsdag för sammanläggning av stamaktier och påminner om omräkning av teckningsoptioner Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5790,
+      "company_profile": {
+        "totalRevenue": 915000,
+        "marketCap": 27474422,
+        "operatingMargins": -103.31038,
+        "totalCash": 41250000,
+        "totalDebt": 27780000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Alligator Bioscience AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ATORX.ST/",
+        "symbol": "ATORX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:a405a8e5d1f09c70e5ac1932": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Stockholm Nordtech Group",
+      "title": "Nordtech Group förvärvar Real – fastighetssystem för små och medelstora fastighetsägare och förvaltare",
+      "description": "",
+      "url": "https://mfn.se/a/stockholm-nordtech-group/nordtech-group-forvarvar-real-fastighetssystem-for-sma-och-medelstora-fastighetsagare-och-forvaltare",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:a405a8e5d1f09c70e5ac1932",
+      "detected_at": "2026-12-01T12:33:13.960804+00:00",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Nordtech Group förvärvar Real – fastighetssystem för små och medelstora fastighetsägare och förvaltare 2026-12-01 13:00:00 Nordtech Group har förvärvat det svenska mjukvarubolaget Real. Bolagets webbaserade fastighetssystem hanterar hyresavisering, avtal och bokföring för små och medelstora fastighetsägare, förvaltare och bostadsrättsföreningar, och används av över 1 100 kunder i Sverige. Varje månad aviserar Real hyror och avgifter, stämmer av inbetalningarna mot banken och bokför dem. Det är det flöde som styr kundernas intäkter och kassaflöde. I systemet finns också kundernas avtal, hyresgäster och historik, och det är integrerat med banker och ekonomisystem. Real grundades 1991 och har sitt huvudkontor i Degerfors. Systemet bygger på lång erfarenhet av hur fastighetsförvaltning fungerar i praktiken, från hyresändringar och föreningarnas avgifter till underhåll och felanmälan. Bolaget har 10 medarbetare. Real kommer att drivas vidare som ett självständigt bolag inom Nordtechs segment Business Platforms, där även Akribi ingår med ekonomisystem för allmännyttiga bostadsbolag. ”Real hanterar det som är kärnan för varje fastighetsägare: att hyran aviseras, betalas och bokförs rätt varje månad. Bolaget har byggt sin position nära kunderna i 35 år och fortsätter att växa. Det är precis sådana bolag vi letar efter, och vi ser fram emot att stötta Stefan och teamet i nästa fas”, säger Nils Bergman, VD och medgrundare av Nordtech. ”I 35 år har vi byggt Real nära våra kunder. Vi har sökt en långsiktig ägare där Real får fortsätta som eget bolag, med samma team och samma sätt att arbeta, och det har vi hittat i Nordtech. Med deras erfarenhet får vi goda förutsättningar att ta nästa steg i produkt och försäljning”, säger Stefan Johansson, VD för Real. Nordtech förvärvar samtliga aktier i Real anno 1991 AB. Avtal tecknades och tillträde skedde den 1 december 2026. Bolagets ledning och medarbetare kvarstår i sina roller efter transaktionen. Finansiell information Real förväntas omsätta cirka 27 miljoner kronor 2026, varav merparten återkommande intäkter, med god lönsamhet. Förvärvet förväntas bidra positivt till Nordtechs återkommande intäkter och resultat. Besök www.real.se för ytterligare information om bolaget. Om Real Real erbjuder ett webbaserat fastighetssystem för små och medelstora fastighetsägare, förvaltare och bostadsrättsföreningar. Bolaget grundades 1991 och har huvudkontor i Degerfors och över 1 100 kunder. För mer information, vänligen kontakta: Per Asplund, CFO och vice vd, telefon 08-502 353 12, per@nordtechgroup.com Om Nordtech Nordtech förvärvar och vidareutvecklar nordiska B2B-mjukvarubolag med verksamhetskritiska lösningar i nischade vertikaler. Bolagets diversifierade portfölj består av 21 bolag och karaktäriseras av ledande marknadspositioner, bevisad organisk tillväxt, återkommande intäkter och stark kassaflödesgenerering. Portföljen är uppdelad i affärssegmenten Business Platforms, Operational Solutions och Public Infrastructure. Nordtech är noterat på Nasdaq Stockholm (ticker: NTECH). Läs mer på www.nordtechgroup.com Bifogade filer Nordtech Group förvärvar Real – fastighetssystem för små och medelstora fastighetsägare och förvaltare Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Nordtech Group förvärvar Real – fastighetssystem för små och medelstora fastighetsägare och förvaltare 2026-12-01 13:00:00 Nordtech Group har förvärvat det svenska mjukvarubolaget Real.",
+          "Nordtech förvärvar samtliga aktier i Real anno 1991 AB.",
+          "Finansiell information Real förväntas omsätta cirka 27 miljoner kronor 2026, varav merparten återkommande intäkter, med god lönsamhet."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: Det är det flöde som styr kundernas intäkter och kassaflöde.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3215,
+      "company_profile": {
+        "totalRevenue": 755600000,
+        "marketCap": 4236542208,
+        "operatingMargins": 0.059559997,
+        "totalCash": 140500000,
+        "totalDebt": 130400000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Stockholm Nordtech Group AB",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NTECH.ST/",
+        "symbol": "NTECH.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Finansiell information Real förväntas omsätta cirka 27 miljoner kronor 2026, varav merparten återkommande intäkter, med god lönsamhet."
+      ],
+      "contract_evidence": [
+        "Bolaget har byggt sin position nära kunderna i 35 år och fortsätter att växa.",
+        "”I 35 år har vi byggt Real nära våra kunder."
+      ],
+      "economic_evidence": [
+        "Det är det flöde som styr kundernas intäkter och kassaflöde."
+      ],
+      "analysis_version": "2.3",
+      "news_type": "Förvärv",
+      "news_score": 60,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:2c335d31dd3c05d693b29f2e": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Oncopeptides",
+      "title": "Oncopeptides lämnar in subventionsansökan för Pepaxti i Tyskland, möjliggör omedelbar kommersiell tillgänglighet i tredje linjens myelom",
+      "description": "",
+      "url": "https://mfn.se/a/oncopeptides/oncopeptides-lamnar-in-subventionsansokan-for-pepaxti-i-tyskland-mojliggor-omedelbar-kommersiell-tillganglighet-i-tredje-linjens-myelom",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:2c335d31dd3c05d693b29f2e",
+      "detected_at": "2026-12-01T12:33:15.593393+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "risk": "Kontrollera nuvarande godkännande, ansökans omfattning och myndighetens kommande beslut.",
+      "article_status": "ok",
+      "article_text": "Oncopeptides lämnar in subventionsansökan för Pepaxti i Tyskland, möjliggör omedelbar kommersiell tillgänglighet i tredje linjens myelom 2026-12-01 11:15:00 STOCKHOLM — 1 december 2026 — Oncopeptides AB (publ) (Nasdaq Stockholm: ONCO), ett biotechbolag fokuserat på svårbehandlade cancersjukdomar, meddelar idag att bolaget formellt har lämnat in sin ansökan om nyttobedömning (benefit assessment dossier) för Pepaxti (melflufen) till den tyska hälso- och sjukvårdsmyndigheten GBA (Gemeinsamer Bundesausschuss). Efter Europeiska kommissionens godkännande i november, vilket utökar Pepaxtis indikation till tredje linjens multipelt myelom tillåter det tyska regelverket omedelbar tillgång för patienter i tredje linjen medan formell nyttobedömning och prisförhandlingar pågår. Det utökade marknadsgodkännandet innebär att Pepaxti, i kombination med dexametason, får användas för behandling av vuxna patienter med multipelt myelom som har fått minst två tidigare behandlingslinjer (tredje linjen och senare) och vars sjukdom är refraktär mot lenalidomid och den senaste behandlingslinjen (exklusive patienter som är refraktära mot högdos-melfalan, i enlighet med den godkända produktresumén). Övergången från fjärde till tredje linjens behandling tar bort kravet på trippelklassrefraktäritet, och utökar den adresserbara patientpopulationen och den förväntade behandlingstiden baserat på data från fas 3-studien OCEAN. Denna regulatoriska milstolpe återspeglar Europeiska läkemedelsmyndighetens (EMA) och Europeiska kommissionens erkännande av Pepaxtis kliniska effekt och positiva nytta-riskprofil hos patienter som genomgått färre tidigare behandlingslinjer. ”I behandlingen av recidiverande multipelt myelom fyller en effektiv terapi som är icke-korsresistent med nuvarande standardbehandlingar vid tidigt återfall, och som inte är beroende av ett intakt immunförsvar, ett avgörande kliniskt behov”, säger prof. dr. med. Marc-Steffen Raab, chef för myelomcentrum vid universitetssjukhuset i Heidelberg . ”Många patienter i tredje linjen drabbas av sjukdomsprogression efter moderna immunterapier eller är inte lämpade för dessa på grund av utmattat immunförsvar, samsjuklighet eller skörhet”, säger prof. dr. med. Klaus Fenchel, medicinsk chef vid öppenvårdscentret för hematologi/onkologi och koagulationsrubbningar i Saalfeld . ”Möjligheten att förskriva Pepaxti tidigare ger läkare ett viktigt verktyg både som en direkt behandlingslösning och som en stabiliserande brygga mellan olika behandlingsmodaliteter.” Genom kommersiell disciplin och en optimerad verksamhetsmodell fortsätter Oncopeptides att styra sin tyska verksamhet stadigt mot lönsamhet på landsnivå. Antalet förskrivande hematologer och cancercentrum fortsätter att öka kvartal för kvartal inom både slutenvården och öppenvården. ”Inlämningen av vår ansökan i Tyskland markerar den kommersiella aktiveringen av vår bredare europeiska indikation”, säger Sofia Heigis, vd för Oncopeptides . ”Tysk hälso- och sjukvårdslagstiftning gör att vi kan förse patienter i tredje linjen med läkemedlet omedelbart. Våra medicinska och kommersiella team är fullt redo att möta befintliga och nya förskrivare och dra nytta av vår etablerade infrastruktur för att skala upp effektivt och erbjuda detta differentierade behandlingsalternativ till patienter tidigare i sjukdomsförloppet.” I takt med att behandlingslandskapet för multipelt myelom fortsätter att utvecklas med introduktionen av nya terapier i tidigare behandlingslinjer är expansionen av Pepaxti till tredje linjen ett logiskt steg som säkerställer en optimal klinisk och kommersiell positionering inom det tyska hälso- och sjukvårdssystemet. Dessutom håller den pågående prospektiva tyska real-world-studien MARINA, som fördjupar samarbetet med öppenvårdshematologer, på att uppdateras för att inkludera patienter i tredje linjen i linje med den nyligen godkända EU-indikationen. För mer information, inklusive frågor och svar för investerare, besök www.oncopeptides.com . För ytterligare information kontakta: David Augustsson, Kommunikations- och IR-chef, Oncopeptides AB (publ) E-post: ir@oncopeptides.com Mobil: +46 76 229 38 68 Om Oncopeptides Oncopeptides är ett svenskt biotechbolag inriktat på forskning, utveckling och kommersialisering av riktade terapier för svårbehandlade cancersjukdomar. Bolaget använder sin patenterade PDC-plattform för att utveckla peptidlänkade läkemedel som snabbt och selektivt levererar cellgifter in i cancerceller. Bolagets flaggskeppsläkemedel kommersialiseras för närvarande i Europa, med partnerskapsavtal för bland annat Sydkorea, Mellanöstern och Afrika. Oncopeptides utvecklar flera nya läkemedelskandidater baserat på sina två patenterade teknikplattformar PDC och SPiKE. Bolaget grundades år 2000, har ca 70 anställda och verksamhet i Sverige, Tyskland, Österrike, Italien och Spanien. Oncopeptides är noterat på Nasdaq Stockholm med förkortningen ONCO. För mer information, se www.oncopeptides.com Om Pepaxti Pepaxti® (melfalan flufenamid också kallat melflufen) har erhållit försäljningstillstånd i alla EU-länder, i EEA-länderna Island, Lichtenstein och Norge, samt i Storbritannien. Pepaxti är i kombination med dexametason avsett för behandling av vuxna patienter med multipelt myelom som har fått minst två tidigare behandlingslinjer, vars sjukdom är refraktär mot lenalidomid och den sista behandlingslinjen. För patienter med tidigare autolog stamcellstransplantation bör tiden till progression vara minst 3 år från transplantation. Bifogade filer Oncopeptides lämnar in subventionsansökan för Pepaxti i Tyskland, möjliggör omedelbar kommersiell tillgänglighet i tredje linjens myelom Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Regulatorisk ansökan. En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5667,
+      "company_profile": {
+        "totalRevenue": 103500000,
+        "marketCap": 670761280,
+        "operatingMargins": -1.78924,
+        "totalCash": 116837000,
+        "totalDebt": 140416000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Oncopeptides AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ONCO.ST/",
+        "symbol": "ONCO.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Oncopeptides lämnar in subventionsansökan för Pepaxti i Tyskland, möjliggör omedelbar kommersiell tillgänglighet i tredje linjens myelom 2026-12-01 11:15:00 STOCKHOLM — 1 december 2026 — Oncopeptides AB (publ) (Nasdaq Stockholm: ONCO), ett biotechbolag fokuserat på svårbehandlade cancersjukdomar, meddelar idag att bolaget formellt har lämnat in sin ansökan om nyttobedömning (benefit assessment dossier) för Pepaxti (melflufen) till den tyska hälso- och sjukvårdsmyndigheten GBA (Gemeinsamer Bundesausschuss).",
+        "Efter Europeiska kommissionens godkännande i november, vilket utökar Pepaxtis indikation till tredje linjens multipelt myelom tillåter det tyska regelverket omedelbar tillgång för patienter i tredje linjen medan formell nyttobedömning och prisförhandlingar pågår.",
+        "Denna regulatoriska milstolpe återspeglar Europeiska läkemedelsmyndighetens (EMA) och Europeiska kommissionens erkännande av Pepaxtis kliniska effekt och positiva nytta-riskprofil hos patienter som genomgått färre tidigare behandlingslinjer.",
+        "”Inlämningen av vår ansökan i Tyskland markerar den kommersiella aktiveringen av vår bredare europeiska indikation”, säger Sofia Heigis, vd för Oncopeptides ."
+      ],
+      "contract_evidence": [
+        "Bolaget grundades år 2000, har ca 70 anställda och verksamhet i Sverige, Tyskland, Österrike, Italien och Spanien.",
+        "För patienter med tidigare autolog stamcellstransplantation bör tiden till progression vara minst 3 år från transplantation."
+      ],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Regulatorisk ansökan",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:e2fd4dec219833a5da0dc8c0": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Alligator Bioscience",
+      "title": "Alligator Bioscience determines record date for reverse share split of ordinary shares and reminds of the recalculation of warrants",
+      "description": "",
+      "url": "https://mfn.se/a/alligator-bioscience/alligator-bioscience-determines-record-date-for-reverse-share-split-of-ordinary-shares-and-reminds-of-the-recalculation-of-warrants-1",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:e2fd4dec219833a5da0dc8c0",
+      "detected_at": "2026-12-01T12:33:12.657706+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Alligator Bioscience determines record date for reverse share split of ordinary shares and reminds of the recalculation of warrants 2026-12-01 13:00:00 The board of directors of Alligator Bioscience AB (“Alligator Bioscience” or the “Company”) has resolved that the record date for the reverse share split of ordinary shares that was resolved upon at the extraordinary general meeting on 27 November 2026 shall be 9 December 2026. Furthermore, as previously communicated, a recalculation of the terms and conditions of the Company’s warrants series TO 15 and TO 16 will be made due to the reverse share split. On 27 November 2026, the extraordinary general meeting of Alligator Bioscience resolved on a reverse share split of ordinary shares, whereby one thousand (1,000) existing ordinary shares are consolidated into one (1) ordinary share. The board of directors of Alligator Bioscience has, in accordance with the resolution by the extraordinary general meeting, determined that the record date for the reverse share split shall be 9 December 2026. The last day of trading in Alligator Bioscience’s ordinary share before the reverse share split is 7 December 2026 and the first day of trading in Alligator Bioscience’s ordinary share after the reverse share split is 8 December 2026. At the extraordinary general meeting on 27 November 2026, it was also resolved on a directed issue (equalization issue) of 152 ordinary shares to achieve an even quota value after the completion of the reverse share split. Through the reverse share split, the number of ordinary shares in the Company, which after the directed issue (equalization issue) amounts to a total of 3,568,107,000, is reduced to a total of 3,568,107. The reverse share split also means that the quota value of the share increases from SEK 0.005 to SEK 5. As a result of the reverse share split, Alligator Bioscience’s ordinary share will receive a new ISIN code. As of 8 December 2026, Alligator Bioscience’s ordinary share will be traded under the new ISIN code SE0031315098. If a shareholder’s holding of ordinary shares does not correspond to a full number of new ordinary shares, the excess ordinary shares will become the property of the Company on the record date on 9 December 2026. Excess ordinary shares will then be sold at the Company’s expense by Vator Securities AB, whereby the shareholders concerned will receive their share of the sales proceeds. The reverse share split will be made automatically via Euroclear Sweden AB and shareholders do not need to take any action. Recalculation of terms and conditions for warrants series TO 15 and TO 16 As a result of the above reverse share split, there will, as previously communicated, be a recalculation in accordance with the terms and conditions of the Company’s warrants series TO 15 and TO 16 regarding the subscription price and the number of ordinary shares that each warrant entitles to subscribe for. The other terms and conditions for the warrants series TO 15 and TO 16 will remain unchanged, such as the time of exercise of the warrants etc., and the total number of outstanding warrants will not change as a result of the reverse share split and the recalculation. The new subscription price per ordinary share for warrants series TO 15 will correspond to seventy (70) percent of the volume-weighted average price of the Company’s ordinary share on Nasdaq Stockholm during the period from and including 16 December 2026 up to and including 4 January 2027, however not lower than the higher of (i) the quota value of the share of SEK 5 (previously SEK 0.005) or (ii) SEK 0.01. The subscription price will thus be the quota value of SEK 5 at the lowest. After the recalculation, the new number of ordinary shares that each warrant entitles to subscribe for amounts to 0.001 ordinary shares (previously one (1) ordinary share). Subscription cannot be made for part of an ordinary share, which means that one thousand (1,000) warrants series TO 15 will be required to subscribe for one (1) new ordinary share in the Company. Subscription of ordinary shares through utilization of warrants series TO 15 will take place during the period from and including 8 January 2027 up to and including 22 January 2027. The new subscription price per ordinary share for warrants series TO 16 will correspond to seventy (70) percent of the volume-weighted average price of the Company’s ordinary share on Nasdaq Stockholm during the period from and including 17 December 2027 up to and including 3 January 2028, however not lower than the higher of (i) the quota value of the share of SEK 5 (previously SEK 0.005) or (ii) SEK 0.01. The subscription price will thus be the quota value of SEK 5 at the lowest. After the recalculation, the new number of ordinary shares that each warrant entitles to subscribe for amounts to 0.001 ordinary shares (previously one (1) ordinary share). Subscription cannot be made for part of an ordinary share, which means that one thousand (1,000) warrants series TO 16 will be required to subscribe for one (1) new ordinary share in the Company. Subscription of ordinary shares through utilization of warrants of series TO 16 will take place during the period from and including 7 January 2028 up to and including 21 January 2028. For further information, please contact: Søren Bregenholt, CEO E-mail: soren.bregenholt@alligatorbioscience.com Phone: +46 (0) 46 540 82 00 The information was submitted for publication, through the agency of the contact person set out above, at 1 p.m. CET on 1 December 2026. About Alligator Bioscience Alligator is a biotechnology company with financial interests, through milestone payments and royalties on future sales, in two programmes: HLX22, an anti-HER2 monoclonal antibody being developed by Shanghai Henlius Biotech Inc., and mitazalimab, an anti-CD40 monoclonal antibody, including its derivatives, being developed by Biossil, Inc. Alligator also holds an interest in the antibody ALG.APV-527, co-developed with Aptevo Therapeutics Inc., as well as in the bispecific antibody format RUBY™. Alligator is listed on Nasdaq Stockholm (ATORX) and headquartered in Lund, Sweden. Attachments Alligator Bioscience determines record date for reverse share split of ordinary shares and reminds of the recalculation of warrants Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Alligator Bioscience determines record date for reverse share split of ordinary shares and reminds of the recalculation of warrants 2026-12-01 13:00:00 The board of directors of Alligator Bioscience AB (“Alligator Bioscience” or the “Company”) has resolved that the record date for the reverse share split of ordinary shares that was resolved upon at the extraordinary general meeting on 27 November 2026 shall be 9 December 2026.",
+          "On 27 November 2026, the extraordinary general meeting of Alligator Bioscience resolved on a reverse share split of ordinary shares, whereby one thousand (1,000) existing ordinary shares are consolidated into one (1) ordinary share.",
+          "At the extraordinary general meeting on 27 November 2026, it was also resolved on a directed issue (equalization issue) of 152 ordinary shares to achieve an even quota value after the completion of the reverse share split.",
+          "Through the reverse share split, the number of ordinary shares in the Company, which after the directed issue (equalization issue) amounts to a total of 3,568,107,000, is reduced to a total of 3,568,107."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 6321,
+      "company_profile": {
+        "totalRevenue": 915000,
+        "marketCap": 27474422,
+        "operatingMargins": -103.31038,
+        "totalCash": 41250000,
+        "totalDebt": 27780000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Alligator Bioscience AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ATORX.ST/",
+        "symbol": "ATORX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "The reverse share split also means that the quota value of the share increases from SEK 0.005 to SEK 5.",
+        "The new subscription price per ordinary share for warrants series TO 15 will correspond to seventy (70) percent of the volume-weighted average price of the Company’s ordinary share on Nasdaq Stockholm during the period from and including 16 December 2026 up to and including 4 January 2027, however not lower than the higher of (i) the quota value of the share of SEK 5 (previously SEK 0.005) or (ii) SEK 0.01.",
+        "The subscription price will thus be the quota value of SEK 5 at the lowest.",
+        "The new subscription price per ordinary share for warrants series TO 16 will correspond to seventy (70) percent of the volume-weighted average price of the Company’s ordinary share on Nasdaq Stockholm during the period from and including 17 December 2027 up to and including 3 January 2028, however not lower than the higher of (i) the quota value of the share of SEK 5 (previously SEK 0.005) or (ii) SEK 0.01.",
+        "The subscription price will thus be the quota value of SEK 5 at the lowest."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:41c2b5c0b413fa6b176ba451": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Stockholm Nordtech Group",
+      "title": "Nordtech Group",
+      "description": "",
+      "url": "https://mfn.se/all/a/stockholm-nordtech-group",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:41c2b5c0b413fa6b176ba451",
+      "detected_at": "2026-12-01T12:33:13.507911+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 755600000,
+        "marketCap": 4236542208,
+        "operatingMargins": 0.059559997,
+        "totalCash": 140500000,
+        "totalDebt": 130400000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Stockholm Nordtech Group AB",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NTECH.ST/",
+        "symbol": "NTECH.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:7eb4220a4db5d10e87f5294b": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Stockholm Nordtech Group",
+      "title": "Nordtech Group acquires Real – property management software for small and mid-sized property owners and managers",
+      "description": "",
+      "url": "https://mfn.se/a/stockholm-nordtech-group/nordtech-group-acquires-real-property-management-software-for-small-and-mid-sized-property-owners-and-managers",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:7eb4220a4db5d10e87f5294b",
+      "detected_at": "2026-12-01T12:33:14.398467+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
+      "risk": "Kontrollera köpeskilling och finansiering.",
+      "article_status": "ok",
+      "article_text": "Nordtech Group acquires Real – property management software for small and mid-sized property owners and managers 2026-12-01 13:00:00 Nordtech Group has acquired the Swedish software company Real. Its web-based property management system handles rent invoicing, leases and accounting for small and mid-sized property owners, property managers and housing cooperatives, and is used by more than 1,100 customers in Sweden. Every month, Real issues rent and fee notices, matches incoming payments against the bank and records them in the accounts. It is the process that drives customers' revenue and cash flow. The system also holds customers' leases, tenants and history, and is integrated with banks and accounting systems. Real was founded in 1991 and is headquartered in Degerfors. The system is built on long experience of how property management works in practice, from rent adjustments and cooperative fees to maintenance and service requests. The company has 10 employees. Real will continue to operate as an independent company within Nordtech's Business Platforms segment, which also includes Akribi, a financial system for Swedish public housing companies. “Real handles what lies at the core of every property owner's business: making sure rent is invoiced, paid and booked correctly every month. The company has built its position close to its customers over 35 years and continues to grow. That is exactly the kind of company we look for, and we look forward to supporting Stefan and the team in the next phase,” says Nils Bergman, CEO and co-founder of Nordtech. “For 35 years, we have built Real close to our customers. We were looking for a long-term owner where Real could continue as its own company, with the same team and the same way of working, and we found that in Nordtech. With their experience, we are well placed to take the next step in product and sales,” says Stefan Johansson, CEO of Real. Nordtech is acquiring all shares in Real anno 1991 AB. The agreement was signed and the transaction closed on December 1, 2026. The company's management and employees will remain in their roles following the transaction. Financial information Real is expected to generate net sales of approximately SEK 27 million in 2026, most of it recurring, with good profitability. The acquisition is expected to contribute positively to Nordtech's recurring revenue and earnings. Visit www.real.se for more information about the company. About Real Real offers a web-based property management system for small and mid-sized property owners, property managers and housing cooperatives. The company was founded in 1991, is headquartered in Degerfors and has more than 1,100 customers. For further information, please contact: Per Asplund, CFO and Deputy CEO, phone +46 8 502 353 12, per@nordtechgroup.com About Nordtech Nordtech acquires and accelerates Nordic B2B software companies that provide mission-critical solutions in niche verticals. The company’s diversified portfolio consists of 21 companies and is characterized by leading market positions, proven organic growth, recurring revenue streams, and strong cash flow generation. The portfolio is organized into the business segments Business Platforms, Operational Solutions, and Public Infrastructure. Nordtech is listed on Nasdaq Stockholm (ticker: NTECH). www.nordtechgroup.com Attachments Nordtech Group acquires Real – property management software for small and mid-sized property owners and managers Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Nordtech Group acquires Real – property management software for small and mid-sized property owners and managers 2026-12-01 13:00:00 Nordtech Group has acquired the Swedish software company Real.",
+          "Nordtech is acquiring all shares in Real anno 1991 AB.",
+          "Financial information Real is expected to generate net sales of approximately SEK 27 million in 2026, most of it recurring, with good profitability."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: It is the process that drives customers' revenue and cash flow.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3480,
+      "company_profile": {
+        "totalRevenue": 755600000,
+        "marketCap": 4236542208,
+        "operatingMargins": 0.059559997,
+        "totalCash": 140500000,
+        "totalDebt": 130400000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Stockholm Nordtech Group AB",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NTECH.ST/",
+        "symbol": "NTECH.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "It is the process that drives customers' revenue and cash flow.",
+        "Financial information Real is expected to generate net sales of approximately SEK 27 million in 2026, most of it recurring, with good profitability.",
+        "The acquisition is expected to contribute positively to Nordtech's recurring revenue and earnings.",
+        "The company’s diversified portfolio consists of 21 companies and is characterized by leading market positions, proven organic growth, recurring revenue streams, and strong cash flow generation."
+      ],
+      "contract_evidence": [
+        "The company has built its position close to its customers over 35 years and continues to grow.",
+        "“For 35 years, we have built Real close to our customers."
+      ],
+      "economic_evidence": [
+        "It is the process that drives customers' revenue and cash flow.",
+        "Financial information Real is expected to generate net sales of approximately SEK 27 million in 2026, most of it recurring, with good profitability.",
+        "The acquisition is expected to contribute positively to Nordtech's recurring revenue and earnings.",
+        "The company’s diversified portfolio consists of 21 companies and is characterized by leading market positions, proven organic growth, recurring revenue streams, and strong cash flow generation."
+      ],
+      "analysis_version": "2.3",
+      "news_type": "Förvärv",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:f6f8f102daf2ebed8ec11e10": {
+    "first_seen": "2026-12-01T12:33:57.529796+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Oncopeptides",
+      "title": "Oncopeptides files reimbursement dossier for Pepaxti in Germany, enabling immediate commercial availability in third-line myeloma",
+      "description": "",
+      "url": "https://mfn.se/a/oncopeptides/oncopeptides-files-reimbursement-dossier-for-pepaxti-in-germany-enabling-immediate-commercial-availability-in-third-line-myeloma",
+      "published": "2026-12-01 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:f6f8f102daf2ebed8ec11e10",
+      "detected_at": "2026-12-01T12:33:15.190730+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Oncopeptides files reimbursement dossier for Pepaxti in Germany, enabling immediate commercial availability in third-line myeloma 2026-12-01 11:15:00 STOCKHOLM — December 1, 2026 — Oncopeptides AB (publ) (Nasdaq Stockholm: ONCO), a biotech company focused on difficult-to-treat cancers, today announced that it has formally submitted the benefit assessment dossier for Pepaxti (melflufen) to the German Federal Joint Committee (Gemeinsamer Bundesausschuss, GBA). Following the European Commission’s approval in November, expanding Pepaxti’s indication into third-line multiple myeloma, German regulatory frameworks permit immediate access for third-line patients while formal benefit assessment and pricing discussions take place. The expanded marketing authorization allows Pepaxti, in combination with dexamethasone, to treat adult patients with multiple myeloma who have received at least two prior lines of therapy (third line and later) and whose disease is refractory to lenalidomide and their last line of therapy (excluding patients refractory to high-dose melphalan, in accordance with the approved label). Moving from fourth-line to third-line therapy eliminates the triple-class refractory requirement and effectively grows the addressable patient population and the expected treatment duration based on Phase 3 OCEAN trial data. This regulatory milestone reflects the European Medicines Agency’s and the European Commission’s recognition of Pepaxti’s clinical efficacy and positive benefit-risk profile in patients who have undergone fewer prior lines of therapy. “In the relapsing multiple myeloma setting, having an effective therapy that is non-cross-resistant with current standard of care regimens in early relapse and that does not rely on an intact immune system addresses a decisive clinical need,\" says Prof. Dr. med. Marc-Steffen Raab, Head of the Myeloma Center at Heidelberg University Hospital. “Many patients in third line face disease progression following modern immunotherapies or are ineligible for them due to immune exhaustion, comorbidities or frailty,” says Prof. Dr. med. Klaus Fenchel, Medical Director of the Outpatient Cancer Center for Hematology/Oncology and Coagulation Disorders in Saalfeld. “The ability to prescribe Pepaxti earlier provides clinicians with an essential tool both as a direct therapeutic solution and as a stabilizing bridge between treatment modalities.” Through commercial discipline and an optimized operating model, Oncopeptides continues to steer its German operations steadily toward country-level profitability. The number of prescribing hematologists and cancer centers continues to increase quarter-over-quarter across hospital and office-based settings. \"Filing our dossier in Germany marks the commercial activation of our broader European label,\" says Sofia Heigis, CEO of Oncopeptides . \"German healthcare legislation allows us to supply third-line patients immediately. Our medical and commercial teams are fully deployed to engage existing and new prescribers, leveraging our established infrastructure to scale efficiently and bring this differentiated treatment option to patients earlier in their disease course.\" As the multiple myeloma treatment landscape continues to evolve with the introduction of novel therapies in earlier lines, expanding Pepaxti into the third-line setting represents a logical step that ensures optimal clinical and commercial positioning within the German healthcare system. In addition, the ongoing prospective German real-world study, MARINA, which deepens engagement with office-based hematologists, is being amended to incorporate third-line patients in alignment with the newly approved EC label. For more information, including questions and answers for investors, please visit www.oncopeptides.com For more information, please contact: David Augustsson, Director of IR and Communications, Oncopeptides AB (publ) E-mail: ir@oncopeptides.com Cell phone: +46 76 229 38 68 About Oncopeptides Oncopeptides is a Swedish biotech company focusing on research, development and commercialization of targeted therapies for difficult-to-treat cancers. The company uses its proprietary Peptide Drug Conjugate platform (PDC) to develop compounds that rapidly and selectively deliver cytotoxic agents into cancer cells. Its flagship drug is currently being commercialized in Europe with partnership agreements for South Korea, the Middle East and Africa and elsewhere. Oncopeptides is also developing several new compounds based on its two proprietary technology platforms PDC and SPiKE. The company was founded in 2000, has about 70 employees with operations in Sweden, Germany, Austria, Spain and Italy. Oncopeptides is listed on Nasdaq Stockholm with the ticker ONCO. For more information see: www.oncopeptides.com About Pepaxti Pepaxti® (melphalan flufenamide, also called melflufen) has been granted Marketing Authorization, in the European Union, the EEA-countries Iceland, Lichtenstein and Norway, as well as in the UK. Pepaxti is indicated, in combination with dexamethasone, for the treatment of adult patients with multiple myeloma who have received at least two prior lines of therapies, whose disease is refractory to lenalidomide and the last line of therapy. For patients with a prior autologous stem cell transplantation, the time to progression should be at least 3 years from transplantation. Attachments Oncopeptides files reimbursement dossier for Pepaxti in Germany, enabling immediate commercial availability in third-line myeloma Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5559,
+      "company_profile": {
+        "totalRevenue": 103500000,
+        "marketCap": 670761280,
+        "operatingMargins": -1.78924,
+        "totalCash": 116837000,
+        "totalDebt": 140416000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Oncopeptides AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ONCO.ST/",
+        "symbol": "ONCO.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Following the European Commission’s approval in November, expanding Pepaxti’s indication into third-line multiple myeloma, German regulatory frameworks permit immediate access for third-line patients while formal benefit assessment and pricing discussions take place.",
+        "The expanded marketing authorization allows Pepaxti, in combination with dexamethasone, to treat adult patients with multiple myeloma who have received at least two prior lines of therapy (third line and later) and whose disease is refractory to lenalidomide and their last line of therapy (excluding patients refractory to high-dose melphalan, in accordance with the approved label).",
+        "For more information see: www.oncopeptides.com About Pepaxti Pepaxti® (melphalan flufenamide, also called melflufen) has been granted Marketing Authorization, in the European Union, the EEA-countries Iceland, Lichtenstein and Norway, as well as in the UK."
+      ],
+      "contract_evidence": [
+        "Moving from fourth-line to third-line therapy eliminates the triple-class refractory requirement and effectively grows the addressable patient population and the expected treatment duration based on Phase 3 OCEAN trial data.",
+        "For patients with a prior autologous stem cell transplantation, the time to progression should be at least 3 years from transplantation."
       ],
       "news_type": "Övrigt",
       "news_score": null,

@@ -363,9 +363,21 @@ def detailed_assessment(item, article, profile):
         (r'met (?:its |the )?primary endpoint|uppnådde primärt effektmått', 'Studieresultat', 'Positiv', 75, 'Uppnått primärt effektmått kan minska utvecklingsrisk.', 'Kontrollera säkerhet, effektstorlek och statistisk signifikans.'),
         (r'failed to meet (?:its |the )?primary endpoint|uppnådde inte primärt effektmått', 'Studieresultat', 'Negativ', 85, 'Missat primärt effektmått kan öka utvecklingsrisk.', 'Kontrollera studiedesign och fortsatta planer.'),
     ])
+    # Specific headline events take precedence over generic boilerplate.
+    specific = [
+        (r'(?:failed to meet|did not meet|missed|uppnådde inte|missade).{0,80}(?:primary endpoint|primär[at]? effektmått)', 'Studieresultat', 'Negativ', 90, 'Missat primärt effektmått ökar utvecklingsrisken.', 'Kontrollera sekundära effektmått och fortsatt utveckling.'),
+        (r'(?:positiva resultat|positive (?:top.line )?results|successful results).{0,100}(?:fas\s*(?:iii|3)|phase\s*(?:iii|3))|(?:fas\s*(?:iii|3)|phase\s*(?:iii|3)).{0,100}(?:positiva resultat|positive results|met (?:its |the )?primary endpoint)', 'Fas III-resultat', 'Positiv', 90, 'Positiva sena studieresultat kan minska utvecklingsrisk och öka kommersiell potential.', 'Kontrollera primärt effektmått, säkerhet, signifikans och regulatoriska steg.'),
+        (r'(?:receives?|received|obtains?|obtained|erhåller|erhållit|får|fått|approved for).{0,100}(?:nasdaq|listing|börsgranskning|börsnotering)|(?:nasdaq|spotlight).{0,80}(?:approval|godkännande|approved)', 'Börsgodkännande', 'Positiv', 75, 'Ett faktiskt börsgodkännande kan minska noteringsrisk eller frigöra värden.', 'Kontrollera om beskedet gäller bolaget eller ett intressebolag och ägarandelen.'),
+        (r'(?:fda|ema|läkemedelsverket).{0,60}(?:approves|has approved|godkänner|har godkänt)|(?:receives|erhåller|får).{0,60}(?:marketing authori[sz]ation|marknadsgodkännande)', 'Marknadsgodkännande', 'Positiv', 90, 'Marknadsgodkännande kan möjliggöra försäljning.', 'Kontrollera indikation, villkor och kommersiella rättigheter.'),
+        (r'(?:receives?|received|erhåller|får).{0,80}(?:grid offers?|grid connection|nätanslutning)', 'Nätanslutning', 'Positiv', 75, 'Nätanslutning kan minska projektets utvecklingsrisk.', 'Erbjudande är inte bindande intäkt; kontrollera villkor, investering och finansiering.'),
+        (r'(?:repurchases? of (?:own )?shares|repurchase of shares|återköp av (?:egna )?aktier).{0,100}(?:week|vecka|period)', 'Löpande återköp', 'Neutral', 20, 'Rutinrapportering av återköp ger normalt begränsad ny information.', 'Kontrollera om programmet ändrats.'),
+        (r'(?:appoints?|utser|tillsätter).{0,80}(?:ceo|vd)', 'VD-byte', 'Neutral', 30, 'Ledningsförändring utan fastställd direkt resultateffekt.', 'Kontrollera bakgrund och strategi.'),
+        (r'kallelse till|notice of (?:an )?(?:extraordinary|annual) general meeting|förändrat antal aktier och röster', 'Rutinmeddelande', 'Neutral', 15, 'Administrativ information.', 'Kontrollera eventuella materiella beslut.'),
+    ]
+    rules = specific + rules
     title_hits = [rule for rule in rules if re.search(rule[0], title)]
     body_hits = [rule for rule in rules if re.search(rule[0], body)]
-    matched = next((rule for rule in title_hits if rule in body_hits), None) or next(iter(title_hits), None)
+    matched = next(iter(title_hits), None)
     # Body-only matches are tentative; boilerplate can mention unrelated events.
     body_match = False
     if matched is None and body:
@@ -432,7 +444,7 @@ def detailed_assessment(item, article, profile):
                 risk += ' Inga tydliga ekonomiska avtalsuppgifter identifierades.'
         elif kind in ('Kapitalåterföring', 'Emission', 'Förvärv', 'Rapport') and economic_sentences:
             summary += ' Ekonomiskt underlag ur originaltexten: ' + economic_sentences[0][:350]
-    item['analysis_version'] = '2.1'
+    item['analysis_version'] = '2.2'
     return dict(news_type=kind, news_score=score, direction=direction,
                 importance='Hög' if score >= 70 else 'Medel' if score >= 50 else 'Låg eller osäker',
                 economic_case=case, risk=risk, summary_sv=summary,

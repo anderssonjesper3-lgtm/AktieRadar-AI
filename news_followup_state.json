@@ -7127,7 +7127,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -7338,7 +7338,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -7404,7 +7404,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9483,8 +9483,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9561,8 +9561,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9615,8 +9615,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9685,8 +9685,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9763,8 +9763,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9833,8 +9833,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9920,8 +9920,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -9994,8 +9994,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -10087,8 +10087,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 735.9,
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "age_minutes": 866.9,
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -10163,7 +10163,7 @@
     "observations": {
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
   },
@@ -10238,8 +10238,114 @@
     "observations": {
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-02T04:45:53.771219+00:00"
+        "checked_at": "2026-12-02T06:56:51.670621+00:00"
       }
     }
+  },
+  "NEWS:fb005411b8d8a66358b9e4ed": {
+    "first_seen": "2026-12-02T06:56:51.670621+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Linc",
+      "title": "Substansvärde 2026 11 30",
+      "description": "",
+      "url": "https://mfn.se/a/linc-ab/substansvarde-2026-11-30",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:fb005411b8d8a66358b9e4ed",
+      "detected_at": "2026-12-02T06:56:41.249879+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Substansvärde 2026 11 30 2026-12-02 07:00:00 Lincs substansvärde per den 30 november 2026 uppgick till 82,1 kr per aktie. Avkastningen på substansvärdet per aktie under månaden uppgick till 1,7%. Kapitalandel Aktiekurs (SEK) Verkligt värde (mkr) Kronor per aktie (SEK) Andel (%) Arcoma 27% 8,4 32,0 0,6 0,7% Cinclus Pharma 5% 13,5 31,3 0,5 0,7% C-RAD 10% 24,0 84,7 1,5 1,8% Egetis Therapeutics 4% 11,1 198,5 3,5 4,2% Flerie 0% 12,7 5,0 0,1 0,1% FluoGuide 7% 25,8 30,4 0,5 0,6% Initiator Pharma 20% 2,3 30,8 0,5 0,7% MedCap 20% 560,0 1 660,9 29,0 35,3% Medivir 12% 1,2 93,0 1,6 2,0% OncoZenge 7% 2,8 5,7 0,1 0,1% Oncoinvent 12% 70,4 52,7 0,9 1,1% OssDsign 12% 3,2 42,1 0,7 0,9% Sedana Medical 17% 8,5 140,8 2,5 3,0% Stille 23% 244,0 501,7 8,8 10,7% Noterade innehav 2 909,5 50,8 61,8% ACE Health 47% 25,0 0,4 0,5% Akiram Therapeutics 15% 20,0 0,3 0,4% Alder Therapeutics 47% 0,0 - 0,0% Animal Probiotics 20% 0,7 0,0 0,0% Epicyt Pharma 26% 2,4 0,0 0,1% Gesynta Pharma 9% 46,9 0,8 1,0% Linc Ägande 100% 0,0 0,0 0,0% Melius Pharma 32% 0,0 - 0,0% Ninex 50% 121,2 2,1 2,6% nWise Ägare 50% 23,0 0,4 0,5% Oncorena 30% 145,5 2,5 3,1% Sciety 6% 12,7 0,2 0,3% Sixera Pharma 15% 0,0 - 0,0% Synartro 34% 34,3 0,6 0,7% Zalvac 20% 15,8 0,3 0,3% Onoterade innehav 447,7 7,8 9,5% Övriga tillgångar och skulder 1 350,8 23,6 28,7% Substansvärde 4 708,0 82,1 100,0% Kontakter Karl Tobieson, VD +46 (0)70 935 85 74 karl.tobieson@linc.se Thomas Bergh, CFO +46 (0 )72 231 45 00 thomas.bergh@linc.se Om Linc Linc investerar i produktorienterade bolag inom den Nordiska Life Science industrin. Vi investerar i och utvecklar främst små och medelstora produktorienterade life science-bolag inom Medicinteknik och Läkemedel. Investeringarna görs i såväl privata som publika bolag och i forsknings- respektive verksamhetsdrivande bolag. Typiskt sett sker investeringar inom läkemedelsutveckling i en tidigare fas jämfört med investeringar inom medicinteknik. Linc är en aktiv och långsiktig ägare med ett brett industriellt nätverk för att stötta portföljbolagen. Vi arbetar tillsammans med ledning, grundare och styrelse för att realisera den inneboende potential som finns i bolaget, har ambitiösa planer för vidareutveckling och expansion och deltar aktivt i valberedningsarbetet. Bifogade filer Substansvärde 2026 11 30 Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2304,
+      "company_profile": {
+        "totalRevenue": 71858000,
+        "marketCap": 4300453888,
+        "operatingMargins": 0.86853,
+        "totalCash": 65589000,
+        "totalDebt": 0,
+        "industry": "Asset Management",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Linc AB",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/LINC.ST/",
+        "symbol": "LINC.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Kapitalandel Aktiekurs (SEK) Verkligt värde (mkr) Kronor per aktie (SEK) Andel (%) Arcoma 27% 8,4 32,0 0,6 0,7% Cinclus Pharma 5% 13,5 31,3 0,5 0,7% C-RAD 10% 24,0 84,7 1,5 1,8% Egetis Therapeutics 4% 11,1 198,5 3,5 4,2% Flerie 0% 12,7 5,0 0,1 0,1% FluoGuide 7% 25,8 30,4 0,5 0,6% Initiator Pharma 20% 2,3 30,8 0,5 0,7% MedCap 20% 560,0 1 660,9 29,0 35,3% Medivir 12% 1,2 93,0 1,6 2,0% OncoZenge 7% 2,8 5,7 0,1 0,1% Oncoinvent 12% 70,4 52,7 0,9 1,1% OssDsign 12% 3,2 42,1 0,7 0,9% Sedana Medical 17% 8,5 140,8 2,5 3,0% Stille 23% 244,0 501,7 8,8 10,7% Noterade innehav 2 909,5 50,8 61,8% ACE Health 47% 25,0 0,4 0,5% Akiram Therapeutics 15% 20,0 0,3 0,4% Alder Therapeutics 47% 0,0 - 0,0% Animal Probiotics 20% 0,7 0,0 0,0% Epicyt Pharma 26% 2,4 0,0 0,1% Gesynta Pharma 9% 46,9 0,8 1,0% Linc Ägande 100% 0,0 0,0 0,0% Melius Pharma 32% 0,0 - 0,0% Ninex 50% 121,2 2,1 2,6% nWise Ägare 50% 23,0 0,4 0,5% Oncorena 30% 145,5 2,5 3,1% Sciety 6% 12,7 0,2 0,3% Sixera Pharma 15% 0,0 - 0,0% Synartro 34% 34,3 0,6 0,7% Zalvac 20% 15,8 0,3 0,3% Onoterade innehav 447,7 7,8 9,5% Övriga tillgångar och skulder 1 350,8 23,6 28,7% Substansvärde 4 708,0 82,1 100,0% Kontakter Karl Tobieson, VD +46 (0)70 935 85 74 karl.tobieson@linc.se Thomas Bergh, CFO +46 (0 )72 231 45 00 thomas.bergh@linc.se Om Linc Linc investerar i produktorienterade bolag inom den Nordiska Life Science industrin."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:ebf4ed5f8fb967cf4f292249": {
+    "first_seen": "2026-12-02T06:56:51.670621+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Hansa Biopharma",
+      "title": "Hansa Biopharma: Towards US launch – initiating coverage",
+      "description": "",
+      "url": "https://mfn.se/a/carnegie/hansa-biopharma-towards-us-launch-initiating-coverage",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:ebf4ed5f8fb967cf4f292249",
+      "detected_at": "2026-12-02T06:56:40.663061+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Hansa Biopharma: Towards US launch – initiating coverage 2026-12-02 07:02:00 DNB Carnegie has published a new commissioned research report initiating coverage on Hansa Biopharma. To access the full report and subscribe to future updates, visit https://access.dnbcarnegie.com/companies/1211 Information This is a press release from DNB Carnegie. For information about DNB Carnegie commissioned research, see https://access.dnbcarnegie.com/ , or contact our commissioned research team at cr@dnbcarnegie.se . About Us DNB Carnegie is the leading and independent Nordic investment and private bank. Our operations within Corporate Finance, Securities and Research, Private Banking and Wealth Management are among the market leaders within their respective sectors. Together, they build an unbeatable combination of integrated knowledge, guiding our clients towards better business. DNB Carnegie operates in six countries and has more than 800 employees. Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 959,
+      "company_profile": {
+        "totalRevenue": 301641984,
+        "marketCap": 4681511424,
+        "operatingMargins": -1.95307,
+        "totalCash": 1337185024,
+        "totalDebt": 948283008,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Hansa Biopharma AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/HNSA.ST/",
+        "symbol": "HNSA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
   }
 }

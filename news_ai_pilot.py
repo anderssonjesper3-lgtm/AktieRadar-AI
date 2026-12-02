@@ -379,7 +379,15 @@ def detailed_assessment(item, article, profile):
         (r'(?:loses|lost|termination of|terminated|förlorar|förlorat|uppsägning av).{0,80}(?:contract|avtal|order)', 'Förlorat avtal', 'Negativ', 80, 'Risk för lägre framtida intäkter.', 'Kontrollera avtalsvärde och ersättningsaffärer.'),
         (r'insolvency|files for bankruptcy|ansöker om konkurs|företagsrekonstruktion', 'Finansiell kris', 'Negativ', 95, 'Allvarlig finansieringsrisk.', 'Handelsstopp och extrem volatilitet kan förekomma.'),
     ]
-    rules = negative + specific + rules
+    expanded = [
+        (r'höjer (?:utsikterna|prognosen)|upgrades? (?:the )?outlook|raises? (?:its )?(?:full.year )?outlook', 'Prognoshöjning', 'Positiv', 85, 'Höjda utsikter kan stödja värderingen.', 'Kontrollera tidigare prognos och omfattning.'),
+        (r'(?:has gained|gains|granted|receives|obtains).{0,60}marketing approval|(?:får|erhåller|beviljas).{0,60}marknadsgodkännande', 'Marknadsgodkännande', 'Positiv', 85, 'Godkännande kan möjliggöra försäljning.', 'Kontrollera marknadens storlek och rättigheter.'),
+        (r'(?:signs?|tecknar|ingår|får).{0,100}(?:contract|avtal|order).{0,80}(?:sek|msek|usd|miljoner|million)|(?:signs?|tecknar).{0,100}(?:sek|msek|usd|miljoner|million).{0,80}(?:contract|avtal|order)', 'Order', 'Positiv', 70, 'Kommersiellt avtal med angivet belopp.', 'Kontrollera bindande värde, löptid och marginal.'),
+        (r'(?:launches|lanserar|release[sd]?).{0,100}(?:product|tracker|solution|lösning|produkt)', 'Produktlansering', 'Positiv', 55, 'Ny produkt kan ge framtida försäljning.', 'Intäkt och efterfrågan ännu ej fastställda.'),
+        (r'(?:study|studie).{0,100}(?:superior performance|överlägsen prestanda)', 'Studieresultat', 'Positiv', 65, 'Jämförande studieresultat kan stödja konkurrenskraften.', 'Kontrollera studiedesign och kommersiell effekt.'),
+        (r'acquires|to acquire|förvärvar', 'Förvärv', 'Blandad', 60, 'Strategiskt förvärv kan ändra bolagets intäkter och risk.', 'Kontrollera pris, finansiering och lönsamhet.'),
+    ]
+    rules = negative + specific + expanded + rules
     title_hits = [rule for rule in rules if re.search(rule[0], title)]
     body_hits = [rule for rule in rules if re.search(rule[0], body)]
     matched = next(iter(title_hits), None)
@@ -456,7 +464,7 @@ def detailed_assessment(item, article, profile):
                 risk += ' Inga tydliga ekonomiska avtalsuppgifter identifierades.'
         elif kind in ('Kapitalåterföring', 'Emission', 'Förvärv', 'Rapport') and economic_sentences:
             summary += ' Ekonomiskt underlag ur originaltexten: ' + economic_sentences[0][:350]
-    item['analysis_version'] = '2.3'
+    item['analysis_version'] = '2.4'
     return dict(news_type=kind, news_score=score, direction=direction,
                 importance='Hög' if score >= 70 else 'Medel' if score >= 50 else 'Låg eller osäker',
                 economic_case=case, risk=risk, summary_sv=summary,

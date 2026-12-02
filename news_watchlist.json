@@ -907,8 +907,33 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-02",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://www.biogaiagroup.com/wp-content/uploads/2026/03/BioGaia-Annual-and-Sustainability-Report-2025.pdf#page=149",
+          "https://www.biogaiagroup.com/press/biogaia-ab-interim-report-january-june-2026"
+        ],
+        "note": "Note 14 lists 14 direct and two indirect subsidiaries at 2025 year end; Pharma 96%, others 100%. New Sciences spelling confirmed by annual report p7 and official July 17 2026 interim release explicitly naming it as subsidiary (note 14 uses singular Science). Other individual ownership after year end not independently confirmed. Sweden and Netherlands direct markets are part of parent, not separate subsidiaries per p6."
+      },
+      "subsidiaries": [
+        "BioGaia Biologics Inc.",
+        "TriPac AB",
+        "CapAble AB",
+        "BioGaia Pharma AB",
+        "BioGaia Japan Inc.",
+        "BioGaia Invest AB",
+        "BioGaia UK Limited",
+        "BioGaia Finland OY",
+        "BioGaia Probiotics Canada Inc.",
+        "BioGaia Australia PTY LTD",
+        "BioGaia France S.A.S",
+        "BioGaia Germany GmbH",
+        "BioGaia New Sciences AB",
+        "BioGaia Production AB",
+        "Nutraceutics Inc.",
+        "BioGaia USA Inc."
+      ]
     },
     {
       "name": "BioInvent",

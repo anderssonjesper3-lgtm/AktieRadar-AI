@@ -12058,9 +12058,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 52.7,
-        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-02T16:30:00+01:00",
+        "age_minutes": 34.5,
+        "interval_minutes": 5,
+        "change_pct": 1.62,
+        "relative_volume": 0.91,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -12500,7 +12518,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
       }
     }
   },
@@ -12972,7 +12990,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T16:55:00+01:00",
+        "age_minutes": 9.5,
+        "interval_minutes": 5,
+        "change_pct": 1.22,
+        "relative_volume": 0.26,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:12943e695d027407fdb98634": {
     "first_seen": "2026-12-02T13:52:40.073311+00:00",
@@ -13044,7 +13086,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T16:35:00+01:00",
+        "age_minutes": 29.5,
+        "interval_minutes": 5,
+        "change_pct": -1.07,
+        "relative_volume": 0.61,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:08116f3c0487690e5beb0807": {
     "first_seen": "2026-12-02T13:52:40.073311+00:00",
@@ -13104,7 +13170,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T16:45:00+01:00",
+        "age_minutes": 19.5,
+        "interval_minutes": 5,
+        "change_pct": -1.06,
+        "relative_volume": 4.13,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:abe0ea961924b3844e6b54a0": {
     "first_seen": "2026-12-02T13:52:40.073311+00:00",
@@ -13158,7 +13248,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T17:00:00+01:00",
+        "age_minutes": 4.5,
+        "interval_minutes": 5,
+        "change_pct": 16.0,
+        "relative_volume": 0.01,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:6d3e284336a86fa98fa752e2": {
     "first_seen": "2026-12-02T13:52:40.073311+00:00",
@@ -13210,7 +13324,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T17:00:00+01:00",
+        "age_minutes": 4.5,
+        "interval_minutes": 5,
+        "change_pct": 1.85,
+        "relative_volume": 0.24,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:77cf53f04ab78d7905a3f2b9": {
     "first_seen": "2026-12-02T13:52:40.073311+00:00",
@@ -13264,7 +13402,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T17:00:00+01:00",
+        "age_minutes": 4.5,
+        "interval_minutes": 5,
+        "change_pct": 16.0,
+        "relative_volume": 0.01,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:5b43c16d1f4bc2e1890f988d": {
     "first_seen": "2026-12-02T13:52:40.073311+00:00",
@@ -13317,6 +13479,436 @@
       "news_score": null,
       "confidence": "Låg",
       "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T17:00:00+01:00",
+        "age_minutes": 4.5,
+        "interval_minutes": 5,
+        "change_pct": 1.85,
+        "relative_volume": 0.24,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T16:04:32.691661+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:d7cff92afdc12d30cce86b89": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "RISKNYHET",
+      "company": "Infant Bacterial Therapeutics",
+      "title": "IBT offentliggör informationsdokument avseende företrädesemission",
+      "description": "",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-offentliggor-informationsdokument-avseende-foretradesemission",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:d7cff92afdc12d30cce86b89",
+      "detected_at": "2026-12-02T16:03:55.156086+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "risk": "Kontrollera rabatt, utspädning och kapitalbehov.",
+      "article_status": "ok",
+      "article_text": "IBT offentliggör informationsdokument avseende företrädesemission 2026-12-02 15:36:00 Infant Bacterial Therapeutics AB (publ) (”IBT” eller ”Bolaget”) offentliggör informationsdokument avseende Bolagets nyemission av aktier av serie A och serie B med företrädesrätt för Bolagets aktieägare om högst cirka 154 MSEK, som beslutades av styrelsen den 24 november 2026 med stöd av bemyndigande från årsstämman den 7 maj 2026 (”Företrädesemissionen”). Informationsdokumentet har registrerats hos Finansinspektionen och finns tillgängligt på Bolagets hemsida. Informationsdokument Bolaget har upprättat ett informationsdokument avseende Företrädesemissionen och upptagande till handel av de aktier som ges ut i Företrädesemissionen, i enlighet med artikel 1.4 db och artikel 1.5 ba i Europaparlamentets och rådets förordning (EU) 2017/1129 av den 14 juni 2017 om prospekt som ska offentliggöras när värdepapper erbjuds till allmänheten eller tas upp till handel på en reglerad marknad, och om upphävande av direktiv 2003/71/EG (” Prospektförordningen ” respektive ” Informationsdokumentet ”). Informationsdokumentet har upprättats i enlighet med kraven i Bilaga IX till Prospektförordningen. Informationsdokumentet utgör inte ett prospekt och har inte granskats eller godkänts av Finansinspektionen. IBT meddelar idag att Informationsdokumentet har registrerats hos Finansinspektionen och finns tillgängligt på Bolagets hemsida, www.ibtherapeutics.com, och på www.dnbcarnegie.se. Preliminär tidplan för Företrädesemissionen Nedanstående tidplan är preliminär och kan komma att ändras. Sista dag för handel i Bolagets aktie inklusive rätt att erhålla teckningsrätter 27 november 2026 Första dag för handel i Bolagets aktie exklusive rätt att erhålla teckningsrätter 30 november 2026 Avstämningsdag för deltagande i Företrädesemissionen med företrädesrätt 1 december 2026 Offentliggörande av Informationsdokumentet 2 december 2026 Handel med teckningsrätter (serie B) 3 december – 14 december 2026 Teckningsperiod 3 december – 17 december 2026 Handel med betalda tecknade aktier (BTA) (serie B) 3 december – 23 december 2026 Offentliggörande av utfall i Företrädesemissionen 21 december 2026 Rådgivare I samband med Företrädesemissionen har Bolaget anlitat DNB Carnegie Investment Bank AB (publ) som Sole Global Coordinator och Sole Bookrunner samt Advokatfirman Vinge KB som legal rådgivare. För mer information kontakta Staffan Strömberg, VD Telefon: +46 76 219 37 38 Email: info@ibtherapeutics.com Informationen lämnades, genom ovanstående kontaktpersons försorg, för offentliggörande den 2 december 2026, kl. 15:36CET. Om IBT IBT är ett svenskt läkemedelsföretag som utvecklar läkemedel som påverkar spädbarns mikrobiom för att förebygga eller behandla sällsynta sjukdomar som drabbar för tidigt födda barn. Huvudkandidaten IBP-9414 innehåller Lactobacillus reuteri, en human bakteriestam som återfinns naturligt i bröstmjölk, och har som ambition att bli världens första godkända levande bakteriella läkemedel (Live Bacterial Product), ett läkemedel för att minska risken för dödlighet hos för tidigt födda barn. Viktig information Offentliggörande, publicering eller distribution av detta pressmeddelande kan i vissa jurisdiktioner vara föremål för restriktioner. Mottagare av detta pressmeddelande i de jurisdiktioner där detta pressmeddelande har offentliggjorts eller distribuerats bör informera sig om och följa sådana restriktioner. Mottagaren av detta pressmeddelande ansvarar för att använda detta pressmeddelande och informationen häri i enlighet med tillämpliga regler i respektive jurisdiktion. Informationen i detta pressmeddelande innehåller eller utgör inte ett erbjudande om att förvärva, teckna eller på annat sätt handla med aktier eller andra värdepapper i IBT. Inga åtgärder har vidtagits eller kommer att vidtas för att tillåta ett erbjudande till allmänheten i någon annan jurisdiktion än Sverige. Detta pressmeddelande utgör inte en rekommendation rörande någon investerares beslut avseende Företrädesemissionen. Varje investerare eller framtida investerare bör genomföra sin egen undersökning, analys och bedömning av verksamheten samt data som beskrivs i detta pressmeddelande och offentligt tillgänglig information. Priset och värdet på värdepapper kan såväl minska som öka. Historiska resultat är inte en indikator på framtida resultat. Detta pressmeddelande är inte ett prospekt enligt definitionen i Prospektförordningen och har inte blivit godkänt av någon tillsynsmyndighet i någon jurisdiktion. Detta pressmeddelande varken identifierar eller försöker att identifiera risker (direkta eller indirekta) som kan vara kopplade till en investering i aktier eller andra värdepapper i IBT. Inget prospekt kommer att upprättas i samband med Företrädesemissionen. IBT har upprättat och publicerat Informationsdokumentet i enlighet med artikel 1.4 db och artikel 1.5 ba i Prospektförordningen i den form som föreskrivs av Bilaga IX i Prospektförordningen. Informationen i detta pressmeddelande är endast till för att beskriva bakgrunden till Företrädesemissionen och gör inget anspråk på att vara fullständig eller uttömmande. Ingen försäkran lämnas med anledning av informationen i detta pressmeddelande avseende dess noggrannhet eller fullständighet. Informationen i detta pressmeddelande får inte offentliggöras, publiceras, kopieras, reproduceras eller distribueras, direkt eller indirekt, helt eller delvis, i eller till USA, Australien, Kanada, Nya Zeeland, Hongkong, Japan, Schweiz, Singapore, Sydafrika, Sydkorea, Ryssland, Belarus eller någon annan jurisdiktion där en sådan åtgärd är olaglig, där en sådan åtgärd är föremål för legala restriktioner eller skulle kräva ytterligare registrering eller andra åtgärder utöver de som följer av svensk lag. Handlingar i strid med dessa restriktioner kan bryta mot tillämplig värdepapperslagstiftning. Inga aktier eller andra värdepapper i IBT har blivit registrerade, och inga aktier eller andra värdepapper kommer att registreras, enligt den vid var tid gällande United States Securities Act från 1933 (” Securities Act ”) eller värdepapperslagstiftningen i någon stat eller annan jurisdiktion i USA och inga aktier eller andra värdepapper kommer att erbjudas, säljas eller på annat sätt överföras, direkt eller indirekt, i eller till USA, förutom under ett tillämpligt undantag från, eller i en transaktion som inte är föremål för, registreringskrav enligt Securities Act och i enlighet med värdepapperslagstiftningen i relevant stat eller annan jurisdiktion i USA. Inom det Europeiska ekonomiska samarbetsområdet (” EES ”) erbjuds inte aktier eller andra värdepapper (” Värdepapper ”) till allmänheten i något annat land än Sverige. I andra EU-medlemsstater, ska ett sådant erbjudande av Värdepapper bara göras i enlighet med Prospektförordningen. I andra EES-medlemsstater, som har implementerat Prospektförordningen i sin nationella lagstiftning, ska ett erbjudande av Värdepapper bara göras i enlighet med tillämpligt undantag i Prospektförordningen och/eller i enlighet med ett tillämpligt undantag under en relevant nationell implementeringsåtgärd. I andra EES-medlemsstater som inte har implementerat Prospektförordningen i sin nationella lagstiftning, får ett erbjudande av Värdepapper endast göras i enlighet med ett tillämpligt undantag i nationell lag. I Storbritannien, är detta dokument och annat material i förhållande till Värdepapperna som är beskrivna häri, endast distribuerade till, och endast riktat till, och någon investering eller investeringsåtgärd till vilket detta dokument relaterar är endast tillgängligt, och kommer endast att vara avsedd för, ”kvalificerade investerare” (i enlighet med Storbritanniens version av Prospektförordningen vilken är en del av brittisk lag till följd av European Union (Withdrawal) Act 2018) som är (i) personer som har professionell erfarenhet i ämnen relaterade till investeringar som faller inom definitionen ”investment professionals” i artikel 19(5) av Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (” Order ”), (ii) enheter med hög nettoförmögenhet etc. som faller inom artikel 49(2)(a) till (d) av Ordern, eller (iii) sådana andra personer till vilka sådana investeringar eller investeringsaktiviteter lagligt kan göras tillgängliga enligt Ordern (alla sådana personer refereras tillsammans till som ”relevanta personer”). I Storbritannien, är alla investeringar eller investeringsaktiviteter till vilka denna kommunikation relaterar till endast tillgänglig för, och kommer endast att avse, relevanta personer. Personer som inte är relevanta personer ska inte vidta några åtgärder med detta pressmeddelande som grund och ska inte agera eller förlita sig på det. I Schweiz tillhandahålls detta dokument, och allt annat material avseende de Värdepapper som beskrivs häri, uteslutande till Bolagets aktieägare i Schweiz som är personligen kända för Bolaget, vilka uppgår till färre än 500 investerare, med stöd av undantaget enligt artikel 36.1 b i den schweiziska lagen om finansiella tjänster (FinSA). Ingen annan person i Schweiz får utöva teckningsrätter eller teckna nya aktier. Denna information har inte granskats eller godkänts av ett schweiziskt granskningsorgan enligt artikel 51 i FinSA och har inte offentliggjorts och kommer inte att offentliggöras eller på annat sätt göras tillgänglig för allmänheten i Schweiz. I Australien tillhandahålls detta dokument, och allt annat material avseende de Värdepapper som beskrivs häri, endast till personer till vilka ett erbjudande av Värdepapperna kan göras utan att ett prospekt eller annan form av informationsdokument, i enlighet med avsnitt 708 i australiensiska Corporations Act 2001 (Cth) (” Corporations Act ”), behöver upprättas. I synnerhet gäller följande: (1) inget erbjudande lämnas och inga ansökningar kommer att tillåtas såvitt avser utgivande, försäljning eller förvärv av värdepapper (inklusive ett erbjudande eller en inbjudan som tas emot av person i Australien); och (2) varken detta dokument eller något annat material eller annonsering avseende Företrädesemissionen kommer att distribueras eller publiceras i Australien, om inte såvitt avser (1) eller (2), (i) det minsta sammanlagda vederlag som ska betalas av varje mottagare eller tecknare är minst 500 000 AUD (eller motsvarande belopp i annan valuta, i båda fallen utan hänsyn till medel som lånats av den som lämnar erbjudandet eller dess närstående) eller att erbjudandet i övrigt inte kräver information till investerare enligt del 6D.2 eller kapitel 7 i Corporations Act, (ii) erbjudandet eller distribution av detta dokument inte riktas till en ”retail client” enligt avsnitt 761G i Corporations Act och (iii) sådan åtgärd är förenlig med alla tillämpliga lagar, förordningar och direktiv i förhållande till erbjudandet och distributionen av detta dokument och kräver inte att något dokument inlämnas till, eller registreras av, Australian Securities & Investments Commission (” ASIC ”) eller någon tillsynsmyndighet i Australien. Följaktligen är detta dokument inte, och är inte avsett att vara, ett prospekt eller någon annan form av informationsdokument i enlighet med Corporations Act som måste inlämnas till ASIC. Detta dokument innehåller därför inte, och behöver inte innehålla, all sådan information som skulle finnas i ett prospekt eller annan form av informationsdokument enligt Corporations Act. Värdepapper som ges ut i Företrädesemissionen får inte erbjudas till försäljning (eller överföras, tilldelas eller på annat sätt transfereras) till någon person som befinner sig eller är bosatt i Australien under minst 12 månader efter utgivandet av sådana värdepapper, förutom under omständigheter där personen är en sådan person till vilken ett informations- eller ett produktinformationsdokument inte behöver lämnas enligt kapitel 6D eller kapitel 7 i Corporations Act. DNB Carnegie Investment Bank AB (publ) agerar exklusivt för Bolaget och ingen annan i samband med Företrädesemissionen, innehållet i detta pressmeddelande och i andra frågor som beskrivs i detta pressmeddelande. DNB Carnegie Investment Bank AB (publ) kommer inte att betrakta någon annan person som sina klienter i relation till Företrädesemissionen, innehållet i detta pressmeddelande och andra frågor som beskrivs i detta pressmeddelande och kommer inte att vara ansvarig gentemot någon (inklusive tecknare) annan än Bolaget för att tillhandahålla det skydd som ges till sina kunder eller för att ge råd till någon annan person i samband med Företrädesemissionen, innehållet i detta pressmeddelande eller andra frågor som hänvisas till i detta pressmeddelande. DNB Carnegie Investment Bank AB (publ) och deras dotterbolag kan ha deltagit i transaktioner med och tillhandahållit olika affärsbanker, investeringsbanker, finansiell rådgivningstransaktioner och tjänster i den ordinarie verksamheten med Bolaget och/eller dess dotterbolag för vilka de skulle ha fått sedvanliga avgifter och provisioner. DNB Carnegie Investment Bank AB (publ) och deras respektive dotterbolag kan tillhandahålla sådana tjänster till Bolaget och/eller dess dotterbolag i framtiden. Observera att en investering i Bolaget är föremål för reglering enligt lagen (2023:560) om granskning av utländska direktinvesteringar, som kräver att investerare, under vissa förutsättningar, anmäler sin investering och erhåller godkännande från Inspektionen för strategiska produkter. Investerare bör själva bedöma om en anmälningsplikt föreligger innan de fattar något investeringsbeslut. Eftersom IBT anses bedriva skyddsvärd verksamhet enligt lagen (2023:560) om granskning av utländska direktinvesteringar kan vissa investeringar i Företrädesemissionen förutsätta prövning av Inspektionen för strategiska produkter. Framåtriktade uttalanden Detta pressmeddelande innehåller framåtriktade uttalanden som återspeglar Bolagets avsikter, bedömningar eller förväntningar avseende Bolagets framtida resultat, finansiella ställning, likviditet, utveckling, utsikter, förväntad tillväxt, strategier och möjligheter samt de marknader inom vilka Bolaget är verksamt. Framåtriktade uttalanden är uttalanden som inte avser historiska fakta och kan identifieras av att de innehåller uttryck som ”anser”, ”förväntar”, ”förutser”, ”avser”, ”uppskattar”, ”kommer”, ”kan”, ”förutsätter”, ”bör”, ”skulle kunna” och, i varje fall, negationer därav, eller liknande uttryck. De framåtriktade uttalandena i detta pressmeddelande är baserade på olika antaganden, vilka i flera fall baseras på ytterligare antaganden. Även om Bolaget anser att de antaganden som reflekteras i dessa framåtriktade uttalanden är rimliga, kan det inte garanteras att de kommer att infalla eller att de är korrekta. Då dessa antaganden baseras på antaganden eller uppskattningar och är föremål för risker och osäkerheter kan det faktiska resultatet eller utfallet, av många olika anledningar, komma att avvika väsentligt från vad som framgår av de framåtriktade uttalandena. Sådana risker, osäkerheter, eventualiteter och andra väsentliga faktorer kan medföra att den faktiska händelseutvecklingen avviker väsentligt från de förväntningar som uttryckligen eller underförstått anges i detta pressmeddelande genom de framåtriktade uttalandena. Bolaget garanterar inte att de antaganden som ligger till grund för de framåtriktade uttalandena i detta pressmeddelande är korrekta och tar inte heller på sig något ansvar för den framtida riktigheten av de åsikter som uttrycks i detta pressmeddelande eller någon skyldighet att uppdatera eller revidera uttalanden i detta pressmeddelande för att återspegla efterföljande händelser. Läsare av pressmeddelandet bör inte opåkallat förlita sig på de framåtriktade uttalandena i detta pressmeddelande. Den information, de uppfattningar och framåtriktade uttalanden som uttryckligen eller underförstått framgår häri lämnas endast per dagen för detta pressmeddelande och kan komma att förändras utan förvarning. Varken Bolaget eller någon annan åtar sig att se över, uppdatera, bekräfta eller offentligt meddela någon revidering av något framåtriktat uttalande för att återspegla händelser som inträffar eller omständigheter som förekommer avseende innehållet i detta pressmeddelande, såtillvida det inte krävs enligt lag eller Nasdaq Stockholms regelverk för emittenter. Bifogade filer IBT offentliggör informationsdokument avseende företrädesemission IBT Bilaga IX (2 December 2026) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "IBT offentliggör informationsdokument avseende företrädesemission 2026-12-02 15:36:00 Infant Bacterial Therapeutics AB (publ) (”IBT” eller ”Bolaget”) offentliggör informationsdokument avseende Bolagets nyemission av aktier av serie A och serie B med företrädesrätt för Bolagets aktieägare om högst cirka 154 MSEK, som beslutades av styrelsen den 24 november 2026 med stöd av bemyndigande från årsstämman den 7 maj 2026 (”Företrädesemissionen”).",
+          "Informationsdokument Bolaget har upprättat ett informationsdokument avseende Företrädesemissionen och upptagande till handel av de aktier som ges ut i Företrädesemissionen, i enlighet med artikel 1.4 db och artikel 1.5 ba i Europaparlamentets och rådets förordning (EU) 2017/1129 av den 14 juni 2017 om prospekt som ska offentliggöras när värdepapper erbjuds till allmänheten eller tas upp till handel på en reglerad marknad, och om upphävande av direktiv 2003/71/EG (” Prospektförordningen ” respektive ” Informationsdokumentet ”).",
+          "Sista dag för handel i Bolagets aktie inklusive rätt att erhålla teckningsrätter 27 november 2026 Första dag för handel i Bolagets aktie exklusive rätt att erhålla teckningsrätter 30 november 2026 Avstämningsdag för deltagande i Företrädesemissionen med företrädesrätt 1 december 2026 Offentliggörande av Informationsdokumentet 2 december 2026 Handel med teckningsrätter (serie B) 3 december – 14 december 2026 Teckningsperiod 3 december – 17 december 2026 Handel med betalda tecknade aktier (BTA) (serie B) 3 december – 23 december 2026 Offentliggörande av utfall i Företrädesemissionen 21 december ",
+          "Informationen i detta pressmeddelande innehåller eller utgör inte ett erbjudande om att förvärva, teckna eller på annat sätt handla med aktier eller andra värdepapper i IBT."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 16430,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 929528000,
+        "operatingMargins": 0.0,
+        "totalCash": 82133000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Infant Bacterial Therapeutics AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
+        "symbol": "IBT-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "IBT offentliggör informationsdokument avseende företrädesemission 2026-12-02 15:36:00 Infant Bacterial Therapeutics AB (publ) (”IBT” eller ”Bolaget”) offentliggör informationsdokument avseende Bolagets nyemission av aktier av serie A och serie B med företrädesrätt för Bolagets aktieägare om högst cirka 154 MSEK, som beslutades av styrelsen den 24 november 2026 med stöd av bemyndigande från årsstämman den 7 maj 2026 (”Företrädesemissionen”).",
+        "I Storbritannien, är detta dokument och annat material i förhållande till Värdepapperna som är beskrivna häri, endast distribuerade till, och endast riktat till, och någon investering eller investeringsåtgärd till vilket detta dokument relaterar är endast tillgängligt, och kommer endast att vara avsedd för, ”kvalificerade investerare” (i enlighet med Storbritanniens version av Prospektförordningen vilken är en del av brittisk lag till följd av European Union (Withdrawal) Act 2018) som är (i) personer som har professionell erfarenhet i ämnen relaterade till investeringar som faller inom definitionen ”investment professionals” i artikel 19(5) av Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (” Order ”), (ii) enheter med hög nettoförmögenhet etc.",
+        "Observera att en investering i Bolaget är föremål för reglering enligt lagen (2023:560) om granskning av utländska direktinvesteringar, som kräver att investerare, under vissa förutsättningar, anmäler sin investering och erhåller godkännande från Inspektionen för strategiska produkter."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Emission",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:6059459e0db48c8ba3b372f2": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Integrum",
+      "title": "Integrums OPRA Implant System valt för mer än hälften av ingreppen i ukrainskt pilotprogram – första operationen genomförd",
+      "description": "",
+      "url": "https://mfn.se/a/integrum/integrums-opra-implant-system-valt-for-mer-an-halften-av-ingreppen-i-ukrainskt-pilotprogram-forsta-operationen-genomford",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:6059459e0db48c8ba3b372f2",
+      "detected_at": "2026-12-02T16:03:56.218753+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Integrums OPRA Implant System valt för mer än hälften av ingreppen i ukrainskt pilotprogram – första operationen genomförd 2026-12-02 15:32:00 Mölndal, Sverige, 2 december 2026 — Integrum AB (publ) (Nasdaq First North Growth Market: INTEG B) meddelar idag att det ukrainska statsfinansierade pilotprogrammet för skelettförankrade proteser officiellt har inletts och att OPRA® Implant System kommer användas vid fler än hälften av de 25 planerade ingreppen under 2026. Den första operationen med Integrums implantatsystem genomfördes i november. Bolaget arbetar nu aktivt för att säkerställa en fortsatt hög nyttjandegrad av OPRA® Implant System under den fortsatta implementeringen av pilotprogrammet under 2027. Behandlingarna som sker inom ramen för programmet kommer att äga rum vid utvalda behandlingscenter på sjukhus i Ukraina och inköpen inom pilotprogrammet sker via offentlig upphandling. Mer än hälften av de planerade operationerna kommer att genomföras med OPRA® Implant System vid det regionala sjukhuset i Cherkasy. Den första behandlingen genomfördes i november under ledning av dr Rickard Brånemark; tillsammans med Fredrik Lundh, överläkare i ortopedisk kirurgi, Karolinska Universitetssjukhuset; och Vladyslav Kozanchuk, medicinsk chef vid Cherkasy Regional Hospital. Det statliga pilotprogrammet riktar sig till patienter med transfemoral eller transhumeral amputation vars stump är kort eller deformerad och där en konventionell hylsprotes därför inte är ett lämpligt alternativ. ”När jag i maj 2023 gjorde de tre första operationerna med OPRA Implant System i Kyiv var det pro bono, och jag kunde bara hoppas att tekniken en dag skulle erkännas som ett viktigt behandlingsalternativ i Ukraina. Sedan dess har vi arbetat systematiskt för att så många som möjligt ska kunna få ta del av den. Många har bidragit, inte minst de ukrainska kirurger jag har utbildat. Nu finansierar den ukrainska staten behandlingen i ett nationellt pilotprogram, ett viktigt steg framför allt för de krigsveteraner som inte kan använda en vanlig protes”, säger Rickard Brånemark, Chief Medical Officer, Integrum. För ytterligare information, vänligen kontakta: Martin Hillsten, verkställande direktör Tel: +46 733 55 28 32 Email: martin.hillsten@integrum.se Certified Adviser DNB Carnegie Investment Bank AB (publ) +46 8-588 685 70 certifiedadviser@dnbcarnegie.se Om oss Integrum är ett svenskt medicinteknikbolag som utvecklar lösningar för att förbättra rörlighet och livskvalitet för människor som lever med amputation. Bolagets OPRA™ Implant System bygger på osseointegration, där en protes förankras direkt i skelettet utan behov av en traditionell hylsa. Systemet har använts för att behandla över 1 000 patienter världen över och är certifierat enligt EU förordning om medicintekniska produkter (MDR) och godkänt av amerikanska FDA. Parallellt utvecklar Integrum nästa generations bioniska lösningar med fokus på intuitiv protesstyrning och sensorisk återkoppling. Integrum AB är noterat på Nasdaq First North Growth Market (INTEG B). Läs mer på www.integrum.se . Bifogade filer Integrums OPRA Implant System valt för mer än hälften av ingreppen i ukrainskt pilotprogram – första operationen genomförd Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3217,
+      "company_profile": {
+        "totalRevenue": 97902000,
+        "marketCap": 226677232,
+        "operatingMargins": -0.37923,
+        "totalCash": 15006000,
+        "totalDebt": 2738000,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Integrum AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/INTEG-B.ST/",
+        "symbol": "INTEG-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c3588a2737ad28224764455d": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "AcadeMedia",
+      "title": "Kommuniké från årsstämma i AcadeMedia AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/a/academedia/kommunike-fran-arsstamma-i-academedia-ab-publ-1",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c3588a2737ad28224764455d",
+      "detected_at": "2026-12-02T16:03:56.773904+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Kommuniké från årsstämma i AcadeMedia AB (publ) 2026-12-02 15:00:00 Vid AcadeMedias årsstämma i Stockholm idag den 2 december 2026 beslutades följande. Val av styrelse och revisor Årsstämman beslutade, i enlighet med valberedningens förslag, att styrelsen ska bestå av sju stämmovalda utan suppleanter. Johan Andersson, Jan Bernhardsson, Mikael Helmerson, Marie Osberg och Håkan Sörman omvaldes till styrelseledamöter. Annie Lööf och Fredrik Rågmark valdes till nya styrelseledamöter. Håkan Sörman omvaldes till styrelsens ordförande. Årsstämman beslutade att antalet revisorer ska vara en utan suppleanter och att PricewaterhouseCoopers AB väljs till bolagets revisor med Camilla Samuelsson som huvudansvarig revisor, vilket överensstämmer med revisionsutskottets rekommendation. Ersättning till styrelse och revisor Årsstämman beslutade att styrelsearvodet för tiden intill slutet av nästa årsstämma fastställs till totalt 3 763 000 (3 563 000) kronor att fördelas enligt följande: Styrelsen: 734 000 (713 000) kronor till styrelsens ordförande och 324 000 (315 000) kronor till envar av övriga ledamöter som inte är anställda i koncernen, Revisionsutskottet: 202 000 (196 000) kronor till utskottets ordförande och 101 000 (98 000) kronor till envar av övriga ledamöter i utskottet som inte är anställda i koncernen, Ersättningsutskottet: 85 000 (83 000) kronor till utskottets ordförande och 42 000 (41 000) kronor till envar av övriga ledamöter i utskottet som inte är anställda i koncernen, Kvalitetsutskottet: 128 000 (124 000) kronor till utskottets ordförande och 64 000 (62 000) kronor till envar av övriga ledamöter i utskottet som inte är anställda i koncernen, Fastighetsutskottet: 128 000 (103 000) kronor till utskottets ordförande och 64 000 (52 000) kronor till övriga ledamöter i utskottet som inte är anställda i koncernen. Det beslutades att arvode till revisorn ska utgå enligt godkänd räkning. Fastställande av räkenskaper, beslut om resultatdisposition och ansvarsfrihet Styrelsen har mot bakgrund av bolagets pågående satsningar och goda tillväxtmöjligheter föreslagit att samma andel av vinsten som föregående år delas ut, medan återstående del behålls i bolaget för att finansiera framtida tillväxt- och kvalitetssatsningar. Årsstämman beslutade att fastställa resultaträkning och balansräkning samt koncernresultaträkning och koncernbalansräkning för räkenskapsåret 2025/26. I enlighet med styrelsens förslag beslutades att en utdelning om 2,80 krona per aktie ska lämnas för räkenskapsåret 2025/26 och att avstämningsdag för utdelningen ska vara den 4 december 2026. Utdelningen beräknas sändas ut genom Euroclear Sweden AB:s försorg den 9 december 2026. Årsstämman beslutade även om ansvarsfrihet för styrelseledamöterna och den verkställande direktören. Ersättningsrapport Årsstämman godkände styrelsens ersättningsrapport över ersättningar enligt 8 kap 53 a § aktiebolagslagen. Långsiktigt incitamentsprogram i form av ett prestationsaktieprogram Årsstämman beslutade i enlighet med styrelsens förslag om tilldelning av högst 284 000 aktierätter inom ramen för ett långsiktigt incitamentsprogram. Prestationsvillkoren i programmet består av finansiella mål samt AcadeMedias koncernövergripande hållbarhetsmål. Långsiktigt incitamentsprogram i form av ett teckningsoptionsprogram Årsstämman beslutade i enlighet med styrelsens förslag om emission av högst 80 000 teckningsoptioner inom ramen för ett långsiktigt incitamentsprogram. Frivilligt aktieinlösenprogram Årsstämman beslutade i enlighet med styrelsens förslag om ett frivilligt aktieinlösenprogram bestående av (i) minskning av aktiekapitalet för återbetalning till aktieägarna samt (ii) fondemission utan utgivande av nya aktier. ****** Presentation från den verkställande direktörens anförande på årsstämman kommer finnas tillgänglig på AcadeMedias hemsida. Här återfinns även de förslag som legat till grund för besluten ovan och, senast den 16 december 2026, protokoll från årsstämman. För mer information, kontakta: Ludvig Andersson, Head of Investor Relations Telephone: +46 73 87 557 26 E-mail: ludvig.andersson@academedia.se Jennie Thingwall, Senior Legal Counsel Telephone: +46 76 14 111 59 E-mail: jennie.thingwall@academedia.se Om oss AcadeMedia är Europas största utbildningsföretag och driver för- och grundskolor, gymnasier och vuxenutbildning, med verksamhet i Sverige, Norge, Finland, Polen, Storbritannien, Nederländerna och Tyskland. Vår drivkraft är att bygga ett mer hållbart samhälle med utbildning och lärande som grund. Läs mer om oss och vår verksamhet på www.academedia.se Bifogade filer Kommuniké från årsstämma i AcadeMedia AB (publ) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Frivilligt aktieinlösenprogram Årsstämman beslutade i enlighet med styrelsens förslag om ett frivilligt aktieinlösenprogram bestående av (i) minskning av aktiekapitalet för återbetalning till aktieägarna samt (ii) fondemission utan utgivande av nya aktier."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 4658,
+      "company_profile": {
+        "totalRevenue": 20938000384,
+        "marketCap": 13133670400,
+        "operatingMargins": 0.09729,
+        "totalCash": 935000000,
+        "totalDebt": 15541000192,
+        "industry": "Education & Training Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "AcadeMedia AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ACAD.ST/",
+        "symbol": "ACAD.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "Fastställande av räkenskaper, beslut om resultatdisposition och ansvarsfrihet Styrelsen har mot bakgrund av bolagets pågående satsningar och goda tillväxtmöjligheter föreslagit att samma andel av vinsten som föregående år delas ut, medan återstående del behålls i bolaget för att finansiera framtida tillväxt- och kvalitetssatsningar."
+      ],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:36f77c54c4df44b9234941fa": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Sleep Cycle",
+      "title": "Sleep Cycle: Prospectus lifts the lid on Audiowell; Apnea Alert clears US study",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/sleep-cycle-prospectus-lifts-the-lid-on-audiowell-apnea-alert-clears-us-study",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:36f77c54c4df44b9234941fa",
+      "detected_at": "2026-12-02T16:03:53.989362+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Sleep Cycle: Prospectus lifts the lid on Audiowell; Apnea Alert clears US study 2026-12-02 16:30:00 Redeye’s analyst published a Research Note on Sleep Cycle. Click here to read the article Make sure to add Sleep Cycle to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Sleep Cycle: Prospectus lifts the lid on Audiowell; Apnea Alert clears US study Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 774,
+      "company_profile": {
+        "totalRevenue": 211216992,
+        "marketCap": 2768682496,
+        "operatingMargins": 0.17445,
+        "totalCash": 75165000,
+        "totalDebt": 5008000,
+        "industry": "Software - Application",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Sleep Cycle AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SLEEP.ST/",
+        "symbol": "SLEEP.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:d2f0441e73669aa44142d680": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Infant Bacterial Therapeutics",
+      "title": "IBT publishes information document regarding rights issue",
+      "description": "",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-publishes-information-document-regarding-rights-issue",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:d2f0441e73669aa44142d680",
+      "detected_at": "2026-12-02T16:03:54.634496+00:00",
+      "direction": "Blandad",
+      "importance": "Hög",
+      "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "risk": "Kontrollera rabatt, utspädning och kapitalbehov.",
+      "article_status": "ok",
+      "article_text": "IBT publishes information document regarding rights issue 2026-12-02 15:36:00 Infant Bacterial Therapeutics AB (publ) (“IBT” or the “Company”) today publishes an information document regarding the Company’s new issue of class A and class B shares with preferential rights for the Company’s shareholders of up to approximately SEK 154 million, as resolved by the board of directors on 24 November 2026 pursuant to the authorisation granted by the annual general meeting on 7 May 2026 (the “Rights Issue”). The information document has been registered with the Swedish Financial Supervisory Authority and is available on the Company’s website. Information Document The Company has prepared an information document regarding the Rights Issue and the admission to trading of the shares issued in the Rights Issue, in accordance with Article 1.4 db and Article 1.5 ba of Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (the “ Prospectus Regulation ” and the “ Information Document ”, respectively). The Information Document has been prepared in accordance with the requirements of Annex IX to the Prospectus Regulation. The Information Document does not constitute a prospectus and has not been reviewed or approved by the Swedish Financial Supervisory Authority (Sw. Finansinspektionen ). Today, IBT announces that the Information Document has been registered with the Swedish Financial Supervisory Authority and is available on the Company’s website, www.ibtherapeutics.com, and on www.dnbcarnegie.se. Preliminary timetable for the Rights Issue The timetable below is preliminary and subject to change. Last day of trading in the Company’s shares including the right to receive subscription rights 27 November 2026 First day of trading in the Company’s shares excluding the right to receive subscription rights 30 November 2026 Record date for participation in the Rights Issue with preferential rights 1 December 2026 Publication of the Information Document 2 December 2026 Trading in subscription rights (class B) 3 December – 14 December 2026 Subscription period 3 December – 17 December 2026 Trading in paid subscribed shares (BTA) (class B) 3 December – 23 December 2026 Announcement of the outcome of the Rights Issue 21 December 2026 Advisers In connection with the Rights Issue, the Company has engaged DNB Carnegie Investment Bank AB (publ) as Sole Global Coordinator and Sole Bookrunner and Advokatfirman Vinge KB as legal adviser. For further information, please contact Staffan Strömberg, CEO Phone: +46 76 219 37 38 Email: info@ibtherapeutics.com The information was submitted for publication, through the agency of the contact person set out above, on 2 December 2026 at 15:36 CET. About IBT IBT is a Swedish pharmaceutical company developing drugs that influence the infant microbiome to prevent or treat rare diseases affecting premature infants. The lead candidate IBP-9414 contains Lactobacillus reuteri, a human bacterial strain naturally present in breast milk, and aims to become the world’s first approved Live Bacterial Product, a pharmaceutical to reduce the risk of mortality in preterm infants. Important information The release, publication or distribution of this press release may in certain jurisdictions be subject to restrictions. Recipients of this press release in jurisdictions where this press release has been published or distributed should inform themselves of and comply with such restrictions. The recipient of this press release is responsible for using this press release and the information herein in accordance with applicable rules in each jurisdiction. The information in this press release does not contain or constitute an offer to acquire, subscribe for or otherwise trade in shares or other securities in IBT. No action has been taken, or will be taken, to permit an offer to the public in any jurisdiction other than Sweden. This press release does not constitute a recommendation concerning any investor’s decision regarding the Rights Issue. Each investor or prospective investor should conduct their own investigation, analysis and evaluation of the business and data described in this press release and publicly available information. The price and value of securities may decrease as well as increase. Past performance is not an indicator of future results. This press release is not a prospectus as defined in the Prospectus Regulation and has not been approved by any regulatory authority in any jurisdiction. This press release neither identifies nor purports to identify risks (direct or indirect) that may be associated with an investment in shares or other securities in IBT. No prospectus will be prepared in connection with the Rights Issue. IBT has prepared and published the Information Document in accordance with Article 1.4 db and Article 1.5 ba of the Prospectus Regulation in the form prescribed by Annex IX to the Prospectus Regulation. The information in this press release is only intended to describe the background to the Rights Issue and does not purport to be complete or exhaustive. No representation is made as to the accuracy or completeness of the information in this press release. The information in this press release may not be released, published, copied, reproduced or distributed, directly or indirectly, in whole or in part, in or into the United States, Australia, Canada, New Zealand, Hong Kong, Japan, Switzerland, Singapore, South Africa, South Korea, Russia, Belarus or any other jurisdiction where such action would be unlawful, would be subject to legal restrictions or would require additional registration or other measures in addition to those required under Swedish law. Actions in violation of these restrictions may constitute a violation of applicable securities laws. No shares or other securities in IBT have been registered, and no shares or other securities will be registered, under the United States Securities Act of 1933, as amended (the “Securities Act”), or the securities legislation of any state or other jurisdiction of the United States, and no shares or other securities may be offered, sold or otherwise transferred, directly or indirectly, in or into the United States, except pursuant to an applicable exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and in compliance with the securities legislation of the relevant state or other jurisdiction of the United States. Within the European Economic Area (the “EEA”), no public offering of shares or other securities (“Securities”) is made in countries other than Sweden. In other EU member states, such an offering of Securities may only be made in accordance with the Prospectus Regulation. In other EEA member states that have implemented the Prospectus Regulation in their national legislation, an offering of Securities may only be made in accordance with an applicable exemption under the Prospectus Regulation and/or in accordance with an applicable exemption under a relevant national implementation measure. In other EEA member states that have not implemented the Prospectus Regulation in their national legislation, an offering of Securities may only be made in accordance with an applicable exemption under national law. In the United Kingdom, this document and any other materials in relation to the Securities described herein are only being distributed to, and are only directed at, and any investment or investment activity to which this document relates is available only to, and will be engaged in only with, “qualified investors” (within the meaning of the United Kingdom version of the Prospectus Regulation, which forms part of UK law by virtue of the European Union (Withdrawal) Act 2018) who are (i) persons having professional experience in matters relating to investments who fall within the definition of “investment professionals” in Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (the “Order”); (ii) high net worth entities etc. falling within Article 49(2)(a) to (d) of the Order; or (iii) such other persons to whom such investments or investment activities may lawfully be made available under the Order (all such persons together being referred to as “relevant persons”). In the United Kingdom, any investment or investment activity to which this communication relates is available only to, and will be engaged in only with, relevant persons. Persons who are not relevant persons should not take any action on the basis of this press release and should not act on or rely on it. In Switzerland, this document and any other materials relating to the Securities described herein are provided exclusively to the Company’s shareholders in Switzerland who are personally known to the Company, numbering fewer than 500 investors, in reliance on the exemption under Article 36(1)(b) of the Swiss Financial Services Act (FinSA). No other person in Switzerland may exercise subscription rights or subscribe for new shares. This information has not been reviewed or approved by a Swiss review body pursuant to Article 51 of FinSA and has not been and will not be published or otherwise made available to the public in Switzerland. In Australia, this document and any other materials relating to the Securities described herein are provided only to persons to whom an offer of the Securities may be made without a prospectus or other disclosure document under section 708 of the Australian Corporations Act 2001 (Cth) (the “Corporations Act”). In particular: (1) no offer is made and no applications will be accepted in respect of the issue, sale or acquisition of securities (including an offer or invitation received by a person in Australia); and (2) neither this document nor any other material or advertisement relating to the Rights Issue will be distributed or published in Australia, unless, in respect of (1) or (2), (i) the minimum aggregate consideration payable by each offeree or subscriber is at least AUD 500,000 (or its equivalent in another currency, in either case disregarding money lent by the offeror or its associates) or the offer otherwise does not require disclosure to investors under Part 6D.2 or Chapter 7 of the Corporations Act, (ii) the offer or distribution of this document is not made to a “retail client” within the meaning of section 761G of the Corporations Act, and (iii) such action complies with all applicable laws, regulations and directives in relation to the offer and the distribution of this document and does not require any document to be lodged with, or registered by, the Australian Securities & Investments Commission (“ASIC”) or any other regulatory authority in Australia. Accordingly, this document is not, and is not intended to be, a prospectus or other disclosure document under the Corporations Act that is required to be lodged with ASIC. This document therefore does not contain, and is not required to contain, all the information that would be included in a prospectus or other disclosure document under the Corporations Act. Securities issued in the Rights Issue may not be offered for sale (or transferred, assigned or otherwise alienated) to any person located or resident in Australia for at least 12 months after the issue of such securities, except in circumstances where the person is a person to whom a disclosure document or product disclosure statement is not required to be given under Chapter 6D or Chapter 7 of the Corporations Act. DNB Carnegie Investment Bank AB (publ) is acting exclusively for the Company and no one else in connection with the Rights Issue, the contents of this press release and other matters described in this press release. DNB Carnegie Investment Bank AB (publ) will not regard any other person as its client in relation to the Rights Issue, the contents of this press release and other matters described in this press release and will not be responsible to anyone (including subscribers) other than the Company for providing the protections afforded to its clients or for providing advice to any other person in connection with the Rights Issue, the contents of this press release or any other matters referred to in this press release. DNB Carnegie Investment Bank AB (publ) and its affiliates may have engaged in transactions with, and provided various commercial banking, investment banking, financial advisory transactions and services in the ordinary course of business to, the Company and/or its affiliates for which they would have received customary fees and commissions. DNB Carnegie Investment Bank AB (publ) and its respective affiliates may provide such services to the Company and/or its affiliates in the future. Please note that an investment in the Company is subject to regulation under the Swedish Screening of Foreign Direct Investments Act (Sw. lagen (2023:560) om granskning av utländska direktinvesteringar), which requires investors, under certain conditions, to notify their investment and obtain approval from the Swedish Inspectorate of Strategic Products (ISP). Investors should assess for themselves whether a notification obligation applies before making any investment decision. As IBT is considered to conduct activities worthy of protection under the Swedish Screening of Foreign Direct Investments Act (Sw. lagen (2023:560) om granskning av utländska direktinvesteringar), certain investments in the Rights Issue may require review by the Swedish Inspectorate of Strategic Products (ISP). Forward-looking statements This press release contains forward-looking statements that reflect the Company’s intentions, assessments or expectations regarding the Company’s future results, financial position, liquidity, development, prospects, expected growth, strategies and opportunities, as well as the markets in which the Company operates. Forward-looking statements are statements that do not relate to historical facts and can be identified by the fact that they contain expressions such as “believes”, “expects”, “anticipates”, “intends”, “estimates”, “will”, “may”, “assumes”, “should”, “could” and, in each case, negatives thereof, or similar expressions. The forward-looking statements in this press release are based on various assumptions, which in several cases are based on further assumptions. Although the Company believes that the assumptions reflected in these forward-looking statements are reasonable, there can be no assurance that they will materialise or that they are correct. Since these assumptions are based on assumptions or estimates and are subject to risks and uncertainties, the actual results or outcome may, for many different reasons, differ materially from those set out in the forward-looking statements. Such risks, uncertainties, contingencies and other material factors may cause the actual course of events to differ materially from the expectations expressed or implied in this press release through the forward-looking statements. The Company does not guarantee that the assumptions underlying the forward-looking statements in this press release are correct and assumes no responsibility for the future accuracy of the opinions expressed in this press release or any obligation to update or revise statements in this press release to reflect subsequent events. Readers of this press release should not place undue reliance on the forward-looking statements in this press release. The information, opinions and forward-looking statements expressed or implied herein are provided only as of the date of this press release and are subject to change without notice. Neither the Company nor anyone else undertakes to review, update, confirm or publicly announce any revision of any forward-looking statement to reflect events that occur or circumstances that arise in relation to the content of this press release, unless required by law or Nasdaq Stockholm’s Rule Book for Issuers. Attachments IBT publishes information document regarding rights issue IBT Annex IX (2 December 2026) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "IBT publishes information document regarding rights issue 2026-12-02 15:36:00 Infant Bacterial Therapeutics AB (publ) (“IBT” or the “Company”) today publishes an information document regarding the Company’s new issue of class A and class B shares with preferential rights for the Company’s shareholders of up to approximately SEK 154 million, as resolved by the board of directors on 24 November 2026 pursuant to the authorisation granted by the annual general meeting on 7 May 2026 (the “Rights Issue”).",
+          "Information Document The Company has prepared an information document regarding the Rights Issue and the admission to trading of the shares issued in the Rights Issue, in accordance with Article 1.4 db and Article 1.5 ba of Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (the “ Prospectus Regulation ” and the “ Information Document ”, respectively).",
+          "Last day of trading in the Company’s shares including the right to receive subscription rights 27 November 2026 First day of trading in the Company’s shares excluding the right to receive subscription rights 30 November 2026 Record date for participation in the Rights Issue with preferential rights 1 December 2026 Publication of the Information Document 2 December 2026 Trading in subscription rights (class B) 3 December – 14 December 2026 Subscription period 3 December – 17 December 2026 Trading in paid subscribed shares (BTA) (class B) 3 December – 23 December 2026 Announcement of the outcome",
+          "The information in this press release does not contain or constitute an offer to acquire, subscribe for or otherwise trade in shares or other securities in IBT."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 16243,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 929528000,
+        "operatingMargins": 0.0,
+        "totalCash": 82133000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Infant Bacterial Therapeutics AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
+        "symbol": "IBT-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "IBT publishes information document regarding rights issue 2026-12-02 15:36:00 Infant Bacterial Therapeutics AB (publ) (“IBT” or the “Company”) today publishes an information document regarding the Company’s new issue of class A and class B shares with preferential rights for the Company’s shareholders of up to approximately SEK 154 million, as resolved by the board of directors on 24 November 2026 pursuant to the authorisation granted by the annual general meeting on 7 May 2026 (the “Rights Issue”).",
+        "In the United Kingdom, this document and any other materials in relation to the Securities described herein are only being distributed to, and are only directed at, and any investment or investment activity to which this document relates is available only to, and will be engaged in only with, “qualified investors” (within the meaning of the United Kingdom version of the Prospectus Regulation, which forms part of UK law by virtue of the European Union (Withdrawal) Act 2018) who are (i) persons having professional experience in matters relating to investments who fall within the definition of “investment professionals” in Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (the “Order”); (ii) high net worth entities etc.",
+        "falling within Article 49(2)(a) to (d) of the Order; or (iii) such other persons to whom such investments or investment activities may lawfully be made available under the Order (all such persons together being referred to as “relevant persons”).",
+        "lagen (2023:560) om granskning av utländska direktinvesteringar), which requires investors, under certain conditions, to notify their investment and obtain approval from the Swedish Inspectorate of Strategic Products (ISP)."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Emission",
+      "news_score": 75,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:80a5a4c6e03460e1179d938d": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Integrum",
+      "title": "Integrum's OPRA Implant System selected for more than half of procedures in Ukrainian pilot program – first surgery completed",
+      "description": "",
+      "url": "https://mfn.se/a/integrum/integrums-opra-implant-system-selected-for-more-than-half-of-procedures-in-ukrainian-pilot-program-first-surgery-completed",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:80a5a4c6e03460e1179d938d",
+      "detected_at": "2026-12-02T16:03:55.644388+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Integrum's OPRA Implant System selected for more than half of procedures in Ukrainian pilot program – first surgery completed 2026-12-02 15:32:00 Mölndal, Sweden, December 2, 2026 – Integrum AB (publ) (Nasdaq First North Growth Market: INTEG B) today announces that Ukraine's state-funded pilot program for bone-anchored prostheses has officially launched and that the OPRA® Implant System will be used in more than half of the 25 procedures planned for 2026. The first surgery with Integrum's implant system was performed in November. The company is now working to ensure that the OPRA® Implant System retains a high share of procedures as the pilot program continues in 2027. Treatment under the program will be provided at selected hospital-based treatment centers in Ukraine, and products for the pilot program are purchased through public procurement. More than half of the planned procedures will be performed with the OPRA® Implant System at Cherkasy Regional Hospital. The first procedure was performed in November, led by Dr. Rickard Brånemark together with Fredrik Lundh, Senior Physician in Orthopedic Surgery at Karolinska University Hospital, and Vladyslav Kozanchuk, Medical Director of Cherkasy Regional Hospital. The government pilot program is intended for patients with short or deformed transfemoral or transhumeral amputation stumps, for whom a conventional socket prosthesis is not a suitable option. “When I performed the first three OPRA Implant System surgeries in Kyiv in May 2023, I did so pro bono, and I could only hope that the technology would one day be recognized as an important treatment option in Ukraine. Since then, we have worked systematically to make it available to as many people as possible. Many people have contributed, not least the Ukrainian surgeons I have trained. Now the Ukrainian government is funding the treatment through a national pilot program, an important step above all for the war veterans who cannot use a conventional prosthesis,” says Rickard Brånemark, Chief Medical Officer at Integrum. For more information, please contact: Martin Hillsten, CEO Tel: +46 733 55 28 32 Email: martin.hillsten@integrum.se Certified Adviser DNB Carnegie Investment Bank AB (publ) +46 8-588 685 70 certifiedadviser@dnbcarnegie.se About Us Integrum is a Swedish medical technology company developing solutions to improve mobility and quality of life for people living with limb loss. The company's OPRA™ Implant System is based on osseointegration, whereby a prosthesis is anchored directly to the skeleton without the need for a conventional socket. The system has been used to treat more than 1,000 patients worldwide and is certified under the EU Medical Device Regulation (MDR) and approved by the U.S. Food and Drug Administration (FDA). In parallel, Integrum is developing next-generation bionic solutions focused on intuitive prosthetic control and sensory feedback. Integrum AB is listed on Nasdaq First North Growth Market (INTEG B). Learn more at www.integrum.se. Attachments Integrum's OPRA Implant System selected for more than half of procedures in Ukrainian pilot program – first surgery completed Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Treatment under the program will be provided at selected hospital-based treatment centers in Ukraine, and products for the pilot program are purchased through public procurement."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3165,
+      "company_profile": {
+        "totalRevenue": 97902000,
+        "marketCap": 226677232,
+        "operatingMargins": -0.37923,
+        "totalCash": 15006000,
+        "totalDebt": 2738000,
+        "industry": "Medical Devices",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Integrum AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/INTEG-B.ST/",
+        "symbol": "INTEG-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:ee395d14f322989fff47c77f": {
+    "first_seen": "2026-12-02T16:04:32.691661+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "AcadeMedia",
+      "title": "Bulletin from the Annual General Meeting of AcadeMedia AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/a/academedia/bulletin-from-the-annual-general-meeting-of-academedia-ab-publ-1",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:ee395d14f322989fff47c77f",
+      "detected_at": "2026-12-02T16:03:57.256517+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "risk": "Kontrollera beslut om kapital, utdelning och ägarförändringar.",
+      "article_status": "ok",
+      "article_text": "Bulletin from the Annual General Meeting of AcadeMedia AB (publ) 2026-12-02 15:00:00 The following resolutions were passed at AcadeMedia’s Annual General Meeting (AGM) held today on 2 December 2026 in Stockholm. Election of the Board of Directors and auditor The AGM resolved, in accordance with the proposal from the Nomination Committee, that the number of Board members appointed by the general meeting shall be seven without deputies. Johan Andersson, Jan Bernhardsson, Mikael Helmerson, Marie Osberg and Håkan Sörman were re-elected as Board members. Annie Lööf and Fredrik Rågmark were elected as new board members. Håkan Sörman was re-elected as chairman of the Board. The AGM resolved that the number of auditors shall be one without deputies and to elect Öhrlings PricewaterhouseCoopers AB as the company’s auditor, with Camilla Samuelsson as auditor in charge, which is in accordance with the Audit Committee’s recommendation. Fees to Board members and auditor The AGM resolved that the fee to the members of the Board of Directors, for the time until the end of the next AGM, shall be paid out in a total amount of SEK 3,763,000 (3,563,000), divided as follows: - Board of Directors: the Chairman of the Board of Directors shall receive SEK 734,000 (713,000) and the other Board members who are not employed by the Group, shall receive SEK 324,000 (315,000) each, - Audit Committee: the Chairman of the committee shall receive SEK 202,000 (196,000) and SEK 101,000 (98,000) for each other member of the committee who is not employed by the Group, - Remuneration Committee: SEK 85,000 (83,000) for the Chairman of the committee and SEK 42,000 (41,000) for each other member of the committee who is not employed by the Group, - Quality Committee: SEK 128,000 (124,000) for the Chairman of the committee and SEK 64,000 (62,000) for each other member of the committee who is not employed by the Group, - Real Property Committee: SEK 128,000 (103,000) for the Chairman of the committee and SEK 64,000 (52,000) for each other member of the committee who is not employed by the Group. It was resolved that the auditor’s fees shall be paid as per approved current account. Adoption of accounts, allocation of the results and discharge from liability In light of the Company’s ongoing investments and favourable growth opportunities, the Board of Directors has proposed that the same proportion of profit as in the previous year be distributed to shareholders, while the remainder be retained in the Company to finance future growth and quality initiatives. The AGM resolved to adopt the income statement and balance sheet as well as the consolidated income statement and consolidated balance sheet for the Group for the financial year 2025/26. In accordance with the proposal from the Board of Directors, it was resolved that a dividend of SEK 2.80 per share shall be distributed for the financial year 2025/26 and that the record date for the dividend shall be 4 December 2026. The dividend is expected to be paid out on 9 December 2026, through the agency of Euroclear Sweden AB. Furthermore, the AGM resolved to discharge the Board members and the CEO from liability. Remuneration report The AGM resolved to adopt the Board of Directors’ report on remuneration pursuant to Chapter 8, Section 53 a of the Swedish Companies Act. The performance conditions under the programme comprise financial targets as well as AcadeMedia’s Group-wide sustainability targets. Long-term incentive program in the form of a performance share program The AGM resolved to adopt the proposal from the Board of Directors regarding an allotment of not more than 284,000 share rights, within the scope of a long-term incentive program. Long-term incentive program in the form of a warrant program The AGM resolved to adopt the proposal from the Board of Directors regarding an issue of not more than 80,000 warrants, within the scope of a long-term incentive program. Voluntary share redemption program The AGM resolved, in accordance with the proposal from the Board of Directors, on a voluntary redemption program, consisting of (i) reduction of the share capital for repayment to the shareholders, and (ii) bonus issue without issuance of new shares. ****** A presentation, given by the CEO Marcus Strömberg, will be available on AcadeMedia’s website. Here you will also find the underlying proposals to the above resolutions and, at the latest on 16 December 2026, the minutes from the AGM. For more information, please contact: Ludvig Andersson, Head of Investor Relations Telephone: +46 73 87 557 26 E-mail: ludvig.andersson@academedia.se Jennie Thingwall, Senior Legal Counsel Telephone: +46 76 14 111 59 E-mail: jennie.thingwall@academedia.se About Us AcadeMedia is Europe’s largest education company, operating preschools, compulsory schools, upper secondary schools, and adult education institutions. The company has operations in Sweden, Norway, Finland, Poland, the United Kingdom, the Netherlands, and Germany. Our mission is to build a more sustainable society with education and learning as its foundation. For more information about us and our operations, please visit www.academedia.se Attachments Bulletin from the Annual General Meeting of AcadeMedia AB (publ) Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Voluntary share redemption program The AGM resolved, in accordance with the proposal from the Board of Directors, on a voluntary redemption program, consisting of (i) reduction of the share capital for repayment to the shareholders, and (ii) bonus issue without issuance of new shares."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Bolagsstämma. Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5270,
+      "company_profile": {
+        "totalRevenue": 20938000384,
+        "marketCap": 13133670400,
+        "operatingMargins": 0.09729,
+        "totalCash": 935000000,
+        "totalDebt": 15541000192,
+        "industry": "Education & Training Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "AcadeMedia AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ACAD.ST/",
+        "symbol": "ACAD.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Fees to Board members and auditor The AGM resolved that the fee to the members of the Board of Directors, for the time until the end of the next AGM, shall be paid out in a total amount of SEK 3,763,000 (3,563,000), divided as follows: - Board of Directors: the Chairman of the Board of Directors shall receive SEK 734,000 (713,000) and the other Board members who are not employed by the Group, shall receive SEK 324,000 (315,000) each, - Audit Committee: the Chairman of the committee shall receive SEK 202,000 (196,000) and SEK 101,000 (98,000) for each other member of the committee who is not employed by the Group, - Remuneration Committee: SEK 85,000 (83,000) for the Chairman of the committee and SEK 42,000 (41,000) for each other member of the committee who is not employed by the Group, - Quality Committee: SEK 128,000 (124,000) for the Chairman of the committee and SEK 64,000 (62,000) for each other member of the committee who is not employed by the Group, - Real Property Committee: SEK 128,000 (103,000) for the Chairman of the committee and SEK 64,000 (52,000) for each other member of the committee who is not employed by the Group.",
+        "In accordance with the proposal from the Board of Directors, it was resolved that a dividend of SEK 2.80 per share shall be distributed for the financial year 2025/26 and that the record date for the dividend shall be 4 December 2026."
+      ],
+      "contract_evidence": [
+        "Adoption of accounts, allocation of the results and discharge from liability In light of the Company’s ongoing investments and favourable growth opportunities, the Board of Directors has proposed that the same proportion of profit as in the previous year be distributed to shareholders, while the remainder be retained in the Company to finance future growth and quality initiatives.",
+        "The AGM resolved to adopt the income statement and balance sheet as well as the consolidated income statement and consolidated balance sheet for the Group for the financial year 2025/26.",
+        "In accordance with the proposal from the Board of Directors, it was resolved that a dividend of SEK 2.80 per share shall be distributed for the financial year 2025/26 and that the record date for the dividend shall be 4 December 2026."
+      ],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Bolagsstämma",
+      "news_score": 15,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },

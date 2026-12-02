@@ -93,11 +93,8 @@ def main():
                 'detection_to_telegram_seconds':round((confirmed-detected).total_seconds(),3),
                 'telegram_api_seconds':round((confirmed-sent_at).total_seconds(),3),
                 'publication_to_telegram_seconds':round((confirmed-published).total_seconds(),1) if exact else None})
-    result = run_news_only(config, on_match=notify)
-    if notify is not None:
-        for item in result['items']:
-            if item.get('detected_at'):
-                notify(item)
+    # Only send assessed directional alerts; retain all items for research.
+    result = run_news_only(config, on_match=None)
     from news_followup import advance, load_state, save_state
     followup = advance(load_state(), result['items'], config, datetime.now(timezone.utc))
     if args.send:

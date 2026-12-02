@@ -5,7 +5,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from news_scanner import load_config
-from news_ai_pilot import run_news_only
+from news_ai_pilot import run_news_only, news_event_key, generic_headline
 
 def alert_text(item):
     return ('🔔 NY BOLAGSNYHET | ' + item['company'] + '\n' + item['title'] + '\n'
@@ -50,8 +50,20 @@ def main():
         from aktieradar_telegram import telegram_send
         state = Path(args.state)
         seen = set(json.loads(state.read_text())) if state.exists() else set()
+        from news_followup import load_state
+        for old in load_state().values():
+            previous = old.get('item', {})
+            if previous.get('id') in seen:
+                seen.add(news_event_key(previous))
+            if old.get('directional_alert_sent'):
+                seen.add('direction:' + news_event_key(previous))
+        def persist_seen():
+            temp = state.with_suffix('.tmp')
+            temp.write_text(json.dumps(sorted(seen)))
+            temp.replace(state)
         def notify(item):
-            if item['id'] in seen:
+            event = news_event_key(item)
+            if generic_headline(item) or item['id'] in seen or event in seen:
                 return
             detected = datetime.fromisoformat(item['detected_at'])
             published = item['published']
@@ -71,10 +83,8 @@ def main():
                 print(json.dumps({'event':'telegram_failed','id':item['id']}), flush=True)
                 return
             confirmed = datetime.now(timezone.utc)
-            seen.add(item['id'])
-            temp = state.with_suffix('.tmp')
-            temp.write_text(json.dumps(sorted(seen)))
-            temp.replace(state)
+            seen.update((item['id'], event))
+            persist_seen()
             record({'event':'telegram_confirmed','id':item['id'],
                 'published':published.isoformat() if exact else None,
                 'publication_precision':item.get('publication_precision','unknown'),
@@ -96,7 +106,8 @@ def main():
             if signal not in ('VAKTA', 'BEAR – VAKTA') or not item.get('detected_at'):
                 continue
             entry = followup.get(item['id'])
-            if not entry or entry.get('directional_alert_sent'):
+            direction_key = 'direction:' + news_event_key(item)
+            if not entry or entry.get('directional_alert_sent') or direction_key in seen:
                 continue
             if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
                 continue
@@ -106,6 +117,8 @@ def main():
             except Exception as exc:
                 print('Directional alert failed:', type(exc).__name__, flush=True)
                 continue
+            seen.add(direction_key)
+            persist_seen()
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
             save_state(followup)
     save_state(followup)

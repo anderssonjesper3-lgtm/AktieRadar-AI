@@ -665,8 +665,48 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_current",
+        "checked_on": "2026-12-02",
+        "as_of": "2026-11-05",
+        "sources": [
+          "https://mb.cision.com/Main/5162/4337586/4050624.pdf#page=17",
+          "https://mb.cision.com/Main/5162/4420135/4358271.pdf#page=38"
+        ],
+        "note": "Issuer consolidated annual financial statements 2025 note 1.3 pp.17–19 and Q3 2026 note 2 pp.38–39 opened and compared. 31 names from Q3 table, direct and indirect; Rottneros subgroup 55.02%, Kostrzyn Packaging 77.5%, Mochenwangen 99.74%, others 100%. Mochenwangen and Utansjö non-operating. Arctic Power AB appears in Q3 in place of Munkedals Kraft AB; legal rename not independently verified. Project Frost APM AB and Project Frost APG AB listed in annual report but absent from Q3 table, omitted pending clarification. Three liquidated entities and former Arctic Paper East name omitted. Ownership after 2026-11-05 not independently verified. Rottneros is separately listed; potential overlapping matches should be reviewed without changing logic."
+      },
+      "subsidiaries": [
+        "Arctic Paper Kostrzyn S.A.",
+        "Arctic Paper Munkedals AB",
+        "Arctic Paper Mochenwangen GmbH",
+        "Arctic Paper Grycksbo AB",
+        "Arctic Paper UK Limited",
+        "Arctic Paper Baltic States SIA",
+        "Arctic Paper Deutschland GmbH",
+        "Arctic Paper Benelux S.A.",
+        "Arctic Paper Schweiz AG",
+        "Arctic Paper Italia srl",
+        "Arctic Paper Danmark A/S",
+        "Arctic Paper France SAS",
+        "Arctic Paper Espana SL",
+        "Arctic Paper Papierhandels GmbH",
+        "Arctic Paper Polska Sp. z o.o.",
+        "Arctic Paper Norge AS",
+        "Arctic Paper Sverige AB",
+        "Arctic Power Sp. z o.o.",
+        "Arctic Paper Investment GmbH",
+        "Arctic Paper Finance AB",
+        "Arctic Paper Investment AB",
+        "Kostrzyn Packaging Sp. z o.o.",
+        "Rottneros AB",
+        "Rottneros Bruk AB",
+        "Utansjö Bruk AB",
+        "Vallviks Bruk AB",
+        "Nykvist Skogs AB",
+        "Rottneros Packaging AB",
+        "SIA Rottneros Baltic",
+        "Arctic Paper Fiber Solutions, INC.",
+        "Arctic Power AB"
+      ]
     },
     {
       "name": "Arjo",

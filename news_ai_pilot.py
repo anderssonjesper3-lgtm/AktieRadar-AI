@@ -169,36 +169,50 @@ def assess_impact(item):
         return dict(direction='Positiv', importance='Möjligen hög', economic_case=case, risk=risk)
     return dict(direction='Oklar', importance='Ej fastställd', economic_case='Rubriken räcker inte för att fastställa ekonomisk påverkan.', risk='Läs originalmeddelandet och kontrollera finansiella uppgifter.')
 
-def deduplicate_news(items):
-    # Conservative bilingual matching: same issuer, close publication and matching translated headline.
-    def signature(item):
-        t = item['title'].casefold()
-        for pattern, replacement in [
-            (r'\b(?:erhåller|erhållit|mottagit|får|receives|received|secures)\b', ' receive '),
-            (r'\b(?:beställning|orders)\b', ' order '),
-            (r'\b(?:miljoner kronor|million sek|msek)\b', ' msek '),
-            (r'\b(?:publicerar|publishes|releases)\b', ' publish '),
-            (r'\b(?:delårsrapport|interim report)\b', ' interimreport '),
-            (r'\b(?:kommuniké från extra bolagsstämma|bulletin from the extraordinary general meeting)\b', ' meetingbulletin '),
-            (r'\b(?:utvalt att presentera vid|selected to present at)\b', ' selectedpresent '),
-            (r'\b(?:visar framsteg inom termisk ablation|to showcase thermal ablation technology advancements)\b', ' thermalablationadvance '),
-            (r'\b(?:ramavtal|framework agreements?)\b', ' frameworkagreement '),
-            (r'\b(?:tecknar|signs)\b', ' signs '),
-            (r'\b(?:fyra|four)\b', ' 4 '),
-            (r'\b(?:med|with|vid|at)\b', ' with '),
-            (r'\b(?:en|ett|av|på|om|a|an|of|for|worth|the)\b', ' ')]:
-            t = re.sub(pattern, replacement, t)
-        return tuple(sorted(re.findall(r'\w+', t)))
-    def swedish(item):
-        return bool(re.search(r'[åäö]|\b(?:erhåller|publicerar|delårsrapport|meddelar|miljoner)\b', item['title'].casefold()))
-    out = []
-    for item in sorted(items, key=lambda i: (swedish(i), bool(i.get('article_text'))), reverse=True):
-        sig = signature(item)
-        if any(item['company'] == old['company'] and abs((item['published']-old['published']).total_seconds()) <= 900 and sig == signature(old) and (len(sig)>=4 or (len(sig)>=2 and any(t in sig for t in ('meetingbulletin','selectedpresent','thermalablationadvance')))) for old in out):
-            continue
-        out.append(item)
-    return out
+def news_event_key(item):
+    """Conservative shared fingerprint for cards and alerts."""
+    import hashlib
+    title = item.get('title','').casefold()
+    company = item.get('company','').casefold()
+    day = str(item.get('published',''))[:10]
+    if item.get('source') == 'TED':
+        return 'event:' + str(item['id'])
+    for pattern, replacement in [
+        (r'\b(?:erhåller|erhållit|mottagit|får|receives|received|secures|wins|vinner)\b',' receive '),
+        (r'\b(?:tecknar|signs|signed)\b',' sign '),
+        (r'\b(?:avtal|contract|agreement)\b',' contract '),
+        (r'\b(?:uppföljande|follow.on)\b',' followon '),
+        (r'\b(?:miljoner kronor|million sek|sek million|msek)\b',' msek '),
+        (r'\b(?:lanserar|launches|release[sd]?)\b',' launch '),
+        (r'\b(?:förvärvar|acquires|to acquire)\b',' acquire '),
+        (r'\b(?:publicerar|publishes)\b',' publish '),
+        (r'\b(?:delårsrapport|interim report)\b',' interimreport '),
+        (r'\b(?:kallelse till extra bolagsstämma|notice of extraordinary general meeting)\b',' meetingnotice '),
+        (r'\b(?:beslut vid|resolutions at)\b',' resolutions '),
+        (r'\b(?:extra bolagsstämma|extraordinary general meeting)\b',' meeting '),
+        (r'\b(?:förändring av (?:det totala )?antalet aktier och röster|change in (?:the total )?number of shares and votes)\b',' sharecount '),
+        (r'\b(?:höjer utsikterna|upgrades the outlook)\b',' raiseoutlook '),
+        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|i|in|och|and|publ|ab)\b',' '),
+    ]:
+        title = re.sub(pattern,replacement,title)
+    tokens = sorted(re.findall(r'\w+',title))
+    return 'event:' + hashlib.sha256((company+'|'+day+'|'+' '.join(tokens)).encode()).hexdigest()[:32]
 
+def generic_headline(item):
+    def norm(s):
+        return re.sub(r'\b(?:ab|publ|holding|sweden|international)\b|[^\w\s]', ' ', s.casefold()).split()
+    return not norm(item.get('title','')) or norm(item.get('title','')) == norm(item.get('company',''))
+
+def deduplicate_news(items):
+    groups = {}
+    for item in items:
+        if generic_headline(item):
+            continue
+        key = news_event_key(item)
+        rank = (item.get('publication_precision') == 'exact', bool(re.search(r'[åäö]',item['title'].casefold())), len(item.get('description') or ''))
+        if key not in groups or rank > groups[key][0]:
+            groups[key] = (rank,item)
+    return [dict(item, event_key=key) for key, (_,item) in groups.items()]
 
 def ted_awards(companies, now):
     import json, hashlib, unicodedata

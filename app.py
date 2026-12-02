@@ -105,6 +105,9 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
         press.setdefault('related_procurements',[]).append(ted)
         hidden.add(ted['id'])
 active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
+show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
+if not show_all:
+    active = [i for i in active if i.get('analysis_signal') in ('VAKTA', 'BEAR – VAKTA') and (i.get('news_score') or 0) >= 70]
 result = dict(result,items=active)
 config = load_config()
 covered = sum(bool(c.get('feeds')) for c in config['companies'] if c.get('segment_verified') and c.get('segment') in ('Mid Cap', 'Small Cap', 'First North'))

@@ -19,7 +19,7 @@ def interval_minutes(now):
 
 def scheduled_due(now):
     local = now.astimezone(ZoneInfo('Europe/Stockholm'))
-    return local.minute % interval_minutes(now) == 0
+    return local.minute % interval_minutes(now) == 2
 
 def main():
     parser = argparse.ArgumentParser()
@@ -43,7 +43,7 @@ def main():
         print(json.dumps(event, ensure_ascii=False), flush=True)
     created = os.getenv('RADAR_RUN_CREATED_AT')
     run_created = datetime.fromisoformat(created.replace('Z', '+00:00')) if created else None
-    record(dict(event='scan_started', scan_started=started.isoformat(), run_created_at=created,
+    record(dict(event='scan_started', scan_started=started.isoformat(), run_created_at=created, run_id=os.getenv('RADAR_RUN_ID'), trigger=os.getenv('RADAR_EVENT'), schedule_offset=2,
                 run_creation_to_scan_seconds=(started-run_created).total_seconds() if run_created else None))
     notify = None
     if args.send:
@@ -122,7 +122,7 @@ def main():
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
             save_state(followup)
     save_state(followup)
-    record(dict(event='scan_finished', scan_started=started.isoformat(), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures'])))
+    record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures'])))
     print(json.dumps(result, default=str, ensure_ascii=False))
     if args.live_check:
         shared = set(load_config().get('shared_feeds', []))

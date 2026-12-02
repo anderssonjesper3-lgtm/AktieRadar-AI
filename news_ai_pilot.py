@@ -195,6 +195,9 @@ def news_event_key(item):
         (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|i|in|och|and|publ|ab)\b',' '),
     ]:
         title = re.sub(pattern,replacement,title)
+    # Match common bilingual follow-on order phrasing without discarding distinct customers.
+    title = re.sub(r'\b(?:avseende|additional|ytterligare|two|två|hydrogen.powered|vätgasdrivna|vessels|fartyg)\b',' ',title)
+    title = re.sub(r'\bsek\s+(\d+(?:[.,]\d+)?)\s+million\b',r'\1 msek',title)
     tokens = sorted(re.findall(r'\w+',title))
     return 'event:' + hashlib.sha256((company+'|'+day+'|'+' '.join(tokens)).encode()).hexdigest()[:32]
 
@@ -209,7 +212,7 @@ def deduplicate_news(items):
         if generic_headline(item):
             continue
         key = news_event_key(item)
-        rank = (item.get('publication_precision') == 'exact', bool(re.search(r'[åäö]',item['title'].casefold())), len(item.get('description') or ''))
+        rank = (bool(re.search(r'[åäö]|\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar)\b',item['title'].casefold())), item.get('publication_precision') == 'exact', len(item.get('description') or ''))
         if key not in groups or rank > groups[key][0]:
             groups[key] = (rank,item)
     return [dict(item, event_key=key) for key, (_,item) in groups.items()]

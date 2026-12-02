@@ -17,20 +17,21 @@ def quotes(ticker, interval):
     import yfinance as yf
     return yf.Ticker(ticker).history(period='5d', interval=interval, auto_adjust=False, timeout=10)
 
-def observe(frame, published, now, minutes):
+def observe(frame, published, now, minutes, target=None):
     if frame.empty or frame.index.tz is None:
         return {'status':'Kursdata saknas'}
     frame = frame.sort_index().dropna(subset=['Close','Volume'])
     ends = frame.index + pd.Timedelta(minutes=minutes)
-    frame = frame.loc[ends <= now]
+    cutoff = min(now, target) if target is not None else now
+    frame = frame.loc[ends <= cutoff]
     ends = frame.index + pd.Timedelta(minutes=minutes)
     before = frame.loc[ends <= published]
     after = frame.loc[frame.index >= published]
     if before.empty or after.empty:
         return {'status':'Väntar på stapel efter nyheten'}
     end = after.index[-1] + pd.Timedelta(minutes=minutes)
-    age = (now-end).total_seconds()/60
-    if age > 40:
+    age = (cutoff-end).total_seconds()/60
+    if age > (minutes if target is not None else 40):
         return {'status':'För gammal kursdata','age_minutes':round(age,1)}
     close = frame.Close
     baseline = float(before.Close.iloc[-1])
@@ -42,7 +43,7 @@ def observe(frame, published, now, minutes):
     change = (float(after.Close.iloc[-1])/baseline-1)*100
     relative = float(after.Volume.iloc[-1])/normal
     return {'status':'OK','bar_end':end.isoformat(),'age_minutes':round(age,1),
-            'interval_minutes':minutes,'change_pct':round(change,2),'relative_volume':round(relative,2),
+            'close':float(after.Close.iloc[-1]),'interval_minutes':minutes,'change_pct':round(change,2),'relative_volume':round(relative,2),
             'momentum':'Positivt' if ema9.iloc[-1]>ema21.iloc[-1] else 'Svagt',
             'reaction':'Positiv reaktion' if change>0 and relative>=1.5 and ema9.iloc[-1]>ema21.iloc[-1] else 'Ingen tydlig positiv bekräftelse'}
 
@@ -61,28 +62,30 @@ def advance(state, items, config, now, fetch=quotes):
         if now-stamp(entry['first_seen']) >= timedelta(hours=24):
             continue
         elapsed = (now-stamp(entry['first_seen'])).total_seconds()/60
-        due = [s for s in SLOTS if s<=elapsed and entry['observations'].get(str(s), {}).get('status') not in ('OK', 'Kontrolltillfälle missat')]
+        due = [s for s in SLOTS if s<=elapsed and entry['observations'].get(str(s), {}).get('status') != 'OK']
         if not due:
             continue
-        # Retry missing observations; do not label a current quote as an earlier observation.
-        slot = due[-1]
         ticker = companies.get(item['company'],{}).get('ticker','').replace(' ','-')
-        result = {'status':'Börssymbol saknas'}
-        if re.fullmatch(r'[A-Za-z0-9-]+',ticker):
-            for interval, minutes in [('5m',5),('15m',15)]:
-                try:
-                    key = (ticker,interval)
-                    if key not in cache:
-                        cache[key] = fetch(ticker+'.ST',interval)
-                    result = observe(cache[key],stamp(item['published']),now,minutes)
-                    if result['status']=='OK':
-                        break
-                except Exception as exc:
-                    result = {'status':'Kursfel: '+type(exc).__name__}
-        entry['observations'][str(slot)] = dict(result,checked_at=now.isoformat())
-        if result['status'] == 'OK':
-            for s in due[:-1]:
-                entry['observations'][str(s)] = {'status':'Kontrolltillfälle missat'}
+        anchor = stamp(entry['first_seen'])
+        exact = item.get('publication_precision') == 'exact'
+        baseline = stamp(item['published']) if exact else anchor
+        for slot in due:
+            target = anchor + timedelta(minutes=slot)
+            result = {'status':'Börssymbol saknas'}
+            if re.fullmatch(r'[A-Za-z0-9-]+',ticker):
+                for interval, minutes in [('5m',5),('15m',15)]:
+                    try:
+                        key = (ticker,interval)
+                        if key not in cache:
+                            cache[key] = fetch(ticker+'.ST',interval)
+                        result = observe(cache[key],baseline,now,minutes,target=target)
+                        if result['status']=='OK':
+                            break
+                    except Exception as exc:
+                        result = {'status':'Kursfel: '+type(exc).__name__}
+            entry['observations'][str(slot)] = dict(result,checked_at=now.isoformat(),
+                target_at=target.isoformat(), baseline_type='publication' if exact else 'detection',
+                reconstructed=True)
     return state
 
 def save_state(state,path=STATE):

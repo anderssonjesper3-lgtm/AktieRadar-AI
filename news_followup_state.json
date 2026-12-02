@@ -10655,7 +10655,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": -31.26,
+        "relative_volume": 3.93,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:3deb3b5e1142fc920b2e563d": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -10707,7 +10731,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": 5.61,
+        "relative_volume": 0.28,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:b7c3e2c89244e9e84732d993": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -10769,7 +10817,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 99.1,
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      }
+    }
   },
   "NEWS:9a6575b0960517d50387a787": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -10830,7 +10884,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": 5.61,
+        "relative_volume": 0.28,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:efcaa2d90ab4a0b54e021c30": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -10891,7 +10969,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": 1.04,
+        "relative_volume": 13.32,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:351b75cfc65e51d4ab512af2": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -10951,7 +11053,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:35:00+01:00",
+        "age_minutes": 19.1,
+        "interval_minutes": 5,
+        "change_pct": -1.2,
+        "relative_volume": 0.08,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:411d92b8a4db20edfe71ae8c": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11013,7 +11139,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": -31.26,
+        "relative_volume": 3.93,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:7c2a6f7d0e31fccfaf9024bb": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11065,7 +11215,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": 5.61,
+        "relative_volume": 0.28,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:e7138c178acebba540869661": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11113,7 +11287,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 99.1,
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      }
+    }
   },
   "NEWS:565d87c70ee864bb6c80969f": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11175,7 +11355,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 99.1,
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      }
+    }
   },
   "NEWS:addb422abdaff5b5e804942d": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11240,7 +11426,31 @@
       "analysis_signal": "VAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": 5.61,
+        "relative_volume": 0.28,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:84b3597d3c721aa80d4687e5": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11303,7 +11513,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:50:00+01:00",
+        "age_minutes": 4.1,
+        "interval_minutes": 5,
+        "change_pct": 1.04,
+        "relative_volume": 13.32,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:c7b973c06367e6528943b262": {
     "first_seen": "2026-12-02T09:33:29.229812+00:00",
@@ -11354,6 +11588,928 @@
       "news_score": null,
       "confidence": "Låg",
       "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T12:35:00+01:00",
+        "age_minutes": 19.1,
+        "interval_minutes": 5,
+        "change_pct": -1.2,
+        "relative_volume": 0.08,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:8e396b58fe95ba407c74896e": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Hansa Biopharma",
+      "title": "Hansa Biopharma announces publication of Phase 2 trial of imlifidase in Guillain-Barré syndrome in New England Journal of Medicine Evidence",
+      "description": "· Phase 2 study results associate a single dose of imlifidase followed by standard-of-care IVIg with rapid functional improvements in patients with severe Guillain-Barré syndrome Lund, Sweden, December 2. Hansa Biopharma AB, “Hansa” (Nasdaq Stockholm: HNSA), today announced the publication of results from a Phase 2 study evaluating imlifidase in patients with severe Guillain-Barré syndrome (GBS) in New England Journal of Medicine (NEJM) Evidence on November 24, 2026. The article is titled “A Phase 2 Study of Imlifidase in the Treatment of Guillain-Barré Syndrome” Renée Aguiar-Lucander,",
+      "url": "https://news.cision.com/hansa-biopharma-ab/r/hansa-biopharma-announces-publication-of-phase-2-trial-of-imlifidase-in-guillain-barre-syndrome-in-n,c4432054",
+      "published": "2026-12-02 10:05:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:8e396b58fe95ba407c74896e",
+      "detected_at": "2026-12-02T11:53:17.156283+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Hansa Biopharma announces publication of Phase 2 trial of imlifidase in Guillain-Barré syndrome in New England Journal of Medicine Evidence Wed, Dec 02, 2026 11:05 CET Report this content Phase 2 study results associate a single dose of imlifidase followed by standard-of-care IVIg with rapid functional improvements in patients with severe Guillain-Barré syndrome Lund, Sweden, December 2. Hansa Biopharma AB, “Hansa” (Nasdaq Stockholm: HNSA), today announced the publication of results from a Phase 2 study evaluating imlifidase in patients with severe Guillain-Barré syndrome (GBS) in New England Journal of Medicine (NEJM) Evidence on November 24, 2026. The article is titled “A Phase 2 Study of Imlifidase in the Treatment of Guillain-Barré Syndrome” Renée Aguiar-Lucander, CEO, Hansa Biopharma said, “ The publication of these results in NEJM Evidence is an important milestone in advancing our work in Guillain-Barré syndrome. GBS is a serious disease where patients can deteriorate rapidly and where they may face prolonged disability despite current treatments. These findings strengthen the scientific rationale for rapid IgG-cleavage in GBS, an approach we are now advancing with our Phase 2 study with HNSA 5487, which we are on track to initiate before the end of the year.” Professor Shahram Attarian, Hopitaux Universitaires de Marseille (APHM), and International Coordinating Principal Investigator of the 15-HMedIdeS-09 Phase 2 study said: “ We are pleased to share these findings with the broader medical and scientific community. In GBS, early functional improvement and regaining the ability to walk independently are important clinical milestones, reflecting a patient’s recovery of mobility and independence. The results from this study support further investigation of rapid IgG cleaving enzymes followed by standard-of-care IVIg as a potential treatment approach for GBS, and the results provide encouraging evidence for patients, clinicians and the wider GBS community .” In GBS, pathogenic IgG antibodies are believed to contribute to immune-mediated damage to peripheral nerves. Rapidly reducing IgG, including disease-causing antibodies, may therefore help limit ongoing nerve injury and support faster functional recovery. Improvements in the GBS Disability Scale (GBS-DS) reflect clinically meaningful gains in mobility and independence. The open-label, single-arm, multicenter Phase 2 study (NCT03943589) evaluated the safety, adverse event profile, efficacy, pharmacodynamics and pharmacokinetics of a single dose of imlifidase administered within 12 days of symptom onset, followed by standard-dose intravenous immunoglobulin (IVIg). Twenty- seven patients with confirmed severe GBS were included in the analysis. After treatment with imlifidase followed by IVIg, the median time to independent walking was 16 days and 37% of patients were able to walk independently within one week of treatment. Treatment was associated with[ rapid functional improvements: the median time to improvement of at least one grade on the GBS Disability Scale (GBS-DS) was 6 days, and within one week, mean muscle strength, measured by the Medical Research Council sum score, improved by 10.7 points. The authors concluded that a single dose of imlifidase followed by IVIg was associated with rapid functional improvements in participants with severe GBS and that the results support further investigation of IgG-cleaving strategies in a randomized controlled trial. Hansa plans to initiate the clinical development program of HNSA-5487 in GBS before year end 2026. --- ENDS --- Contacts for more information: Adam Cutler, Chief Financial Officer IR @hansabiopharma.com Kerstin Falck, VP Global Corporate Affairs media@hansabiopharma.com Notes to editors About imlifidase Imlifidase is a unique antibody-cleaving enzyme originating from Streptococcus pyogenes that specifically targets IgG and inhibits IgG-mediated immune response. 1 It has a rapid onset of action, cleaving IgG-antibodies and inhibiting their activity within hours after administration. Imlifidase has conditional marketing approval in Europe and is marketed under the trade name Idefirix ® for the desensitization treatment of highly sensitized adult kidney transplant patients with a positive crossmatch against an available deceased donor. 1 About autoimmune diseases Autoimmune diseases form a group of serious diseases caused by the immune system attacking the body. In many autoimmune diseases the immune system mistakenly recognizes the body’s own proteins, as foreign and mounts an immune response, creating antibodies to attack the body’s own cells and tissues. 2-4 Pathogenic IgG can contribute to a broad spectrum of autoimmune diseases. Hansa Biopharma is exploring how HNSA-5487 may be able to slow the progression of Guillain-Barré Syndrome (GBS). About Hansa Biopharma Hansa Biopharma AB is a pioneering commercial-stage biopharmaceutical company developing and commercializing novel immunomodulatory therapies to transform care for patients with acute or complex immune disorders. Hansa’s proprietary IgG-cleaving enzyme technology platform addresses serious unmet medical needs in transplantation, gene therapy and autoimmune diseases. The company’s portfolio includes imlifidase, a first-in-class immunoglobulin G (IgG) antibody-cleaving enzyme therapy, which has been shown to enable kidney transplantation in highly sensitized patients, and HNSA-5487, a next-generation IgG-cleaving molecule that is being developed for Guillain-Barré Syndrome (GBS). Hansa Biopharma is based in Lund, Sweden, and has operations in Europe and the U.S. The company is listed on Nasdaq Stockholm under the ticker HNSA. Find out more at www.hansabiopharma.com and follow us on LinkedIn . ©2026 Hansa Biopharma AB. Hansa Biopharma, the beacon logo, Idefirix, and Idefirix flower logo are trademarks of Hansa Biopharma AB, Lund, Sweden. All rights reserved. . References 1_European Medicines Agency. Idefirix ® summary of product characteristics. Available at: https://www.ema.europa.eu/en/documents/product-information/idefirix-epar-product-information_en.pdf. 2_Angum F, et al. The Prevalence of Autoimmune Disorders in Women: A Narrative Review. Cureus. 2020 May 13;12(5):e8094. doi: 10.7759/cureus.8094. 3_Wang L, et al. Human autoimmune diseases: a comprehensive update. J Intern Med. 2015 Oct;278(4):369-95. doi: 10.1111/joim.12395. 4_Ma H, Murphy C, Loscher CE and O’Kennedy R (2022) Autoantibodies – enemies, and/or potential allies? Front. Immunol. 13:953726. doi: 10.3389/fimmu.2022.953726",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 6579,
+      "company_profile": {
+        "totalRevenue": 301641984,
+        "marketCap": 4978718720,
+        "operatingMargins": -1.95307,
+        "totalCash": 1337185024,
+        "totalDebt": 948283008,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Hansa Biopharma AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/HNSA.ST/",
+        "symbol": "HNSA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Imlifidase has conditional marketing approval in Europe and is marketed under the trade name Idefirix ® for the desensitization treatment of highly sensitized adult kidney transplant patients with a positive crossmatch against an available deceased donor.",
+        "Available at: https://www.ema.europa.eu/en/documents/product-information/idefirix-epar-product-information_en.pdf."
+      ],
+      "contract_evidence": [
+        "These findings strengthen the scientific rationale for rapid IgG-cleavage in GBS, an approach we are now advancing with our Phase 2 study with HNSA 5487, which we are on track to initiate before the end of the year.” Professor Shahram Attarian, Hopitaux Universitaires de Marseille (APHM), and International Coordinating Principal Investigator of the 15-HMedIdeS-09 Phase 2 study said: “ We are pleased to share these findings with the broader medical and scientific community.",
+        "Hansa plans to initiate the clinical development program of HNSA-5487 in GBS before year end 2026."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:67cd0cd137ee287a32f558f5": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Björn Borg",
+      "title": "Björn Borg: Internal CEO appointment secures continuity",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/bjorn-borg-internal-ceo-appointment-secures-continuity",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:67cd0cd137ee287a32f558f5",
+      "detected_at": "2026-12-02T11:53:21.030607+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Björn Borg: Internal CEO appointment secures continuity 2026-12-02 12:10:00 Redeye’s analyst published a Research Note on Björn Borg. Click here to read the article Make sure to add Björn Borg to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Björn Borg: Internal CEO appointment secures continuity Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 724,
+      "company_profile": {
+        "totalRevenue": 1045425984,
+        "marketCap": 1469241984,
+        "operatingMargins": 0.104949996,
+        "totalCash": 13638000,
+        "totalDebt": 157108000,
+        "industry": "Apparel Manufacturing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Björn Borg AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/BORG.ST/",
+        "symbol": "BORG.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:434c8cc91e5d71f7cd6a4713": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Prisma Properties",
+      "title": "Återköp av egna aktier i Prisma Properties AB under vecka 48, 2026",
+      "description": "",
+      "url": "https://mfn.se/a/prisma-properties-2/aterkop-av-egna-aktier-i-prisma-properties-ab-under-vecka-48-2026",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:434c8cc91e5d71f7cd6a4713",
+      "detected_at": "2026-12-02T11:53:21.934638+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rutinrapportering av återköp ger normalt begränsad ny information.",
+      "risk": "Kontrollera om programmet ändrats.",
+      "article_status": "ok",
+      "article_text": "Återköp av egna aktier i Prisma Properties AB under vecka 48, 2026 2026-12-02 12:00:00 Prisma Properties AB (publ) (”Prisma Properties” eller ”Bolaget”) har under perioden 23 november – 27 november 2026 återköpt sammanlagt 85 000 egna aktier inom ramen för det återköpsprogram som offentliggjordes den 13 maj 2026 och vars maximala ram utökades den 8 september 2026. Återköpen har genomförts på Nasdaq Stockholm av ABG Sundal Collier AB för Prisma Properties räkning i enlighet med Europaparlamentets och rådets förordning (EU) nr 596/2014 (MAR) samt kommissionens delegerade förordning (EU) 2016/1052 (\"Safe Harbour-förordningen”). Aktier i Prisma Properties har återköpts enligt följande: Datum Antal aktier VWAP (SEK) Transaktionsvärde (SEK) 2026-11-23 20 000 28,8500 577 000 2026-11-24 15 000 28,8947 433 421 2026-11-25 15 000 29,5000 442 500 2026-11-26 15 000 29,5667 443 500 2026-11-27 20 000 30,2250 604 500 Totalt 85 000 2 500 921 Det totala ackumulerade antalet aktier som återköpts enligt aktieåterköpsprogrammet uppgår till 2 660 600 aktier per den 27 november 2026, vilket motsvarar ett totalt transaktionsvärde på 69 675 496 kronor. ISIN: SE0022062055 | LEI: 636700IALCXDTVXING25 För mer information, vänligen kontakta: Martin Lindqvist, CFO, Prisma Properties martin.lindqvist@prismaproperties.se +46 70-785 97 02 Denna information är sådan information som Prisma Properties är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-12-02 12:00 CET. Om Prisma Properties Prisma Properties är en ledande ägare och utvecklare av moderna handelsfastigheter i Norden. Företaget fokuserar på fastigheter för dagligvaror, lågprisbutiker och QSR-segmentet (snabbmatsrestauranger). Prisma Properties äger idag cirka 180 fastigheter i Sverige, Danmark och Finland med målet att växa ytterligare i hela Norden. Med fokus på långsiktighet, hållbarhet och tillgänglighet investerar Prisma Properties i framtidens handelsplatser och snabbladdningsstationer för elbilar i anslutning till motorvägar och andra trafiknära lägen. Prisma Properties aktier är noterade på Nasdaq Stockholm Mid Cap under tickerkoden PRISMA och bolaget har sitt huvudkontor i Stockholm. Läs mer på prismaproperties.se . Bifogade filer Återköp av egna aktier i Prisma Properties AB under vecka 48, 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Återköp av egna aktier i Prisma Properties AB under vecka 48, 2026 2026-12-02 12:00:00 Prisma Properties AB (publ) (”Prisma Properties” eller ”Bolaget”) har under perioden 23 november – 27 november 2026 återköpt sammanlagt 85 000 egna aktier inom ramen för det återköpsprogram som offentliggjordes den 13 maj 2026 och vars maximala ram utökades den 8 september 2026.",
+          "Aktier i Prisma Properties har återköpts enligt följande: Datum Antal aktier VWAP (SEK) Transaktionsvärde (SEK) 2026-11-23 20 000 28,8500 577 000 2026-11-24 15 000 28,8947 433 421 2026-11-25 15 000 29,5000 442 500 2026-11-26 15 000 29,5667 443 500 2026-11-27 20 000 30,2250 604 500 Totalt 85 000 2 500 921 Det totala ackumulerade antalet aktier som återköpts enligt aktieåterköpsprogrammet uppgår till 2 660 600 aktier per den 27 november 2026, vilket motsvarar ett totalt transaktionsvärde på 69 675 496 kronor.",
+          "Prisma Properties aktier är noterade på Nasdaq Stockholm Mid Cap under tickerkoden PRISMA och bolaget har sitt huvudkontor i Stockholm.",
+          "Bifogade filer Återköp av egna aktier i Prisma Properties AB under vecka 48, 2026 Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Löpande återköp. Rutinrapportering av återköp ger normalt begränsad ny information.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2398,
+      "company_profile": {
+        "totalRevenue": 696000000,
+        "marketCap": 4825988608,
+        "operatingMargins": 0.71552,
+        "totalCash": 417000000,
+        "totalDebt": 6793999872,
+        "industry": "Real Estate - Development",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Prisma Properties AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PRISMA.ST/",
+        "symbol": "PRISMA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Aktier i Prisma Properties har återköpts enligt följande: Datum Antal aktier VWAP (SEK) Transaktionsvärde (SEK) 2026-11-23 20 000 28,8500 577 000 2026-11-24 15 000 28,8947 433 421 2026-11-25 15 000 29,5000 442 500 2026-11-26 15 000 29,5667 443 500 2026-11-27 20 000 30,2250 604 500 Totalt 85 000 2 500 921 Det totala ackumulerade antalet aktier som återköpts enligt aktieåterköpsprogrammet uppgår till 2 660 600 aktier per den 27 november 2026, vilket motsvarar ett totalt transaktionsvärde på 69 675 496 kronor."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Löpande återköp",
+      "news_score": 20,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:040783b9d6238603aa1f2fa6": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "PowerCell",
+      "title": "PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg",
+      "description": "",
+      "url": "https://mfn.se/a/powercell-sweden/powercell-tecknar-uppfoljande-avtal-med-lh2-shipping-vart-73-msek-avseende-ytterligare-tva-vatgasdrivna-fartyg",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:040783b9d6238603aa1f2fa6",
+      "detected_at": "2026-12-02T11:53:23.740726+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg 2026-12-02 12:00:00 PowerCell Group har tecknat ett uppföljande avtal med norska LH2 Shipping AS om leverans av bränslecellssystem till ytterligare två lastfartyg som drivs med flytande vätgas. Avtalet, som har ett värde om cirka 73 MSEK, omfattar 26 Marine System 225 med en sammanlagd installerad effekt på cirka 5,9 MW. Leveranserna beräknas vara slutförda under första halvåret 2029. Tillsammans med avtalet som offentliggjordes i juni 2026 uppgår det samlade avtalsvärdet till cirka 123 MSEK, fördelat på fyra fartyg. Det nya avtalet följer på LH2 Shippings ursprungliga val av PowerCells plattform Marine System 225 tidigare i år. Med ytterligare två fartyg utvecklas samarbetet till ett växande fartygsprogram med vätgasdrivna lastfartyg avsedda för närsjöfart i Nordsjön. Det uppföljande avtalet visar betydelsen av teknisk kontinuitet och industriell förmåga när rederier går från enskilda fartygsprojekt till större flottor. Genom att använda samma bränslecellsplattform på flera fartyg skapas en gemensam grund för systemintegration, underhåll och framtida service. Stig Kallestad, Commercial Director på PowerCell Group, kommenterar: ”Det uppföljande avtalet visar på LH2 Shippings fortsatta satsning på vätgasdriven sjöfart och på vår plattform Marine System 225. Genom att utöka samarbetet till fler fartyg skapar vi kontinuitet inom teknik, konstruktion och service, vilket är viktigt för en långsiktig industriell utveckling.” Fartygen kommer att använda flytande vätgas som energibärare, där PowerCells bränslecellssystem omvandlar vätgasen till elektrisk energi. Flytande vätgas gör det möjligt att använda vätgaselektriska lösningar där fartygens energilagringskapacitet och räckvidd är centrala faktorer vid utformningen. Marine System 225 är utvecklat för krävande marina tillämpningar och har erhållit marint typgodkännande från Lloyd's Register och RINA. Plattformen är utformad för att integreras med batterier och andra energisystem ombord, vilket gör det möjligt för bränslecellerna att fungera som en del av en integrerad energilösning för fartyget. Ivan Oestvik, vd för LH2 Shipping, kommenterar: ”Vår ambition är att utveckla fartyg som drivs med flytande vätgas och som kan levereras, drivas och underhållas på kommersiella villkor i norra Europa. Med flytande vätgas som drivmedel erbjuder vi en säker lösning med räckvidd och flexibilitet för såväl fartygsoperatörer som transportköpare, tillsammans med effektiva bunkringslösningar. Att bygga vidare på en etablerad bränslecellsteknik är en viktig del av detta arbete. Genom att utöka samarbetet med PowerCell får vi kontinuitet i den tekniska lösningen när vi utvecklar ytterligare fartyg och bygger den tekniska och operativa erfarenhet som krävs för en bredare användning.” Utöver själva bränslecellssystemen möjliggör PowerCells styrsystem Distributed Master Controller samordning av flera bränsleceller och deras samverkan med andra kraftkällor ombord. Lösningen gör det möjligt att bygga större effektinstallationer med standardiserade moduler och samtidigt skapa redundans, operativ flexibilitet och effektiv energihantering. Richard Berkling, vd för PowerCell Group, kommenterar: ”Det här uppföljande avtalet visar hur vi bygger vidare på vår starka position inom det marina segmentet och utvecklar långsiktiga kundrelationer och växande affärer. Samtidigt som efterfrågan på vår teknik ökar inom Power Generation är den fortsatta utvecklingen inom marinsegmentet lika viktig. Genom att växa inom båda marknaderna stärker vi vår industriella grund och skapar förutsättningar för PowerCells långsiktiga tillväxt.” Det nya avtalet stärker PowerCells position inom marin kraftgenerering och stödjer bolagets strategi att kombinera industrialiserad bränslecellsteknik, systemintegration och avancerad energistyrning i skalbara energilösningar. Samarbetet med LH2 Shipping skapar även förutsättningar för långsiktiga service- och eftermarknadsaffärer när fartygen tas i drift. För mer information, vänligen kontakta: Richard Berkling VD Telefon: +46 31 720 36 20 E-post: richard.berkling@powercellgroup.com Mårten Wikforss Media Relations Telefon: +46 705 59 11 49 E-post: marten.wikforss@powercellgroup.com Om PowerCell PowerCell är en världsledare inom vätgaselektriska lösningar med unika bränslecellsstackar och system. Med årtionden av erfarenhet använder vi vårt kunnande för att accelerera övergången till en utsläppsfri, mer hållbar värld. Vi riktar oss till branscher som flyg, marin, off-road, on-road och stationär kraftproduktion. Med våra banbrytande produkter hjälper vi våra kunder att nå netto noll utsläpp redan idag. Vi har huvudkontor i Göteborg och försäljning globalt. PowerCell är noterat på Nasdaq Stockholm. Läs mer om våra produkter och tjänster på powercellgroup.com . Bifogade filer PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg 2026-12-02 12:00:00 PowerCell Group har tecknat ett uppföljande avtal med norska LH2 Shipping AS om leverans av bränslecellssystem till ytterligare två lastfartyg som drivs med flytande vätgas.",
+          "Avtalet, som har ett värde om cirka 73 MSEK, omfattar 26 Marine System 225 med en sammanlagd installerad effekt på cirka 5,9 MW.",
+          "Tillsammans med avtalet som offentliggjordes i juni 2026 uppgår det samlade avtalsvärdet till cirka 123 MSEK, fördelat på fyra fartyg.",
+          "Bifogade filer PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5027,
+      "company_profile": {
+        "totalRevenue": 212082000,
+        "marketCap": 1154428160,
+        "operatingMargins": -0.62022996,
+        "totalCash": 18102000,
+        "totalDebt": 50373000,
+        "industry": "Electrical Equipment & Parts",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "PowerCell Sweden AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PCELL.ST/",
+        "symbol": "PCELL.ST"
+      },
+      "order_comparison": {
+        "mentioned_amount_sek": 73000000.0,
+        "revenue_ratio_pct": 34.42,
+        "note": "Belopp nämnt i rubriken jämfört med rapporterad omsättning; inte verifierat ordervärde eller årlig intäkt."
+      },
+      "analysis_evidence": [
+        "PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg 2026-12-02 12:00:00 PowerCell Group har tecknat ett uppföljande avtal med norska LH2 Shipping AS om leverans av bränslecellssystem till ytterligare två lastfartyg som drivs med flytande vätgas.",
+        "Avtalet, som har ett värde om cirka 73 MSEK, omfattar 26 Marine System 225 med en sammanlagd installerad effekt på cirka 5,9 MW.",
+        "Tillsammans med avtalet som offentliggjordes i juni 2026 uppgår det samlade avtalsvärdet till cirka 123 MSEK, fördelat på fyra fartyg.",
+        "Bifogade filer PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg Källa MFN"
+      ],
+      "contract_evidence": [
+        "Det nya avtalet följer på LH2 Shippings ursprungliga val av PowerCells plattform Marine System 225 tidigare i år."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:4148db770cd02f33cd79524d": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Actic",
+      "title": "Actic: Genomgång investeringscase",
+      "description": "",
+      "url": "https://mfn.se/a/kalqyl/actic-genomgang-investeringscase",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:4148db770cd02f33cd79524d",
+      "detected_at": "2026-12-02T11:53:26.022580+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Actic: Genomgång investeringscase 2026-12-02 10:45:00 Vi har gått igenom investeringscaset i Actic. I videon presenterar vi bolaget, en medlemsbaserad friskvårdskedja med gym, gruppträning och bad i små och medelstora svenska städer, samt hur marginalen har återhämtat sig de senaste åren. Vidare lyfter vi de viktigaste delarna i vårt investeringscase: den nya paketeringen av medlemskapen, badanläggningen i Gustavsvik, integrationen av nya anläggningar och möjligheterna inom kommunal baddrift. Avslutningsvis går vi igenom de tre triggers vi bevakar de kommande tolv månaderna och vår syn på värderingen. Se hela genomgången här! För mer information, vänligen kontakta: Mattias Folkesson, vd (mattias.folkesson@fairvalue.se) Erik Lundberg , analytiker (erik.lundberg@kalqyl.se) Gustav Gabinus , analytiker (gustav@kalqyl.se) Pontus Fredriksson , analytiker (pontus@kalqyl.se) Adam Sommensjö, analytiker (adam@kalqyl.se) Alvin Hägg , analytiker (alvin@kalqyl.se) Om Kalqyl Kalqyl är ett nytänkande analysbolag med en snabbväxande plattform och en unik räckvidd bland nordiska investerare. Med djup expertis och fokus på kvalitativt innehåll levererar vi analyser och intervjuer som engagerar och skapar värde. Bifogade filer Actic: Genomgång investeringscase Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1271,
+      "company_profile": {
+        "totalRevenue": 724710016,
+        "marketCap": 572306112,
+        "operatingMargins": 0.12125,
+        "totalCash": 53180000,
+        "totalDebt": 792864000,
+        "industry": "Leisure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Actic Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ATIC.ST/",
+        "symbol": "ATIC.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:b75fbb16e45c7104be121884": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "INQ Group",
+      "title": "INQ Group (Q3 Review): Reading Between the Lines",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/inq-group-q3-review-reading-between-the-lines",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:b75fbb16e45c7104be121884",
+      "detected_at": "2026-12-02T11:53:18.232826+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "INQ Group (Q3 Review): Reading Between the Lines 2026-12-02 12:29:00 Redeye’s analyst published a Research Update on INQ Group. Click here to read the article Make sure to add INQ Group to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments INQ Group (Q3 Review): Reading Between the Lines Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 710,
+      "company_profile": {
+        "totalRevenue": 21516000,
+        "marketCap": 167779616,
+        "operatingMargins": -2.7732801,
+        "totalCash": 500000,
+        "totalDebt": 65135000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "INQ Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/INQ.ST/",
+        "symbol": "INQ.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:e7bd08726ad29e4509697ef3": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "Nanologica (Q3 review): Recapitalised, now it is about delivery",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/nanologica-q3-review-recapitalised-now-it-is-about-delivery",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:e7bd08726ad29e4509697ef3",
+      "detected_at": "2026-12-02T11:53:18.685922+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Nanologica (Q3 review): Recapitalised, now it is about delivery 2026-12-02 12:28:00 Redeye’s analyst published a Research Update on Nanologica. Click here to read the article Make sure to add Nanologica to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Nanologica (Q3 review): Recapitalised, now it is about delivery Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 742,
+      "company_profile": {
+        "totalRevenue": 145180000,
+        "marketCap": 139295136,
+        "operatingMargins": -0.04385,
+        "totalCash": 6076000,
+        "totalDebt": 49692000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Nanologica (Q3 review): Recapitalised, now it is about delivery 2026-12-02 12:28:00 Redeye’s analyst published a Research Update on Nanologica.",
+        "https://services.redeye.se/ Attachments Nanologica (Q3 review): Recapitalised, now it is about delivery Källa MFN"
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:286cead3233a1a00765db215": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Sivers Semiconductors",
+      "title": "Sivers Semiconductors (Q3 Review): From Pipeline Build to Conversion",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/sivers-semiconductors-q3-review-from-pipeline-build-to-conversion",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:286cead3233a1a00765db215",
+      "detected_at": "2026-12-02T11:53:19.139621+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Sivers Semiconductors (Q3 Review): From Pipeline Build to Conversion 2026-12-02 12:27:00 Redeye’s analyst published a Research Update on Sivers Semiconductors. Click here to read the article Make sure to add Sivers Semiconductors to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Sivers Semiconductors (Q3 Review): From Pipeline Build to Conversion Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 774,
+      "company_profile": {
+        "totalRevenue": 277857984,
+        "marketCap": 4239885312,
+        "operatingMargins": -1.0155799,
+        "totalCash": 62700000,
+        "totalDebt": 181800000,
+        "industry": "Semiconductors",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Sivers Semiconductors AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SIVE.ST/",
+        "symbol": "SIVE.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:ae63d1a92c22ced84614b4af": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "INQ Group",
+      "title": "INQ Group (Q3 Interview): Pens in Production and a Pipeline in Motion",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/inq-group-q3-interview-pens-in-production-and-a-pipeline-in-motion",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:ae63d1a92c22ced84614b4af",
+      "detected_at": "2026-12-02T11:53:19.626548+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "INQ Group (Q3 Interview): Pens in Production and a Pipeline in Motion 2026-12-02 12:22:00 Redeye has interviewed the CEO of INQ Group, Jonathan Faiman, about the recently published Q3 report, the timing of the first LAMY pens reaching customers, the latest product development and the outlook for the exclusive entertainment-franchise deal. Click here to see the interview About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments INQ Group (Q3 Interview): Pens in Production and a Pipeline in Motion Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 803,
+      "company_profile": {
+        "totalRevenue": 21516000,
+        "marketCap": 167779616,
+        "operatingMargins": -2.7732801,
+        "totalCash": 500000,
+        "totalDebt": 65135000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "INQ Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/INQ.ST/",
+        "symbol": "INQ.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:a091402657f3a585216ee815": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Nanologica",
+      "title": "Nanologica (Q3 Interview): Entering a new phase",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/nanologica-q3-interview-entering-a-new-phase",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:a091402657f3a585216ee815",
+      "detected_at": "2026-12-02T11:53:20.103678+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Nanologica (Q3 Interview): Entering a new phase 2026-12-02 12:20:00 Redeye has interviewed Nanologica’s CEO, Mark Quick, and CFO, Axel Elner, about the Q3 report, their new roles in the company, the updated strategy and the company’s priorities ahead. Click here to see the interview About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Nanologica (Q3 Interview): Entering a new phase Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 692,
+      "company_profile": {
+        "totalRevenue": 145180000,
+        "marketCap": 139295136,
+        "operatingMargins": -0.04385,
+        "totalCash": 6076000,
+        "totalDebt": 49692000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Nanologica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/NICA.ST/",
+        "symbol": "NICA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:0d2bfb78aa20258ead06643e": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Cinclus Pharma",
+      "title": "Cinclus Pharma: HEEALING1 hits the mark – Positive Phase III results",
+      "description": "",
+      "url": "https://mfn.se/a/redeye/cinclus-pharma-heealing1-hits-the-mark-positive-phase-iii-results",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:0d2bfb78aa20258ead06643e",
+      "detected_at": "2026-12-02T11:53:20.564414+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Cinclus Pharma: HEEALING1 hits the mark – Positive Phase III results 2026-12-02 12:12:00 Redeye’s analyst published a Research Note on Cinclus Pharma. Click here to read the article Make sure to add Cinclus Pharma to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Cinclus Pharma: HEEALING1 hits the mark – Positive Phase III results Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 758,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/CINCLUS.ST/",
+        "symbol": "CINCLUS.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:f271e2bef3890280ba6d5d7b": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Prisma Properties",
+      "title": "Repurchase of own shares in Prisma Properties AB during week 48, 2026",
+      "description": "",
+      "url": "https://mfn.se/a/prisma-properties-2/repurchase-of-own-shares-in-prisma-properties-ab-during-week-48-2026",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:f271e2bef3890280ba6d5d7b",
+      "detected_at": "2026-12-02T11:53:22.400069+00:00",
+      "direction": "Neutral",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rutinrapportering av återköp ger normalt begränsad ny information.",
+      "risk": "Kontrollera om programmet ändrats.",
+      "article_status": "ok",
+      "article_text": "Repurchase of own shares in Prisma Properties AB during week 48, 2026 2026-12-02 12:00:00 Prisma Properties AB (publ) (“Prisma Properties” or the “Company”) has during the period 23 November – 27 November 2026 repurchased a total of 85,000 own shares within the framework of the share repurchase programme announced on 13 May 2026, the maximum amount of which was increased on 8 September 2026. The repurchases have been carried out on Nasdaq Stockholm by ABG Sundal Collier AB on behalf of Prisma Properties in accordance with Regulation (EU) No 596/2014 (MAR) and Commission Delegated Regulation (EU) 2016/1052 (the Safe Harbour Regulation). Shares in Prisma Properties have been repurchased as follows: Date Number of shares VWAP (SEK) Transaction value (SEK) 2026-11-23 20,000 28.8500 577,000 2026-11-24 15,000 28.8947 433,421 2026-11-25 15,000 29.5000 442,500 2026-11-26 15,000 29.5667 443,500 2026-11-27 20,000 30.2250 604,500 Total 85,000 2,500,921 The total accumulated number of shares repurchased under the share repurchase programme amounts to 2,660,600 shares as of 27 November 2026, corresponding to a total transaction value of SEK 69,675,496. ISIN: SE0022062055 | LEI: 636700IALCXDTVXING25 For more information, please contact: Martin Lindqvist, CFO Prisma Properties martin.lindqvist@prismaproperties.se +46 70-785 97 02 This information is information that Prisma Properties is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, at 2026-12-02 12:00 CET. About Prisma Properties Prisma Properties is a leading owner and developer of modern retail properties in the Nordics. The company focuses on properties for groceries, discount stores, and the QSR sectors (quick service restaurants). Prisma Properties currently owns approximately 180 properties in Sweden, Denmark, and Finland, with the goal of growing further throughout the Nordic region. Focusing on long-term thinking, sustainability and accessibility, Prisma Properties invests in next generation retail centers and fast-charging stations for electric vehicles near highways and other high-traffic locations. Prisma Properties' shares are listed on Nasdaq Stockholm Mid Cap under the ticker code PRISMA, and its head office is located in Stockholm. Read more at: prismaproperties.se/en/ . Attachments Repurchase of own shares in Prisma Properties AB during week 48, 2026 Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Repurchase of own shares in Prisma Properties AB during week 48, 2026 2026-12-02 12:00:00 Prisma Properties AB (publ) (“Prisma Properties” or the “Company”) has during the period 23 November – 27 November 2026 repurchased a total of 85,000 own shares within the framework of the share repurchase programme announced on 13 May 2026, the maximum amount of which was increased on 8 September 2026.",
+          "Shares in Prisma Properties have been repurchased as follows: Date Number of shares VWAP (SEK) Transaction value (SEK) 2026-11-23 20,000 28.8500 577,000 2026-11-24 15,000 28.8947 433,421 2026-11-25 15,000 29.5000 442,500 2026-11-26 15,000 29.5667 443,500 2026-11-27 20,000 30.2250 604,500 Total 85,000 2,500,921 The total accumulated number of shares repurchased under the share repurchase programme amounts to 2,660,600 shares as of 27 November 2026, corresponding to a total transaction value of SEK 69,675,496.",
+          "Prisma Properties' shares are listed on Nasdaq Stockholm Mid Cap under the ticker code PRISMA, and its head office is located in Stockholm.",
+          "Attachments Repurchase of own shares in Prisma Properties AB during week 48, 2026 Källa MFN"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Nyhetstyp: Löpande återköp. Rutinrapportering av återköp ger normalt begränsad ny information.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2477,
+      "company_profile": {
+        "totalRevenue": 696000000,
+        "marketCap": 4825988608,
+        "operatingMargins": 0.71552,
+        "totalCash": 417000000,
+        "totalDebt": 6793999872,
+        "industry": "Real Estate - Development",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Prisma Properties AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PRISMA.ST/",
+        "symbol": "PRISMA.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Shares in Prisma Properties have been repurchased as follows: Date Number of shares VWAP (SEK) Transaction value (SEK) 2026-11-23 20,000 28.8500 577,000 2026-11-24 15,000 28.8947 433,421 2026-11-25 15,000 29.5000 442,500 2026-11-26 15,000 29.5667 443,500 2026-11-27 20,000 30.2250 604,500 Total 85,000 2,500,921 The total accumulated number of shares repurchased under the share repurchase programme amounts to 2,660,600 shares as of 27 November 2026, corresponding to a total transaction value of SEK 69,675,496."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Löpande återköp",
+      "news_score": 20,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:60ce78c89e073d9852f3e27c": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "PowerCell",
+      "title": "PowerCell Sweden AB (publ)",
+      "description": "",
+      "url": "https://mfn.se/all/a/powercell-sweden",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:60ce78c89e073d9852f3e27c",
+      "detected_at": "2026-12-02T11:53:22.837906+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "article not identified",
+      "article_text": "",
+      "article_facts": {},
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Begränsad analys – endast rubrik",
+      "article_chars": 0,
+      "company_profile": {
+        "totalRevenue": 212082000,
+        "marketCap": 1154428160,
+        "operatingMargins": -0.62022996,
+        "totalCash": 18102000,
+        "totalDebt": 50373000,
+        "industry": "Electrical Equipment & Parts",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "PowerCell Sweden AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PCELL.ST/",
+        "symbol": "PCELL.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:c41c40a48c451dcb0b3a8511": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "PowerCell",
+      "title": "PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels",
+      "description": "",
+      "url": "https://mfn.se/a/powercell-sweden/powercell-signs-sek-73-million-follow-on-contract-with-lh2-shipping-for-two-additional-hydrogen-powered-vessels",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:c41c40a48c451dcb0b3a8511",
+      "detected_at": "2026-12-02T11:53:23.299232+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "risk": "Kontrollera nuvarande godkännande, ansökans omfattning och myndighetens kommande beslut.",
+      "article_status": "ok",
+      "article_text": "PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels 2026-12-02 12:00:00 PowerCell Group has signed a follow-on contract with Norwegian LH2 Shipping AS for fuel cell systems for two additional liquid hydrogen-powered cargo vessels. The contract, valued at approximately SEK 73 million, covers 26 Marine System 225 with a combined installed capacity of approximately 5.9 MW. Deliveries are expected to be completed during the first half of 2029. Together with the contract announced in June 2026, the agreements represent approximately SEK 123 million in contract value and across four vessels. The new contract follows LH2 Shipping's initial selection of PowerCell's Marine System 225 platform earlier this year. With two additional vessels, the collaboration expands into a growing programme of hydrogen-powered cargo ships designed for shortsea operations in the North Sea. The follow-on contract reflects the importance of technology continuity and industrial execution as shipowners move from individual vessel projects towards broader fleet deployment. Using the same fuel cell platform across multiple vessels provides a common foundation for system integration, maintenance and future service support. Stig Kallestad, Commercial Director at PowerCell Group, comments: \"This follow-on contract reflects LH2 Shipping's continued commitment to hydrogen-powered shipping and our Marine System 225 platform. By expanding the cooperation to additional vessels, we are building the continuity in technology, engineering and service support needed for long-term industrial deployment.\" The vessels will use liquid hydrogen as an energy carrier, with PowerCell's fuel cell systems converting hydrogen into electrical power. Liquid hydrogen offers opportunities for applications where onboard energy storage capacity and vessel operating range are important design considerations. Marine System 225 is developed for demanding maritime applications and has received marine type approval from Lloyd's Register and RINA. The platform is designed for integration with batteries and other onboard energy systems, enabling fuel cells to operate as part of an integrated vessel power architecture. Ivan Oestvik, CEO of LH2 Shipping, comments: \"Our ambition is to develop liquid hydrogen-powered vessels that can be delivered, operated and supported on a commercial basis in North Europe. With liquid hydrogen propulsion we offer a safe solution, range and flexibility for the ship and cargo operators, as well as effective bunkering operations. Building on an established fuel cell technology platform is an important part of that work. Expanding our cooperation with PowerCell gives us continuity in the technical solution as we advance additional vessels and develop the technical and operational experience needed for wider deployment.\" Beyond the fuel cell systems themselves, PowerCell's Distributed Master Controller technology supports the coordination of multiple fuel cell units and their interaction with other onboard power sources. This approach enables larger power installations to be built from standardized modules while supporting redundancy, operational flexibility and efficient energy management. Richard Berkling, CEO of PowerCell Group, comments: \"This repeat contract reflects the progress we are making in turning our strong position in Marine into long-term customer relationships and growing business. As demand for our technology accelerates in Power Generation, continued momentum in Marine remains equally important. Building on both markets strengthens our industrial foundation and supports PowerCell's long-term growth.\" The new contract strengthens PowerCell's position in marine power generation and supports the company's strategy of combining industrialized fuel cell technology, system integration and advanced energy control into scalable energy solutions. The collaboration with LH2 Shipping also provides a foundation for long-term service and aftermarket opportunities as the vessels enter operation. For more information, please contact: Richard Berkling CEO Phone: +46 31 720 36 20 Email: richard.berkling@powercellgroup.com Mårten Wikforss Media Relations Phone: +46 705 59 11 49 Email: marten.wikforss@powercellgroup.com About PowerCell PowerCell is a world leader in hydrogen electric solutions with unique fuel cell stacks and systems. With decades of experience, we use our expertise to accelerate the transition to an emission-free, more sustainable world. We target industries such as aviation, marine, off-road, on-road and stationary power generation. With our cutting-edge products we help our customers to reach net zero emissions already today. We are headquartered in Gothenburg, Sweden with sales globally. PowerCell is listed on Nasdaq Stockholm. To read more about our products and services, visit powercellgroup.com . Attachments PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels 2026-12-02 12:00:00 PowerCell Group has signed a follow-on contract with Norwegian LH2 Shipping AS for fuel cell systems for two additional liquid hydrogen-powered cargo vessels.",
+          "The contract, valued at approximately SEK 73 million, covers 26 Marine System 225 with a combined installed capacity of approximately 5.9 MW.",
+          "Together with the contract announced in June 2026, the agreements represent approximately SEK 123 million in contract value and across four vessels.",
+          "The new contract follows LH2 Shipping's initial selection of PowerCell's Marine System 225 platform earlier this year."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Regulatorisk ansökan. En regulatorisk ansökan kan minska osäkerheten om framtida marknadstillträde, men är inte ett godkännande.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5060,
+      "company_profile": {
+        "totalRevenue": 212082000,
+        "marketCap": 1154428160,
+        "operatingMargins": -0.62022996,
+        "totalCash": 18102000,
+        "totalDebt": 50373000,
+        "industry": "Electrical Equipment & Parts",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "PowerCell Sweden AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PCELL.ST/",
+        "symbol": "PCELL.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels 2026-12-02 12:00:00 PowerCell Group has signed a follow-on contract with Norwegian LH2 Shipping AS for fuel cell systems for two additional liquid hydrogen-powered cargo vessels.",
+        "The contract, valued at approximately SEK 73 million, covers 26 Marine System 225 with a combined installed capacity of approximately 5.9 MW.",
+        "Together with the contract announced in June 2026, the agreements represent approximately SEK 123 million in contract value and across four vessels.",
+        "The new contract follows LH2 Shipping's initial selection of PowerCell's Marine System 225 platform earlier this year.",
+        "The follow-on contract reflects the importance of technology continuity and industrial execution as shipowners move from individual vessel projects towards broader fleet deployment.",
+        "Stig Kallestad, Commercial Director at PowerCell Group, comments: \"This follow-on contract reflects LH2 Shipping's continued commitment to hydrogen-powered shipping and our Marine System 225 platform.",
+        "Marine System 225 is developed for demanding maritime applications and has received marine type approval from Lloyd's Register and RINA.",
+        "Richard Berkling, CEO of PowerCell Group, comments: \"This repeat contract reflects the progress we are making in turning our strong position in Marine into long-term customer relationships and growing business.",
+        "Building on both markets strengthens our industrial foundation and supports PowerCell's long-term growth.\" The new contract strengthens PowerCell's position in marine power generation and supports the company's strategy of combining industrialized fuel cell technology, system integration and advanced energy control into scalable energy solutions.",
+        "Attachments PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels Källa MFN"
+      ],
+      "contract_evidence": [
+        "Together with the contract announced in June 2026, the agreements represent approximately SEK 123 million in contract value and across four vessels.",
+        "The new contract follows LH2 Shipping's initial selection of PowerCell's Marine System 225 platform earlier this year."
+      ],
+      "economic_evidence": [
+        "Together with the contract announced in June 2026, the agreements represent approximately SEK 123 million in contract value and across four vessels."
+      ],
+      "analysis_version": "2.3",
+      "news_type": "Regulatorisk ansökan",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:ccdf10e13550f3ee2fd24ed4": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Immunovia",
+      "title": "Research update Immunovia: PancreaSure traction, raise extends runway",
+      "description": "",
+      "url": "https://mfn.se/a/carlsquare/research-update-immunovia-pancreasure-traction-raise-extends-runway",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:ccdf10e13550f3ee2fd24ed4",
+      "detected_at": "2026-12-02T11:53:25.095313+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "risk": "Kontrollera rabatt, utspädning och kapitalbehov.",
+      "article_status": "ok",
+      "article_text": "Research update Immunovia: PancreaSure traction, raise extends runway 2026-12-02 11:20:00 Carlsquare Equity Research has published a research update following the recently completed rights issue. Read the full report here. About Carlsquare Carlsquare is a global research firm and financial advisor, focusing on M&A, Equity Research and Growth Equity. Carlsquare has 150 employees with deep sector knowledge in all 11 GICS sectors. The senior equity research team has extensive experience about the stock environment and several business sectors. The team produces company research reports, independent valuations and trading notes. The group have offices in Canada, Denmark, France, Germany, Poland, Sweden, United Kingdom and United States. Read more Contacts MARKUS AUGUSTSSON Head of Equity Research markus.augustsson@carlsquare.com +46 (0)76 235 03 20 NIKLAS ELMHAMMER Senior Equity Analyst niklas.elmhammer@carlsquare.com +46 (0)70 898 39 59 Attachments Research update Immunovia: PancreaSure traction, raise extends runway Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1039,
+      "company_profile": {
+        "totalRevenue": 1953000,
+        "marketCap": 29294108,
+        "operatingMargins": -38.65079,
+        "totalCash": 19624000,
+        "totalDebt": 2932000,
+        "industry": "Diagnostics & Research",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Immunovia AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/IMMNOV.ST/",
+        "symbol": "IMMNOV.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Emission",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:52ba1c4628cca60e575801e6": {
+    "first_seen": "2026-12-02T11:54:05.869976+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Traction",
+      "title": "Research update Immunovia: PancreaSure traction, raise extends runway",
+      "description": "",
+      "url": "https://mfn.se/a/carlsquare/research-update-immunovia-pancreasure-traction-raise-extends-runway",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:52ba1c4628cca60e575801e6",
+      "detected_at": "2026-12-02T11:53:25.546974+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "risk": "Kontrollera rabatt, utspädning och kapitalbehov.",
+      "article_status": "ok",
+      "article_text": "Research update Immunovia: PancreaSure traction, raise extends runway 2026-12-02 11:20:00 Carlsquare Equity Research has published a research update following the recently completed rights issue. Read the full report here. About Carlsquare Carlsquare is a global research firm and financial advisor, focusing on M&A, Equity Research and Growth Equity. Carlsquare has 150 employees with deep sector knowledge in all 11 GICS sectors. The senior equity research team has extensive experience about the stock environment and several business sectors. The team produces company research reports, independent valuations and trading notes. The group have offices in Canada, Denmark, France, Germany, Poland, Sweden, United Kingdom and United States. Read more Contacts MARKUS AUGUSTSSON Head of Equity Research markus.augustsson@carlsquare.com +46 (0)76 235 03 20 NIKLAS ELMHAMMER Senior Equity Analyst niklas.elmhammer@carlsquare.com +46 (0)70 898 39 59 Attachments Research update Immunovia: PancreaSure traction, raise extends runway Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1039,
+      "company_profile": {
+        "totalRevenue": 545400000,
+        "marketCap": 3919309568,
+        "operatingMargins": 0.96516,
+        "totalCash": 3279600128,
+        "totalDebt": 0,
+        "industry": "Asset Management",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "AB Traction",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/TRAC-B.ST/",
+        "symbol": "TRAC-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Emission",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },

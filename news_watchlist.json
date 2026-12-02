@@ -3059,8 +3059,21 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-02",
+        "as_of": "2026-04-27",
+        "sources": [
+          "https://www.silexmicrosystems.com/sv/wp-content/uploads/sites/4/2026/04/Silex-Microsystems-AB-Prospectus.pdf#page=165",
+          "https://www.silexmicrosystems.com/en/silex-microsystems-interim-report-for-the-third-quarter-2026-strong-sales-and-profitability/",
+          "https://www.silexmicrosystems.com/en/silex-microsystems-receives-support-from-pennsylvania-for-its-u-s-establishment/"
+        ],
+        "note": "All three subsidiaries listed as 100% owned in official prospectus dated 27 April 2026, printed p. 163; prospectus includes audited historical consolidated financial statements 2025–2023. Silex Securities AB merged in 2023 and excluded. November 2026 corporate releases reviewed as current context; individual ownership after April not independently confirmed. US facility expansion may change scope; no unverified entities added. Standalone annual report not reviewed."
+      },
+      "subsidiaries": [
+        "Silex Properties AB",
+        "Silexpartners AB",
+        "Silex Microsystems Inc."
+      ]
     },
     {
       "name": "Acrinova",

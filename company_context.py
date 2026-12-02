@@ -27,6 +27,8 @@ def order_comparison(item, profile):
     if not re.search(r'order|contract|kontrakt|avtal',title,re.I):
         return None
     matches = re.findall(r'(?:SEK\s*)?(\d+(?:[.,]\d+)?)\s*(MSEK|miljoner kronor|million SEK|miljarder kronor|billion SEK|BSEK)',title,re.I)
+    if not matches:
+        matches = [(n, 'MSEK' if u.lower() == 'million' else 'BSEK') for n,u in re.findall(r'\bSEK\s*(\d+(?:[.,]\d+)?)\s*(million|billion)\b', title, re.I)]
     revenue = profile.get('totalRevenue')
     if len(matches)!=1 or profile.get('financialCurrency')!='SEK' or not isinstance(revenue,(int,float)) or not math.isfinite(revenue) or revenue<=0:
         return None

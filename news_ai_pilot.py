@@ -401,7 +401,11 @@ def detailed_assessment(item, article, profile):
         (r'(?:study|studie).{0,100}(?:superior performance|överlägsen prestanda)', 'Studieresultat', 'Positiv', 65, 'Jämförande studieresultat kan stödja konkurrenskraften.', 'Kontrollera studiedesign och kommersiell effekt.'),
         (r'acquires|to acquire|förvärvar', 'Förvärv', 'Blandad', 60, 'Strategiskt förvärv kan ändra bolagets intäkter och risk.', 'Kontrollera pris, finansiering och lönsamhet.'),
     ]
-    rules = negative + specific + expanded + rules
+    commercial = [(r'\b(?:signs?|signed|has signed|tecknar|tecknat|ingår|ingått|secures|receives|erhåller|vinner).{0,100}\b(?:contract|order|avtal|beställning|kontrakt)\b', 'Order', 'Positiv', 55, 'Tecknad kommersiell affär.', 'Kontrollera bindande villkor, marginal och leveranstid.')]
+    rules = negative + specific + commercial + expanded + rules
+    # Frameworks and intentions must not be promoted to firm orders.
+    if re.search(r'ramavtal|framework agreement|letter of intent|avsiktsförklaring|non.binding|icke.bindande', title):
+        rules = [r for r in rules if r[1] in ('Ramavtal','Avsiktsförklaring')] + [r for r in rules if r[1] not in ('Ramavtal','Avsiktsförklaring','Order')]
     title_hits = [rule for rule in rules if re.search(rule[0], title)]
     body_hits = [rule for rule in rules if re.search(rule[0], body)]
     matched = next(iter(title_hits), None)
@@ -418,6 +422,7 @@ def detailed_assessment(item, article, profile):
             if re.search(r'\b(?:framework agreements?|ramavtal|contract value|avtalsvärde|call.off|avrop|duration|löptid|years?|år|guaranteed|garanterad)\b', sentence, re.I):
                 facts.append(sentence.strip())
         item['contract_evidence'] = facts[:8]
+    item['analysis_version'] = '3.0'
     if matched is None:
         return dict(news_type='Övrigt', news_score=None, confidence='Låg',
                     surprise='Ej bedömd', analysis_signal='AVVAKTA')
@@ -440,8 +445,15 @@ def detailed_assessment(item, article, profile):
             case = 'Rapporten innehåller både förlust och tecken på finansiell stress.'
             risk = 'Kontrollera finansiering, engångsposter och om informationen redan är känd.'
     comparison = item.get('order_comparison')
-    if kind == 'Order' and direction == 'Positiv' and comparison:
-        score = min(90, score + min(20, int(comparison['revenue_ratio_pct'])))
+    if kind == 'Order' and direction == 'Positiv':
+        ratio = (comparison or {}).get('revenue_ratio_pct', 0)
+        repeat = bool(re.search(r'uppföljande|follow.on|repeat contract|återkommande kund', title+' '+body[:1200]))
+        late = bool(re.search(r'(?:leveranserna|deliveries).{0,100}20(?:29|3\d)', body[:2000]))
+        components = {'tecknat avtal':30, 'ekonomisk storlek':min(25, int(ratio*1.25)), 'kundrelation':15 if repeat else 5, 'strategisk betydelse':10 if repeat else 5, 'leveranstid och risk':5 if late else 10}
+        score = sum(components.values())
+        item['score_components'] = components
+        if late:
+            risk += ' Leverans ligger långt fram i tiden; ordervärdet är inte årets intäkt.'
     summary = item.get('summary_sv', '')
     if kind != 'Insynsaffär':
         summary = ('Möjlig nyhetstyp: ' if body_match else 'Nyhetstyp: ') + kind + '. ' + case
@@ -478,7 +490,7 @@ def detailed_assessment(item, article, profile):
                 risk += ' Inga tydliga ekonomiska avtalsuppgifter identifierades.'
         elif kind in ('Kapitalåterföring', 'Emission', 'Förvärv', 'Rapport') and economic_sentences:
             summary += ' Ekonomiskt underlag ur originaltexten: ' + economic_sentences[0][:350]
-    item['analysis_version'] = '2.4'
+    item['analysis_version'] = '3.0'
     return dict(news_type=kind, news_score=score, direction=direction,
                 importance='Hög' if score >= 70 else 'Medel' if score >= 50 else 'Låg eller osäker',
                 economic_case=case, risk=risk, summary_sv=summary,

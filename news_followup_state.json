@@ -7127,7 +7127,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -7338,7 +7338,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -7404,7 +7404,7 @@
     "observations": {
       "80": {
         "status": "Kursdata saknas",
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9483,8 +9483,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9561,8 +9561,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9615,8 +9615,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9685,8 +9685,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9763,8 +9763,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9833,8 +9833,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9920,8 +9920,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -9994,8 +9994,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -10087,8 +10087,8 @@
     "observations": {
       "80": {
         "status": "För gammal kursdata",
-        "age_minutes": 463.1,
-        "checked_at": "2026-12-02T00:13:06.337545+00:00"
+        "age_minutes": 604.9,
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
       }
     }
   },
@@ -10160,7 +10160,12 @@
       ],
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "Väntar på stapel efter nyheten",
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
+      }
+    }
   },
   "TED:cf1ee844aed62064f86e6460": {
     "first_seen": "2026-12-02T00:13:06.337545+00:00",
@@ -10230,6 +10235,11 @@
       ],
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "Väntar på stapel efter nyheten",
+        "checked_at": "2026-12-02T02:34:52.445015+00:00"
+      }
+    }
   }
 }

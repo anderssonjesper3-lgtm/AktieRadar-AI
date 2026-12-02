@@ -10819,9 +10819,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 99.1,
-        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-02T14:35:00+01:00",
+        "age_minutes": 17.7,
+        "interval_minutes": 5,
+        "change_pct": 0.91,
+        "relative_volume": 196.47,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -11289,9 +11307,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 99.1,
-        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-02T14:35:00+01:00",
+        "age_minutes": 17.7,
+        "interval_minutes": 5,
+        "change_pct": 0.91,
+        "relative_volume": 196.47,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -11357,9 +11393,27 @@
     },
     "observations": {
       "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 99.1,
-        "checked_at": "2026-12-02T11:54:05.869976+00:00"
+        "status": "OK",
+        "bar_end": "2026-12-02T14:35:00+01:00",
+        "age_minutes": 17.7,
+        "interval_minutes": 5,
+        "change_pct": 0.91,
+        "relative_volume": 196.47,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
       }
     }
   },
@@ -11673,7 +11727,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 3.07,
+        "relative_volume": 0.05,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:67cd0cd137ee287a32f558f5": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -11725,7 +11803,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:30:00+01:00",
+        "age_minutes": 22.7,
+        "interval_minutes": 5,
+        "change_pct": 0.17,
+        "relative_volume": 0.04,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:434c8cc91e5d71f7cd6a4713": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -11786,7 +11888,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 1.68,
+        "relative_volume": 0.48,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:040783b9d6238603aa1f2fa6": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -11854,7 +11980,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 15.15,
+        "relative_volume": 5.67,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:4148db770cd02f33cd79524d": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -11906,7 +12056,13 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 52.7,
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      }
+    }
   },
   "NEWS:b75fbb16e45c7104be121884": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -11958,7 +12114,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": -2.56,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:e7bd08726ad29e4509697ef3": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12013,7 +12193,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.1,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:286cead3233a1a00765db215": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12065,7 +12269,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": -8.27,
+        "relative_volume": 0.04,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:ae63d1a92c22ced84614b4af": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12117,7 +12345,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": -2.56,
+        "relative_volume": 0.0,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:a091402657f3a585216ee815": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12169,7 +12421,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.1,
+        "momentum": "Svagt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:0d2bfb78aa20258ead06643e": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12221,7 +12497,12 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "Kursdata saknas",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      }
+    }
   },
   "NEWS:f271e2bef3890280ba6d5d7b": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12282,7 +12563,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 1.68,
+        "relative_volume": 0.48,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:60ce78c89e073d9852f3e27c": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12330,7 +12635,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 15.15,
+        "relative_volume": 5.67,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:c41c40a48c451dcb0b3a8511": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12405,7 +12734,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:50:00+01:00",
+        "age_minutes": 2.7,
+        "interval_minutes": 5,
+        "change_pct": 15.15,
+        "relative_volume": 5.67,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:ccdf10e13550f3ee2fd24ed4": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12459,7 +12812,31 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:45:00+01:00",
+        "age_minutes": 7.7,
+        "interval_minutes": 5,
+        "change_pct": 11.11,
+        "relative_volume": 0.26,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
   },
   "NEWS:52ba1c4628cca60e575801e6": {
     "first_seen": "2026-12-02T11:54:05.869976+00:00",
@@ -12510,6 +12887,436 @@
       "news_score": 49,
       "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-02T14:20:00+01:00",
+        "age_minutes": 32.7,
+        "interval_minutes": 5,
+        "change_pct": 0.38,
+        "relative_volume": 0.07,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig positiv bekräftelse",
+        "checked_at": "2026-12-02T13:52:40.073311+00:00"
+      },
+      "20": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "35": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "50": {
+        "status": "Kontrolltillfälle missat"
+      },
+      "65": {
+        "status": "Kontrolltillfälle missat"
+      }
+    }
+  },
+  "NEWS:28c8bf9131c9586e31f783f2": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Scandi Standard",
+      "title": "Scandi Standard receives highest CDP climate rating for third consecutive year",
+      "description": "Scandi Standard has received an A rating for Climate from the global non-profit organisation CDP (Carbon Disclosure Project) for the third consecutive year. An A is the highest score in CDP’s scoring system and is awarded to companies that meet its criteria for leadership in areas including transparency and climate management. In this year’s assessment, Scandi Standard also received B ratings for Forests and Water. – Receiving an A for Climate for the third year in a row is an important recognition of our systematic, long-term climate work. It reflects the efforts taking",
+      "url": "https://news.cision.com/scandi-standard/r/scandi-standard-receives-highest-cdp-climate-rating-for-third-consecutive-year,c4431747",
+      "published": "2026-12-02 12:47:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:28c8bf9131c9586e31f783f2",
+      "detected_at": "2026-12-02T13:51:48.338597+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Scandi Standard receives highest CDP climate rating for third consecutive year Wed, Dec 02, 2026 13:47 CET Report this content Scandi Standard has received an A rating for Climate from the global non-profit organisation CDP (Carbon Disclosure Project) for the third consecutive year. An A is the highest score in CDP’s scoring system and is awarded to companies that meet its criteria for leadership in areas including transparency and climate management. In this year’s assessment, Scandi Standard also received B ratings for Forests and Water. – Receiving an A for Climate for the third year in a row is an important recognition of our systematic, long-term climate work. It reflects the efforts taking place across Scandi Standard, while also encouraging us to continue developing how we measure, manage and reduce our climate impact, says Ida Ljungkvist, Group Sustainability Director at Scandi Standard. During 2026, Scandi Standard has continued to translate the Group’s Climate Transition Plan into concrete actions across its operations and value chain. Emission reduction plans are being developed at site level and integrated into operational planning. Activities include increased electrification and energy recovery, measures related to feed, as well as improved climate data and traceability. Actions are being taken both within Scandi Standard’s own operations and together with suppliers, supported by science-based climate targets. Climate targets are also increasingly being integrated into investments and other financial decisions. – This is a result we can all be proud of, and I want to thank everyone across Scandi Standard who has contributed. Making progress on climate requires long-term commitment and action throughout our business and value chain. It is through our combined efforts and continuous improvement that we keep moving forward, says Jonas Tunestål, CEO of Scandi Standard. About CDP CDP (Carbon Disclosure Project) is a global non-profit organisation that operates an independent environmental disclosure system for companies, capital markets, cities, states and regions. Companies report environmental information through CDP annually, enabling investors, customers and policymakers to assess how organisations identify and manage their environmental impacts and risks. CDP scores range from D to A, with A representing the highest level in CDP’s scoring system, the Leadership level. For more information, please contact: Lina Berggrén, Group Communication Manager lina.berggren@scandistandard.com, +46 73 150 55 54 Scandi Standard is the market leader in chicken-based food products in the Nordic region and Ireland. The company processes, markets and sells ready-to-eat, chilled and frozen products under the well-known brands Kronfågel, Danpo, Den Stolte Hane, Manor Farm and Naapurin Maalaiskana. Scandi Standard also has a leading position in frozen, breaded poultry products in the Nordic region and operates two of Europe’s most efficient production lines in the Netherlands. The Group owns an integrated, cost-efficient chicken operation in Lithuania and employs more than 3,600 people with annual sales exceeding SEK 14 billion. For more information, please visit www.scandistandard.com. Tags: Scandi Standard",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3259,
+      "company_profile": {
+        "totalRevenue": 14860000256,
+        "marketCap": 12532025344,
+        "operatingMargins": 0.043470003,
+        "totalCash": 547000000,
+        "totalDebt": 2624000000,
+        "industry": "Packaged Foods",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Scandi Standard AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SCST.ST/",
+        "symbol": "SCST.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "The Group owns an integrated, cost-efficient chicken operation in Lithuania and employs more than 3,600 people with annual sales exceeding SEK 14 billion."
+      ],
+      "contract_evidence": [
+        "Scandi Standard receives highest CDP climate rating for third consecutive year Wed, Dec 02, 2026 13:47 CET Report this content Scandi Standard has received an A rating for Climate from the global non-profit organisation CDP (Carbon Disclosure Project) for the third consecutive year.",
+        "In this year’s assessment, Scandi Standard also received B ratings for Forests and Water.",
+        "– Receiving an A for Climate for the third year in a row is an important recognition of our systematic, long-term climate work."
+      ],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:12943e695d027407fdb98634": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Advenica",
+      "title": "Advenica wins order worth 2.1 million SEK from Northern European authority",
+      "description": "Advenica has won an order on its Data Diode offering from an existing Northern European authority customer, valued at SEK 2.1 million. Data diodes are essential for ensuring one-way data transfer between the most critical systems. Advenica’s hardware-based data diodes meet the demands of customers with the highest security requirements. The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement. A 3-year extension of MSAs for previously sold products is also part of the deal. All MSAs are valid from 2027. This continued trust from our",
+      "url": "https://news.cision.com/advenica/r/advenica-wins-order-worth-2-1-million-sek-from-northern-european-authority,c4432148",
+      "published": "2026-12-02 12:35:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:12943e695d027407fdb98634",
+      "detected_at": "2026-12-02T13:51:48.914403+00:00",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
+      "economic_case": "En order kan bidra till framtida intäkter.",
+      "risk": "Kontrollera bindande villkor, marginal och leveranstid.",
+      "article_status": "ok",
+      "article_text": "Advenica wins order worth 2.1 million SEK from Northern European authority Wed, Dec 02, 2026 13:35 CET Report this content Advenica has won an order on its Data Diode offering from an existing Northern European authority customer, valued at SEK 2.1 million. Data diodes are essential for ensuring one-way data transfer between the most critical systems. Advenica’s hardware-based data diodes meet the demands of customers with the highest security requirements. The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement. A 3-year extension of MSAs for previously sold products is also part of the deal. All MSAs are valid from 2027. This continued trust from our customer is proof that exceptional cybersecurity is not just about technology - it’s about delivering peace of mind for those with critical data to protect. Marie Bengtsson, CEO at Advenica For further information, please contact: Marie Bengtsson, CEO Advenica AB, +46 (0) 703 860 032 marie.bengtsson@advenica.com The information was submitted for publication, through the agency of the contact person set out above, 02 December 2026 at 13:35. About Advenica Advenica provides cybersecurity solutions within encryption and network segmentation with the highest level of EU-and national approvals. We were founded in 1993 and are based in Malmö, Sweden, where most of our products are designed, developed, and manufactured. Advenica specialises in the sectors of defence, authorities, infrastructure, and industry. With decades of experience working with Sweden’s national security, Advenica is known for delivering cybersecurity with exceptional service. Read more at advenica.com Advenica AB is a publicly traded company listed on Nasdaq First North Premier Growth Market with the name ADVE. Certified Adviser is Redeye Nordic Growth AB , redeye.se Tags: order cybersecurity Advenica data diodes",
+      "article_facts": {
+        "excerpts": [
+          "Advenica wins order worth 2.1 million SEK from Northern European authority Wed, Dec 02, 2026 13:35 CET Report this content Advenica has won an order on its Data Diode offering from an existing Northern European authority customer, valued at SEK 2.1 million.",
+          "The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement.",
+          "A 3-year extension of MSAs for previously sold products is also part of the deal.",
+          "Certified Adviser is Redeye Nordic Growth AB , redeye.se Tags: order cybersecurity Advenica data diodes"
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Möjlig nyhetstyp: Order. En order kan bidra till framtida intäkter. Nämnt belopp motsvarar 1.19 % av rapporterad omsättning; kontrollera ordervärdet. Originaltexten nämner omgående leverans. Ekonomiskt underlag ur originaltexten: The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1910,
+      "company_profile": {
+        "totalRevenue": 176650000,
+        "marketCap": 810220224,
+        "operatingMargins": -0.052389998,
+        "totalCash": 65182000,
+        "totalDebt": 30081000,
+        "industry": "Software - Infrastructure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Advenica AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ADVE.ST/",
+        "symbol": "ADVE.ST"
+      },
+      "order_comparison": {
+        "mentioned_amount_sek": 2100000.0,
+        "revenue_ratio_pct": 1.19,
+        "note": "Belopp nämnt i rubriken jämfört med rapporterad omsättning; inte verifierat ordervärde eller årlig intäkt."
+      },
+      "analysis_evidence": [
+        "Advenica wins order worth 2.1 million SEK from Northern European authority Wed, Dec 02, 2026 13:35 CET Report this content Advenica has won an order on its Data Diode offering from an existing Northern European authority customer, valued at SEK 2.1 million.",
+        "The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement.",
+        "Certified Adviser is Redeye Nordic Growth AB , redeye.se Tags: order cybersecurity Advenica data diodes"
+      ],
+      "contract_evidence": [
+        "The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement.",
+        "A 3-year extension of MSAs for previously sold products is also part of the deal."
+      ],
+      "economic_evidence": [
+        "The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement."
+      ],
+      "analysis_version": "2.3",
+      "news_type": "Order",
+      "news_score": 49,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:08116f3c0487690e5beb0807": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Gentoo Media",
+      "title": "Gentoo Media - Notification of trade",
+      "description": "MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 500 shares in Gentoo Media at an average price of SEK 3.866463 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 744 732 shares, representing 16,88% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 187 758 shares. For further information, please contact: Sebastian Mortensen, Investor Relations,",
+      "url": "https://news.cision.com/gentoo-media-inc/r/gentoo-media---notification-of-trade,c4432180",
+      "published": "2026-12-02 12:24:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:08116f3c0487690e5beb0807",
+      "detected_at": "2026-12-02T13:51:49.463233+00:00",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "En insynsaffär förändrar normalt inte bolagets intäkter direkt.",
+      "risk": "Kontrollera köpare, säljare, belopp och transaktionstyp.",
+      "article_status": "ok",
+      "article_text": "Gentoo Media - Notification of trade Wed, Dec 02, 2026 13:24 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 500 shares in Gentoo Media at an average price of SEK 3.866463 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 744 732 shares, representing 16,88% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 187 758 shares. For further information, please contact: Sebastian Mortensen, Investor Relations, sebastian.mortensen@g2m.com About Gentoo Media Gentoo Media is a leading iGaming affiliate connecting operators with high-value players through premium lead generation and compliance solutions. Its portfolio includes AskGamblers, Time2Play, CasinoTopsOnline, WSN and Casinomeister—sites trusted by millions worldwide. Gentoo Media Inc. is listed on Nasdaq Stockholm under the ticker G2M. Visit www.gentoomedia.com to learn more. This information is disclosed pursuant to Article 19 of Regulation (EU) No 596/2014 (the Market Abuse Regulation) and Chapter 4 of the Swedish Financial Instruments Trading Act.",
+      "article_facts": {
+        "excerpts": [
+          "Gentoo Media - Notification of trade Wed, Dec 02, 2026 13:24 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 500 shares in Gentoo Media at an average price of SEK 3.866463 per share.",
+          "Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 744 732 shares, representing 16,88% of the total outstanding shares and voting rights in Gentoo Media Inc.",
+          "Total holdings by close associates of Mateusz Juroszek now stand at 29 187 758 shares."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Insynsanmälan: texten indikerar aktieköp. Kontrollera originalet. En insynsaffär påverkar normalt inte bolagets intäkter direkt.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1273,
+      "company_profile": {
+        "totalRevenue": 93259000,
+        "marketCap": 831564672,
+        "operatingMargins": 0.34397,
+        "totalCash": 2130000,
+        "totalDebt": 110877000,
+        "industry": "Gambling",
+        "financialCurrency": "EUR",
+        "currency": "SEK",
+        "longName": "Gentoo Media Inc.",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/G2M.ST/",
+        "symbol": "G2M.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Gentoo Media - Notification of trade Wed, Dec 02, 2026 13:24 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 500 shares in Gentoo Media at an average price of SEK 3.866463 per share."
+      ],
+      "contract_evidence": [],
+      "economic_evidence": [],
+      "analysis_version": "2.3",
+      "news_type": "Insynsaffär",
+      "news_score": 25,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:abe0ea961924b3844e6b54a0": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Alligator Bioscience",
+      "title": "Alligator Bioscience kommenterar doseringen av första patienten i Henlius fas 2-studie med HLX22 vid HER2-positiv kolorektalcancer",
+      "description": "",
+      "url": "https://mfn.se/a/alligator-bioscience/alligator-bioscience-kommenterar-doseringen-av-forsta-patienten-i-henlius-fas-2-studie-med-hlx22-vid-her2-positiv-kolorektalcancer",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:abe0ea961924b3844e6b54a0",
+      "detected_at": "2026-12-02T13:51:50.702473+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Alligator Bioscience kommenterar doseringen av första patienten i Henlius fas 2-studie med HLX22 vid HER2-positiv kolorektalcancer 2026-12-02 14:45:00 Lund, Sverige – 2 december 2026 – Alligator Bioscience (Nasdaq Stockholm: ATORX) kommenterar idag Shanghai Henlius Biotech, Inc.:s meddelande om att den första patienten har doserats i en fas 2-studie med dulpatatug (HLX22) tillsammans med trastuzumab, med eller utan kemoterapi, vid avancerad, icke-resektabel eller metastaserad HER2-positiv kolorektalcancer i Kina (fastlandet). Dulpatatug (HLX22) är en innovativ anti-HER2-monoklonal antikropp som har erhållit särläkemedelsklassificering (orphan drug designation) av både FDA och Europeiska kommissionen för magcancer och utvecklas av Henlius under licens från AbClon, Inc., till följd av ett tidigare forskningssamarbete som ger Alligator rätt till potentiella framtida intäkter. ”Vi ser positivt på att Henlius fortsätter att utveckla HLX22 över flera indikationer,” säger Søren Bregenholt, VD på Alligator Bioscience. ”Studien utökar det kliniska programmet till HER2-positiv kolorektalcancer och visar ett tydligt engagemang för molekylens kliniska potential. Det stärker vår uppfattning om programmets långsiktiga värde.” Enligt avtalet med AbClon är Alligator berättigat till 35 procent av AbClons intäkter från vidarelicensieringen till Henlius, inklusive potentiella milstolpsbetalningar och royaltyintäkter, vilka – vid en framgångsrik utveckling och ett eventuellt godkännande av HLX22 – kan utgöra en betydande långsiktig intäktsmöjlighet för Alligator. För ytterligare information, vänligen kontakta: Søren Bregenholt, VD E-post: soren.bregenholt@alligatorbioscience.com Telefon: +46 (0) 46 540 82 00 Informationen lämnades, genom ovanstående kontaktpersons försorg, för offentliggörande den 2 december 2026, kl. 14:45. Om Alligator Bioscience Alligator är ett bioteknikbolag med ekonomiska intressen, i form av milstolpsbetalningar och royalties på framtida försäljning, i två program: HLX22, en monoklonal anti-HER2-antikropp som utvecklas av Shanghai Henlius Biotech Inc., och mitazalimab, en monoklonal anti-CD40-antikropp, inklusive dess derivat, som utvecklas av Biossil, Inc. Alligator har även ett intresse i antikroppen ALG.APV-527, som utvecklas tillsammans med Aptevo Therapeutics Inc., samt i det bispecifika antikroppsformatet RUBY™. Alligator är noterat på Nasdaq Stockholm (ATORX) och har sitt huvudkontor i Lund, Sverige. Bifogade filer Alligator Bioscience kommenterar doseringen av första patienten i Henlius fas 2-studie med HLX22 vid HER2-positiv kolorektalcancer Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2610,
+      "company_profile": {
+        "totalRevenue": 915000,
+        "marketCap": 30685720,
+        "operatingMargins": -103.31038,
+        "totalCash": 41250000,
+        "totalDebt": 27780000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Alligator Bioscience AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ATORX.ST/",
+        "symbol": "ATORX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Det stärker vår uppfattning om programmets långsiktiga värde.” Enligt avtalet med AbClon är Alligator berättigat till 35 procent av AbClons intäkter från vidarelicensieringen till Henlius, inklusive potentiella milstolpsbetalningar och royaltyintäkter, vilka – vid en framgångsrik utveckling och ett eventuellt godkännande av HLX22 – kan utgöra en betydande långsiktig intäktsmöjlighet för Alligator."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:6d3e284336a86fa98fa752e2": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Enad Global 7",
+      "title": "Expansion för EverQuest lanserad – nya expansioner för EverQuest Legends och EverQuest II följer i december",
+      "description": "",
+      "url": "https://mfn.se/a/enad-global-7/expansion-for-everquest-lanserad-nya-expansioner-for-everquest-legends-och-everquest-ii-foljer-i-december",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:6d3e284336a86fa98fa752e2",
+      "detected_at": "2026-12-02T13:51:51.767482+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Expansion för EverQuest lanserad – nya expansioner för EverQuest Legends och EverQuest II följer i december 2026-12-02 14:00:00 Enad Global 7 (\"EG7\") meddelar idag att Daybreak Games, ett helägt dotterbolag till EG7, har lanserat Favors of Fortune, den senaste expansionen till EverQuest. Nya expansioner för EverQuest Legends och EverQuest II följer den 8 respektive 9 december 2026. Därmed får samtliga tre spel i EverQuest-serien nya zoner, berättelser och funktioner under månaden. För EverQuest Legends blir det den första expansionen sedan spelet lanserades i juli 2026. EverQuests senaste expansion, Favors of Fortune, lanserades den 1 december. Scorn har återvänt och turen har vänts till misslyckande, och spelarna måste återigen träda fram till Norraths försvar. Expansionen innehåller sex nya zoner, nya raids, uppdrag och quests samt Dark Elf Bard, en kombination av ras och klass som inte tidigare har funnits i spelet. Den lägger också till Collection Depot, ett förvaringsutrymme som är avsett enbart för samlarföremål. Rulers of Kunark, den första expansionen till EverQuest Legends, lanseras den 8 december. Expansionen utvecklas av Daybreak Games tillsammans med den oberoende studion Game Jawn. Den tar spelarna tillbaka till Kunark, kontinenten från EverQuests allra första expansion, i en nytolkad version med 27 zoner som täcker hela nivåspannet och en ny högsta karaktärsnivå på 55. Expansionen introducerar även nya system, bland annat Reincarnation, som låter spelare levla om en karaktär i utbyte mot permanent höjda gränsvärden för karaktärens egenskaper samt nya bonusar och förmågor. Descent to Val'Zyroth, EverQuest II:s 23:e expansion, lanseras den 9 december. Den tar spelarna djupt ned under jorden för att stoppa mörkeralvsdrottningen Cristanos från att ta makten över Freeport. Expansionen introducerar även Personas, en ny funktion som låter spelare levla flera klasser med en och samma karaktär. Den innehåller också nya dungeons, raids och ett nytt riddjur. Både Rulers of Kunark och Descent to Val'Zyroth finns tillgängliga för förbeställning. För mer information om EverQuests Favors of Fortune, besök den officiella webbplatsen här . För mer information om EverQuest Legends Rulers of Kunark, besök den officiella webbplatsen här . För mer information om EverQuest II:s Descent to Val'Zyroth, besök den officiella webbplatsen här . FÖR MER INFORMATION, KONTAKTA: Fredrik Rüdén, vice VD och CFO Tel: +46 733 117 262 fredrik.ruden@enadglobal7.com Robin Lundell, Head of Investor Relations & Sustainability Tel: +46 730 587 608 robin.lundell@enadglobal7.com OM EG7 EG7 är en koncern inom spelindustrin som utvecklar, marknadsför, förlägger och distribuerar PC-, konsol- och mobilspel till den globala spelmarknaden. Bolaget utvecklar sina egna IP:n genom sina spelutvecklingsdivisioner Daybreak Games, Piranha Games och Big Blue Bubble. Dessutom har koncernens marknadsbyrå Petrol bidragit till att släppa 2 000+ titlar, varav många världsberömda varumärken såsom Call of Duty, Destiny och Elden Ring. Koncernens förläggar- och distributionsarm Fireshine Games besitter expertis inom både fysisk och digital förläggning. Koncernen har sitt huvudkontor i Stockholm med cirka 535 anställda i 12 kontor världen över. Enad Global 7 är noterat på Nasdaq Stockholm med Ticker Symbol: EG7 Bifogade filer Expansion för EverQuest lanserad – nya expansioner för EverQuest Legends och EverQuest II följer i december Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3452,
+      "company_profile": {
+        "totalRevenue": 1802300032,
+        "marketCap": 1259942144,
+        "operatingMargins": -1.2681,
+        "totalCash": 368300000,
+        "totalDebt": 394000000,
+        "industry": "Electronic Gaming & Multimedia",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Enad Global 7 AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EG7.ST/",
+        "symbol": "EG7.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:77cf53f04ab78d7905a3f2b9": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Alligator Bioscience",
+      "title": "Alligator Bioscience comments on Henlius dosing first patient in Phase 2 study of HLX22 in HER2-positive colorectal cancer",
+      "description": "",
+      "url": "https://mfn.se/a/alligator-bioscience/alligator-bioscience-comments-on-henlius-dosing-first-patient-in-phase-2-study-of-hlx22-in-her2-positive-colorectal-cancer",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:77cf53f04ab78d7905a3f2b9",
+      "detected_at": "2026-12-02T13:51:50.032182+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "Alligator Bioscience comments on Henlius dosing first patient in Phase 2 study of HLX22 in HER2-positive colorectal cancer 2026-12-02 14:45:00 Lund, Sweden – 2 December 2026 – Alligator Bioscience (Nasdaq Stockholm: ATORX) today comments on the announcement by Shanghai Henlius Biotech, Inc. that the first patient has been dosed in a Phase 2 clinical trial of dulpatatug (HLX22) in combination with trastuzumab, with or without chemotherapy, for advanced unresectable or metastatic HER2-positive colorectal cancer in Chinese Mainland. Dulpatatug (HLX22) is an innovative anti-HER2 monoclonal antibody that has been granted orphan drug designation for gastric cancer by the US FDA and the European Commission, and is being developed by Henlius under a license from AbClon, Inc., following a discovery collaboration which grants Alligator the right to participate in potential future revenues. “We are encouraged that Henlius continues to advance HLX22 across multiple indications,” said Søren Bregenholt, CEO of Alligator Bioscience. “This Phase 2 study extends the clinical programme into HER2-positive colorectal cancer and shows a clear commitment to the molecule’s clinical potential. This further reinforces our view of the program’s long-term value.” Under the terms of Alligator’s agreement with AbClon, Alligator is entitled to 35% of AbClon’s revenue from its sublicense to Henlius, including potential milestone payments and royalty revenues, which, if HLX22 is successfully developed and approved, could represent a meaningful long-term revenue opportunity for Alligator. For further information, please contact: Søren Bregenholt, CEO E-mail: soren.bregenholt@alligatorbioscience.com Phone: +46 (0) 46 540 82 00 The information was submitted for publication, through the agency of the contact person set out above, at 2:45 p.m. CET on 2 December 2026. About Alligator Bioscience Alligator is a biotechnology company with financial interests, through milestone payments and royalties on future sales, in two programmes: HLX22, an anti-HER2 monoclonal antibody being developed by Shanghai Henlius Biotech Inc., and mitazalimab, an anti-CD40 monoclonal antibody, including its derivatives, being developed by Biossil, Inc. Alligator also holds an interest in the antibody ALG.APV-527, co-developed with Aptevo Therapeutics Inc., as well as in the bispecific antibody format RUBY™. Alligator is listed on Nasdaq Stockholm (ATORX) and headquartered in Lund, Sweden. Attachments Alligator Bioscience comments on Henlius dosing first patient in Phase 2 study of HLX22 in HER2-positive colorectal cancer Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2616,
+      "company_profile": {
+        "totalRevenue": 915000,
+        "marketCap": 30685720,
+        "operatingMargins": -103.31038,
+        "totalCash": 41250000,
+        "totalDebt": 27780000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Alligator Bioscience AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ATORX.ST/",
+        "symbol": "ATORX.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "This further reinforces our view of the program’s long-term value.” Under the terms of Alligator’s agreement with AbClon, Alligator is entitled to 35% of AbClon’s revenue from its sublicense to Henlius, including potential milestone payments and royalty revenues, which, if HLX22 is successfully developed and approved, could represent a meaningful long-term revenue opportunity for Alligator."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:5b43c16d1f4bc2e1890f988d": {
+    "first_seen": "2026-12-02T13:52:40.073311+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Enad Global 7",
+      "title": "EverQuest expansion released – new expansions for EverQuest Legends and EverQuest II to follow in December",
+      "description": "",
+      "url": "https://mfn.se/a/enad-global-7/everquest-expansion-released-new-expansions-for-everquest-legends-and-everquest-ii-to-follow-in-december",
+      "published": "2026-12-02 00:00:00+00:00",
+      "publication_precision": "unknown",
+      "id": "NEWS:5b43c16d1f4bc2e1890f988d",
+      "detected_at": "2026-12-02T13:51:52.250055+00:00",
+      "direction": "Oklar",
+      "importance": "Ej fastställd",
+      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
+      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
+      "article_status": "ok",
+      "article_text": "EverQuest expansion released – new expansions for EverQuest Legends and EverQuest II to follow in December 2026-12-02 14:00:00 Enad Global 7 (“EG7”) today announces that Daybreak Games, a wholly owned subsidiary of EG7, has launched Favors of Fortune, the latest content expansion for EverQuest. New expansions for EverQuest Legends and EverQuest II will follow on 8 and 9 December 2026, respectively. All three games in the EverQuest franchise thereby receive new zones, stories and features this month. For EverQuest Legends, it will be the first expansion since the game launched in July 2026. EverQuest's latest expansion, Favors of Fortune, released on 1 December. With Scorn returned and luck itself twisted toward failure, players must once again come to Norrath's defense. The expansion adds six new zones, new raids, missions and quests, the Dark Elf Bard, a race and class combination that has not been available before, and the Collection Depot, a storage space set aside exclusively to hold collectible items. Rulers of Kunark, the first expansion for EverQuest Legends, launches on 8 December. It is developed by Daybreak Games together with the independent studio Game Jawn. The expansion returns players to a reimagined version of Kunark, the continent from EverQuest's original first expansion, with 27 zones covering the full level range, and a new max character level of 55. It also introduces new systems, including Reincarnation, which lets players relevel a character in exchange for permanently higher stat caps and new bonuses and abilities. Descent to Val'Zyroth, EverQuest II's 23rd expansion, launches on 9 December. It takes players deep underground to stop the dark elf Queen Cristanos from seizing Freeport. The expansion also introduces Personas, a new feature that lets players level multiple classes on a single character, along with new dungeons, raids and an epic mount. Both Rulers of Kunark and Descent to Val'Zyroth are available for pre-order. For more information on EverQuest's Favors of Fortune, visit the official site here . For more information on EverQuest Legends' Rulers of Kunark, visit the official site here . For more information on EverQuest II's Descent to Val'Zyroth, visit the official site here . FOR MORE INFORMATION, PLEASE CONTACT: Fredrik Rüdén, Group Deputy CEO and CFO Phone: +46 733 117 262 fredrik.ruden@enadglobal7.com Robin Lundell, Head of Investor Relations & Sustainability Phone: +46 730 587 608 robin.lundell@enadglobal7.com About EG7 EG7 is a group of companies within the gaming industry that develops, markets, publishes and distributes PC, console and mobile games to the global gaming market. The company develops its own original IPs through its game development divisions Daybreak Games, Piranha Games and Big Blue Bubble. In addition, the Group's marketing agency Petrol has contributed to the release of 2,000+ titles, of which many are world famous brands such as Call of Duty, Destiny, and Elden Ring. The Group's publishing and distribution arm Fireshine Games holds expertise in both physical and digital publishing. EG7 is headquartered in Stockholm with approximately 535 employees in 12 offices worldwide. Enad Global 7 is listed on Nasdaq Stockholm with Ticker Symbol: EG7 Attachments EverQuest expansion released – new expansions for EverQuest Legends and EverQuest II to follow in December Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Both Rulers of Kunark and Descent to Val'Zyroth are available for pre-order."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3389,
+      "company_profile": {
+        "totalRevenue": 1802300032,
+        "marketCap": 1259942144,
+        "operatingMargins": -1.2681,
+        "totalCash": 368300000,
+        "totalDebt": 394000000,
+        "industry": "Electronic Gaming & Multimedia",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Enad Global 7 AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/EG7.ST/",
+        "symbol": "EG7.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Both Rulers of Kunark and Descent to Val'Zyroth are available for pre-order."
+      ],
+      "contract_evidence": [],
+      "news_type": "Övrigt",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ej bedömd",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },

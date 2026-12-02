@@ -31,6 +31,32 @@ st.markdown("""<style>
 """, unsafe_allow_html=True)
 st.caption('Mid Cap · Small Cap · First North')
 
+# Scheduled monitor heartbeat, independent of the interactive app scan.
+import json
+from pathlib import Path
+try:
+    events = json.loads(Path(__file__).with_name('news_latency.json').read_text())
+    clock = datetime.now(timezone.utc)
+    starts = sorted({datetime.fromisoformat(e['scan_started']) for e in events if e.get('event') == 'scan_started'})
+    recent = [t for t in starts if timedelta(0) <= clock-t < timedelta(hours=1)]
+    if starts:
+        age = max(0, (clock-starts[-1]).total_seconds()/60)
+        if age <= 7:
+            st.success(f'🟢 Nyhetsradar: senaste registrerade start för {age:.1f} min sedan')
+        else:
+            st.warning(f'⚠️ Nyhetsradar försenad: senaste registrerade start för {age:.1f} min sedan')
+        scheduled = sum(e.get('event') == 'scan_started' and e.get('trigger') == 'schedule' and timedelta(0) <= clock-datetime.fromisoformat(e['scan_started']) < timedelta(hours=1) for e in events)
+        st.caption(f'Senaste 60 min: {len(recent)} registrerade starter (varav {scheduled} märkta schemakörningar). Mål: 12 schemakörningar/timme, minut 02, 07, 12 …')
+        finished = [e for e in events if e.get('event') == 'scan_finished']
+        if finished:
+            st.caption(f"Senaste registrerade körtid: {finished[-1]['seconds']:.1f} sekunder.")
+        st.caption('Status baseras på sparad GitHub-logg; pågående eller ej sparade körningar kan saknas.')
+    else:
+        st.warning('Driftstatus saknas – inga registrerade starter.')
+except (OSError, ValueError, KeyError, TypeError):
+    st.warning('Driftstatus kunde inte läsas.')
+
+
 
 @st.cache_data(ttl=300, show_spinner=False)
 def snapshot():

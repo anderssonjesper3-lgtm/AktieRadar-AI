@@ -922,8 +922,19 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-02",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://www.bioinvent.com/sites/bioinvent/files/pr/20260331-2fe033aa-39f5-4c8c-acf3-4f188cfc6620-1.pdf#page=62",
+          "https://www.bioinvent.com/sites/bioinvent/files/pr/20261028-d2b2dfbc-2203-42f9-8dd0-2c67cb64c256-1.pdf#page=13"
+        ],
+        "note": "Annual report 2025 pp. 35, 52, 62 note 16 and 66 note 24 identify both subsidiaries as wholly owned, covering the entire reported group. Q3 2026 report p. 13 confirms operations in BioInvent Support Inc. through September 2026; BioInvent Finans AB and subsequent ownership changes not independently confirmed."
+      },
+      "subsidiaries": [
+        "BioInvent Finans AB",
+        "BioInvent Support Inc."
+      ]
     },
     {
       "name": "Bonava",

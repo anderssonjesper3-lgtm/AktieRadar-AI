@@ -89,7 +89,26 @@ def main():
             if item.get('detected_at'):
                 notify(item)
     from news_followup import advance, load_state, save_state
-    save_state(advance(load_state(), result['items'], load_config(), datetime.now(timezone.utc)))
+    followup = advance(load_state(), result['items'], config, datetime.now(timezone.utc))
+    if args.send:
+        for item in result['items']:
+            signal = item.get('analysis_signal')
+            if signal not in ('VAKTA', 'BEAR – VAKTA') or not item.get('detected_at'):
+                continue
+            entry = followup.get(item['id'])
+            if not entry or entry.get('directional_alert_sent'):
+                continue
+            if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
+                continue
+            label = '🟢 BULL – VAKTA' if signal == 'VAKTA' else '🔴 BEAR – VAKTA'
+            try:
+                telegram_send(label + '\n' + alert_text(item) + '\nBetydelse: ' + str(item.get('news_score')) + '/100')
+            except Exception as exc:
+                print('Directional alert failed:', type(exc).__name__, flush=True)
+                continue
+            entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
+            save_state(followup)
+    save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures'])))
     print(json.dumps(result, default=str, ensure_ascii=False))
     if args.live_check:

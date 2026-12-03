@@ -107,7 +107,7 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
 active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
-    active = [i for i in active if i.get('analysis_signal') in ('VAKTA', 'BEAR – VAKTA') and (i.get('news_score') or 0) >= 70]
+    active = [i for i in active if i.get('direction') in ('Positiv', 'Negativ') and (i.get('news_score') or 0) >= 50]
 result = dict(result,items=active)
 config = load_config()
 covered = sum(bool(c.get('feeds')) for c in config['companies'] if c.get('segment_verified') and c.get('segment') in ('Mid Cap', 'Small Cap', 'First North'))
@@ -127,7 +127,7 @@ if result['failures']:
 if not result['items']:
     st.write('Inga matchade nyheter vid senaste kontrollen.')
 st.subheader('Marknadspuls')
-st.caption('Endast nyheter publicerade under de senaste 24 timmarna visas här.')
+st.caption('Senaste 24 timmarna: positiva och negativa nyheter från 50 poäng. 50–69 = intressant, 70–100 = hög betydelse.')
 def received_time(item):
     entry = stored.get(item['id'], {})
     try:
@@ -148,6 +148,9 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
     marker = {'Positiv':'green', 'Negativ':'red', 'Blandad':'yellow', 'Osäker':'orange', 'Oklar':'gray'}.get(direction, 'gray')
     score = item.get('news_score')
     score_label = f'{score}/100' if score is not None else 'Ej poängsatt'
+    if score is not None and 50 <= score < 70 and direction in ('Positiv', 'Negativ'):
+        marker = 'yellow'
+        score_label += ' · Intressant'
     source_label = ' · 🏛 UPPHANDLING' if item.get('source') == 'TED' else ''
     with st.expander(f"{time_label} · :{marker}[▌] **{item['company']}** · {direction} · :{marker}[{score_label}]{source_label}", expanded=False):
         st.subheader(item['company'])

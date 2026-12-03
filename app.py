@@ -46,7 +46,7 @@ try:
         else:
             st.warning(f'⚠️ Nyhetsradar försenad: senaste registrerade start för {age:.1f} min sedan')
         scheduled = sum(e.get('event') == 'scan_started' and e.get('trigger') == 'schedule' and timedelta(0) <= clock-datetime.fromisoformat(e['scan_started']) < timedelta(hours=1) for e in events)
-        st.caption(f'Senaste 60 min: {len(recent)} registrerade starter (varav {scheduled} märkta schemakörningar). Mål: 12 schemakörningar/timme, minut 02, 07, 12 …')
+        st.caption(f'Senaste 60 min: {len(recent)} registrerade starter (varav {scheduled} märkta schemakörningar). Mål: 12 starter/timme (Cloudflare och GitHub)')
         finished = [e for e in events if e.get('event') == 'scan_finished']
         if finished:
             st.caption(f"Senaste registrerade körtid: {finished[-1]['seconds']:.1f} sekunder.")
@@ -70,7 +70,7 @@ try:
         result = snapshot()
 except Exception as exc:
     st.error(f'Nyhetskontroll misslyckades: {type(exc).__name__}')
-    st.stop()
+    result = dict(items=[], eligible_count=sum(c.get('segment_verified') is True for c in load_config()['companies']), failures=[('live','unavailable')], diagnostics=[])
 from news_followup import load_state, stamp
 try:
     stored = load_state()
@@ -78,7 +78,7 @@ except (ValueError, OSError):
     stored = {}
 now = datetime.now(timezone.utc)
 merged = {v['item']['id']:dict(v['item'],published=stamp(v['item']['published'])) for v in stored.values()}
-merged.update({i['id']:i for i in result['items']})
+merged = {**{i['id']:i for i in result['items']}, **merged}
 # Only group cross-source reports when the buyer and a distinctive subject match.
 import re
 def words(s):
@@ -104,7 +104,7 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
         press = candidates[0]
         press.setdefault('related_procurements',[]).append(ted)
         hidden.add(ted['id'])
-active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
+active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(stored.get(i['id'],{}).get('first_seen',i['published']) if i.get('publication_precision') != 'exact' else i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
     active = [i for i in active if i.get('direction') in ('Positiv', 'Negativ') and (i.get('news_score') or 0) >= 50]

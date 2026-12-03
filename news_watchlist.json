@@ -413,8 +413,39 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-03",
+        "as_of": "2026-06-30",
+        "sources": [
+          "https://attachment.news.eu.nasdaq.com/a6ce0a727ef5af405c69535a9b631408e#page=107",
+          "https://medarbetare.academedia.se/vuxenutbildning/kvalitet/kvalitetsresultat/kvalitetsresultat-arbetsformedlingstjanster/"
+        ],
+        "note": "Selected Swedish and Norwegian legal entities from note P8, pages 107–108, all listed as 100% owned at balance date. Current staff site checked, but does not independently establish legal ownership. Other subsidiaries and subsequent ownership changes remain unverified; not exhaustive."
+      },
+      "subsidiaries": [
+        "ACM 2001 AB",
+        "AcadeMedia Edtech AB",
+        "AcadeMedia Eductus AB",
+        "AcadeMedia Game Education AB",
+        "Berghs School of Communication AB",
+        "Didaktus Utbildningar AB",
+        "EC Utbildning AB",
+        "FutureGames AB",
+        "Hermods AB",
+        "Kompetensutvecklingsinstitutet Sverige AB",
+        "KYH AB",
+        "Matchning och Utveckling i Sverige AB",
+        "Movant AB",
+        "NTI-skolan AB",
+        "Plushögskolan AB",
+        "Sälj och Marknadshögskolan i Sverige AB",
+        "TGA utbildning AB",
+        "Vindora Utbildning AB",
+        "Academedia Educational Services AS",
+        "Academedia Norge AS",
+        "Espira Barnehager AS",
+        "Espira Gruppen AS"
+      ]
     },
     {
       "name": "Acast",

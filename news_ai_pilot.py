@@ -198,6 +198,9 @@ def news_event_key(item):
     # Match common bilingual follow-on order phrasing without discarding distinct customers.
     title = re.sub(r'\b(?:avseende|additional|ytterligare|two|två|hydrogen.powered|vätgasdrivna|vessels|fartyg)\b',' ',title)
     title = re.sub(r'\bsek\s+(\d+(?:[.,]\d+)?)\s+million\b',r'\1 msek',title)
+    title = re.sub(r'\b(?:villkorat|conditional)\b',' conditional ',title)
+    title = re.sub(r'\b(?:godkännande|approval)\b',' approval ',title)
+    title = re.sub(r'\b(?:notering|listing)\b',' listing ',title)
     tokens = sorted(re.findall(r'\w+',title))
     return 'event:' + hashlib.sha256((company+'|'+day+'|'+' '.join(tokens)).encode()).hexdigest()[:32]
 
@@ -212,7 +215,7 @@ def deduplicate_news(items):
         if generic_headline(item):
             continue
         key = news_event_key(item)
-        rank = (bool(re.search(r'[åäö]|\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar)\b',item['title'].casefold())), item.get('publication_precision') == 'exact', len(item.get('description') or ''))
+        rank = (bool(item.get('news_score') is not None), bool(re.search(r'[åäö]|\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar)\b',item['title'].casefold())), item.get('publication_precision') == 'exact', len(item.get('description') or ''))
         if key not in groups or rank > groups[key][0]:
             groups[key] = (rank,item)
     return [dict(item, event_key=key) for key, (_,item) in groups.items()]
@@ -300,6 +303,13 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
         article = {'status':'ok','text':item['procurement_text']} if item.get('source') == 'TED' else read_article(item['url']) if fetch is None else {'status':'not requested'}
         item['article_status'] = article['status']
         item['article_text'] = article.get('text', '')
+        if item.get('publication_precision') != 'exact' and 'mfn.se/' in item.get('url',''):
+            from zoneinfo import ZoneInfo
+            match = re.search(r'\b(20\d{2}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2})\b', item['article_text'][:len(item['title'])+150])
+            if match and match[1] == str(item['published'])[:10]:
+                candidate = datetime.fromisoformat(match[1]+'T'+match[2]).replace(tzinfo=ZoneInfo('Europe/Stockholm')).astimezone(timezone.utc)
+                if candidate <= (now or datetime.now(timezone.utc)):
+                    item.update(published=candidate, publication_precision='exact')
         item['article_facts'] = article_facts(item['title'], article)
         if article['status'] == 'ok':
             enriched = dict(item, description=article['text'])
@@ -450,6 +460,14 @@ def detailed_assessment(item, article, profile):
     comparison = item.get('order_comparison')
     if kind == 'Order' and direction == 'Positiv':
         ratio = (comparison or {}).get('revenue_ratio_pct', 0)
+        duration = re.search(r'\b(\d+|five|three|four|two|fem|tre|fyra|två)[ -]*(?:year|år)(?:s|ig|igt|iga)?\b', body[:1800])
+        if duration:
+            word = duration[1]
+            years = int(word) if word.isdigit() else {'five':5,'three':3,'four':4,'two':2,'fem':5,'tre':3,'fyra':4,'två':2}[word]
+            if 1 < years <= 30:
+                item['annualized_revenue_ratio_pct'] = round(ratio / years, 2)
+                risk += f' Avtalstid {years} år; genomsnittlig årlig storlek cirka {ratio/years:.2f} % av årsomsättningen, inte en intäktsprognos.'
+                ratio = ratio / years
         repeat = bool(re.search(r'uppföljande|follow.on|repeat contract|återkommande kund', title+' '+body[:1200]))
         late = bool(re.search(r'(?:leveranserna|deliveries).{0,100}20(?:29|3\d)', body[:2000]))
         components = {'tecknat avtal':30, 'ekonomisk storlek':min(25, int(ratio*1.25)), 'kundrelation':15 if repeat else 5, 'strategisk betydelse':10 if repeat else 5, 'leveranstid och risk':5 if late else 10}

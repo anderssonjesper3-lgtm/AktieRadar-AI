@@ -17,6 +17,20 @@ class AnalysisV3Tests(unittest.TestCase):
             self.assertEqual(result['news_score'],85)
             self.assertEqual(result['analysis_signal'],'VAKTA')
 
+    def test_vertiseit_duplicate(self):
+        base = {'company':'Vertiseit','published':'2026-12-03','news_score':75}
+        items = [dict(base,title='Vertiseit erhåller villkorat godkännande för notering på Nasdaq Stockholm'),
+                 dict(base,title='Vertiseit receives conditional approval for listing on Nasdaq Stockholm')]
+        self.assertEqual(len(deduplicate_news(items)),1)
+
+    def test_sensys_duration(self):
+        profile = {'totalRevenue':704000000,'financialCurrency':'SEK'}
+        item = {'company':'Sensys Gatso','title':'Sensys Gatso receives SEK 27 million contract'}
+        item['order_comparison'] = order_comparison(item,profile)
+        result = detailed_assessment(item,{'status':'ok','text':item['title']+'. The contract has a five-year duration.'},profile)
+        self.assertEqual(result['news_score'],50)
+        self.assertEqual(result['analysis_signal'],'AVVAKTA')
+
     def test_routine(self):
         item = {'company':'Example','title':'Kallelse till extra bolagsstämma'}
         result = detailed_assessment(item,{'status':'ok','text':item['title']},{})

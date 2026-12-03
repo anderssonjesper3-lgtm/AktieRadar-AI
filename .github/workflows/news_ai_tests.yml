@@ -1,7 +1,8 @@
 name: News AI pilot tests
 on:
   push:
-    branches: [news-ai-pilot]
+    branches: [main, news-ai-pilot]
+    paths: ['**.py', '.github/workflows/news_ai_tests.yml']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -16,6 +17,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m compileall -q news_ai_pilot.py app.py test_news_ai_pilot.py
-      - run: python -m unittest -v test_news_ai_pilot
+      - run: python -m unittest -v test_news_ai_pilot test_analysis_v3
 
       - run: python news_monitor.py --live-check

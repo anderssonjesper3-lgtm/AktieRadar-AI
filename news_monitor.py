@@ -96,7 +96,8 @@ def main():
     # Only send assessed directional alerts; retain all items for research.
     result = run_news_only(config, on_match=None)
     from news_followup import advance, load_state, save_state, stamp
-    followup = advance(load_state(), result['items'], config, datetime.now(timezone.utc))
+    followup = advance(load_state(), result['items'], config, datetime.now(timezone.utc), collect=False)
+    save_state(followup)
     if args.send:
         for item in result['items']:
             signal = item.get('analysis_signal')
@@ -117,7 +118,9 @@ def main():
             seen.add(direction_key)
             persist_seen()
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
+            record(dict(event='directional_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'], detected_at=item.get('detected_at'), published=str(item['published']) if item.get('publication_precision') == 'exact' else None))
             save_state(followup)
+    followup = advance(followup, [], config, datetime.now(timezone.utc))
     if args.send:
         now = datetime.now(timezone.utc)
         for entry in followup.values():

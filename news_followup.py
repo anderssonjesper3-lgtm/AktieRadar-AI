@@ -47,7 +47,7 @@ def observe(frame, published, now, minutes, target=None):
             'momentum':'Positivt' if ema9.iloc[-1]>ema21.iloc[-1] else 'Svagt',
             'reaction':'Positiv reaktion' if change>0 and relative>=1.5 and ema9.iloc[-1]>ema21.iloc[-1] else 'Ingen tydlig positiv bekräftelse'}
 
-def advance(state, items, config, now, fetch=quotes):
+def advance(state, items, config, now, fetch=quotes, collect=True):
     state = {k:v for k,v in state.items() if now-stamp(v['first_seen']) < timedelta(days=7)}
     companies = {c['name']:c for c in config['companies']}
     for item in items:
@@ -56,6 +56,10 @@ def advance(state, items, config, now, fetch=quotes):
         key = item['id']
         if key not in state:
             state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}}
+        elif item.get('news_score') is not None:
+            state[key]['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))
+    if not collect:
+        return state
     cache = {}
     for entry in state.values():
         item = entry['item']

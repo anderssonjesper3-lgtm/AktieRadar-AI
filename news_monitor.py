@@ -95,7 +95,7 @@ def main():
                 'publication_to_telegram_seconds':round((confirmed-published).total_seconds(),1) if exact else None})
     # Only send assessed directional alerts; retain all items for research.
     result = run_news_only(config, on_match=None)
-    from news_followup import advance, load_state, save_state
+    from news_followup import advance, load_state, save_state, stamp
     followup = advance(load_state(), result['items'], config, datetime.now(timezone.utc))
     if args.send:
         for item in result['items']:
@@ -117,6 +117,40 @@ def main():
             seen.add(direction_key)
             persist_seen()
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
+            save_state(followup)
+    if args.send:
+        now = datetime.now(timezone.utc)
+        for entry in followup.values():
+            item = entry['item']
+            score = item.get('news_score') or 0
+            if not 50 <= score < 70 or item.get('direction') != 'Positiv':
+                continue
+            if now - stamp(entry['first_seen']) > timedelta(minutes=120):
+                continue
+            direction_key = 'direction:' + news_event_key(item)
+            if direction_key in seen or entry.get('directional_alert_sent'):
+                continue
+            valid = [o for o in entry.get('observations', {}).values()
+                     if o.get('status') == 'OK' and o.get('bar_end')
+                     and timedelta(0) <= now - stamp(o['bar_end']) <= timedelta(minutes=25)
+                     and o.get('change_pct', 0) >= 1
+                     and o.get('relative_volume', 0) >= 1.5
+                     and o.get('reaction') == 'Positiv reaktion']
+            if not valid:
+                continue
+            obs = max(valid, key=lambda o: stamp(o['bar_end']))
+            try:
+                telegram_send('🟡 BULL – MOMENTUM VAKTA\n' + alert_text(item)
+                              + '\nBetydelse: ' + str(score) + '/100'
+                              + '\nKursreaktion: +' + str(obs['change_pct']) + '%'
+                              + ' · Relativ volym: ' + str(obs['relative_volume'])
+                              + 'x · Fördröjd kursdata')
+            except Exception as exc:
+                print('Momentum alert failed:', type(exc).__name__, flush=True)
+                continue
+            seen.add(direction_key)
+            persist_seen()
+            entry['directional_alert_sent'] = now.isoformat()
             save_state(followup)
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures'])))

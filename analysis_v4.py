@@ -139,7 +139,7 @@ def assess_v4(item,article,profile,legacy):
             direction,score='Blandad',65
             case+=' Texten nämner fortsatt verksamhet; det undanröjer inte finansieringsrisken.'
         facts=[title];known=True
-    elif rx(r'(?:repurchased|repurchases?|repurchase of|återköpt|återköp av).{0,80}(?:own shares|shares|egna aktier|aktier).{0,60}(?:week|vecka|november|december|period|during|under)',t):
+    elif rx(r'(?:repurchased|repurchases?|repurchase of|återköpt|återköp av).{0,80}(?:own shares|shares|egna aktier|aktier).{0,60}(?:week|vecka|january|february|march|april|may|june|july|august|september|october|november|december|period|during|under|januari|februari|mars|maj|juni|juli|augusti|oktober)',t):
         kind,direction,score='Löpande återköp','Neutral',15
         case='Redovisning av genomförda köp inom ett befintligt program, inte en ny order.'
         risk='Ny information kan finnas om programmet ändras.';facts=[title];known=True
@@ -183,7 +183,7 @@ def assess_v4(item,article,profile,legacy):
         if amount:
             metrics.update(amount=amount['amount'],currency=amount['currency'],amount_label='Utestående obligationsbelopp')
             facts.append('Utestående obligation: '+fmt_amount(amount)+'.')
-        rate=rx(r'(\d+(?:[.,]\d+)?)\s*(?:procent|per cent|percent|%)',body[body.lower().find('ränta'):] if 'ränta' in body.lower() else '')
+        rate=rx(r'(?:årlig ränta|annual interest rate|ränta)\s*(?:om|på|of|is|:)?\s*(\d+(?:[.,]\d+)?)\s*(?:procent|per cent|percent|%)',body)
         if not rate: rate=rx(r'(\d+(?:[.,]\d+)?)\s*(?:procent|per cent|percent|%)\s*(?:annual )?interest rate',body)
         if not rate: rate=rx(r'interest rate of\s*(\d+(?:[.,]\d+)?)\s*(?:per cent|percent|%)',body)
         if rate: facts.append('Angiven årlig ränta: '+rate[1]+' %.')
@@ -264,7 +264,7 @@ def assess_v4(item,article,profile,legacy):
         amount=contract_amount(title,body)
         years=duration_years(title,body)
         award=bool(rx(r'tilldelas|tilldelats|awarded',t+' '+body[:1000]) and not rx(r'has signed|tecknat|undertecknat|signed contract',body[:1200]))
-        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|(?:använt|used).{0,70}(?:flera år|several years)|befintliga system',t+' '+body[:2200]))
+        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)|befintliga system',t+' '+body[:2200]))
         strategic=bool(rx(r'mass production|massproduktion|serieproduktion|fleet deployment|kommersiell volym|industriell serieproduktion',body[:2500]))
         quick=bool(rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately|fakturering.{0,60}månadsvis|monthly invoicing',body[:2000]))
         late=rx(r'(?:leverans(?:erna)?|deliveries).{0,120}\b(20\d{2})\b',body[:1800])
@@ -272,6 +272,8 @@ def assess_v4(item,article,profile,legacy):
         except ValueError:pubyear=None
         far=bool(late and pubyear and int(late[1])>=pubyear+2 and not quick)
         if amount:
+            # Only compare to same-currency financials. An explicitly stated SEK
+            # equivalent may be used, but do not infer a rate from other amounts.
             metrics.update(amount=amount['amount'],currency=amount['currency'],amount_label='Angivet ordervärde')
             facts.append('Angivet ordervärde: '+fmt_amount(amount)+'.')
             rev=ratio(amount,profile,'totalRevenue','financialCurrency')
@@ -304,6 +306,8 @@ def assess_v4(item,article,profile,legacy):
         if far:risk+=' Leverans ligger längre fram i tiden.'
         if rx(r'no guaranteed (?:volume|value|orders)|no minimum (?:purchase|volume)|utan garanterad volym|inga garanterade (?:volymer|beställningar)',body):
             score=min(score,55);risk+=' Garanterad volym saknas.'
+        if score != sum(components.values()):
+            components['Riskjustering']=score-sum(components.values())
         known=True
     elif rx(r'(?:strategiskt samarbete|strategic partnership|collaboration|kundsamarbete|gemensam utveckling|joint development)',t):
         kind,direction,score='Samarbete','Positiv',50
@@ -325,6 +329,8 @@ def assess_v4(item,article,profile,legacy):
                                   r'primär.*effektmått|primary endpoint|approved|godkänt|aktier|shares|tillgänglig|available'])
     if item.get('source')=='TED':
         return dict(result,analysis_version='4.0',decision_facts=[item.get('procurement_text',title)],decision_missing=['Avtalstecknande och leverantörens faktiska andel behöver verifieras.'],decision_metrics={},decision_evidence=[],decision_novelty='Tilldelningsbesked',decision_basis='Strukturerad upphandlingsinformation',potential_label='Intressant – inväntar bekräftelse')
+    if full and article.get('truncated'):
+        missing.append('Artikeltexten har kapats vid längdgränsen.')
     if not full:
         missing.insert(0,'Originaltext inte tillräckligt tillgänglig; endast preliminär rubrikbedömning.')
         # Retain significance estimate separately from the executable alert gate.
@@ -332,7 +338,7 @@ def assess_v4(item,article,profile,legacy):
     confidence='Medel' if full and known else 'Låg'
     if full and known and (metrics or direction=='Neutral') and not missing:confidence='Hög'
     # No certainty about price movement; only verified directional materiality.
-    signal=('VAKTA' if direction=='Positiv' else 'BEAR – VAKTA') if full and direction in ('Positiv','Negativ') and score is not None and score>=70 else 'AVVAKTA'
+    signal=('VAKTA' if direction=='Positiv' else 'BEAR – VAKTA') if full and not article.get('truncated') and direction in ('Positiv','Negativ') and score is not None and score>=70 else 'AVVAKTA'
     potential='Hög betydelse – riktad bevakning' if signal!='AVVAKTA' else 'Viktig – blandad eller ej bekräftad riktning' if score is not None and score>=70 else 'Intressant – följ kursreaktion' if score is not None and score>=50 else 'Manuell granskning' if score is None else 'Begränsad identifierad betydelse'
     if score is not None:score=max(0,min(100,score))
     return dict(result,analysis_version='4.0',news_type=kind,direction=direction,news_score=score,

@@ -403,3 +403,94 @@ def assess_v4(item,article,profile,legacy):
                 surprise=novelty,decision_facts=facts,decision_missing=list(dict.fromkeys(missing)),decision_metrics=metrics,
                 decision_evidence=evidence_rows,decision_novelty=novelty,decision_basis='Hämtad artikeltext' if full else 'Rubrik / begränsad text',
                 potential_label=potential,score_components=components)
+
+
+# 4.1 extends the frozen 4.0 assessment; no price or volume inputs.
+def _report_pair(body, label):
+    n=r'([+\-−–]?\s*\d+(?:[.,]\d+)?)'
+    unit=r'(?:MSEK|MEUR|MUSD|miljoner(?: kronor| SEK)?|million(?: SEK| EUR| USD)?)'
+    m=rx(label+r'\s+(?:uppgick till|amounted to|was|were|totalled|totaled|var)\s+(?:SEK |EUR |USD )?'+n+r'\s*'+unit+r'\s*\(\s*'+n+r'\s*(?:'+unit+r')?\s*\)',body)
+    if not m:return None
+    def num(x):return float(x.replace('−','-').replace('–','-').replace(' ','').replace(',','.'))
+    return tuple(num(x) for x in m.groups()[-2:])
+
+
+def assess_v41(item,article,profile,legacy):
+    """News materiality only; preserve v4.0 and its safety/alert contract."""
+    base=assess_v4(item,article,profile,legacy)
+    out=dict(base,analysis_version='4.1')
+    title=item.get('title','')
+    body=clean_text(article.get('text','')) if article.get('status')=='ok' else ''
+    if (item.get('source')=='TED' or len(body)<=len(title)+35 or article.get('truncated')
+        or base.get('news_type')=='Extern analys' or base.get('direction')=='Negativ'
+        or base.get('news_type') in ('Emission / kapitalanskaffning','Finansiell kris','Kapitalbrist / kontrollstämma','Vinstvarning','Order','Ramavtal','Avsiktsförklaring','Skuldfinansiering')):
+        return out
+    # Positive claims are not a substitute for quantified operating evidence.
+    risk_flag=rx(r'akut likviditetsbrist|ansträngd likviditet|material uncertainty related to going concern|severe liquidity constraints|väsentlig osäkerhet.{0,80}fortsatt drift|withdraws guidance|sänker prognosen|lowers guidance|profit warning|vinstvarning',body[:6000])
+    if risk_flag:return out
+    facts=[]; points={}; gaps=[]; kind=None; side='Positiv'; impact=''; risk=''
+    if base.get('news_type')=='Rapport' or rx(r'publicerar.{0,50}(?:delårsrapport|kvartalsrapport|bokslutskommuniké)|(?:publishes|reports).{0,50}(?:interim report|quarterly report|year.end report)',title):
+        # Restrict to the initial current-quarter section, not mixed YTD periods.
+        section=body[:4200]
+        boundary=rx(r'\b(?:SEX MÅNADER|SIX MONTHS|NIO MÅNADER|NINE MONTHS|JANUARI–SEPTEMBER|JANUARY–SEPTEMBER|FÖRSTA HALVÅRET|FIRST HALF)\b',section)
+        if boundary and boundary.start()>len(title)+40:section=section[:boundary.start()]
+        growth=rx(r'(?:nettoomsättningen|net sales|revenue)\s+(?:ökade med|increased by|grew by)\s+(\d+(?:[.,]\d+)?)\s*(?:procent|percent|per cent|%)',section)
+        g=float(growth[1].replace(',','.')) if growth else None
+        ebitda=_report_pair(section,r'\bEBITDA')
+        cash=_report_pair(section,r'(?:det operativa kassaflödet|operativt kassaflöde|operating cash flow|cash flow from operating activities)')
+        ebit=_report_pair(section,r'(?:rörelseresultatet|operating profit(?:/loss)?|EBIT(?!DA))')
+        # Require growth plus at least one independently quantified turnaround.
+        if g is not None and g>=15 and ((ebitda and ebitda[0]>0>ebitda[1]) or (cash and cash[0]>0>cash[1]) or (ebit and ebit[0]>0>ebit[1])):
+            kind='Rapport – förbättrat resultat'
+            points={'Verifierad rapport':35,'Omsättningstillväxt':20 if g>=30 else 12}
+            facts.append(f'Nettoomsättningen ökade {g:g} %.')
+            for label,pair,weight in [('EBITDA',ebitda,15),('Operativt kassaflöde',cash,12),('Rörelseresultat',ebit,10)]:
+                if pair:
+                    current,previous=pair
+                    facts.append(f'{label}: {current:g} mot {previous:g} miljoner enligt rapporten.')
+                    if current>0>previous:points[label]=weight
+                    elif current>previous and label=='Rörelseresultat':points[label]=5
+                    elif current<previous:points[label]=-10
+            if (ebitda and ebitda[0]<0) or (cash and cash[0]<0):points['Kvarstående förlust eller kassaflödesrisk']=-10
+            impact='Tillväxt tillsammans med förbättrad lönsamhet eller kassaflöde kan förändra bolagets ekonomiska utsikter.'
+            risk='Jämför med konsensus, engångsposter, finansiering och kvarstående förluster. Hög tillväxt är inte en garanti för kursuppgång.'
+            gaps=['Marknadens förväntningar och uthålligheten i förbättringen är inte verifierade.']
+    elif base.get('news_type')=='Produktlansering':
+        available=rx(r'available from|available today|now available|finns tillgänglig|finns att köpa|tillgänglig från',body[:3500])
+        next_gen=rx(r'nästa generation|next generation|next-generation|flaggskepp|flagship',title+' '+body[:1200])
+        channel=rx(r'Amazon|PlayStation Store|Steam|App Store|Google Play|återförsäljare|retailers|distributors',body[:3000])
+        # Do not reward demos, previews, future launches or noncommercial pilots.
+        excluded=rx(r'\b(?:demo|prototype|prototyp|pilotprojekt|pilot program|pre.order|förhandsbokning|coming soon|lanseras nästa år)\b',title)
+        if available and next_gen and channel and not excluded:
+            kind='Kommersiell produktlansering'
+            points={'Kommersiellt tillgänglig produkt':55,'Ny generation eller flaggskepp':10,'Etablerad distributionskanal':10}
+            facts=['Ny generation eller flaggskeppsprodukt anges vara tillgänglig för försäljning via en etablerad kanal.']
+            impact='En kommersiellt tillgänglig nyckelprodukt kan skapa nya intäkter och förnya efterfrågan.'
+            risk='Försäljning, marginal, marknadsandel och faktiskt kundintresse är ännu inte verifierade.'
+            gaps=['Inga verifierade försäljningsvolymer eller intäktsprognoser.']
+    elif rx(r'positivt mottagande|positive reception|strong reception|försäljningslist|sales ranking|top sellers',title):
+        flagship=rx(r'flaggskepp|flagship',body[:2500])
+        launched=rx(r'lanserades|has launched|was launched|released globally',body[:2000])
+        ranks=rx(r'(?:höga|framträdande|ledande|top|high|leading).{0,65}(?:placeringar|rankings|försäljningslist|sales charts|sales rankings)|top sellers',body[:4500])
+        review_count=rx(r'(\d+)\s+(?:professionella recensioner|professional reviews|critic reviews)',body[:4500])
+        rating=rx(r'(?:kritikerbetyg|critic score|average rating).{0,45}?(\d{2})\s*(?:av|out of|/)\s*100',body[:4500])
+        if flagship and launched and ranks and review_count and int(review_count[1])>=10 and rating and int(rating[1])>=70:
+            kind='Kommersiell milstolpe'
+            points={'Lanserat flaggskepp':40,'Kvantifierat kritikermottagande':15,'Rapporterade försäljningslistor':15}
+            facts=[f'Bolaget rapporterar {review_count[1]} professionella recensioner och betyg {rating[1]}/100 samt framträdande försäljningslisteplaceringar.']
+            impact='Mottagande och listplaceringar kan vara tidiga tecken på kommersiell efterfrågan.'
+            risk='Listplacering är inte verifierad omsättning eller vinst. Utfallet och varaktigheten är okända.'
+            gaps=['Faktiska försäljningsvolymer, intäkter och bolagets andel saknas.']
+    if kind is None:return out
+    score=max(0,min(90,sum(points.values())))
+    # A revision of already announced information must not create a high alert.
+    if base.get('decision_novelty','').startswith('Tidigare aviserad'):
+        score=min(score,69)
+    signal='VAKTA' if score>=70 else 'AVVAKTA'
+    out.update(news_type=kind,direction=side,news_score=score,analysis_signal=signal,
+        importance='Hög' if score>=70 else 'Medel',confidence='Medel',summary_sv=' '.join(facts),
+        economic_case=impact,risk=risk,decision_facts=facts,decision_missing=gaps,
+        decision_evidence=evidence(body,[r'nettoomsättningen|net sales|EBITDA|kassaflöde|cash flow',r'available|tillgänglig|recension|reviews|försäljningslist|sales rankings']),
+        potential_label='Hög betydelse – riktad bevakning' if signal=='VAKTA' else 'Intressant – följ kursreaktion',
+        score_components=points)
+    return out

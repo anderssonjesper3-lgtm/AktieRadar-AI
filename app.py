@@ -77,7 +77,7 @@ try:
 except (ValueError, OSError):
     stored = {}
 now = datetime.now(timezone.utc)
-merged = {v['item']['id']:dict(v['item'],published=stamp(v['item']['published'])) for v in stored.values()}
+merged = {v['item']['id']:dict(v['item'],published=stamp(v['item']['published']),_stored=True) for v in stored.values() if not v.get('superseded_by')}
 merged = {**{i['id']:i for i in result['items']}, **merged}
 # Only group cross-source reports when the buyer and a distinctive subject match.
 import re
@@ -244,6 +244,11 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 st.write(obs['momentum']+' momentum · '+obs['reaction'])
                 st.caption(f"Stapelslut: {obs['bar_end']} · Dataålder vid kontroll: {obs['age_minutes']} min")
         st.link_button('Originalkälla', item['url'])
+        alternatives = [v for v in item.get('variants', []) if v.get('url') and v['url'] != item['url']]
+        if alternatives:
+            st.caption(f"Samma nyhet · {len(alternatives)+1} källversioner · En gemensam bedömning")
+            for variant in alternatives:
+                st.markdown('[' + variant.get('title','Alternativ version').replace('[','').replace(']','') + '](' + variant['url'] + ')')
         st.caption('Regelbaserad bedömning med originalutdrag när tillgängliga, inte kursprognos.')
 with st.expander('Källkontroll'):
     st.write(f"Dubbletter: {result['duplicates']}")

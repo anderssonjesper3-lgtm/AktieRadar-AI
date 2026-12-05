@@ -14,6 +14,21 @@ class SafeRedirect(HTTPRedirectHandler):
             return None
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
+def _garbled_count(text):
+    return text.count('\ufffd') + len(re.findall(r'Ã[\u0080-\u017f]|Â[\u0080-\u017f]|â[\u0080-\u00bf]|├.|û[ÑÊË]|ã', text))
+
+def _repair_text(text):
+    # Some source HTML already contains mojibake even after a correct UTF-8 decode.
+    best = text
+    for codec in ('latin-1', 'cp1252', 'cp1250', 'cp437', 'cp850'):
+        try:
+            candidate = text.encode(codec).decode('utf-8')
+        except (UnicodeError, LookupError):
+            continue
+        if _garbled_count(candidate) < _garbled_count(best):
+            best = candidate
+    return best
+
 def extract_article(raw):
     # Nordic feeds often send UTF-8 but omit reliable HTML charset metadata.
     if isinstance(raw,bytes):
@@ -41,12 +56,13 @@ def extract_article(raw):
         tag.decompose()
     for body in soup.select('[itemprop="articleBody"], .release-body, .release-content, .mfn-news-body, .mfn-article-body, .press-release-body, article'):
         candidates.append(('HTML', ' '.join(body.stripped_strings)))
-    candidates = [(method, text) for method, text in candidates if len(text) >= 30]
+    candidates = [(method, _repair_text(text)) for method, text in candidates if len(text) >= 30]
+    if candidates and not any(_garbled_count(text) <= 3 for _,text in candidates):
+        return {'status':'encoding error','reason':'Article appears incorrectly decoded'}
+    candidates = [(method,text) for method,text in candidates if _garbled_count(text) <= 3]
     if not candidates:
         return {'status':'article not identified', 'reason':'No identifiable article body'}
     method, text = max(candidates, key=lambda pair: len(pair[1]))
-    if text.count('\ufffd') > 3 or len(re.findall(r'├.|û[ÑÊË]|ã',text)) > 5:
-        return {'status':'encoding error','reason':'Article appears incorrectly decoded'}
     return {'status':'ok','text':text[:100000], 'method':method,'truncated':len(text)>100000}
 
 def read_article(url):

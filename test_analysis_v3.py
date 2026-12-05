@@ -233,6 +233,34 @@ class AnalysisV4Tests(unittest.TestCase):
         self.assertEqual(v['direction'],'Osäker')
         self.assertEqual(v['analysis_signal'],'AVVAKTA')
 
+    def test_control_meeting_restored_equity(self):
+        title='Enorama Pharma: KOMMUNIKÉ FRÅN EXTRA BOLAGSSTÄMMA, TILLIKA ANDRA KONTROLLSTÄMMA'
+        body='Stämman beslutade, i enlighet med styrelsens primära förslag, att Bolaget fortsatt ska bedriva verksamhet och inte gå i likvidation. Kontrollbalansräkningen utvisade att Bolagets eget kapital var helt återställt och uppgick till 24 006 297 SEK.'
+        v=self.assess(title,body)
+        self.assertEqual(v['direction'],'Blandad')
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+        self.assertTrue(any('återställt' in x for x in v['decision_facts']))
+
+    def test_debt_extension(self):
+        v=self.assess('Gigasun extends the maturity of its SOLT4 bond',
+                      'The resolution means that the final maturity date of the bond is extended to 8 November 2027, with an unchanged annual interest rate of 14.25 per cent. The outstanding nominal amount of the bond is approximately SEK 49.2 million.')
+        self.assertEqual(v['decision_metrics']['amount'],49200000)
+        self.assertTrue(any('14.25' in x for x in v['decision_facts']))
+        self.assertEqual(v['direction'],'Blandad')
+
+    def test_stale_news_guard(self):
+        from datetime import datetime, timezone
+        from news_monitor import fresh_for_alert
+        now=datetime(2026,12,5,8,36,tzinfo=timezone.utc)
+        self.assertFalse(fresh_for_alert(dict(publication_precision='exact',published='2026-12-04T09:30:00+00:00'),now,45))
+        self.assertTrue(fresh_for_alert(dict(publication_precision='exact',published='2026-12-05T08:30:00+00:00'),now,45))
+
+    def test_garbled_article_does_not_count_as_full_text(self):
+        from article_context import extract_article
+        body='Gigasun fÃ¶rlÃĊnger lÃ¶ptiden fÃ¶r obligationslÃċnet. ' * 6
+        v=extract_article(('<html><article>'+body+'</article></html>').encode('utf-8'))
+        self.assertNotEqual(v['status'],'ok')
+
     def test_utf8_nordic_article(self):
         from article_context import extract_article
         body='Gigasun förlänger löptiden för obligationslånet. Årlig ränta är oförändrad.'

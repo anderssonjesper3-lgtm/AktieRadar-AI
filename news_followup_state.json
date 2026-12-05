@@ -19901,7 +19901,7 @@
       "published": "2026-12-04 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:167e56ab4c0dc731160884fc",
-      "detected_at": "2026-12-05T11:01:36.205571+00:00",
+      "detected_at": "2026-12-05T11:06:26.162374+00:00",
       "variants": [
         {
           "id": "NEWS:3d46f1d914be2a18a2a2c30f",
@@ -19934,16 +19934,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2082,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 19118999552,
+        "marketCap": 19632799744,
+        "operatingMargins": 0.10557,
+        "totalCash": 1108000000,
+        "totalDebt": 16833999872,
+        "industry": "Medical Care Facilities",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Attendo AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/ATT.ST/",
         "symbol": "ATT.ST"
       },
@@ -20189,7 +20189,7 @@
       "published": "2026-12-04 13:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f1723a0eeab2e6d82b791366",
-      "detected_at": "2026-12-05T11:01:36.167916+00:00",
+      "detected_at": "2026-12-05T11:06:26.124870+00:00",
       "variants": [
         {
           "id": "NEWS:f1723a0eeab2e6d82b791366",
@@ -20215,16 +20215,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1345,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 202211008,
+        "marketCap": 171445472,
+        "operatingMargins": -0.19748,
+        "totalCash": 18438000,
+        "totalDebt": 47451000,
+        "industry": "Electronic Components",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Acuvi AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/ACUVI.ST/",
         "symbol": "ACUVI.ST"
       },
@@ -20255,7 +20255,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T14:07:09.010894+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20293,7 +20293,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T14:52:09.010894+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20301,7 +20301,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.2,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:07:09.010894+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20320,7 +20320,7 @@
       "published": "2026-12-04 14:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:46ce3a31314a6b6d84b70626",
-      "detected_at": "2026-12-05T11:01:36.115723+00:00",
+      "detected_at": "2026-12-05T11:06:26.082433+00:00",
       "variants": [
         {
           "id": "NEWS:46ce3a31314a6b6d84b70626",
@@ -20346,16 +20346,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 704,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 7188000,
+        "marketCap": 476693280,
+        "operatingMargins": -18.828459,
+        "totalCash": 88840000,
+        "totalDebt": 96337000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Xspray Pharma AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/XSPRAY.ST/",
         "symbol": "XSPRAY.ST"
       },
@@ -20471,7 +20471,7 @@
       "published": "2026-12-04 14:32:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fc0e667ed351ec27270ee906",
-      "detected_at": "2026-12-05T11:01:36.092097+00:00",
+      "detected_at": "2026-12-05T11:06:26.062943+00:00",
       "variants": [
         {
           "id": "NEWS:fc0e667ed351ec27270ee906",
@@ -20497,16 +20497,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 732,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 769432000,
+        "marketCap": 2252972544,
+        "operatingMargins": 0.08238,
+        "totalCash": 46401000,
+        "totalDebt": 389135008,
+        "industry": "Information Technology Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Vertiseit AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/VERT-B.ST/",
         "symbol": "VERT-B.ST"
       },
@@ -20534,35 +20534,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T14:57:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:12:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:27:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:42:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:57:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20581,7 +20581,7 @@
       "published": "2026-12-04 14:49:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:870df6b1cd25979f5771795f",
-      "detected_at": "2026-12-05T11:01:35.832335+00:00",
+      "detected_at": "2026-12-05T11:06:25.736114+00:00",
       "variants": [
         {
           "id": "NEWS:870df6b1cd25979f5771795f",
@@ -20610,16 +20610,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1202,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 93259000,
+        "marketCap": 969233600,
+        "operatingMargins": 0.34397,
+        "totalCash": 2130000,
+        "totalDebt": 110877000,
+        "industry": "Gambling",
+        "financialCurrency": "EUR",
+        "currency": "SEK",
+        "longName": "Gentoo Media Inc.",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/G2M.ST/",
         "symbol": "G2M.ST"
       },
@@ -20657,21 +20657,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:11:59.824615+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:26:59.824615+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T15:41:59.824615+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20720,7 +20720,7 @@
       "published": "2026-12-04 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f2595720c19322c6ac7fc188",
-      "detected_at": "2026-12-05T11:01:35.993266+00:00",
+      "detected_at": "2026-12-05T11:06:25.983205+00:00",
       "variants": [
         {
           "id": "NEWS:429c1d665c1971d022b2e73f",
@@ -20753,16 +20753,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2330,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 39982000,
+        "marketCap": 156321584,
+        "operatingMargins": -12.41161,
+        "totalCash": 224562000,
+        "totalDebt": 19326000,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "BioInvent International AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/BINV.ST/",
         "symbol": "BINV.ST"
       },
@@ -20791,35 +20791,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T17:21:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T17:36:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T17:51:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T18:06:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T18:21:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20940,7 +20940,7 @@
       "published": "2026-12-04 18:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:970b261085fd9ecc8407c0ba",
-      "detected_at": "2026-12-05T11:01:35.609669+00:00",
+      "detected_at": "2026-12-05T11:06:25.809432+00:00",
       "variants": [
         {
           "id": "NEWS:4f9ea826e4339aedfc5d223d",
@@ -20978,16 +20978,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 10741,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 20218008,
+        "marketCap": 8483477,
+        "operatingMargins": -1.99248,
+        "totalCash": 5810000,
+        "totalDebt": 0,
+        "industry": "Communication Equipment",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "InCoax Networks AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/INCOAX.ST/",
         "symbol": "INCOAX.ST"
       },
@@ -21015,7 +21015,8 @@
       "decision_metrics": {
         "amount": 44900000.0,
         "currency": "SEK",
-        "amount_label": "Angiven emissionslikvid"
+        "amount_label": "Angiven emissionslikvid",
+        "market_cap_pct": 529.26
       },
       "decision_evidence": [
         "InCoax tillförs genom Företrädesemissionen en emissionslikvid om cirka 44,9 MSEK före avdrag för kostnader hänförliga till Företrädesemissionen, varav cirka 15,0 MSEK tillförs genom kvittning av Saugatucks fordran på Bolaget.",
@@ -21030,35 +21031,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T18:21:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T18:36:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T18:51:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T19:06:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-04T19:21:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21143,7 +21144,7 @@
       "published": "2026-12-04 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:faaa8d6192d5683666efd337",
-      "detected_at": "2026-12-05T11:01:35.985428+00:00",
+      "detected_at": "2026-12-05T11:06:25.977091+00:00",
       "variants": [
         {
           "id": "NEWS:c9827ebd4a6194e6794d7ed5",
@@ -21181,16 +21182,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 8543,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 805000,
+        "marketCap": 18201500,
+        "operatingMargins": -46.53292,
+        "totalCash": 392000,
+        "totalDebt": 0,
+        "industry": "Diagnostics & Research",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Prostatype Genomics AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/PROGEN.ST/",
         "symbol": "PROGEN.ST"
       },
@@ -21230,35 +21231,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21355,7 +21356,7 @@
       "published": "2026-12-04 15:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:595e4b8953fa2faa4ed7a29e",
-      "detected_at": "2026-12-05T11:01:36.038599+00:00",
+      "detected_at": "2026-12-05T11:06:26.019891+00:00",
       "variants": [
         {
           "id": "NEWS:d91635cc70d3bf9023bd58b8",
@@ -21375,7 +21376,7 @@
       "variant_count": 2,
       "event_key": "event:7ef683d1cd01183d2406081125b08528",
       "direction": "Positiv",
-      "importance": "Låg",
+      "importance": "Hög",
       "economic_case": "Affären kan ge framtida intäkter. Storlek, löptid och kundrelation avgör betydelsen.",
       "risk": "Ordervärde är inte vinst eller garanterad årsintäkt. Kontrollera marginal och leveransvillkor.",
       "article_status": "ok",
@@ -21392,20 +21393,24 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2032,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 629575232,
+        "marketCap": 390055232,
+        "operatingMargins": 0.15724,
+        "totalCash": 43690980,
+        "totalDebt": 95855456,
+        "industry": "Information Technology Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "White Pearl Technology Group AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/WPTG-B.ST/",
         "symbol": "WPTG-B.ST"
       },
-      "order_comparison": null,
+      "order_comparison": {
+        "mentioned_amount_sek": 71000000.0,
+        "revenue_ratio_pct": 11.28,
+        "note": "Belopp nämnt i rubriken jämfört med rapporterad omsättning; inte verifierat ordervärde eller årlig intäkt."
+      },
       "analysis_evidence": [
         "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
         "Avtalsvärdet uppgår till 71 MSEK.",
@@ -21416,23 +21421,24 @@
         "Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN"
       ],
       "analysis_version": "4.0",
-      "annualized_revenue_ratio_pct": 0.0,
+      "annualized_revenue_ratio_pct": 3.76,
       "score_components": {
-        "Affärens bindningsgrad": 27,
-        "Ekonomisk storlek": 0,
+        "Affärens bindningsgrad": 31,
+        "Ekonomisk storlek": 12,
         "Kundrelation": 5,
         "Strategisk betydelse": 5,
-        "Leverans och risk": 10
+        "Leverans och risk": 12,
+        "Intäktssynlighet": 10
       },
       "economic_evidence": [
         "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
         "Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN"
       ],
       "news_type": "Order",
-      "news_score": 47,
-      "confidence": "Medel",
+      "news_score": 75,
+      "confidence": "Hög",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
+      "analysis_signal": "VAKTA",
       "decision_facts": [
         "Angivet ordervärde: 71 miljoner SEK.",
         "Angiven löptid: 3 år; genomsnittligt avtalsvärde per år: 23,67 miljoner SEK.",
@@ -21440,15 +21446,16 @@
         "Bolaget anger månadsvis fakturering.",
         "Tilldelningsbesked; definitivt avtalstecknande ej verifierat."
       ],
-      "decision_missing": [
-        "Jämförbar omsättning i avtalets valuta saknas."
-      ],
+      "decision_missing": [],
       "decision_metrics": {
         "amount": 71000000.0,
         "currency": "SEK",
         "amount_label": "Angivet ordervärde",
+        "revenue_pct": 11.28,
+        "market_cap_pct": 18.2,
         "duration_years": 3,
-        "annual_amount": 23666666.67
+        "annual_amount": 23666666.67,
+        "annual_revenue_pct": 3.76
       },
       "decision_evidence": [
         "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
@@ -21456,14 +21463,14 @@
       ],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
+      "potential_label": "Hög betydelse – riktad bevakning",
       "ai_status": "Regelbaserad analys 4.0 – utan betald AI"
     },
     "observations": {
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 972.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21471,7 +21478,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21479,7 +21486,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21487,7 +21494,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21495,7 +21502,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21596,7 +21603,7 @@
       "published": "2026-12-04 15:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3cdd200819c39a6c8ba43b18",
-      "detected_at": "2026-12-05T11:01:36.054338+00:00",
+      "detected_at": "2026-12-05T11:06:26.032638+00:00",
       "variants": [
         {
           "id": "NEWS:3cdd200819c39a6c8ba43b18",
@@ -21622,16 +21629,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2125,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 19595000,
+        "marketCap": 22116618,
+        "operatingMargins": 0.23622999,
+        "totalCash": 718000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Fluicell AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/FLUI.ST/",
         "symbol": "FLUI.ST"
       },
@@ -21660,7 +21667,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21668,7 +21675,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21676,7 +21683,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21684,7 +21691,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21692,7 +21699,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1047.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21711,7 +21718,7 @@
       "published": "2026-12-04 15:02:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9b5b87c2bcfe4c7a1d0894ea",
-      "detected_at": "2026-12-05T11:01:36.073116+00:00",
+      "detected_at": "2026-12-05T11:06:26.047812+00:00",
       "variants": [
         {
           "id": "NEWS:9b5b87c2bcfe4c7a1d0894ea",
@@ -21749,16 +21756,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 8029,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 50237000,
+        "marketCap": 4891812,
+        "operatingMargins": -1.09362,
+        "totalCash": 1331000,
+        "totalDebt": 1459000,
+        "industry": "Information Technology Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Ortelius International AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/ORTIN.ST/",
         "symbol": "ORTIN.ST"
       },
@@ -21796,7 +21803,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 972.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21804,7 +21811,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21812,7 +21819,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21820,7 +21827,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21828,7 +21835,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21847,7 +21854,7 @@
       "published": "2026-12-04 15:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:66e4f90fe5cca2fb59fbe736",
-      "detected_at": "2026-12-05T11:01:36.082964+00:00",
+      "detected_at": "2026-12-05T11:06:26.055741+00:00",
       "variants": [
         {
           "id": "NEWS:66e4f90fe5cca2fb59fbe736",
@@ -21878,16 +21885,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1853,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 15070000,
+        "marketCap": 1305722496,
+        "operatingMargins": -0.57432,
+        "totalCash": 30255000,
+        "totalDebt": 1951000,
+        "industry": "Publishing",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Byggmästare Anders J Ahlström Holding AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/AJA-B.ST/",
         "symbol": "AJA-B.ST"
       },
@@ -21912,7 +21919,8 @@
       "decision_metrics": {
         "amount": 50000000.0,
         "currency": "SEK",
-        "amount_label": "Maximalt återköpsbelopp"
+        "amount_label": "Maximalt återköpsbelopp",
+        "market_cap_pct": 3.83
       },
       "decision_evidence": [
         "Byggmästare Anders J Ahlström Holding AB (publ): Byggmästaren aktiverar nytt återköpsprogram 2026-12-04 16:00:00 Byggmästaren har slutfört det tidigare programmet och styrelsen har beslutat aktivera ett nytt på upp till 50 miljoner kronor Vid bolagsstämman i maj beslutades om ett mandat för styrelsen att återköpa upp till tio procent av antalet aktier."
@@ -21927,7 +21935,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 972.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21935,7 +21943,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21943,7 +21951,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21951,7 +21959,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21959,7 +21967,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -21978,7 +21986,7 @@
       "published": "2026-12-04 14:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3b60f90a82f447273afa6c6f",
-      "detected_at": "2026-12-05T11:01:36.099663+00:00",
+      "detected_at": "2026-12-05T11:06:26.069167+00:00",
       "variants": [
         {
           "id": "NEWS:3b60f90a82f447273afa6c6f",
@@ -22004,16 +22012,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 682,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 560045,
+        "marketCap": 1026379968,
+        "operatingMargins": -64.63852,
+        "totalCash": 129264000,
+        "totalDebt": 0,
+        "industry": "Semiconductors",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "BeammWave AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/BEAMMW-B.ST/",
         "symbol": "BEAMMW-B.ST"
       },
@@ -22042,7 +22050,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 972.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22050,7 +22058,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22058,7 +22066,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22066,7 +22074,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22074,7 +22082,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22093,7 +22101,7 @@
       "published": "2026-12-04 14:26:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:be36676061b6c7b9369c6738",
-      "detected_at": "2026-12-05T11:01:35.866476+00:00",
+      "detected_at": "2026-12-05T11:06:25.763658+00:00",
       "variants": [
         {
           "id": "NEWS:be36676061b6c7b9369c6738",
@@ -22121,16 +22129,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2051,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 12114000,
+        "marketCap": 51250656,
+        "operatingMargins": -0.54491,
+        "totalCash": 1924000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Neem's Hill AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/NEEMS-B.ST/",
         "symbol": "NEEMS-B.ST"
       },
@@ -22163,7 +22171,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 1047.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22171,7 +22179,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 1062.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22179,7 +22187,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1077.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22187,7 +22195,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1092.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22195,7 +22203,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1107.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22214,7 +22222,7 @@
       "published": "2026-12-04 14:20:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7e035eb74ecc55009e44a4fe",
-      "detected_at": "2026-12-05T11:01:36.144569+00:00",
+      "detected_at": "2026-12-05T11:06:26.106006+00:00",
       "variants": [
         {
           "id": "NEWS:8c286fdcd0f96c6093c66254",
@@ -22234,7 +22242,7 @@
       "variant_count": 2,
       "event_key": "event:78b5b8522bba92923e26a5d4a1308e51",
       "direction": "Positiv",
-      "importance": "Låg",
+      "importance": "Medel",
       "economic_case": "Affären kan ge framtida intäkter. Storlek, löptid och kundrelation avgör betydelsen.",
       "risk": "Ordervärde är inte vinst eller garanterad årsintäkt. Kontrollera marginal och leveransvillkor.",
       "article_status": "ok",
@@ -22252,16 +22260,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 4333,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 76401000,
+        "marketCap": 115199416,
+        "operatingMargins": -0.24620001,
+        "totalCash": 6696000,
+        "totalDebt": 30627000,
+        "industry": "Medical Instruments & Supplies",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Ortivus AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/ORTI-B.ST/",
         "symbol": "ORTI-B.ST"
       },
@@ -22276,16 +22284,17 @@
       "analysis_version": "4.0",
       "annualized_revenue_ratio_pct": 0.0,
       "score_components": {
-        "Affärens bindningsgrad": 27,
-        "Ekonomisk storlek": 0,
+        "Affärens bindningsgrad": 31,
+        "Ekonomisk storlek": 12,
         "Kundrelation": 10,
         "Strategisk betydelse": 5,
-        "Leverans och risk": 7
+        "Leverans och risk": 7,
+        "Intäktssynlighet": 0
       },
       "economic_evidence": [],
       "news_type": "Order",
-      "news_score": 49,
-      "confidence": "Medel",
+      "news_score": 65,
+      "confidence": "Hög",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
       "decision_facts": [
@@ -22294,15 +22303,16 @@
         "Texten indikerar återkommande kund eller befintligt samarbete.",
         "Tilldelningsbesked; definitivt avtalstecknande ej verifierat."
       ],
-      "decision_missing": [
-        "Jämförbar omsättning i avtalets valuta saknas."
-      ],
+      "decision_missing": [],
       "decision_metrics": {
         "amount": 9300000.0,
         "currency": "SEK",
         "amount_label": "Angivet ordervärde",
+        "revenue_pct": 12.17,
+        "market_cap_pct": 8.07,
         "duration_years": 4,
-        "annual_amount": 2325000.0
+        "annual_amount": 2325000.0,
+        "annual_revenue_pct": 3.04
       },
       "decision_evidence": [
         "Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år.",
@@ -22310,41 +22320,41 @@
       ],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
+      "potential_label": "Intressant – följ kursreaktion",
       "ai_status": "Regelbaserad analys 4.0 – utan betald AI"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22437,7 +22447,7 @@
       "published": "2026-12-04 13:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cf5b9befb1961b9097cf3d44",
-      "detected_at": "2026-12-05T11:01:36.161610+00:00",
+      "detected_at": "2026-12-05T11:06:26.119783+00:00",
       "variants": [
         {
           "id": "NEWS:846c084974596e829cdfe69d",
@@ -22473,16 +22483,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2213,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 2161448960,
+        "marketCap": 441409728,
+        "operatingMargins": 0.04533,
+        "totalCash": 172300000,
+        "totalDebt": 384028992,
+        "industry": "Staffing & Employment Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Calviks AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/CALVIK.ST/",
         "symbol": "CALVIK.ST"
       },
@@ -22524,7 +22534,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 1092.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22532,7 +22542,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 1107.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22540,7 +22550,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1122.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22548,7 +22558,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1137.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22556,7 +22566,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1152.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22639,7 +22649,7 @@
       "published": "2026-12-04 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:71ba69bd37f3af59e2acf6e4",
-      "detected_at": "2026-12-05T11:01:36.187544+00:00",
+      "detected_at": "2026-12-05T11:06:26.140930+00:00",
       "variants": [
         {
           "id": "NEWS:a7e6f029079faca79d8c2896",
@@ -22675,16 +22685,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2859,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 178118000,
+        "marketCap": 55917184,
+        "operatingMargins": 0.11005,
+        "totalCash": 6338000,
+        "totalDebt": 1391687936,
+        "industry": "Solar",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Gigasun AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/GIGA.ST/",
         "symbol": "GIGA.ST"
       },
@@ -22729,7 +22739,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 972.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22737,7 +22747,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22745,7 +22755,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22753,7 +22763,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22761,7 +22771,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22938,7 +22948,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 972.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22946,7 +22956,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 987.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:56:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22954,7 +22964,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1002.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:11:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22962,7 +22972,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1017.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:26:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -22970,7 +22980,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1032.0,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:41:57.569656+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -23061,7 +23071,7 @@
       "published": "2026-12-04 14:52:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9de0dc977a6aa725916ced1e",
-      "detected_at": "2026-12-05T11:01:35.821129+00:00",
+      "detected_at": "2026-12-05T11:06:25.727095+00:00",
       "variants": [
         {
           "id": "NEWS:9de0dc977a6aa725916ced1e",
@@ -23091,16 +23101,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1273,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 93259000,
+        "marketCap": 969233600,
+        "operatingMargins": 0.34397,
+        "totalCash": 2130000,
+        "totalDebt": 110877000,
+        "industry": "Gambling",
+        "financialCurrency": "EUR",
+        "currency": "SEK",
+        "longName": "Gentoo Media Inc.",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/G2M.ST/",
         "symbol": "G2M.ST"
       },
@@ -23139,7 +23149,7 @@
       "20": {
         "status": "För gammal kursdata",
         "age_minutes": 977.1,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T08:47:06.229545+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -23147,7 +23157,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 992.1,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:02:06.229545+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -23155,7 +23165,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 1007.1,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:17:06.229545+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -23163,7 +23173,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 1022.1,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:32:06.229545+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -23171,7 +23181,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 1037.1,
-        "checked_at": "2026-12-05T11:02:01.078119+00:00",
+        "checked_at": "2026-12-05T11:06:52.538123+00:00",
         "target_at": "2026-12-05T09:47:06.229545+00:00",
         "baseline_type": "publication",
         "reconstructed": true

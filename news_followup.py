@@ -53,15 +53,47 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
     for item in items:
         if now-stamp(item['published']) >= timedelta(hours=24):
             continue
+        from news_ai_pilot import same_news_event, deduplicate_news, news_event_key
+        matched = [(k,e) for k,e in state.items() if not e.get('superseded_by')
+                   and same_news_event(item,e['item'])]
+        # Keep the first recorded event ID and observation anchor. Historical
+        # duplicate observations remain archived, not mixed across baselines.
+        if matched:
+            key, entry = min(matched,key=lambda pair: stamp(pair[1]['first_seen']))
+            compatible = [(k,e) for k,e in matched if same_news_event(entry['item'],e['item'])]
+            old_items = [e['item'] for _,e in compatible]
+            grouped = deduplicate_news([item]+old_items)
+            if len(grouped)==1:
+                group = grouped[0]
+                # Current full text analysis is authoritative; retain a previously
+                # available analysis if all current article retrievals failed.
+                if item.get('article_status')=='ok' and item.get('article_text'):
+                    group = dict(item, variants=group['variants'], variant_count=group['variant_count'],
+                                 published=group['published'], publication_precision=group['publication_precision'])
+                elif not group.get('article_text') and item.get('news_score') is not None:
+                    group = dict(item, variants=group['variants'], variant_count=group['variant_count'])
+                group['id'] = key
+                group['event_key'] = news_event_key(group)
+                item.update(group)
+                alerts = [e['directional_alert_sent'] for _,e in compatible if e.get('directional_alert_sent')]
+                if alerts:
+                    entry['directional_alert_sent'] = min(alerts,key=stamp)
+                for other_key, other in compatible:
+                    if other_key != key:
+                        other['superseded_by'] = key
+                entry['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))
+                continue
         key = item['id']
         if key not in state:
             state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}}
-        elif item.get('news_score') is not None:
+        elif not state[key].get('superseded_by') and item.get('news_score') is not None:
             state[key]['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))
     if not collect:
         return state
     cache = {}
     for entry in state.values():
+        if entry.get('superseded_by'):
+            continue
         item = entry['item']
         if now-stamp(entry['first_seen']) >= timedelta(hours=24):
             continue

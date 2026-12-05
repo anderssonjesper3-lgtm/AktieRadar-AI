@@ -107,7 +107,7 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
 active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(stored.get(i['id'],{}).get('first_seen',i['published']) if i.get('publication_precision') != 'exact' else i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
-    active = [i for i in active if i.get('direction') in ('Positiv', 'Negativ') and (i.get('news_score') or 0) >= 50]
+    active = [i for i in active if (i.get('news_score') or 0) >= 50 and i.get('direction') != 'Neutral']
 result = dict(result,items=active)
 config = load_config()
 covered = sum(bool(c.get('feeds')) for c in config['companies'] if c.get('segment_verified') and c.get('segment') in ('Mid Cap', 'Small Cap', 'First North'))
@@ -127,7 +127,7 @@ if result['failures']:
 if not result['items']:
     st.write('Inga matchade nyheter vid senaste kontrollen.')
 st.subheader('Marknadspuls')
-st.caption('Senaste 24 timmarna: positiva och negativa nyheter från 50 poäng. 50–69 = intressant, 70–100 = hög betydelse.')
+st.caption('Senaste 24 timmarna: nyheter från 50 poäng, inklusive viktiga blandade besked. Poäng visar betydelse, inte sannolikhet för en kursrörelse.')
 def received_time(item):
     entry = stored.get(item['id'], {})
     try:
@@ -152,7 +152,12 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
         marker = 'yellow'
         score_label += ' · Intressant'
     source_label = ' · 🏛 UPPHANDLING' if item.get('source') == 'TED' else ''
-    with st.expander(f"{time_label} · :{marker}[▌] **{item['company']}** · {direction} · :{marker}[{score_label}]{source_label}", expanded=False):
+    type_label = item.get('news_type') or 'Nyhet'
+    signal_label = item.get('analysis_signal', 'AVVAKTA')
+    if score is not None and score >= 70 and signal_label == 'AVVAKTA':
+        marker = 'yellow'
+        score_label += ' · Bedöm risk'
+    with st.expander(f"{time_label} · :{marker}[▌] **{item['company']}** · {type_label} · {direction} · :{marker}[{score_label}]{source_label}", expanded=False):
         st.subheader(item['company'])
         st.markdown('**'+item['title']+'**')
         st.write({'Positiv':'🟢','Negativ':'🔴','Blandad':'🟡','Osäker':'🟠'}.get(item['direction'],'⚪') + ' ' + item['direction'])
@@ -162,33 +167,60 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
         else:
             publication_label = publication.date().isoformat() + ' (exakt tid ej verifierad)'
         st.caption(f"Publicerad: {publication_label} · {item['direction']} · Betydelse: {item['importance']}")
-        st.caption('Originaltext: '+('Hämtad' if item.get('article_status')=='ok' else 'Ej tillgänglig eller ej verifierad'))
-        st.caption(item.get('analysis_scope', 'Analysomfattning ej verifierad'))
-        if item.get('article_chars'):
-            st.caption(f"Hämtad text: {item['article_chars']} tecken")
-        if item.get('news_type'):
-            st.write('Nyhetstyp: ' + item['news_type'])
-            if item.get('news_score') is not None:
-                st.metric('Nyhetens betydelse (regelbaserad)', str(item['news_score']) + '/100')
-            st.write('Tillförlitlighet: ' + item.get('confidence', 'Ej bedömd'))
-            st.write('Signal: ' + item.get('analysis_signal', 'AVVAKTA'))
-            st.caption('Poängen är inte en sannolikhet för kursuppgång. ' + item.get('surprise', ''))
-        st.caption('AI-motor: ' + item.get('ai_status', 'Ej körd'))
-        st.markdown('**Vad har hänt?**')
-        st.write(item.get('summary_sv','Svensk sammanfattning saknas.'))
-        facts = item.get('article_facts',{})
-        if facts.get('excerpts'):
-            with st.expander('Viktiga uppgifter ur originalnyheten'):
-                for excerpt in facts['excerpts']:
+        is_v4 = item.get('analysis_version') == '4.0'
+        if is_v4:
+            st.write('**Bedömning:** ' + item.get('potential_label','AVVAKTA'))
+            st.caption('Signal: '+signal_label+' · Tillförlitlighet: '+item.get('confidence','Ej bedömd'))
+            metrics = item.get('decision_metrics') or {}
+            cards = []
+            if metrics.get('amount') is not None:
+                cards.append((metrics.get('amount_label','Belopp'),f"{metrics['amount']/1e6:,.2f} M{metrics.get('currency','')}"))
+            if metrics.get('duration_years'):
+                cards.append(('Avtalstid',f"{metrics['duration_years']} år"))
+            if metrics.get('annual_amount') is not None:
+                cards.append(('Genomsnitt per år',f"{metrics['annual_amount']/1e6:,.2f} M{metrics.get('currency','')}"))
+            if metrics.get('revenue_pct') is not None:
+                cards.append(('Avtalsvärde / årsomsättning',f"{metrics['revenue_pct']:.2f} %"))
+            if metrics.get('annual_revenue_pct') is not None:
+                cards.append(('Genomsnitt per år / omsättning',f"{metrics['annual_revenue_pct']:.2f} %"))
+            if metrics.get('market_cap_pct') is not None:
+                cards.append(('Belopp / börsvärde',f"{metrics['market_cap_pct']:.2f} %"))
+            if metrics.get('capital_release') is not None:
+                cards.append(('Frigjort överskottskapital',f"{metrics['capital_release']/1e6:,.2f} M{metrics.get('capital_currency','')}"))
+            if metrics.get('capital_to_market_cap_pct') is not None:
+                cards.append(('Frigjort kapital / börsvärde',f"{metrics['capital_to_market_cap_pct']:.2f} %"))
+            for offset in range(0,len(cards),2):
+                cols = st.columns(2)
+                for col,(label,value) in zip(cols,cards[offset:offset+2]):
+                    col.metric(label,value)
+            st.markdown('**Vad har hänt?**')
+            for fact in item.get('decision_facts') or [item.get('summary_sv') or item['title']]:
+                st.write('• '+fact)
+            st.caption(item.get('decision_novelty',''))
+            st.markdown('**Varför är det intressant?**')
+            st.write(item.get('economic_case','Ingen säker ekonomisk slutsats.'))
+            st.markdown('**Vad kan tala emot?**')
+            st.write(item.get('risk','Kontrollera originalet.'))
+            if item.get('decision_missing'):
+                st.markdown('**Att kontrollera**')
+                for gap in item['decision_missing']:
+                    st.write('• '+gap)
+            with st.expander('Analysunderlag och datakvalitet'):
+                st.caption('Motor 4.0 · '+item.get('decision_basis','')+' · Poäng är inte en kursprognos.')
+                for label,value in (item.get('score_components') or {}).items():
+                    st.write(f'{label}: {value} poäng')
+                for excerpt in item.get('decision_evidence',[]):
                     st.write(excerpt)
-                st.caption(facts['note'])
-        if item.get('analysis_evidence'):
-            with st.expander('Underlag för nyhetsanalysen'):
-                for sentence in item['analysis_evidence']:
-                    st.write(sentence)
-        if item.get('article_text'):
-            with st.expander('Hämtad originaltext'):
-                st.write(item['article_text'])
+                st.caption(item.get('analysis_scope',''))
+                if item.get('article_text'):
+                    st.write(item['article_text'])
+        else:
+            st.caption('Tidigare analysversion · '+item.get('analysis_scope',''))
+            st.write('**Vad har hänt?** '+item.get('summary_sv','Se originalmeddelande.'))
+            st.write('**Ekonomisk påverkan:** '+item.get('economic_case','Ej bedömd'))
+            st.write('**Risk:** '+item.get('risk','Kontrollera originalet'))
+            with st.expander('Originaltext och analysunderlag'):
+                st.write(item.get('article_text') or 'Originaltext kunde inte hämtas.')
         if item.get('related_procurements'):
             st.markdown('**Samlad affärsinformation**')
             st.caption('Automatisk koppling baserad på beställare och innehåll – kontrollera att det är samma kontrakt. Beloppen summeras inte.')
@@ -210,28 +242,22 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                     st.write(f"Andel av börsvärde: {value['market_cap_pct']:.2f} %")
             if item.get('source') == 'TED':
                 st.caption('Inget matchat pressmeddelande')
-        st.markdown('**Ekonomisk påverkan**')
-        st.write(item['economic_case'])
-        st.markdown('**Risk att kontrollera**')
-        st.write(item['risk'])
         profile = item.get('company_profile', {})
         if profile:
-            st.markdown('**Bolagsinformation**')
-            for key, label in [('totalRevenue','Omsättning'),('marketCap','Börsvärde'),('totalCash','Kassa'),('totalDebt','Skulder')]:
-                value = profile.get(key)
-                if isinstance(value,(int,float)):
-                    currency = profile.get('currency' if key=='marketCap' else 'financialCurrency') or 'valuta okänd'
-                    st.write(f'{label}: {value/1e6:,.1f} miljoner {currency}')
-            if profile.get('industry'):
-                st.write(profile['industry'])
-            if profile.get('source'):
-                st.link_button('Bolagsdata · Yahoo Finance',profile['source'])
-            if profile.get('status') != 'ok':
-                st.caption('Bolagsdata saknas eller är ofullständig.')
-            comparison = item.get('order_comparison')
-            if comparison:
-                st.write(f"Belopp relativt omsättning: {comparison['revenue_ratio_pct']} %")
-                st.caption(comparison['note'])
+            with st.expander('Bolagsdata och finansiellt underlag'):
+                for key, label in [('totalRevenue','Rapporterad omsättning'),('marketCap','Börsvärde'),('totalCash','Kassa'),('totalDebt','Skulder')]:
+                    value = profile.get(key)
+                    if isinstance(value,(int,float)):
+                        currency = profile.get('currency' if key=='marketCap' else 'financialCurrency') or 'valuta okänd'
+                        st.write(f'{label}: {value/1e6:,.1f} miljoner {currency}')
+                if profile.get('source'):
+                    st.link_button('Bolagsdata · Yahoo Finance',profile['source'])
+                if profile.get('status') != 'ok':
+                    st.caption('Vissa bolagsuppgifter kunde inte hämtas. Det påverkar bara de jämförelser som kräver dem.')
+                if not is_v4 and item.get('order_comparison'):
+                    comparison = item['order_comparison']
+                    st.write(f"Belopp relativt omsättning: {comparison['revenue_ratio_pct']} %")
+                    st.caption(comparison['note'])
         st.markdown('**Marknadens reaktion**')
         entry = stored.get(item['id'],{})
         observations = entry.get('observations',{})

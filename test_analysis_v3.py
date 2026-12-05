@@ -268,5 +268,93 @@ class AnalysisV4Tests(unittest.TestCase):
         self.assertEqual(v['text'],body)
 
 
+
+class PresentationTests(unittest.TestCase):
+    def item(self, direction='Positiv', score=80):
+        return dict(company='Testbolag', title='Testbolag tecknar nytt avtal',
+            direction=direction, news_score=score, news_type='Order',
+            analysis_signal='VAKTA' if direction=='Positiv' else 'BEAR – VAKTA',
+            confidence='Medel', published='2026-12-04T15:50:00+00:00',
+            publication_precision='exact', url='https://mfn.se/a/example/order',
+            decision_facts=['Avtal värt 71 MSEK.','Månadsvis fakturering.'],
+            decision_evidence=['Avtalsvärdet uppgår till 71 MSEK.'],
+            economic_case='Avtalet kan öka framtida intäkter.',
+            risk='Marginalen är inte känd.',
+            decision_missing=['Leveransplan behöver kontrolleras.'],
+            decision_metrics=dict(amount=71000000,currency='SEK',amount_label='Avtalsvärde',
+                duration_years=3,annual_amount=23666666.67,annual_revenue_pct=3.76))
+
+    def test_bull_message_matches_view(self):
+        from news_presentation import format_alert,decision_view
+        item=self.item()
+        v=decision_view(item);message=format_alert(item)
+        self.assertIn('BULL – VAKTA | Testbolag',message)
+        self.assertIn('80/100',message)
+        self.assertIn('04/12 16:50',message)
+        for label,value in v['financial_rows']:
+            self.assertIn(label+': '+value,message)
+        self.assertIn(v['facts'][0],message)
+        self.assertIn(v['excerpts'][0],message)
+        self.assertIn(v['impact'],message)
+        self.assertIn(v['risk'],message)
+        self.assertIn('inte köporder',message)
+
+    def test_bear_message_and_delayed_momentum(self):
+        from news_presentation import format_alert
+        item=self.item('Negativ',65)
+        item['title']='Testbolag förlorar avtal'
+        item['economic_case']='Risk för lägre intäkter.'
+        obs=dict(change_pct=-2.2,relative_volume=2.1,bar_end='2026-12-04T15:55:00+00:00')
+        message=format_alert(item,obs)
+        self.assertIn('BEAR – MOMENTUM VAKTA',message)
+        self.assertIn('65/100',message)
+        self.assertIn('-2.20 %',message)
+        self.assertIn('Fördröjd kursdata',message)
+        self.assertIn('Risk för lägre intäkter.',message)
+
+    def test_momentum_candidates_symmetry_and_missing_values(self):
+        from news_presentation import momentum_candidate
+        from datetime import datetime,timezone
+        now=datetime(2026,12,4,16,10,tzinfo=timezone.utc)
+        base=dict(status='OK',bar_end='2026-12-04T15:55:00+00:00',relative_volume=1.6)
+        bull=dict(base,change_pct=1.2,reaction='Positiv reaktion')
+        bear=dict(base,change_pct=-1.2,reaction='Negativ reaktion')
+        observations={'20':bull,'35':bear,'50':dict(base,change_pct=None)}
+        self.assertEqual(momentum_candidate(self.item('Positiv',60),observations,now),bull)
+        self.assertEqual(momentum_candidate(self.item('Negativ',60),observations,now),bear)
+        self.assertIsNone(momentum_candidate(self.item('Blandad',60),observations,now))
+        self.assertIsNone(momentum_candidate(self.item('Negativ',80),observations,now))
+        self.assertIsNone(momentum_candidate(self.item('Negativ',60),{'20':dict(bear,relative_volume=None)},now))
+
+    def test_message_length_and_unknown_time(self):
+        from news_presentation import format_alert
+        item=self.item()
+        item['publication_precision']='day'
+        item['decision_facts']=['å'*2000]*12
+        item['decision_evidence']=['å'*2000]
+        message=format_alert(item)
+        self.assertLessEqual(len(message.encode('utf-16-le'))//2,4096)
+        self.assertIn('tid okänd',message)
+        self.assertIn(item['url'],message)
+
+    def test_small_transaction_display_and_no_fake_metrics(self):
+        from news_presentation import financial_rows
+        self.assertEqual(financial_rows(dict(decision_metrics=dict(amount=112431,currency='SEK'))),[('Belopp','112 431 SEK')])
+        self.assertEqual(financial_rows(dict(decision_metrics=dict(amount=None,revenue_pct=None))),[])
+
+    def test_alert_snapshot_survives_language_merge(self):
+        from news_followup import advance
+        from datetime import datetime,timezone
+        first='2026-12-04T14:22:00+00:00'
+        old=dict(company='Norion Bank',title='Norion Bank completes sale of NPL portfolio',id='a',
+            url='https://mfn.se/a/norion-bank/a',published='2026-12-04T14:20:00+00:00',publication_precision='exact',news_score=55)
+        new=dict(old,id='b',title='Norion Bank har slutfört avyttringen av NPL-portfölj',url='https://mfn.se/a/norion-bank/b',news_score=60)
+        snap=dict(sent_at=first,text='Originalmeddelande 55/100',mode='VAKTA')
+        state={'a':dict(first_seen=first,item=old,observations={},directional_alert_sent=first,alert_snapshot=snap)}
+        result=advance(state,[new],{'companies':[]},datetime(2026,12,4,14,30,tzinfo=timezone.utc),collect=False)
+        self.assertEqual(result['a']['alert_snapshot'],snap)
+        self.assertEqual(result['a']['item']['news_score'],60)
+
+
 if __name__ == '__main__':
     unittest.main()

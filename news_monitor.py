@@ -6,12 +6,10 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from news_scanner import load_config
 from news_ai_pilot import run_news_only, news_event_key, generic_headline
+from news_presentation import format_alert, momentum_candidate, decision_view
 
 def alert_text(item):
-    return ('🔔 NY BOLAGSNYHET | ' + item['company'] + '\n' + item['title'] + '\n'
-            + 'Bedömning: ' + item['direction'] + '\n' + item['economic_case']
-            + '\nRisk: ' + item['risk'] + '\n' + item['url']
-            + '\nRegelbaserad bedömning – inte köpsignal.')
+    return format_alert(item)
 
 def fresh_for_alert(item, now, max_minutes):
     # A newly reclassified/recovered old document is not a new trading event.
@@ -121,15 +119,17 @@ def main():
                 continue
             if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
                 continue
-            label = '🟢 BULL – VAKTA' if signal == 'VAKTA' else '🔴 BEAR – VAKTA'
+            message = format_alert(item)
             try:
-                telegram_send(label + '\n' + alert_text(item) + '\nBetydelse: ' + str(item.get('news_score')) + '/100')
+                telegram_send(message)
             except Exception as exc:
                 print('Directional alert failed:', type(exc).__name__, flush=True)
                 continue
             seen.add(direction_key)
             persist_seen()
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
+            entry['alert_snapshot'] = dict(sent_at=entry['directional_alert_sent'], mode='VAKTA',
+                                           view=decision_view(item), text=message)
             record(dict(event='directional_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'], detected_at=item.get('detected_at'), published=str(item['published']) if item.get('publication_precision') == 'exact' else None))
             save_state(followup)
     followup = advance(followup, [], config, datetime.now(timezone.utc))
@@ -140,7 +140,7 @@ def main():
                 continue
             item = entry['item']
             score = item.get('news_score') or 0
-            if not 50 <= score < 70 or item.get('direction') != 'Positiv':
+            if not 50 <= score < 70 or item.get('direction') not in ('Positiv','Negativ'):
                 continue
             if not fresh_for_alert(item, now, 120):
                 continue
@@ -149,30 +149,27 @@ def main():
             direction_key = 'direction:' + news_event_key(item)
             if direction_key in seen or entry.get('directional_alert_sent'):
                 continue
-            valid = [o for o in entry.get('observations', {}).values()
-                     if o.get('status') == 'OK' and o.get('bar_end')
-                     and timedelta(0) <= now - stamp(o['bar_end']) <= timedelta(minutes=25)
-                     and o.get('change_pct', 0) >= 1
-                     and o.get('relative_volume', 0) >= 1.5
-                     and o.get('reaction') == 'Positiv reaktion']
-            if not valid:
+            obs = momentum_candidate(item, entry.get('observations', {}), now)
+            if obs is None:
                 continue
-            obs = max(valid, key=lambda o: stamp(o['bar_end']))
+            message = format_alert(item, obs)
             try:
-                telegram_send('🟡 BULL – MOMENTUM VAKTA\n' + alert_text(item)
-                              + '\nBetydelse: ' + str(score) + '/100'
-                              + '\nKursreaktion: +' + str(obs['change_pct']) + '%'
-                              + ' · Relativ volym: ' + str(obs['relative_volume'])
-                              + 'x · Fördröjd kursdata')
+                telegram_send(message)
             except Exception as exc:
                 print('Momentum alert failed:', type(exc).__name__, flush=True)
                 continue
             seen.add(direction_key)
             persist_seen()
-            entry['directional_alert_sent'] = now.isoformat()
+            entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
+            entry['alert_snapshot'] = dict(sent_at=entry['directional_alert_sent'], mode='MOMENTUM VAKTA',
+                                           view=decision_view(item), text=message)
+            record(dict(event='momentum_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'],
+                        direction=item.get('direction'), score=score, bar_end=obs.get('bar_end')))
             save_state(followup)
     save_state(followup)
-    record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures'])))
+    record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
+                eligible_count=result['eligible_count'], duplicates=result['duplicates'],
+                diagnostics=[{k:d[k] for k in ('feed','status','raw_items','matched','warnings','error','recent_items') if k in d} for d in result['diagnostics']]))
     print(json.dumps(result, default=str, ensure_ascii=False))
     if args.live_check:
         shared = set(load_config().get('shared_feeds', []))

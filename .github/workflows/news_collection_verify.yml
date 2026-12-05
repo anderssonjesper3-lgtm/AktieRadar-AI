@@ -1,0 +1,34 @@
+name: News collection live verification
+on:
+  push:
+    branches: [main]
+    paths: ['news_scanner.py', 'news_watchlist.json', '.github/workflows/news_collection_verify.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read-only collection smoke test (no Telegram, no state writes)
+        run: |
+          python - <<'PY'
+          import json, time
+          from news_scanner import load_config, scan_detailed
+          started = time.monotonic()
+          config = load_config()
+          items, failures, sources = scan_detailed(config)
+          for source in sources:
+              samples = source.get('sample_headlines', [])
+              print(json.dumps({k:v for k,v in source.items() if k not in ('companies','sample_headlines')}, ensure_ascii=False))
+              if 'mfn.se' in source['feed']:
+                  print('MFN_SAMPLES', json.dumps(samples[:8], ensure_ascii=False))
+          print('COLLECTION_RESULT', json.dumps(dict(companies=len(config['companies']), seconds=round(time.monotonic()-started,2), matched=len(items), failures=len(failures), items=[dict(company=i['company'],title=i['title'],published=str(i['published']),precision=i['publication_precision']) for i in items]),ensure_ascii=False))
+          shared = set(config.get('shared_feeds', []))
+          if not any(d['feed'] in shared and d['raw_items'] > 0 for d in sources):
+              raise SystemExit('No parseable shared feeds')
+          PY

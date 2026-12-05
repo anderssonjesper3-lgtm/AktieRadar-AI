@@ -42,8 +42,10 @@ from news_followup import load_state, stamp
 @st.cache_data(ttl=30, show_spinner=False)
 def production_snapshot():
     base = 'https://raw.githubusercontent.com/anderssonjesper3-lgtm/AktieRadar-AI/main/'
+    # A new URL on each cache miss avoids a stale upstream raw-file response.
+    revision = str(int(datetime.now(timezone.utc).timestamp()*1000000))
     def read(name):
-        req = Request(base+name,headers={'User-Agent':'AktieRadar-Streamlit','Cache-Control':'no-cache'})
+        req = Request(base+name+'?snapshot='+revision,headers={'User-Agent':'AktieRadar-Streamlit','Cache-Control':'no-cache'})
         with urlopen(req,timeout=10) as response:
             data=response.read(25_000_001)
         if len(data)>25_000_000:
@@ -124,9 +126,14 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
         press.setdefault('related_procurements',[]).append(ted)
         hidden.add(ted['id'])
 active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(stored.get(i['id'],{}).get('first_seen',i['published']) if i.get('publication_precision') != 'exact' else i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
+strong = [i for i in active if (i.get('news_score') or 0) >= 70 and
+          ((i.get('direction') == 'Positiv' and i.get('analysis_signal') == 'VAKTA') or
+           (i.get('direction') == 'Negativ' and i.get('analysis_signal') == 'BEAR – VAKTA'))]
+hidden_count = len(active) - len(strong)
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
-    active = [i for i in active if ((i.get('news_score') or 0) >= 50 and i.get('direction') != 'Neutral') or stored.get(i['id'],{}).get('directional_alert_sent')]
+    active = strong
+    st.caption(f'{hidden_count} övriga nyheter dolda.')
 result = dict(result,items=active)
 config = load_config()
 covered = sum(bool(c.get('feeds')) for c in config['companies'] if c.get('segment_verified') and c.get('segment') in ('Mid Cap', 'Small Cap', 'First North'))
@@ -144,9 +151,9 @@ if not config.get('universe_complete'):
 if result['failures']:
     st.write('⚠️ Källfel: bevakningen är ofullständig.')
 if not result['items']:
-    st.write('Inga nyheter i valt filter. Visa även bortfiltrerade nyheter för hela flödet.')
+    st.write('Inga nyheter i valt filter. Stark BULL/BEAR kräver minst 70 poäng. Visa även bortfiltrerade nyheter för hela flödet.')
 st.subheader('Marknadspuls')
-st.caption('Senaste 24 timmarna: nyheter från 50 poäng, inklusive viktiga blandade besked. Poäng visar betydelse, inte sannolikhet för en kursrörelse.')
+st.caption('Senaste 24 timmarna: stark BULL/BEAR från 70 poäng som standard. Övriga nyheter kan visas med kryssrutan. Poäng visar betydelse, inte sannolikhet för en kursrörelse.')
 def received_time(item):
     entry = stored.get(item['id'], {})
     try:

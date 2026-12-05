@@ -1,0 +1,103 @@
+"""Shared presentation and alert eligibility for news radar."""
+import math
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
+
+def number(value):
+    return isinstance(value,(int,float)) and not isinstance(value,bool) and math.isfinite(value)
+
+def short(value,limit):
+    value=' '.join(str(value or '').split())
+    return value if len(value)<=limit else value[:limit-1].rstrip()+'…'
+
+def sv_number(value,decimals=2):
+    return f'{value:,.{decimals}f}'.rstrip('0').rstrip('.').replace(',',' ').replace('.',',') if decimals else f'{value:,.0f}'.replace(',',' ')
+
+def local_time(value,exact=True):
+    try:
+        dt=datetime.fromisoformat(str(value).replace('Z','+00:00'))
+        if not exact:return dt.date().isoformat()+' (tid okänd)'
+        if dt.tzinfo is None:return 'Tid ej verifierad'
+        return dt.astimezone(ZoneInfo('Europe/Stockholm')).strftime('%d/%m %H:%M')
+    except (TypeError,ValueError):
+        return 'Tid ej verifierad'
+
+def direction_label(item):
+    return {'Positiv':'BULL','Negativ':'BEAR','Blandad':'BLANDAD','Osäker':'OSÄKER','Neutral':'NEUTRAL'}.get(item.get('direction'),'OKLAR')
+
+def financial_rows(item):
+    m=item.get('decision_metrics') or {}
+    rows=[]
+    def money(key,label,currency):
+        v=m.get(key)
+        if number(v) and currency:
+            display=sv_number(v/1e6)+' M'+currency if abs(v)>=1e6 else sv_number(v,0)+' '+currency
+            rows.append((label,display))
+    def pct(key,label):
+        if number(m.get(key)):rows.append((label,sv_number(m[key])+' %'))
+    currency=m.get('currency')
+    money('amount',m.get('amount_label','Belopp'),currency)
+    if number(m.get('duration_years')):rows.append(('Avtalstid',sv_number(m['duration_years'],0)+' år'))
+    money('annual_amount','Genomsnitt per år',currency)
+    pct('revenue_pct','Avtalsvärde / årsomsättning')
+    pct('annual_revenue_pct','Årligt snitt / årsomsättning')
+    pct('market_cap_pct','Belopp / börsvärde')
+    money('capital_release','Frigjort överskottskapital',m.get('capital_currency'))
+    pct('capital_to_market_cap_pct','Frigjort kapital / börsvärde')
+    return rows
+
+def decision_view(item):
+    facts=[short(f,320) for f in (item.get('decision_facts') or [item.get('summary_sv') or item.get('title')]) if f]
+    excerpts=[short(e,420) for e in item.get('decision_evidence',[]) if e]
+    return dict(company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
+        side=direction_label(item),score=item.get('news_score'),kind=item.get('news_type') or 'Nyhet',
+        signal=item.get('analysis_signal','AVVAKTA'),confidence=item.get('confidence','Ej bedömd'),
+        financial_rows=financial_rows(item),facts=facts,excerpts=excerpts,
+        impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
+        risk=short(item.get('risk') or 'Kontrollera originalet.',420),
+        missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
+        novelty=short(item.get('decision_novelty'),220),url=item.get('url',''))
+
+def format_alert(item,observation=None):
+    v=decision_view(item)
+    side=v['side']
+    emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
+    mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
+    score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
+    lines=[f"{emoji} {side} – {mode} | {v['company']}",
+           f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",
+           f"Publicerad: {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
+           '',v['title'],'','VIKTIGASTE FAKTA']
+    lines+=['• '+f for f in v['facts'][:4]]
+    if v['financial_rows']:
+        lines+=['','EKONOMISK STORLEK']+[f'{k}: {value}' for k,value in v['financial_rows'][:7]]
+    if v['excerpts']:
+        lines+=['','UR ORIGINALTEXTEN','”'+v['excerpts'][0]+'”']
+    lines+=['','BOLAGSPÅVERKAN',v['impact'],'','RISK / MOTARGUMENT',v['risk']]
+    if v['missing']:lines+=['Att kontrollera: '+v['missing'][0]]
+    if observation is not None:
+        lines+=['',f"Kursreaktion: {observation['change_pct']:+.2f} % · Volym: {observation['relative_volume']:.2f}×",
+                'Stapelslut: '+local_time(observation.get('bar_end'))+' · Fördröjd kursdata']
+    lines+=['','Kontrollera aktuell kurs och spread i Avanza. VAKTA, inte köporder.',v['url']]
+    # Keep below Telegram's 4096-character limit even with supplementary emoji.
+    message='\n'.join(lines)
+    if len(message.encode('utf-16-le'))//2>3900:
+        tail='\n\nOriginal: '+v['url']
+        message=message[:3000].rstrip()+'…'+tail
+    return message
+
+def momentum_candidate(item, observations, now):
+    score=item.get('news_score')
+    side=direction_label(item)
+    if not number(score) or not 50<=score<70 or side not in ('BULL','BEAR'):
+        return None
+    valid=[]
+    for o in observations.values():
+        if o.get('status')!='OK' or not number(o.get('change_pct')) or not number(o.get('relative_volume')):continue
+        try: end=datetime.fromisoformat(str(o.get('bar_end')).replace('Z','+00:00'))
+        except (ValueError,TypeError):continue
+        if end.tzinfo is None or not timedelta(0)<=now-end<=timedelta(minutes=25):continue
+        if o['relative_volume']<1.5:continue
+        if side=='BULL' and o['change_pct']>=1 and o.get('reaction')=='Positiv reaktion':valid.append((end,o))
+        if side=='BEAR' and o['change_pct']<=-1 and o.get('reaction')=='Negativ reaktion':valid.append((end,o))
+    return max(valid,key=lambda pair:pair[0])[1] if valid else None

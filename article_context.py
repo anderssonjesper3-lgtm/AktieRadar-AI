@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 
 def allowed(url):
     p = urlparse(url)
-    return p.scheme == 'https' and p.hostname in ('news.cision.com', 'mfn.se', 'www.mfn.se') and not p.username and not p.password and p.port in (None,443)
+    return p.scheme == 'https' and p.hostname in ('news.cision.com', 'mfn.se', 'www.mfn.se', 'view.news.eu.nasdaq.com', 'investors.mildef.com', 'www.ovzon.com') and not p.username and not p.password and p.port in (None,443)
 
 class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
@@ -15,6 +15,12 @@ class SafeRedirect(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 def extract_article(raw):
+    # Nordic feeds often send UTF-8 but omit reliable HTML charset metadata.
+    if isinstance(raw,bytes):
+        try:
+            raw=raw.decode('utf-8-sig')
+        except UnicodeDecodeError:
+            pass
     soup = BeautifulSoup(raw, 'html.parser')
     candidates = []
     def walk(obj):
@@ -39,6 +45,8 @@ def extract_article(raw):
     if not candidates:
         return {'status':'article not identified', 'reason':'No identifiable article body'}
     method, text = max(candidates, key=lambda pair: len(pair[1]))
+    if text.count('\ufffd') > 3 or len(re.findall(r'├.|û[ÑÊË]|ã',text)) > 5:
+        return {'status':'encoding error','reason':'Article appears incorrectly decoded'}
     return {'status':'ok','text':text[:100000], 'method':method,'truncated':len(text)>100000}
 
 def read_article(url):

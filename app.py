@@ -18,6 +18,34 @@ st.markdown("""<style>
 [data-testid="stExpander"] details {background:#17263B;border:1px solid #263B50;border-radius:12px;}
 [data-testid="stExpander"] summary {padding:14px;color:#F1F5F9;}
 [data-testid="stExpander"] summary p {color:#F1F5F9;font-weight:600;}
+/* News-card headers only; keep the native accessible expander and its contents. */
+[class*="st-key-news-card-green-"] {--news-accent:#4ADE80;}
+[class*="st-key-news-card-red-"] {--news-accent:#FB7185;}
+[class*="st-key-news-card-yellow-"] {--news-accent:#FACC15;}
+[class*="st-key-news-card-orange-"] {--news-accent:#FDBA74;}
+[class*="st-key-news-card-gray-"] {--news-accent:#CBD5E1;}
+[data-testid="stExpander"] summary p:has(> strong):has(> span:first-child):has(> span:last-child) {
+    position:relative;display:block;padding:2px 0 2px 15px;
+    margin:0;line-height:1.45;overflow-wrap:anywhere;white-space:normal;
+}
+[data-testid="stExpander"] summary p:has(> strong):has(> span:first-child):has(> span:last-child) > span:first-child {
+    position:absolute;left:0;top:3px;bottom:3px;width:4px;
+    background:var(--news-accent,currentColor);border-radius:8px;
+    font-size:0;overflow:hidden;
+}
+[data-testid="stExpander"] summary p:has(> strong):has(> span:first-child):has(> span:last-child) > strong {
+    display:block;color:#F1F5F9;font-size:1.05rem;font-weight:700;
+}
+[data-testid="stExpander"] summary p:has(> strong):has(> span:first-child):has(> span:last-child) > span:last-child {
+    display:block;margin-top:3px;color:var(--news-accent) !important;
+    font-size:1rem;font-weight:600;
+}
+[class*="st-key-news-card-"] [data-testid="stExpander"] details:has(> summary p > strong) {
+    border:1px solid #263B50;border-radius:14px;background:#17263B;
+}
+[class*="st-key-news-card-"] [data-testid="stExpander"] summary:has(p > strong) {padding:14px 12px;align-items:center;}
+[class*="st-key-news-card-"] [data-testid="stExpander"] summary:has(p > strong):hover {background:#1D3047;border-radius:14px;}
+
 .stButton button,.stLinkButton a {background:#26D9C7;color:#0B1424;border:0;border-radius:10px;}
 .stButton button p,.stLinkButton a p {color:#0B1424;font-weight:600;}
 [data-testid="stAlert"] {background:#23364b !important;}
@@ -153,7 +181,8 @@ if result['failures']:
 if not result['items']:
     st.write('Inga nyheter i valt filter. Stark BULL/BEAR kräver minst 70 poäng. Visa även bortfiltrerade nyheter för hela flödet.')
 st.subheader('Marknadspuls')
-st.caption('Senaste 24 timmarna: stark BULL/BEAR från 70 poäng som standard. Övriga nyheter kan visas med kryssrutan. Poäng visar betydelse, inte sannolikhet för en kursrörelse.')
+st.caption('Senaste 24 timmarna · Stark BULL/BEAR från 70 poäng')
+st.caption('Poäng visar betydelse, inte sannolikhet för en kursrörelse.')
 def received_time(item):
     entry = stored.get(item['id'], {})
     try:
@@ -184,7 +213,20 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
     if score is not None and score >= 70 and signal_label == 'AVVAKTA':
         marker = 'yellow'
         score_label += ' · Bedöm risk'
-    with st.expander(f"{time_label} · :{marker}[▌] **{item['company']}** · {view['side']} · {type_label} · :{marker}[{score_label}]{source_label}", expanded=False):
+    # Inline markdown keeps the native disclosure control clickable. CSS places
+    # the marker and status on separate visual rows, also on small screens.
+    def label_text(value):
+        return re.sub(r'([\\*_\[\]<>`])', r'\\\1', str(value)).replace('\n',' ')
+    heading = label_text(f"{time_label} · {item['company']}")
+    status = label_text(f"{view['side']} · {type_label} · {score_label}{source_label}")
+    card_label = f":{marker}[▌] **{heading}** :{marker}[{status}]"
+    card_key = 'news-card-'+marker+'-'+re.sub(r'[^A-Za-z0-9_-]', '-',str(item['id']))
+    # Older Streamlit releases did not expose a key on containers.
+    try:
+        card = st.container(key=card_key)
+    except TypeError:
+        card = st.container()
+    with card, st.expander(card_label, expanded=False):
         st.subheader(item['company'])
         st.markdown('**'+item['title']+'**')
         st.write({'Positiv':'🟢','Negativ':'🔴','Blandad':'🟡','Osäker':'🟠'}.get(item['direction'],'⚪') + ' ' + item['direction'])

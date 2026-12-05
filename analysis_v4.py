@@ -303,7 +303,7 @@ def assess_v4(item,article,profile,legacy):
         recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|befintlig(?:a)? kund(?:er)?|existing customer|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)',t+' '+body[:2200]))
         strategic=bool(rx(r'mass production|massproduktion|serieproduktion|fleet deployment|kommersiell volym|industriell serieproduktion',body[:2500]))
         monthly=bool(rx(r'fakturering.{0,80}månadsvis|månadsvis fakturering|monthly invoicing|invoiced monthly|invoicing.{0,80}monthly basis',body[:2500]))
-        start=rx(r'(?:commencing|starting|from|från och med|med start(?: i)?|påbörjas(?: i)?)\s+(?:january|february|march|april|may|june|july|august|september|october|november|december|januari|februari|mars|maj|juni|juli|augusti|oktober)\s+20\d{2}',body[:2500])
+        start=rx(r'(?:commencing|starting|from|från och med|med start|med början|påbörjas)\s+(?:(?:in|i)\s+)?(?:january|february|march|april|may|june|july|august|september|october|november|december|januari|februari|mars|maj|juni|juli|augusti|oktober)\s+20\d{2}',body[:2500])
         quick=bool(monthly or rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately',body[:2000]))
         near_quarter=bool(rx(r'(?:leverans|delivery).{0,120}(?:fakturering|invoicing).{0,100}(?:första kvartalet|first quarter|Q1)\s+(?:of\s+)?20\d{2}',body[:2000]) and rx(r'20\d{2}',str(item.get('published',''))))
         if near_quarter:

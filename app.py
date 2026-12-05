@@ -1,7 +1,8 @@
 import pandas as pd
 import streamlit as st
 from news_scanner import load_config
-from news_ai_pilot import run_news_only, deduplicate_news
+from news_ai_pilot import deduplicate_news
+from news_presentation import decision_view, local_time
 from news_monitor import interval_minutes
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
@@ -31,54 +32,72 @@ st.markdown("""<style>
 """, unsafe_allow_html=True)
 st.caption('Mid Cap · Small Cap · First North')
 
-# Scheduled monitor heartbeat, independent of the interactive app scan.
+# The production monitor is the single source of analysis. Streamlit never
+# runs a competing assessment when displaying confirmed notifications.
 import json
 from pathlib import Path
-try:
-    events = json.loads(Path(__file__).with_name('news_latency.json').read_text())
-    clock = datetime.now(timezone.utc)
-    starts = sorted({datetime.fromisoformat(e['scan_started']) for e in events if e.get('event') == 'scan_started'})
-    recent = [t for t in starts if timedelta(0) <= clock-t < timedelta(hours=1)]
-    if starts:
-        age = max(0, (clock-starts[-1]).total_seconds()/60)
-        if age <= 7:
-            st.success(f'🟢 Nyhetsradar: senaste registrerade start för {age:.1f} min sedan')
-        else:
-            st.warning(f'⚠️ Nyhetsradar försenad: senaste registrerade start för {age:.1f} min sedan')
-        scheduled = sum(e.get('event') == 'scan_started' and e.get('trigger') == 'schedule' and timedelta(0) <= clock-datetime.fromisoformat(e['scan_started']) < timedelta(hours=1) for e in events)
-        st.caption(f'Senaste 60 min: {len(recent)} registrerade starter (varav {scheduled} märkta schemakörningar). Mål: 12 starter/timme (Cloudflare och GitHub)')
-        finished = [e for e in events if e.get('event') == 'scan_finished']
-        if finished:
-            st.caption(f"Senaste registrerade körtid: {finished[-1]['seconds']:.1f} sekunder.")
-        st.caption('Status baseras på sparad GitHub-logg; pågående eller ej sparade körningar kan saknas.')
-    else:
-        st.warning('Driftstatus saknas – inga registrerade starter.')
-except (OSError, ValueError, KeyError, TypeError):
-    st.warning('Driftstatus kunde inte läsas.')
+from urllib.request import Request, urlopen
+from news_followup import load_state, stamp
 
-
-
-@st.cache_data(ttl=300, show_spinner=False)
-def snapshot():
-    return run_news_only(load_config())
+@st.cache_data(ttl=30, show_spinner=False)
+def production_snapshot():
+    base = 'https://raw.githubusercontent.com/anderssonjesper3-lgtm/AktieRadar-AI/main/'
+    def read(name):
+        req = Request(base+name,headers={'User-Agent':'AktieRadar-Streamlit','Cache-Control':'no-cache'})
+        with urlopen(req,timeout=10) as response:
+            data=response.read(25_000_001)
+        if len(data)>25_000_000:
+            raise ValueError('Snapshot too large')
+        return json.loads(data)
+    state=read('news_followup_state.json')
+    events=read('news_latency.json')
+    if not isinstance(state,dict) or not isinstance(events,list):
+        raise ValueError('Invalid snapshot schema')
+    return state,events
 
 if st.button('Uppdatera nyhetsradar'):
-    snapshot.clear()
+    production_snapshot.clear()
     st.rerun()
 try:
-    with st.spinner('Kontrollerar nyhetskällor'):
-        result = snapshot()
-except Exception as exc:
-    st.error(f'Nyhetskontroll misslyckades: {type(exc).__name__}')
-    result = dict(items=[], eligible_count=sum(c.get('segment_verified') is True for c in load_config()['companies']), failures=[('live','unavailable')], diagnostics=[])
-from news_followup import load_state, stamp
+    with st.spinner('Hämtar radarns sparade analys'):
+        stored,events=production_snapshot()
+    st.session_state['last_production_snapshot']=(stored,events)
+    snapshot_source='GitHub · produktionsradarn'
+except Exception:
+    if 'last_production_snapshot' in st.session_state:
+        stored,events=st.session_state['last_production_snapshot']
+        snapshot_source='Senast hämtade produktionsdata'
+    else:
+        try:
+            stored=load_state()
+            events=json.loads(Path(__file__).with_name('news_latency.json').read_text())
+        except (ValueError,OSError):
+            stored,events={},[]
+        snapshot_source='Lokal reservkopia'
+    st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
+now=datetime.now(timezone.utc)
+finished=[e for e in events if e.get('event')=='scan_finished']
+latest=finished[-1] if finished else {}
 try:
-    stored = load_state()
-except (ValueError, OSError):
-    stored = {}
-now = datetime.now(timezone.utc)
-merged = {v['item']['id']:dict(v['item'],published=stamp(v['item']['published']),_stored=True) for v in stored.values() if not v.get('superseded_by')}
-merged = {**{i['id']:i for i in result['items']}, **merged}
+    starts=sorted({stamp(e['scan_started']) for e in events if e.get('event')=='scan_started'})
+    recent=[t for t in starts if timedelta(0)<=now-t<timedelta(hours=1)]
+    if latest:
+        completed=stamp(latest['scan_started'])+timedelta(seconds=float(latest['seconds']))
+        age=max(0,(now-completed).total_seconds()/60)
+        if age<=7 and snapshot_source.startswith('GitHub'):
+            st.success(f'🟢 Nyhetsradar: senaste sparade körning för {age:.1f} min sedan')
+        else:
+            st.warning(f'Senaste sparade körning för {age:.1f} min sedan – kontrollera aktualiteten.')
+        st.caption(f"{snapshot_source} · {len(recent)} starter senaste timmen · {latest['seconds']:.1f} sek bearbetning")
+    else:
+        st.warning('Driftstatus saknas.')
+except (ValueError,TypeError,KeyError):
+    st.warning('Driftstatus kunde inte tolkas.')
+config=load_config()
+result=dict(items=[],eligible_count=latest.get('eligible_count',sum(c.get('segment_verified') is True for c in config['companies'])),
+            failures=latest.get('failures',0),diagnostics=latest.get('diagnostics',[]),duplicates=latest.get('duplicates',0))
+merged={v['item']['id']:dict(v['item'],published=stamp(v['item']['published']),_stored=True)
+        for v in stored.values() if not v.get('superseded_by')}
 # Only group cross-source reports when the buyer and a distinctive subject match.
 import re
 def words(s):
@@ -107,7 +126,7 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
 active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(stored.get(i['id'],{}).get('first_seen',i['published']) if i.get('publication_precision') != 'exact' else i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
-    active = [i for i in active if (i.get('news_score') or 0) >= 50 and i.get('direction') != 'Neutral']
+    active = [i for i in active if ((i.get('news_score') or 0) >= 50 and i.get('direction') != 'Neutral') or stored.get(i['id'],{}).get('directional_alert_sent')]
 result = dict(result,items=active)
 config = load_config()
 covered = sum(bool(c.get('feeds')) for c in config['companies'] if c.get('segment_verified') and c.get('segment') in ('Mid Cap', 'Small Cap', 'First North'))
@@ -117,15 +136,15 @@ mid_count = sum(c.get('segment') == 'Mid Cap' and c.get('segment_verified') for 
 small_count = sum(c.get('segment') == 'Small Cap' and c.get('segment_verified') for c in config['companies'])
 first_count = sum(c.get('segment') == 'First North' and c.get('segment_verified') for c in config['companies'])
 st.caption(f'Mid Cap: {mid_count} · Small Cap: {small_count} · First North: {first_count}')
-b.metric('Positiva', sum(i.get('direction') == 'Positiv' for i in result['items']))
-c.metric('Hög potential', sum(i.get('direction') == 'Positiv' and (i.get('news_score') or 0) >= 70 for i in result['items']))
-st.caption(f"Bevakningslista: {result['eligible_count']} bolag · Gemensamma källor: {len(config.get('shared_feeds', []))} · Hög potential = positiv och minst 70 poäng, inte kursprognos.")
+b.metric('BULL · ≥70', sum(i.get('analysis_signal')=='VAKTA' for i in result['items']))
+c.metric('BEAR · ≥70', sum(i.get('analysis_signal')=='BEAR – VAKTA' for i in result['items']))
+st.caption(f"Bevakningslista: {result['eligible_count']} bolag · Gemensamma källor: {len(config.get('shared_feeds', []))} · BULL/BEAR visar riktade VAKTA-signaler, inte köp- eller säljorder.")
 if not config.get('universe_complete'):
     st.caption('Fullständig nyhetstäckning är inte verifierad.')
 if result['failures']:
     st.write('⚠️ Källfel: bevakningen är ofullständig.')
 if not result['items']:
-    st.write('Inga matchade nyheter vid senaste kontrollen.')
+    st.write('Inga nyheter i valt filter. Visa även bortfiltrerade nyheter för hela flödet.')
 st.subheader('Marknadspuls')
 st.caption('Senaste 24 timmarna: nyheter från 50 poäng, inklusive viktiga blandade besked. Poäng visar betydelse, inte sannolikhet för en kursrörelse.')
 def received_time(item):
@@ -144,6 +163,7 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
     local_received = received.astimezone(ZoneInfo('Europe/Stockholm'))
     time_label = local_received.strftime('%H:%M') if recorded or item.get('publication_precision') != 'day' else local_received.strftime('%d/%m')
     time_label += '' if recorded else ' (publ.)'
+    view = decision_view(item)
     direction = item.get('direction', 'Oklar')
     marker = {'Positiv':'green', 'Negativ':'red', 'Blandad':'yellow', 'Osäker':'orange', 'Oklar':'gray'}.get(direction, 'gray')
     score = item.get('news_score')
@@ -157,7 +177,7 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
     if score is not None and score >= 70 and signal_label == 'AVVAKTA':
         marker = 'yellow'
         score_label += ' · Bedöm risk'
-    with st.expander(f"{time_label} · :{marker}[▌] **{item['company']}** · {type_label} · {direction} · :{marker}[{score_label}]{source_label}", expanded=False):
+    with st.expander(f"{time_label} · :{marker}[▌] **{item['company']}** · {view['side']} · {type_label} · :{marker}[{score_label}]{source_label}", expanded=False):
         st.subheader(item['company'])
         st.markdown('**'+item['title']+'**')
         st.write({'Positiv':'🟢','Negativ':'🔴','Blandad':'🟡','Osäker':'🟠'}.get(item['direction'],'⚪') + ' ' + item['direction'])
@@ -171,39 +191,25 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
         if is_v4:
             st.write('**Bedömning:** ' + item.get('potential_label','AVVAKTA'))
             st.caption('Signal: '+signal_label+' · Tillförlitlighet: '+item.get('confidence','Ej bedömd'))
-            metrics = item.get('decision_metrics') or {}
-            cards = []
-            if metrics.get('amount') is not None:
-                cards.append((metrics.get('amount_label','Belopp'),f"{metrics['amount']/1e6:,.2f} M{metrics.get('currency','')}"))
-            if metrics.get('duration_years'):
-                cards.append(('Avtalstid',f"{metrics['duration_years']} år"))
-            if metrics.get('annual_amount') is not None:
-                cards.append(('Genomsnitt per år',f"{metrics['annual_amount']/1e6:,.2f} M{metrics.get('currency','')}"))
-            if metrics.get('revenue_pct') is not None:
-                cards.append(('Avtalsvärde / årsomsättning',f"{metrics['revenue_pct']:.2f} %"))
-            if metrics.get('annual_revenue_pct') is not None:
-                cards.append(('Genomsnitt per år / omsättning',f"{metrics['annual_revenue_pct']:.2f} %"))
-            if metrics.get('market_cap_pct') is not None:
-                cards.append(('Belopp / börsvärde',f"{metrics['market_cap_pct']:.2f} %"))
-            if metrics.get('capital_release') is not None:
-                cards.append(('Frigjort överskottskapital',f"{metrics['capital_release']/1e6:,.2f} M{metrics.get('capital_currency','')}"))
-            if metrics.get('capital_to_market_cap_pct') is not None:
-                cards.append(('Frigjort kapital / börsvärde',f"{metrics['capital_to_market_cap_pct']:.2f} %"))
+            cards = view['financial_rows']
             for offset in range(0,len(cards),2):
                 cols = st.columns(2)
                 for col,(label,value) in zip(cols,cards[offset:offset+2]):
                     col.metric(label,value)
             st.markdown('**Vad har hänt?**')
-            for fact in item.get('decision_facts') or [item.get('summary_sv') or item['title']]:
+            for fact in view['facts']:
                 st.write('• '+fact)
             st.caption(item.get('decision_novelty',''))
             st.markdown('**Varför är det intressant?**')
-            st.write(item.get('economic_case','Ingen säker ekonomisk slutsats.'))
+            st.write(view['impact'])
             st.markdown('**Vad kan tala emot?**')
-            st.write(item.get('risk','Kontrollera originalet.'))
-            if item.get('decision_missing'):
+            st.write(view['risk'])
+            if view['excerpts']:
+                st.markdown('**Viktigt ur originaltexten**')
+                st.write(view['excerpts'][0])
+            if view['missing']:
                 st.markdown('**Att kontrollera**')
-                for gap in item['decision_missing']:
+                for gap in view['missing']:
                     st.write('• '+gap)
             with st.expander('Analysunderlag och datakvalitet'):
                 st.caption('Motor 4.0 · '+item.get('decision_basis','')+' · Poäng är inte en kursprognos.')
@@ -260,6 +266,13 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                     st.caption(comparison['note'])
         st.markdown('**Marknadens reaktion**')
         entry = stored.get(item['id'],{})
+        sent = entry.get('alert_snapshot') or {}
+        if sent.get('text'):
+            with st.expander('Telegram – exakt skickat meddelande'):
+                st.caption('Bekräftat av Telegram: '+local_time(sent.get('sent_at'))+' · Senare ombedömningar kan skilja sig.')
+                st.text(sent['text'])
+        elif entry.get('directional_alert_sent'):
+            st.caption('Telegram bekräftat '+local_time(entry['directional_alert_sent'])+' · Äldre notis utan sparad meddelandetext.')
         observations = entry.get('observations',{})
         if not observations:
             st.write('Väntar på schemalagd kurskontroll.')
@@ -287,4 +300,4 @@ with st.expander('Källkontroll'):
             st.dataframe(pd.DataFrame(samples))
 st.subheader('Bevakningsschema · svensk tid')
 st.table(pd.DataFrame([('Hela dygnet', '5 min')], columns=['Tid', 'Planerat intervall']))
-st.caption(f"Planerat intervall just nu: {interval_minutes(datetime.now(timezone.utc))} min. Schemalagd kontroll körs separat. Appens vy uppdateras vid omladdning eller knapptryckning.")
+st.caption(f"Planerat intervall: {interval_minutes(datetime.now(timezone.utc))} min. Appen läser samma sparade analys som Telegram; ny körning måste först sparas i GitHub. Uppdatera med knappen eller ladda om sidan.")

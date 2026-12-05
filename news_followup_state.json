@@ -19829,7 +19829,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T09:52:03.568449+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -19882,7 +19882,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.1,
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T10:52:03.568449+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -19901,8 +19901,25 @@
       "published": "2026-12-04 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:167e56ab4c0dc731160884fc",
-      "detected_at": "2026-12-04T12:01:33.694597+00:00",
-      "event_key": "event:7dcf85e0f2353f86025de78a88b8de7e",
+      "detected_at": "2026-12-05T08:26:34.436355+00:00",
+      "variants": [
+        {
+          "id": "NEWS:167e56ab4c0dc731160884fc",
+          "title": "Attendo opens new nursing home in Seinäjoki, Finland",
+          "url": "https://mfn.se/a/attendo/attendo-opens-new-nursing-home-in-seinajoki-finland",
+          "published": "2026-12-04 12:00:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:3d46f1d914be2a18a2a2c30f",
+          "title": "Attendo öppnar nytt äldreboende i Seinäjoki, Finland",
+          "url": "https://mfn.se/a/attendo/attendo-oppnar-nytt-aldreboende-i-seinajoki-finland",
+          "published": "2026-12-04 12:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:30fc2702399a2cf0d4f0b7c5460665fe",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -19918,7 +19935,7 @@
       "article_chars": 2220,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 19369551872,
+        "marketCap": 19632799744,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -20147,7 +20164,8 @@
         "baseline_type": "publication",
         "reconstructed": true
       }
-    }
+    },
+    "superseded_by": "NEWS:167e56ab4c0dc731160884fc"
   },
   "NEWS:f1723a0eeab2e6d82b791366": {
     "first_seen": "2026-12-04T13:47:09.010894+00:00",
@@ -20161,8 +20179,18 @@
       "published": "2026-12-04 13:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f1723a0eeab2e6d82b791366",
-      "detected_at": "2026-12-04T13:46:36.733506+00:00",
-      "event_key": "event:5be62c76e67424e6a23cabc0d645b50a",
+      "detected_at": "2026-12-05T08:26:34.398700+00:00",
+      "variants": [
+        {
+          "id": "NEWS:f1723a0eeab2e6d82b791366",
+          "title": "Acuvi: Intervju med vd Nils Sjöholm om omställningen och vägen till lönsam tillväxt",
+          "url": "https://mfn.se/a/kalqyl/acuvi-intervju-med-vd-nils-sjoholm-om-omstallningen-och-vagen-till-lonsam-tillvaxt",
+          "published": "2026-12-04 13:45:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:32428ff6a286cfd1aee12b8ff8b2c91d",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -20178,7 +20206,7 @@
       "article_chars": 1345,
       "company_profile": {
         "totalRevenue": 202211008,
-        "marketCap": 169444176,
+        "marketCap": 171445472,
         "operatingMargins": -0.19748,
         "totalCash": 18438000,
         "totalDebt": 47451000,
@@ -20207,7 +20235,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T14:07:09.010894+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20245,7 +20273,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T14:52:09.010894+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20253,7 +20281,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.2,
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:07:09.010894+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20272,8 +20300,18 @@
       "published": "2026-12-04 14:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:46ce3a31314a6b6d84b70626",
-      "detected_at": "2026-12-05T08:21:28.408938+00:00",
-      "event_key": "event:1c86c9fb47b3c5ef3d09cbbff3a29f39",
+      "detected_at": "2026-12-05T08:26:34.338877+00:00",
+      "variants": [
+        {
+          "id": "NEWS:46ce3a31314a6b6d84b70626",
+          "title": "Xspray Pharma: Rights issue oversubscribed",
+          "url": "https://mfn.se/a/redeye/xspray-pharma-rights-issue-oversubscribed",
+          "published": "2026-12-04 14:29:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:a0f60426041f2e0ee13298ba6c8f66c0",
       "direction": "Blandad",
       "importance": "Hög",
       "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
@@ -20403,8 +20441,18 @@
       "published": "2026-12-04 14:32:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fc0e667ed351ec27270ee906",
-      "detected_at": "2026-12-04T14:36:42.001342+00:00",
-      "event_key": "event:0c4374bf2ae49a7cd1a4d8acf6fa950a",
+      "detected_at": "2026-12-05T08:26:34.311741+00:00",
+      "variants": [
+        {
+          "id": "NEWS:fc0e667ed351ec27270ee906",
+          "title": "Vertiseit (Q4 preview): Short-term pain for long-term gains",
+          "url": "https://mfn.se/a/redeye/vertiseit-q4-preview-short-term-pain-for-long-term-gains",
+          "published": "2026-12-04 14:32:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:981da1643f817e066f98ce4db64bf909",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -20446,35 +20494,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T14:57:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:12:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:27:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:42:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:57:11.046731+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20493,8 +20541,18 @@
       "published": "2026-12-04 14:49:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:870df6b1cd25979f5771795f",
-      "detected_at": "2026-12-05T08:21:28.078114+00:00",
-      "event_key": "event:3aa86c968e5574d51d9aea585e84ae33",
+      "detected_at": "2026-12-05T08:26:33.742908+00:00",
+      "variants": [
+        {
+          "id": "NEWS:870df6b1cd25979f5771795f",
+          "title": "Gentoo Media - Notification of trade",
+          "url": "https://news.cision.com/gentoo-media-inc/r/gentoo-media---notification-of-trade,c4433156",
+          "published": "2026-12-04 14:49:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:edd6e5287fb1759adf473e7c743e6ca7",
       "direction": "Oklar",
       "importance": "Låg eller osäker",
       "economic_case": "En insynsaffär förändrar normalt inte bolagets intäkter direkt.",
@@ -20542,21 +20600,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:11:59.824615+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:26:59.824615+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T15:41:59.824615+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20605,8 +20663,18 @@
       "published": "2026-12-04 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f2595720c19322c6ac7fc188",
-      "detected_at": "2026-12-05T08:21:28.259041+00:00",
-      "event_key": "event:dd1bae4cbd95230aa626ea10d49caa7b",
+      "detected_at": "2026-12-05T08:26:34.192889+00:00",
+      "variants": [
+        {
+          "id": "NEWS:f2595720c19322c6ac7fc188",
+          "title": "BioInvent provides information on the Annual General Meeting, Nomination Committee and Year-end Report 2027",
+          "url": "https://mfn.se/a/bioinvent-international/bioinvent-provides-information-on-the-annual-general-meeting-nomination-committee-and-year-end-report-2027",
+          "published": "2026-12-04 17:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:b8fac4c02deb99c19cfb2e7f8f54a452",
       "direction": "Oklar",
       "importance": "Medel",
       "economic_case": "Resultat och prognos behöver jämföras med tidigare period och förväntningar.",
@@ -20653,35 +20721,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T17:21:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T17:36:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T17:51:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:06:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:21:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20700,8 +20768,18 @@
       "published": "2026-12-04 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:429c1d665c1971d022b2e73f",
-      "detected_at": "2026-12-05T08:21:28.266442+00:00",
-      "event_key": "event:9b7495f8911324685e745945e0fa9549",
+      "detected_at": "2026-12-05T08:26:34.200133+00:00",
+      "variants": [
+        {
+          "id": "NEWS:429c1d665c1971d022b2e73f",
+          "title": "BioInvent informerar om årsstämma, valberedning och bokslutskommuniké 2027",
+          "url": "https://mfn.se/a/bioinvent-international/bioinvent-informerar-om-arsstamma-valberedning-och-bokslutskommunike-2027",
+          "published": "2026-12-04 17:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:3b0d608ef8280b820a0c1d261706f401",
       "direction": "Oklar",
       "importance": "Medel",
       "economic_case": "Resultat och prognos behöver jämföras med tidigare period och förväntningar.",
@@ -20744,35 +20822,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T17:21:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T17:36:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T17:51:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:06:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:21:55.705623+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20785,32 +20863,49 @@
       "kind": "NYHET-VAKTA",
       "category": "BOLAGSNYHET – GRANSKA",
       "company": "InCoax Networks",
-      "title": "InCoax Networks AB announces the outcome of the Rights Issue",
-      "description": "NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, IN OR INTO THE UNITED STATES, AUSTRALIA, BELARUS, HONG KONG, JAPAN, CANADA, NEW ZEALAND, RUSSIA, SWITZERLAND, SINGAPORE, SOUTH AFRICA, SOUTH KOREA OR ANY OTHER JURISDICTION IN WHICH THE DISTRIBUTION OR PUBLICATION OF THIS PRESS RELEASE WOULD BE UNLAWFUL OR REQUIRE ADDITIONAL MEASURES BEYOND THOSE REQUIRED UNDER SWEDISH LAW. PLEASE SEE \"IMPORTANT INFORMATION\" AT THE END OF THIS PRESS RELEASE. The Board of Directors of InCoax Networks AB (publ) (\"InCoax\" or the \"Company\") hereby announces the outcome of",
-      "url": "https://news.cision.com/incoax-networks-ab/r/incoax-networks-ab-announces-the-outcome-of-the-rights-issue,c4433167",
+      "title": "InCoax Networks AB offentliggör utfall av företrädesemissionen",
+      "description": "EJ FÖR OFFENTLIGGÖRANDE, PUBLICERING ELLER DISTRIBUTION, HELT ELLER DELVIS, DIREKT ELLER INDIREKT, I ELLER TILL USA, AUSTRALIEN, BELARUS, HONGKONG, JAPAN, KANADA, NYA ZEELAND, RYSSLAND, SCHWEIZ, SINGAPORE, SYDAFRIKA, SYDKOREA ELLER NÅGON ANNAN JURISDIKTION DÄR DISTRIBUTION ELLER OFFENTLIGGÖRANDE AV DETTA PRESSMEDDELANDE SKULLE VARA OLAGLIG ELLER KRÄVA YTTERLIGARE ÅTGÄRDER ÄN SÅDANA ÅTGÄRDER SOM FÖLJER AV SVENSK RÄTT. VÄNLIGEN SE \"VIKTIG INFORMATION\" I SLUTET AV DETTA PRESSMEDDELANDE. Styrelsen för InCoax Networks AB (publ) (”InCoax” eller ”Bolaget”) offentliggör härmed utfallet i Bolagets",
+      "url": "https://news.cision.com/se/incoax-networks-ab/r/incoax-networks-ab-offentliggor-utfall-av-foretradesemissionen,c4433164",
       "published": "2026-12-04 18:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:970b261085fd9ecc8407c0ba",
-      "detected_at": "2026-12-05T08:21:28.022522+00:00",
-      "event_key": "event:97ea4593c17a08b2b783d8ed32b1d610",
-      "direction": "Blandad",
-      "importance": "Hög",
+      "detected_at": "2026-12-05T08:26:33.523288+00:00",
+      "variants": [
+        {
+          "id": "NEWS:4f9ea826e4339aedfc5d223d",
+          "title": "InCoax Networks AB offentliggör utfall av företrädesemissionen",
+          "url": "https://news.cision.com/se/incoax-networks-ab/r/incoax-networks-ab-offentliggor-utfall-av-foretradesemissionen,c4433164",
+          "published": "2026-12-04 18:00:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:970b261085fd9ecc8407c0ba",
+          "title": "InCoax Networks AB announces the outcome of the Rights Issue",
+          "url": "https://news.cision.com/incoax-networks-ab/r/incoax-networks-ab-announces-the-outcome-of-the-rights-issue,c4433167",
+          "published": "2026-12-04 18:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:8ca88c249810410ca054790a23ef6b6c",
+      "direction": "Osäker",
+      "importance": "Låg eller osäker",
       "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
       "risk": "Kontrollera rabatt, utspädning och kapitalbehov.",
       "article_status": "ok",
-      "article_text": "InCoax Networks AB announces the outcome of the Rights Issue Fri, Dec 04, 2026 19:00 CET Report this content NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, IN OR INTO THE UNITED STATES, AUSTRALIA, BELARUS, HONG KONG, JAPAN, CANADA, NEW ZEALAND, RUSSIA, SWITZERLAND, SINGAPORE, SOUTH AFRICA, SOUTH KOREA OR ANY OTHER JURISDICTION IN WHICH THE DISTRIBUTION OR PUBLICATION OF THIS PRESS RELEASE WOULD BE UNLAWFUL OR REQUIRE ADDITIONAL MEASURES BEYOND THOSE REQUIRED UNDER SWEDISH LAW. PLEASE SEE \"IMPORTANT INFORMATION\" AT THE END OF THIS PRESS RELEASE. The Board of Directors of InCoax Networks AB (publ) (\"InCoax\" or the \"Company\") hereby announces the outcome of the Company's new issue of shares with preferential rights for existing shareholders, which was resolved by the Board of Directors on 13 October 2026 and approved by the Extraordinary General Meeting on 13 November 2026 (the \"Rights Issue\"). The outcome shows that 2,080,179,360 shares, corresponding to approximately 46.3 percent of the Rights Issue, have been subscribed for by exercise of subscription rights. In addition, applications have been received for subscription of 65,390,291 shares without exercise of subscription rights, corresponding to approximately 1.5 percent of the Rights Issue. Subscriptions by exercise of subscription rights and applications for subscription without exercise of subscription rights thus together correspond to approximately 47.7 percent of the shares offered in the Rights Issue. Accordingly, 2,348,680,369 shares will be subscribed for under the guarantee commitment provided by Saugatuck Invest AB (\"Saugatuck\"), corresponding to approximately 52.3 percent of the Rights Issue. Through the Rights Issue, InCoax will receive issue proceeds of approximately SEK 44.9 million before deduction of issue costs, of which approximately SEK 15.0 million is contributed through set-off of Saugatuck's claim on the Company. Outcome of the Rights Issue The subscription period in the Rights Issue ended on 3 December 2026. The outcome of the Rights Issue shows that 2,080,179,360 shares, corresponding to approximately 46.3 percent of the Rights Issue, have been subscribed for by exercise of subscription rights. In addition, applications have been received for subscription of 65,390,291 shares without exercise of subscription rights, corresponding to approximately 1.5 percent of the Rights Issue. Subscriptions by exercise of subscription rights and applications for subscription without exercise of subscription rights thus together correspond to approximately 47.7 percent of the shares offered in the Rights Issue. 2,348,680,369 shares, corresponding to approximately 52.3 percent of the Rights Issue, will be subscribed for by Saugatuck, which provided a guarantee commitment in connection with the Rights Issue. The Rights Issue is thus fully subscribed. Through the Rights Issue, InCoax will receive issue proceeds of approximately SEK 44.9 million, of which approximately SEK 29.9 million is received in cash and approximately SEK 15.0 million through set-off of Saugatuck's claim on the Company, before deduction of issue costs. Saugatuck, which is the Company's largest shareholder, has subscribed for 1,103,222,790 shares by exercise of subscription rights in accordance with its subscription commitment and will subscribe for 2,348,680,369 shares under its guarantee commitment. Following completion of the Rights Issue, Saugatuck will hold 3,488,677,252 shares, corresponding to approximately 75.1 percent of the shares and votes in the Company. Allotment of shares subscribed for without preferential rights Allotment of shares subscribed for without preferential rights (i.e. without exercise of subscription rights) in the Rights Issue will be made in accordance with the principles set out in the terms and conditions prepared in connection with the Rights Issue, which are available on the Company's website, www.incoax.com , Västra Hamnen Corporate Finance AB's website, www.vhcorp.se , and Nordic Issuing AB's website, www.nordic-issuing.se . Notification of allotment of shares subscribed for without exercise of subscription rights will be sent by way of a contract note to those who have been allotted such shares, and payment for such shares shall be made in cash in accordance with the instructions on the contract note. Nominee-registered shareholders will receive notification of allotment in accordance with the procedures of their respective nominee. Trading in BTA and conversion into new shares The last day of trading in paid subscribed shares (BTA) is expected to be 22 December 2026. Trading in the new shares on Nasdaq First North Growth Market is expected to commence on or around 30 December 2026. Change in number of shares and share capital and dilution Through the Rights Issue, the number of shares in InCoax will increase by 4,494,250,020 shares, from 149,808,334 shares to 4,644,058,354 shares, and the share capital will increase by SEK 44,942,500.20, from SEK 1,498,083.34 (following the reduction of the share capital resolved by the Extraordinary General Meeting on 13 November 2026) to SEK 46,440,583.54. For existing shareholders who have not participated in the Rights Issue, this entails a dilution effect of approximately 96.8 percent of the votes and shares in the Company. Advisors Västra Hamnen Corporate Finance AB is acting as financial advisor and Ascente Law AB is acting as legal advisor to InCoax in connection with the Rights Issue. Nordic Issuing AB acts as issuing agent. For more information, please contact: Jakob Tobieson, CEO, InCoax Networks AB jakob.tobieson@incoax.com +46 (0) 764 955 260 This information was submitted for publication, through the agency of the contact person set out above, at 19.00 CET on 4 December 2026. About InCoax Networks AB InCoax Networks AB (publ) re-purposes existing property coaxial networks in fiber and fixed wireless access (FWA) extension deployments for Communication Service Providers (CSP) globally. The technology is a high-performance, future-proof, reliable and cost-effective complement, that reduces installation time and improves take-up rate, to boost digital inclusion and Internet access for all. www.incoax.com To keep updated on corporate information, visit incoax.com. Tapper Partners AB, tel. +46 (0)70 44 010 98, ca@tapperpartners.se, is acting as the Company's Certified Adviser. IMPORTANT INFORMATION The publication, release or distribution of this press release may, in certain jurisdictions, be subject to restrictions. The recipients of this press release in jurisdictions where this press release has been published, released or distributed should inform themselves of and comply with such restrictions. The recipient of this press release is responsible for using this press release and the information herein in accordance with applicable rules in each jurisdiction. This press release does not constitute an offer, or a solicitation of any offer, to buy or subscribe for any securities in the Company in any jurisdiction, neither from the Company nor from anyone else. This press release is not a prospectus for the purposes of the Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (the \"Prospectus Regulation\") and no prospectus will be prepared in connection with the Rights Issue. Nor is this press release an information document in accordance with Annex IX of the Prospectus Regulation and no information document will be prepared in connection with the Rights Issue. Each investor is encouraged to make their own assessment of whether it is appropriate to invest in the Company. The securities described herein have not been, and will not be, registered under the United States Securities Act of 1933, as amended (the \"Securities Act\"), or with any securities regulatory authority of any state or other jurisdiction of the United States and may not be offered or sold within the United States (as defined in Regulation S under the Securities Act), except pursuant to an applicable exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and in accordance with applicable securities laws. Neither this document nor any information herein constitutes or forms part of an offer to sell, or a solicitation of an offer to buy, securities in the United States. No securities will be offered to the general public in the United States. The information in this press release may not be announced, published, copied, reproduced or distributed, directly or indirectly, in whole or in part, in or into the United States, Australia, Belarus, Hong Kong, Japan, Canada, New Zealand, Russia, Switzerland, Singapore, South Africa, South Korea or any other jurisdiction where such announcement, publication or distribution of this information would not comply with applicable laws or where such actions are subject to legal restrictions or would require additional registration or other measures beyond those required under Swedish law. In the United Kingdom, this press release is directed only at persons who are \"qualified investors\" within the meaning of the UK Prospectus Regulation and who (i) have professional experience in matters relating to investments falling within Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005, as amended (the \"Order\"), or (ii) are persons falling within Article 49(2)(A) to (D) of the Order, or (iii) to whom it may otherwise lawfully be communicated. For these purposes, \"UK Prospectus Regulation\" means Regulation EU 2017/1129 as it forms part of domestic law in the United Kingdom by virtue of the European Union (Withdrawal) Act 2018. Within the European Economic Area (\"EEA\"), no public offering of shares or other securities is being made in any country other than Sweden. In other member states of the European Union (\"EU\"), such an offer may only be made in accordance with exemptions under the Prospectus Regulation. This press release may contain certain forward-looking statements that reflect the Company's present view of future events as well as financial and operational development. Words such as \"intend\", \"assess\", \"expect\", \"may\", \"plan\", \"estimate\" and other expressions involving indications or predictions regarding future development or trends, not based on historical facts, constitute forward-looking statements. Forward-looking statements inherently involve both known and unknown risks and uncertainties as they depend on future events and circumstances. Forward-looking statements do not constitute a guarantee of future results or development and actual outcomes may differ materially from those expressed in forward-looking statements. Since InCoax is considered to conduct essential services according to the Swedish Screening of Foreign Direct Investments Act (Sw. lag (2023:560) om granskning av utländska direktinvesteringar), certain investments in the Rights Issue may require review by the ISP. Mor information is available on the Company's website, www.incoax.com.",
+      "article_text": "InCoax Networks AB offentliggör utfall av företrädesemissionen fre, dec 04, 2026 19:00 CET Report this content EJ FÖR OFFENTLIGGÖRANDE, PUBLICERING ELLER DISTRIBUTION, HELT ELLER DELVIS, DIREKT ELLER INDIREKT, I ELLER TILL USA, AUSTRALIEN, BELARUS, HONGKONG, JAPAN, KANADA, NYA ZEELAND, RYSSLAND, SCHWEIZ, SINGAPORE, SYDAFRIKA, SYDKOREA ELLER NÅGON ANNAN JURISDIKTION DÄR DISTRIBUTION ELLER OFFENTLIGGÖRANDE AV DETTA PRESSMEDDELANDE SKULLE VARA OLAGLIG ELLER KRÄVA YTTERLIGARE ÅTGÄRDER ÄN SÅDANA ÅTGÄRDER SOM FÖLJER AV SVENSK RÄTT. VÄNLIGEN SE \"VIKTIG INFORMATION\" I SLUTET AV DETTA PRESSMEDDELANDE. Styrelsen för InCoax Networks AB (publ) (”InCoax” eller ”Bolaget”) offentliggör härmed utfallet i Bolagets nyemission av aktier med företrädesrätt för befintliga aktieägare som beslutades av styrelsen den 13 oktober 2026, och godkändes av den extra bolagsstämman den 13 november 2026 (\"Företrädesemissionen\"). Utfallet visar att 2 080 179 360 aktier, motsvarande cirka 46,3 procent av Företrädesemissionen, har tecknats med stöd av teckningsrätter. Därtill har anmälningar mottagits om att teckna 65 390 291 aktier utan stöd av teckningsrätter, motsvarande cirka 1,5 procent av Företrädesemissionen. Teckning med stöd av teckningsrätter och teckningsanmälningar utan stöd av teckningsrätter motsvarar sammanlagt cirka 47,7 procent av de erbjudna aktierna i Företrädesemissionen. Därmed kommer 2 348 680 369 aktier att tecknas enligt det garantiåtagande som ingåtts av Saugatuck Invest AB (”Saugatuck”), motsvarande cirka 52,3 procent av Företrädesemissionen. InCoax tillförs genom Företrädesemissionen en emissionslikvid om cirka 44,9 MSEK före avdrag för kostnader hänförliga till Företrädesemissionen, varav cirka 15,0 MSEK tillförs genom kvittning av Saugatucks fordran på Bolaget. Utfallet i Företrädesemissionen Teckningsperioden i Företrädesemissionen avslutades den 3 december 2026. Utfallet i Företrädesemissionen visar att 2 080 179 360 aktier, motsvarande cirka 46,3 procent av Företrädesemissionen, har tecknats med stöd av teckningsrätter. Därtill har anmälningar mottagits om att teckna 65 390 291 aktier utan stöd av teckningsrätter, motsvarande cirka 1,5 procent av Företrädesemissionen. Teckning med stöd av teckningsrätter och teckningsanmälningar utan stöd av teckningsrätter motsvarar sammanlagt cirka 47,7 procent av de erbjudna aktierna i Företrädesemissionen. 2 348 680 369 aktier, motsvarande cirka 52,3 procent av Företrädesemissionen, kommer att tecknas av Saugatuck, som lämnat garantiåtagande i samband med Företrädesemissionen. Företrädesemissionen är därmed fulltecknad. InCoax tillförs genom Företrädesemissionen en emissionslikvid om cirka 44,9 MSEK, varav cirka 29,9 MSEK tillförs kontant och cirka 15,0 MSEK genom kvittning av Saugatucks fordran på Bolaget, före avdrag för kostnader hänförliga till Företrädesemissionen. Saugatuck, som är Bolagets största aktieägare, har tecknat 1 103 222 790 aktier med stöd av teckningsrätter i enlighet med ingånget teckningsåtagande samt kommer att teckna 2 348 680 369 aktier enligt ingånget garantiåtagande. Efter Företrädesemissionens genomförande kommer Saugatuck att inneha 3 488 677 252 aktier, motsvarande cirka 75,1 procent av aktierna och rösterna i Bolaget. Tilldelning av aktier tecknade utan företrädesrätt Tilldelning av aktier tecknade utan företrädesrätt (dvs. utan stöd av teckningsrätter) i Företrädesemissionen sker i enlighet med de principer som angivits i de villkor och anvisningar som har upprättats med anledning av Företrädesemissionen och som finns tillgängliga på Bolagets hemsida, www.incoax.com , Västra Hamnen Corporate Finance AB:s hemsida, www.vhcorp.se , samt Nordic Issuing AB:s hemsida, www.nordic-issuing.se . Besked om tilldelning av aktier som tecknats utan stöd av teckningsrätter kommer via avräkningsnota att skickas till dem som tilldelats sådana aktier, och betalning av sådana aktier ska ske kontant i enlighet med instruktionerna på avräkningsnotan. Förvaltarregistrerade aktieägare erhåller besked om tilldelning i enlighet med respektive förvaltares rutiner. Handel med BTA och omvandling till nya aktier Sista dag för handel med betalda tecknade aktier (BTA) beräknas vara den 22 december 2026. Handel med de nya aktierna förväntas inledas på Nasdaq First North Growth Market omkring den 30 december 2026. Förändring av antal aktier och aktiekapital samt utspädning Genom Företrädesemissionen ökar antalet aktier i InCoax med 4 494 250 020 aktier, från 149 808 334 aktier till 4 644 058 354 aktier, och aktiekapitalet med 44 942 500,20 SEK, från 1 498 083,34 SEK (efter den minskning av aktiekapitalet som beslutades av den extra bolagsstämman den 13 november 2026) till 46 440 583,54 SEK. För befintliga aktieägare som inte deltagit i Företrädesemissionen innebär detta en utspädningseffekt om cirka 96,8 procent av röster och aktier i Bolaget. Rådgivare Västra Hamnen Corporate Finance AB är finansiell rådgivare och Ascente Law AB är legal rådgivare till InCoax i samband med Företrädesemissionen. Nordic Issuing AB agerar emissionsinstitut. För ytterligare information, kontakta: Jakob Tobieson, vd, InCoax Networks AB jakob.tobieson@incoax.com +46 (0) 764 955 260 Denna information lämnades, genom ovanstående kontaktpersons försorg, för offentliggörande den 4 december 2026 kl. 19.00 CET. Om InCoax Networks AB InCoax Networks AB (publ) ger ny användning till fastigheters befintliga koaxialkabelnät för förlängning av fiber och fast trådlös access (FWA) till världens ledande bredbandsoperatörer. Tekniken är ett högpresterande, framtidssäkert, pålitligt och kostnadseffektivt komplement, som minskar installationstiden och förbättrar anslutningsgraden, för ökad digital integration och bred tillgång till internet. www.incoax.com För mera information om företaget, besök incoax.com. Tapper Partners AB, tel. +46 (0)70 44 010 98, ca@tapperpartners.se, är Bolagets Certified Adviser. VIKTIG INFORMATION Publicering, offentliggörande eller distribution av detta pressmeddelande kan i vissa jurisdiktioner vara föremål för restriktioner. Mottagare av detta pressmeddelande i de jurisdiktioner där detta pressmeddelande har publicerats, offentliggjorts eller distribuerats bör informera sig om och följa sådana restriktioner. Mottagaren av detta pressmeddelande ansvarar för att använda detta pressmeddelande och informationen häri i enlighet med tillämpliga regler i respektive jurisdiktion. Detta pressmeddelande utgör inte ett erbjudande om, eller inbjudan att, förvärva eller teckna några värdepapper i Bolaget i någon jurisdiktion, varken från Bolaget eller från någon annan. Detta pressmeddelande är inte ett prospekt enligt Europaparlamentets och rådets förordning (EU) 2017/1129 av den 14 juni 2017 om prospekt som ska offentliggöras när värdepapper erbjuds till allmänheten eller tas upp på handel på en reglerad marknad, och om upphävande av direktiv 2003/71/EG (\"Prospektförordningen\") och det kommer inte upprättas något prospekt med anledning av Företrädesemissionen. Detta pressmeddelande är inte heller ett informationsdokument enligt Bilaga IX i Prospektförordningen och det kommer inte att upprättas något informationsdokument med anledning av Företrädesemissionen. Varje investerare uppmanas att göra sin egen bedömning av huruvida det är lämpligt att investera i Bolaget. De värdepapper som beskrivs häri har inte och kommer inte att registreras i enlighet med den vid var tid gällande United States Securities Act från 1933 (\"Securities Act\") eller annan värdepapperstillsynsmyndighet i någon stat eller annan jurisdiktion i USA, och får inte erbjudas eller säljas i USA (såsom definierat i Regulation S enligt Securities Act) med undantag för tillämpligt undantag från, eller i en transaktion som inte omfattas av, registreringskraven enligt Securities Act och i enlighet med tillämplig värdepapperslagstiftning. Varken detta dokument eller information här i utgör eller ingår i ett erbjudande om att sälja eller uppmanar att förvärva värdepapper i USA. Det kommer inte att erbjudas några värdepapper till allmänheten i USA. Informationen i detta pressmeddelande får inte offentliggöras, publiceras, kopieras, reproduceras eller distribueras, direkt eller indirekt, helt eller delvis, i eller till USA, Australien, Belarus, Hongkong, Japan, Kanada, Nya Zeeland, Ryssland, Schweiz, Singapore, Sydafrika, Sydkorea eller någon annan jurisdiktion där sådant offentliggörande, publicering eller distribution av denna information skulle stå i strid med gällande regler eller där en sådan åtgärd är föremål för legala restriktioner eller skulle kräva ytterligare registrering eller andra åtgärder än vad som följer av svensk rätt. I Storbritannien riktas detta pressmeddelande enbart till personer som utgör 'kvalificerad investerare' i enlighet med definitionen av UK Prospectus Regulation och som (i) har professionell erfarenhet i ärenden relaterade till investeringar under artikel 19(5) i som vid var tid gällande Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (\"Ordern\"), eller (ii) är personer som omfattas av Artikel 49(2)(A) till (D) i Ordern, eller (iii) till vilka det på annat sätt lagligen kan kommuniceras. För dessa ändamål, avser benämningen 'UK Prospectus Regulation' förordning EU 2017/1129 som utgör en del av nationell rätt i Storbritannien i enlighet med inhemsk lagstiftning, European (Withdrawal) Act 2018. Inom det europeiska ekonomiska samarbetsområdet (\"EES\") lämnas inget erbjudande av aktier eller andra värdepapper till allmänheten i något annat land än Sverige. I andra medlemsländer i den Europeiska Unionen (\"EU\") kan ett sådant erbjudande endast lämnas i enlighet med undantag i Prospektförordningen. Detta pressmeddelande kan innehålla viss framåtriktad information som återspeglar Bolagets aktuella syn på framtida händelser samt finansiell och operativ utveckling. Ord som \"avses\", \"bedöms\", \"förväntas\", \"kan\", \"planerar\", \"uppskattar\" och andra uttryck som innebär indikationer eller förutsägelser avseende framtida utveckling eller trender, och som inte är grundade på historiska fakta, utgör framåtriktad information. Framåtriktad information är till sin natur förenad med såväl kända som okända risker och osäkerhetsfaktorer eftersom den är avhängig framtida händelser och omständigheter. Framåtriktad information utgör inte någon garanti avseende framtida resultat eller utveckling och verkligt utfall kan komma att väsentligen skilja sig från vad som uttalas i framåtriktad information. Då InCoax anses bedriva skyddsvärd verksamhet enligt lag (2023:560) om granskning av utländska direktinvesteringar kan vissa investeringar i Företrädesemissionen förutsätta prövning av ISP. Mer information finns på Bolagets hemsida, www.incoax.com.",
       "article_facts": {
         "excerpts": [
-          "The Board of Directors of InCoax Networks AB (publ) (\"InCoax\" or the \"Company\") hereby announces the outcome of the Company's new issue of shares with preferential rights for existing shareholders, which was resolved by the Board of Directors on 13 October 2026 and approved by the Extraordinary General Meeting on 13 November 2026 (the \"Rights Issue\").",
-          "The outcome shows that 2,080,179,360 shares, corresponding to approximately 46.3 percent of the Rights Issue, have been subscribed for by exercise of subscription rights.",
-          "In addition, applications have been received for subscription of 65,390,291 shares without exercise of subscription rights, corresponding to approximately 1.5 percent of the Rights Issue.",
-          "Subscriptions by exercise of subscription rights and applications for subscription without exercise of subscription rights thus together correspond to approximately 47.7 percent of the shares offered in the Rights Issue."
+          "Styrelsen för InCoax Networks AB (publ) (”InCoax” eller ”Bolaget”) offentliggör härmed utfallet i Bolagets nyemission av aktier med företrädesrätt för befintliga aktieägare som beslutades av styrelsen den 13 oktober 2026, och godkändes av den extra bolagsstämman den 13 november 2026 (\"Företrädesemissionen\").",
+          "Utfallet visar att 2 080 179 360 aktier, motsvarande cirka 46,3 procent av Företrädesemissionen, har tecknats med stöd av teckningsrätter.",
+          "Därtill har anmälningar mottagits om att teckna 65 390 291 aktier utan stöd av teckningsrätter, motsvarande cirka 1,5 procent av Företrädesemissionen.",
+          "Därmed kommer 2 348 680 369 aktier att tecknas enligt det garantiåtagande som ingåtts av Saugatuck Invest AB (”Saugatuck”), motsvarande cirka 52,3 procent av Företrädesemissionen."
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
+      "summary_sv": "Möjlig nyhetstyp: Emission. Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 11293,
+      "article_chars": 10741,
       "company_profile": {
         "totalRevenue": 20218008,
         "marketCap": 8483477,
@@ -20827,18 +20922,17 @@
       },
       "order_comparison": null,
       "analysis_evidence": [
-        "Through the Rights Issue, InCoax will receive issue proceeds of approximately SEK 44.9 million before deduction of issue costs, of which approximately SEK 15.0 million is contributed through set-off of Saugatuck's claim on the Company.",
-        "Through the Rights Issue, InCoax will receive issue proceeds of approximately SEK 44.9 million, of which approximately SEK 29.9 million is received in cash and approximately SEK 15.0 million through set-off of Saugatuck's claim on the Company, before deduction of issue costs.",
-        "Notification of allotment of shares subscribed for without exercise of subscription rights will be sent by way of a contract note to those who have been allotted such shares, and payment for such shares shall be made in cash in accordance with the instructions on the contract note.",
-        "Change in number of shares and share capital and dilution Through the Rights Issue, the number of shares in InCoax will increase by 4,494,250,020 shares, from 149,808,334 shares to 4,644,058,354 shares, and the share capital will increase by SEK 44,942,500.20, from SEK 1,498,083.34 (following the reduction of the share capital resolved by the Extraordinary General Meeting on 13 November 2026) to SEK 46,440,583.54.",
-        "In the United Kingdom, this press release is directed only at persons who are \"qualified investors\" within the meaning of the UK Prospectus Regulation and who (i) have professional experience in matters relating to investments falling within Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005, as amended (the \"Order\"), or (ii) are persons falling within Article 49(2)(A) to (D) of the Order, or (iii) to whom it may otherwise lawfully be communicated."
+        "InCoax tillförs genom Företrädesemissionen en emissionslikvid om cirka 44,9 MSEK före avdrag för kostnader hänförliga till Företrädesemissionen, varav cirka 15,0 MSEK tillförs genom kvittning av Saugatucks fordran på Bolaget.",
+        "InCoax tillförs genom Företrädesemissionen en emissionslikvid om cirka 44,9 MSEK, varav cirka 29,9 MSEK tillförs kontant och cirka 15,0 MSEK genom kvittning av Saugatucks fordran på Bolaget, före avdrag för kostnader hänförliga till Företrädesemissionen.",
+        "Förändring av antal aktier och aktiekapital samt utspädning Genom Företrädesemissionen ökar antalet aktier i InCoax med 4 494 250 020 aktier, från 149 808 334 aktier till 4 644 058 354 aktier, och aktiekapitalet med 44 942 500,20 SEK, från 1 498 083,34 SEK (efter den minskning av aktiekapitalet som beslutades av den extra bolagsstämman den 13 november 2026) till 46 440 583,54 SEK.",
+        "I Storbritannien riktas detta pressmeddelande enbart till personer som utgör 'kvalificerad investerare' i enlighet med definitionen av UK Prospectus Regulation och som (i) har professionell erfarenhet i ärenden relaterade till investeringar under artikel 19(5) i som vid var tid gällande Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (\"Ordern\"), eller (ii) är personer som omfattas av Artikel 49(2)(A) till (D) i Ordern, eller (iii) till vilka det på annat sätt lagligen kan kommuniceras."
       ],
       "contract_evidence": [],
       "analysis_version": "3.0",
       "economic_evidence": [],
       "news_type": "Emission",
-      "news_score": 75,
-      "confidence": "Medel",
+      "news_score": 49,
+      "confidence": "Låg",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
@@ -20846,35 +20940,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:21:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:36:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T18:51:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T19:06:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-05T08:21:57.593217+00:00",
+        "checked_at": "2026-12-05T08:27:06.266359+00:00",
         "target_at": "2026-12-04T19:21:50.116270+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -20944,7 +21038,8 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {},
+    "superseded_by": "NEWS:970b261085fd9ecc8407c0ba"
   },
   "NEWS:faaa8d6192d5683666efd337": {
     "first_seen": "2026-12-05T08:21:57.569656+00:00",
@@ -20958,8 +21053,18 @@
       "published": "2026-12-04 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:faaa8d6192d5683666efd337",
-      "detected_at": "2026-12-05T08:21:28.248355+00:00",
-      "event_key": "event:cc49dbe6af9bd0145a9f4e080c972273",
+      "detected_at": "2026-12-05T08:26:34.184076+00:00",
+      "variants": [
+        {
+          "id": "NEWS:faaa8d6192d5683666efd337",
+          "title": "Prostatype Genomics AB announces the determined subscription price for shares subscribed for through the exercise of TO7",
+          "url": "https://mfn.se/a/prostatype-genomics/prostatype-genomics-ab-announces-the-determined-subscription-price-for-shares-subscribed-for-through-the-exercise-of-to7",
+          "published": "2026-12-04 17:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:9f74a551008e9fd36b788a2e51b40302",
       "direction": "Osäker",
       "importance": "Låg eller osäker",
       "economic_case": "Strategiskt förvärv kan ändra bolagets intäkter och risk.",
@@ -21025,8 +21130,18 @@
       "published": "2026-12-04 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c9827ebd4a6194e6794d7ed5",
-      "detected_at": "2026-12-05T08:21:28.257456+00:00",
-      "event_key": "event:6481ca3ce98872ea1f27865c07d50ade",
+      "detected_at": "2026-12-05T08:26:34.191229+00:00",
+      "variants": [
+        {
+          "id": "NEWS:c9827ebd4a6194e6794d7ed5",
+          "title": "Prostatype Genomics AB meddelar fastställd teckningskurs för teckning av aktier med stöd av TO7",
+          "url": "https://mfn.se/a/prostatype-genomics/prostatype-genomics-ab-meddelar-faststalld-teckningskurs-for-teckning-av-aktier-med-stod-av-to7",
+          "published": "2026-12-04 17:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:689901563311343424913236c22b8f07",
       "direction": "Osäker",
       "importance": "Låg eller osäker",
       "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
@@ -21086,32 +21201,48 @@
       "kind": "NYHET-VAKTA",
       "category": "ORDER/AVTAL – GRANSKA",
       "company": "White Pearl Technology",
-      "title": "WPTG secures three-year contract valued at SEK 71 million",
+      "title": "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK",
       "description": "",
-      "url": "https://mfn.se/a/white-pearl/wptg-secures-three-year-contract-valued-at-sek-71-million",
+      "url": "https://mfn.se/a/white-pearl/wptg-erhaller-trearigt-avtal-med-avtalsvarde-om-71-msek",
       "published": "2026-12-04 15:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:595e4b8953fa2faa4ed7a29e",
-      "detected_at": "2026-12-05T08:21:28.311530+00:00",
-      "event_key": "event:b759aa559621c3c3548fd17d9db6bf88",
+      "detected_at": "2026-12-05T08:26:34.250706+00:00",
+      "variants": [
+        {
+          "id": "NEWS:d91635cc70d3bf9023bd58b8",
+          "title": "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK",
+          "url": "https://mfn.se/a/white-pearl/wptg-erhaller-trearigt-avtal-med-avtalsvarde-om-71-msek",
+          "published": "2026-12-04 15:50:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:595e4b8953fa2faa4ed7a29e",
+          "title": "WPTG secures three-year contract valued at SEK 71 million",
+          "url": "https://mfn.se/a/white-pearl/wptg-secures-three-year-contract-valued-at-sek-71-million",
+          "published": "2026-12-04 15:50:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:7ef683d1cd01183d2406081125b08528",
       "direction": "Positiv",
       "importance": "Medel",
       "economic_case": "Tecknad kommersiell affär.",
       "risk": "Kontrollera bindande villkor, marginal och leveranstid. Avtalstid 3 år; genomsnittlig årlig storlek cirka 3.76 % av årsomsättningen, inte en intäktsprognos.",
       "article_status": "ok",
-      "article_text": "WPTG secures three-year contract valued at SEK 71 million 2026-12-04 16:50:00 White Pearl Technology Group AB (publ) (“WPTG” or the “Company”) has, within the scope of the Group’s system development and application management operations, been awarded a three-year contract with a municipal entity in South Africa. The value of the contract amounts to SEK 71 million. The agreement covers support for the client’s application systems over a three-year period. This support pertains to existing systems used in the client’s ongoing operations. Invoicing will take place on a monthly basis throughout the contract term, with 30-day payment terms, commencing in December 2026. “This agreement strengthens our position within the public sector and contributes to long-term, recurring revenue for the Group,” says Ashley de Klerk, Chief Operating Officer of White Pearl Technology Group AB. For more information, please contact: info@whitepearltech.com The company's Certified Adviser is Amudova AB , email: info@amudova.se . About White Pearl Technology Group: White Pearl Technology Group AB (WPTG) is a Swedish global technology company specialising in digital transformation solutions. With a presence in over 20 countries and a team of 950 experts, WPTG helps organisations navigate the complexities of the digital age, offering services ranging from ICT and system integration to business software, digital innovation, AI infrastructure, proprietary AI software, business software and managed AI services. The Group combines AI infrastructure and compute with applied AI platforms – including AiQu, NEXUS, OneBrain, Sentinel and AgroNexus – under the WPTG AI Factory.. The company is listed on Nasdaq First North (WPTGB) in Stockholm, Sweden and on OTCQX (WPTGF) in the U.S. This information is information that White Pearl Technology Group is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, at 2026-12-04 16:50 CET. Attachments WPTG secures three-year contract valued at SEK 71 million Källa MFN",
+      "article_text": "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika. Avtalsvärdet uppgår till 71 MSEK. Avtalet omfattar support av kundens applikationssystem under en treårsperiod. Supporten avser befintliga system som används i kundens löpande verksamhet. Fakturering kommer att ske månadsvis över avtalsperioden med betalningsvillkor om 30 dagar med start december 2026. ”Avtalet stärker vår position inom offentlig sektor och bidrar till långsiktiga, återkommande intäkter för koncernen”, säger Ashley de Klerk, operativ koncernchef för White Pearl Technology Group AB” För mer information, vänligen kontakta: E-post: info@whitepearltech.com Bolagets Certified Adviser är Amudova AB , e-post: info@amudova.se . Om White Pearl Technology Group White Pearl Technology Group AB (WPTG) är ett svenskt globalt Tech-bolag som specialiserar sig på lösningar för digital transformation. Med närvaro i över 20 länder och ett team på ca 950 experter hjälper WPTG organisationer att navigera den digitala tidsålderns komplexitet med tjänster inom allt från ICT och systemintegration, affärsprogramvara, digital innovation, AI-infrastruktur, egenutvecklad AI-programvara, affärsprogramvara och förvaltade AI-tjänster. Koncernen kombinerar AI-infrastruktur och beräkningskraft med tillämpade AI-plattformar – bland annat AiQu, NEXUS, OneBrain, Sentinel och AgroNexus – inom ramen för WPTG AI Factory. Företaget är noterat på Nasdaq First North Growth Market (WPTGB) i Stockholm och på OTCQX (WPTGF) i USA. Denna information är sådan information som White Pearl Technology Group är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-12-04 16:50 CET. Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN",
       "article_facts": {
         "excerpts": [
-          "WPTG secures three-year contract valued at SEK 71 million 2026-12-04 16:50:00 White Pearl Technology Group AB (publ) (“WPTG” or the “Company”) has, within the scope of the Group’s system development and application management operations, been awarded a three-year contract with a municipal entity in South Africa.",
-          "The value of the contract amounts to SEK 71 million.",
-          "Invoicing will take place on a monthly basis throughout the contract term, with 30-day payment terms, commencing in December 2026.",
-          "Attachments WPTG secures three-year contract valued at SEK 71 million Källa MFN"
+          "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
+          "Avtalsvärdet uppgår till 71 MSEK.",
+          "Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN"
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Nyhetstyp: Order. Tecknad kommersiell affär. Nämnt belopp motsvarar 11.28 % av rapporterad omsättning; kontrollera ordervärdet. Ekonomiskt underlag ur originaltexten: “This agreement strengthens our position within the public sector and contributes to long-term, recurring revenue for the Group,” says Ashley de Klerk, Chief Operating Officer of White Pearl Technology Group AB.",
+      "summary_sv": "Nyhetstyp: Order. Tecknad kommersiell affär. Nämnt belopp motsvarar 11.28 % av rapporterad omsättning; kontrollera ordervärdet. Ekonomiskt underlag ur originaltexten: WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2119,
+      "article_chars": 2032,
       "company_profile": {
         "totalRevenue": 629575232,
         "marketCap": 390055232,
@@ -21132,16 +21263,13 @@
         "note": "Belopp nämnt i rubriken jämfört med rapporterad omsättning; inte verifierat ordervärde eller årlig intäkt."
       },
       "analysis_evidence": [
-        "WPTG secures three-year contract valued at SEK 71 million 2026-12-04 16:50:00 White Pearl Technology Group AB (publ) (“WPTG” or the “Company”) has, within the scope of the Group’s system development and application management operations, been awarded a three-year contract with a municipal entity in South Africa.",
-        "The value of the contract amounts to SEK 71 million.",
-        "Invoicing will take place on a monthly basis throughout the contract term, with 30-day payment terms, commencing in December 2026.",
-        "“This agreement strengthens our position within the public sector and contributes to long-term, recurring revenue for the Group,” says Ashley de Klerk, Chief Operating Officer of White Pearl Technology Group AB.",
-        "Attachments WPTG secures three-year contract valued at SEK 71 million Källa MFN"
+        "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
+        "Avtalsvärdet uppgår till 71 MSEK.",
+        "Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN"
       ],
       "contract_evidence": [
-        "WPTG secures three-year contract valued at SEK 71 million 2026-12-04 16:50:00 White Pearl Technology Group AB (publ) (“WPTG” or the “Company”) has, within the scope of the Group’s system development and application management operations, been awarded a three-year contract with a municipal entity in South Africa.",
-        "The agreement covers support for the client’s application systems over a three-year period.",
-        "Attachments WPTG secures three-year contract valued at SEK 71 million Källa MFN"
+        "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
+        "Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN"
       ],
       "analysis_version": "3.0",
       "annualized_revenue_ratio_pct": 3.76,
@@ -21153,7 +21281,8 @@
         "leveranstid och risk": 10
       },
       "economic_evidence": [
-        "“This agreement strengthens our position within the public sector and contributes to long-term, recurring revenue for the Group,” says Ashley de Klerk, Chief Operating Officer of White Pearl Technology Group AB."
+        "WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK 2026-12-04 16:50:00 White Pearl Technology Group AB har inom ramen för koncernens verksamhet av systemutveckling och applikationsförvaltning tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika.",
+        "Bifogade filer WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK Källa MFN"
       ],
       "news_type": "Order",
       "news_score": 54,
@@ -21243,7 +21372,8 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {},
+    "superseded_by": "NEWS:595e4b8953fa2faa4ed7a29e"
   },
   "NEWS:3cdd200819c39a6c8ba43b18": {
     "first_seen": "2026-12-05T08:21:57.569656+00:00",
@@ -21257,8 +21387,18 @@
       "published": "2026-12-04 15:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3cdd200819c39a6c8ba43b18",
-      "detected_at": "2026-12-05T08:21:28.337216+00:00",
-      "event_key": "event:0b1d7d8f5cbe66fb79ecaf87979b3b06",
+      "detected_at": "2026-12-05T08:26:34.268740+00:00",
+      "variants": [
+        {
+          "id": "NEWS:3cdd200819c39a6c8ba43b18",
+          "title": "Fluicell bjuder in till digital bolagspresentation och Q&A den 11 december",
+          "url": "https://mfn.se/a/fluicell/fluicell-bjuder-in-till-digital-bolagspresentation-och-qanda-den-11-december",
+          "published": "2026-12-04 15:10:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:5ad3567c977df7cd011d8e2dbf8ff074",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -21311,8 +21451,25 @@
       "published": "2026-12-04 15:02:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9b5b87c2bcfe4c7a1d0894ea",
-      "detected_at": "2026-12-05T08:21:28.359081+00:00",
-      "event_key": "event:757d11b59487244d6cde37837367af10",
+      "detected_at": "2026-12-05T08:26:34.290155+00:00",
+      "variants": [
+        {
+          "id": "NEWS:9b5b87c2bcfe4c7a1d0894ea",
+          "title": "KALLELSE TILL EXTRA BOLAGSSTÄMMA I ORTELIUS INTERNATIONAL AB (PUBL)",
+          "url": "https://mfn.se/a/ortelius/kallelse-till-extra-bolagsstamma-i-ortelius-international-ab-publ-2",
+          "published": "2026-12-04 15:02:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:8bd80396cdf604a6c921c9a7",
+          "title": "NOTICE OF EXTRAORDINARY GENERAL MEETING IN ORTELIUS INTERNATIONAL AB (PUBL)",
+          "url": "https://mfn.se/a/ortelius/notice-of-extraordinary-general-meeting-in-ortelius-international-ab-publ-4",
+          "published": "2026-12-04 15:02:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:f825c07df80e0d9032c59b4226f66943",
       "direction": "Neutral",
       "importance": "Låg eller osäker",
       "economic_case": "Administrativ information.",
@@ -21375,8 +21532,18 @@
       "published": "2026-12-04 15:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:66e4f90fe5cca2fb59fbe736",
-      "detected_at": "2026-12-05T08:21:28.370446+00:00",
-      "event_key": "event:f56a8765a548833290c19714235b85be",
+      "detected_at": "2026-12-05T08:26:34.301348+00:00",
+      "variants": [
+        {
+          "id": "NEWS:66e4f90fe5cca2fb59fbe736",
+          "title": "Byggmästare Anders J Ahlström Holding AB (publ): Byggmästaren aktiverar nytt återköpsprogram",
+          "url": "https://mfn.se/a/byggmastare-anders-j-ahlstrom-holding/byggmastare-anders-j-ahlstrom-holding-ab-publ-byggmastaren-aktiverar-nytt-aterkopsprogram",
+          "published": "2026-12-04 15:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:065d68c2d85dc1e09ddfb87cf3d0b5ee",
       "direction": "Osäker",
       "importance": "Låg eller osäker",
       "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
@@ -21397,7 +21564,7 @@
       "article_chars": 1853,
       "company_profile": {
         "totalRevenue": 15070000,
-        "marketCap": 1291826176,
+        "marketCap": 1305722496,
         "operatingMargins": -0.57432,
         "totalCash": 30255000,
         "totalDebt": 1951000,
@@ -21439,8 +21606,18 @@
       "published": "2026-12-04 14:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3b60f90a82f447273afa6c6f",
-      "detected_at": "2026-12-05T08:21:28.389603+00:00",
-      "event_key": "event:0b24bc175cb08817a32ead0fd0013eb8",
+      "detected_at": "2026-12-05T08:26:34.320458+00:00",
+      "variants": [
+        {
+          "id": "NEWS:3b60f90a82f447273afa6c6f",
+          "title": "BeammWave: Customers inching closer",
+          "url": "https://mfn.se/a/redeye/beammwave-customers-inching-closer",
+          "published": "2026-12-04 14:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:25d56a59d90cc2a865d57587f84da063",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -21493,8 +21670,18 @@
       "published": "2026-12-04 14:26:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:be36676061b6c7b9369c6738",
-      "detected_at": "2026-12-05T08:21:28.117723+00:00",
-      "event_key": "event:6f875737ef08b9b8175decf44d5cbd21",
+      "detected_at": "2026-12-05T08:26:33.782034+00:00",
+      "variants": [
+        {
+          "id": "NEWS:be36676061b6c7b9369c6738",
+          "title": "Neem’s Hill appoints Suzanne Karlsson as interim Group CFO",
+          "url": "https://news.cision.com/neem-s-hill-ab/r/neem-s-hill-appoints-suzanne-karlsson-as-interim-group-cfo,c4433141",
+          "published": "2026-12-04 14:26:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:ffbc8a6fde7af208cdd0a788e35481bd",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -21545,32 +21732,49 @@
       "kind": "NYHET-VAKTA",
       "category": "ORDER/AVTAL – GRANSKA",
       "company": "Ortivus",
-      "title": "Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5",
+      "title": "Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5",
       "description": "",
-      "url": "https://mfn.se/a/ortivus/ortivus-awarded-contract-by-region-dalarna-for-next-generation-patient-monitoring-mobimed-5",
+      "url": "https://mfn.se/a/ortivus/ortivus-tilldelas-kontrakt-av-region-dalarna-for-nasta-generations-patientmonitorering-samt-mobimed-5",
       "published": "2026-12-04 14:20:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7e035eb74ecc55009e44a4fe",
-      "detected_at": "2026-12-05T08:21:28.436727+00:00",
-      "event_key": "event:a9269028f4dc75d0b95625fdfa51ed1e",
+      "detected_at": "2026-12-05T08:26:34.371963+00:00",
+      "variants": [
+        {
+          "id": "NEWS:8c286fdcd0f96c6093c66254",
+          "title": "Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5",
+          "url": "https://mfn.se/a/ortivus/ortivus-tilldelas-kontrakt-av-region-dalarna-for-nasta-generations-patientmonitorering-samt-mobimed-5",
+          "published": "2026-12-04 14:20:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:7e035eb74ecc55009e44a4fe",
+          "title": "Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5",
+          "url": "https://mfn.se/a/ortivus/ortivus-awarded-contract-by-region-dalarna-for-next-generation-patient-monitoring-mobimed-5",
+          "published": "2026-12-04 14:20:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:78b5b8522bba92923e26a5d4a1308e51",
       "direction": "Positiv",
       "importance": "Medel",
       "economic_case": "En bindande order kan öka framtida intäkter.",
-      "risk": "Kontrollera marginal, leveranstid och bindande villkor. Avtalstid 4 år; genomsnittlig årlig storlek cirka 0.00 % av årsomsättningen, inte en intäktsprognos.",
+      "risk": "Kontrollera marginal, leveranstid och bindande villkor. Avtalstid 4 år; genomsnittlig årlig storlek cirka 0.00 % av årsomsättningen, inte en intäktsprognos. Inga tydliga ekonomiska avtalsuppgifter identifierades.",
       "article_status": "ok",
-      "article_text": "Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5 2026-12-04 15:20:00 Ortivus has been awarded a contract by Region Dalarna covering new hardware, an upgrade to the MobiMed 5 software and an expansion with MobiMed Pocket. Region Dalarna has used Ortivus' MobiMed Monitor for several years. The estimated order value amounts to approximately SEK 9.3 million, based on a four-year contract term excluding options, with the possibility of extending the contract term to a total of eight years. The contract covers 40 patient monitoring units, with an option for additional units. It also enables future generational upgrades of the equipment and includes options for service, support, additional integrations and functionality. If the options are exercised, the total order value may increase. The MobiMed 5 software supports assessment and handover MobiMed 5 offers a refreshed user interface with an improved monitor view and enhanced trend presentation. Vital signs and ECG readings are displayed in real time, enabling both ambulance personnel and receiving healthcare staff to monitor the patient's condition and track changes during ongoing care. This overview can thereby support assessment of the patient's condition and the choice of level of care. At handover, it can also make it easier to quickly understand how the course of care has progressed. MobiMed Pocket extends support beyond the ambulance MobiMed Pocket provides healthcare professionals outside the ambulance with mobile, real-time access to ECG and vital signs, enabling remote monitoring of the patient's condition based on shared, up-to-date clinical information. With secure chat and alert functions, Pocket can facilitate communication between ambulance personnel and receiving healthcare professionals. This shared clinical picture can contribute to earlier, joint decisions on destination and level of care, based on the patient's medical needs. At the same time, the receiving unit can access the same information to prepare assessment and care prior to the patient's arrival. \"We are very proud that Region Dalarna has chosen MobiMed 5 and MobiMed Pocket, and thereby the next generation of patient monitoring for its ambulance service. The combination enables a more mobile way of working, closer to the patient, creating the conditions for more efficient workflows, enhanced patient safety and stronger collaboration with receiving healthcare teams. Furthermore, the investment future-proofs the region's medical technology platform and allows the solution to evolve in line with operational needs. We greatly value their continued trust and look forward to developing the future of prehospital care together,\" says Elias Obaid, CCO at Ortivus. The award decision does not mean that a contract has been entered into, and no contractual obligations are yet in effect. As only one tender was received, no standstill period applies, and the contract may therefore be signed immediately. Contacts For further information, please contact Gustaf Nordenhök, CEO Phone +46 8 446 45 00 About Ortivus Ortivus has extensive experience in mobile communication solutions and a unique understanding of clinical healthcare. We develop interactive and user-friendly solutions that support diagnostics, increase efficiency, and deliver long-term cost savings for healthcare providers. By integrating our solutions with electronic health records, dispatch systems, and national registries, we ensure fast and secure information management, a crucial factor in creating a more integrated care process. Our solutions save valuable time for healthcare professionals, optimise resource use, and reduce the need for avoidable patient transports, resulting in more cost-effective and patient-centred care. With our combination of advanced technology and deep clinical expertise, we support our customers in meeting the healthcare challenges of today and tomorrow. Ortivus Class A and Class B shares are listed on the NASDAQ First North Growth Market and the company’s Certified Adviser is FNCA Sweden AB. Read more about our solutions at www.ortivus.com This information is information that Ortivus is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, at 2026-12-04 15:20 CET. Attachments Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5 Källa MFN",
+      "article_text": "Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5 2026-12-04 15:20:00 Ortivus har tilldelats kontrakt av Region Dalarna avseende ny hårdvara, uppgradering till mjukvaran MobiMed 5 samt utökning med MobiMed Pocket. Region Dalarna har använt Ortivus MobiMed Monitor i flera år. Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år. Kontraktet omfattar 40 patientövervakningsenheter, med option på ytterligare enheter. Det möjliggör även framtida generationsväxling av utrustningen och omfattar optioner för service, support, ytterligare integrationer och funktionalitet. Om optionerna nyttjas kan det totala ordervärdet öka. Mjukvaran MobiMed 5 stödjer bedömning och överrapportering MobiMed 5 erbjuder ett förnyat användargränssnitt med förbättrad monitorvy och tydligare trendpresentation. Vitalparametrar och EKG visas i realtid, vilket gör det möjligt för både ambulanspersonal och mottagande vårdpersonal att följa patientens tillstånd och förändringar under pågående vårdinsats. Denna överblick kan därmed stödja bedömningen av patientens tillstånd och valet av vårdnivå. Vid överrapportering kan det även bli lättare att snabbt sätta sig in i hur vårdförloppet har utvecklats. MobiMed Pocket förlänger stödet utanför ambulansen MobiMed Pocket ger vårdpersonal utanför ambulansen mobil tillgång till EKG och vitalparametrar i realtid, vilket gör det möjligt att följa patientens tillstånd på distans utifrån ett gemensamt, aktuellt medicinskt underlag. Med säker chatt och larmfunktioner kan Pocket underlätta kommunikationen mellan ambulanspersonal och mottagande vårdpersonal. Det gemensamma underlaget kan bidra till tidigare, gemensamma beslut om destination och vårdnivå, utifrån patientens medicinska behov. Mottagande enhet kan samtidigt ta del av samma information för att förbereda bedömning och omhändertagande innan patienten anländer. \"Vi är mycket stolta över att Region Dalarna har valt MobiMed 5 och MobiMed Pocket, och därmed nästa generations patientmonitorering för sin ambulanssjukvård. Kombinationen gör det möjligt att arbeta mer mobilt och patientnära, vilket ger förutsättningar för effektivare arbetsflöden, ökad patientsäkerhet och ett stärkt samarbete med den mottagande vården. Investeringen framtidssäkrar dessutom regionens medicintekniska plattform och låter lösningen utvecklas i takt med verksamhetens behov. Vi är mycket glada över det fortsatta förtroendet och ser fram emot att tillsammans utveckla framtidens prehospitala vård\" , säger Elias Obaid, CCO på Ortivus. Tilldelningsbeslutet innebär inte att något avtal har ingåtts, och några avtalsförpliktelser gäller ännu inte. Eftersom endast ett anbud inkom tillämpas ingen avtalsspärr, och avtal kan därmed tecknas omgående. Kontakter För ytterligare information, kontakta gärna Gustaf Nordenhök, CEO Telefon 08 446 45 00 Om Ortivus Ortivus har lång erfarenhet av mobila kommunikationslösningar och en unik förståelse för den kliniska sjukvården. Vi utvecklar interaktiva och användarvänliga lösningar som underlättar diagnostisering, ökar effektiviteten och skapar långsiktiga besparingar för vården. Genom att integrera våra lösningar med journalsystem, utryckningssystem och nationella register säkerställer vi snabb och säker informationshantering, en avgörande faktor för en mer sammanhållen vårdprocess. Våra lösningar frigör tid för vårdpersonal, optimerar resursanvändningen och minskar behovet av onödiga transporter, vilket resulterar i en mer kostnadseffektiv och patientfokuserad vård. Med vår kombination av avancerad teknik och djup klinisk expertis hjälper vi våra kunder att möta både dagens och morgondagens vårdutmaningar. Ortivus A- och B-aktier är noterade på NASDAQ First North Growth Market och bolagets Certified Adviser är FNCA Sweden AB. Läs mer om våra lösningar på https://ortivus.com/sv/ Denna information är sådan information som Ortivus är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-12-04 15:20 CET. Bifogade filer Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5 Källa MFN",
       "article_facts": {
         "excerpts": [
-          "Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5 2026-12-04 15:20:00 Ortivus has been awarded a contract by Region Dalarna covering new hardware, an upgrade to the MobiMed 5 software and an expansion with MobiMed Pocket.",
-          "The estimated order value amounts to approximately SEK 9.3 million, based on a four-year contract term excluding options, with the possibility of extending the contract term to a total of eight years.",
-          "The contract covers 40 patient monitoring units, with an option for additional units.",
-          "If the options are exercised, the total order value may increase."
+          "Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5 2026-12-04 15:20:00 Ortivus har tilldelats kontrakt av Region Dalarna avseende ny hårdvara, uppgradering till mjukvaran MobiMed 5 samt utökning med MobiMed Pocket.",
+          "Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år.",
+          "Ortivus A- och B-aktier är noterade på NASDAQ First North Growth Market och bolagets Certified Adviser är FNCA Sweden AB.",
+          "Bifogade filer Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5 Källa MFN"
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Nyhetstyp: Order. En bindande order kan öka framtida intäkter. Ekonomiskt underlag ur originaltexten: The estimated order value amounts to approximately SEK 9.3 million, based on a four-year contract term excluding options, with the possibility of extending the contract term to a total of eight years.",
+      "summary_sv": "Nyhetstyp: Order. En bindande order kan öka framtida intäkter.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 4512,
+      "article_chars": 4333,
       "company_profile": {
         "totalRevenue": 76401000,
         "marketCap": 115199416,
@@ -21587,17 +21791,11 @@
       },
       "order_comparison": null,
       "analysis_evidence": [
-        "Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5 2026-12-04 15:20:00 Ortivus has been awarded a contract by Region Dalarna covering new hardware, an upgrade to the MobiMed 5 software and an expansion with MobiMed Pocket.",
-        "The estimated order value amounts to approximately SEK 9.3 million, based on a four-year contract term excluding options, with the possibility of extending the contract term to a total of eight years.",
-        "The contract covers 40 patient monitoring units, with an option for additional units.",
-        "If the options are exercised, the total order value may increase.",
-        "The award decision does not mean that a contract has been entered into, and no contractual obligations are yet in effect.",
-        "As only one tender was received, no standstill period applies, and the contract may therefore be signed immediately.",
-        "Attachments Ortivus awarded contract by Region Dalarna for next-generation patient monitoring, MobiMed 5 Källa MFN"
+        "Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år."
       ],
       "contract_evidence": [
-        "Region Dalarna has used Ortivus' MobiMed Monitor for several years.",
-        "The estimated order value amounts to approximately SEK 9.3 million, based on a four-year contract term excluding options, with the possibility of extending the contract term to a total of eight years."
+        "Region Dalarna har använt Ortivus MobiMed Monitor i flera år.",
+        "Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år."
       ],
       "analysis_version": "3.0",
       "annualized_revenue_ratio_pct": 0.0,
@@ -21608,10 +21806,7 @@
         "strategisk betydelse": 5,
         "leveranstid och risk": 10
       },
-      "economic_evidence": [
-        "The estimated order value amounts to approximately SEK 9.3 million, based on a four-year contract term excluding options, with the possibility of extending the contract term to a total of eight years.",
-        "If the options are exercised, the total order value may increase."
-      ],
+      "economic_evidence": [],
       "news_type": "Order",
       "news_score": 50,
       "confidence": "Medel",
@@ -21692,40 +21887,56 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {},
+    "superseded_by": "NEWS:7e035eb74ecc55009e44a4fe"
   },
   "NEWS:cf5b9befb1961b9097cf3d44": {
     "first_seen": "2026-12-05T08:21:57.569656+00:00",
     "item": {
       "kind": "NYHET-VAKTA",
-      "category": "ORDER/AVTAL – GRANSKA",
+      "category": "BOLAGSNYHET – GRANSKA",
       "company": "Calviks",
-      "title": "Calviks completes the acquisition of Safe Bemanning AS",
+      "title": "Calviks slutför förvärvet av Safe Bemanning AS",
       "description": "",
-      "url": "https://mfn.se/a/calviks/calviks-completes-the-acquisition-of-safe-bemanning-as",
+      "url": "https://mfn.se/a/calviks/calviks-slutfor-forvarvet-av-safe-bemanning-as",
       "published": "2026-12-04 13:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cf5b9befb1961b9097cf3d44",
-      "detected_at": "2026-12-05T08:21:28.456278+00:00",
-      "event_key": "event:24c3f6f44bf860d1e01540f968cb090f",
+      "detected_at": "2026-12-05T08:26:34.391453+00:00",
+      "variants": [
+        {
+          "id": "NEWS:846c084974596e829cdfe69d",
+          "title": "Calviks slutför förvärvet av Safe Bemanning AS",
+          "url": "https://mfn.se/a/calviks/calviks-slutfor-forvarvet-av-safe-bemanning-as",
+          "published": "2026-12-04 13:55:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:cf5b9befb1961b9097cf3d44",
+          "title": "Calviks completes the acquisition of Safe Bemanning AS",
+          "url": "https://mfn.se/a/calviks/calviks-completes-the-acquisition-of-safe-bemanning-as",
+          "published": "2026-12-04 13:55:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:814dcf2484c50a2e86922402df657b1f",
       "direction": "Blandad",
       "importance": "Medel",
       "economic_case": "Förvärv kan öka intäkter men även skulder och integrationsrisk.",
       "risk": "Kontrollera köpeskilling och finansiering.",
       "article_status": "ok",
-      "article_text": "Calviks completes the acquisition of Safe Bemanning AS 2026-12-04 14:55:00 Calviks AB (publ) (“Calviks” or the “Company”) has today closed the purchase of the shares in the Norwegian company Safe Bemanning AS (“Safe Bemanning”), thereby completing the acquisition. On 30 September 2026, Calviks announced that it had entered into a binding share purchase agreement to acquire 70 percent of the shares in Safe Bemanning, a Norwegian staffing company with specialist expertise in construction, industry, logistics, and engineering. The acquisition is a further step in the Company’s strategy to build the Norwegian investment platform Norvika through acquisitions of entrepreneur-led specialist companies with strong market positions. Safe Bemanning has an established position in recruitment and staffing for the construction, industrial, and logistics sectors, and is expected to generate revenue of approximately NOK 150 million in 2026, with EBIT of approximately NOK 12 million. Following completion of the acquisition, the focus will be on integration into Norvika and increased collaboration and exchange of experience with the Group’s other Norwegian operations. The acquisition will not result in any changes to Safe Bemanning’s day-to-day operations. All conditions for the transaction, including financing, have been satisfied, and Safe Bemanning is now part of Calviks’s Norwegian investment platform Norvika. At closing, 80 percent of the initial purchase price for the acquired stake, corresponding to approximately NOK 31.0 million, was paid in cash. In addition, up to three additional purchase prices may be payable based on the company’s earnings performance after closing. Today’s closing marks the formal completion of the transaction. The acquisition has had economic effect for Calviks as of 1 October 2026 “With Safe Bemanning, Norvika gains a strong position in construction, industry, and logistics, sectors where demand for qualified staffing continues to grow. We are adding a well-run business with a strong brand and close customer relationships. The entrepreneurs continuing as co-owners is an important part of our model, and we look forward to developing the company further together with management and employees,” says Viktor Rönn, CEO of Calviks. Attachments Calviks completes the acquisition of Safe Bemanning AS Källa MFN",
+      "article_text": "Calviks slutför förvärvet av Safe Bemanning AS 2026-12-04 14:55:00 Calviks AB (publ) (”Calviks” eller ”Bolaget”) har idag tillträtt aktierna i det norska bolaget Safe Bemanning AS (”Safe Bemanning”) och slutför därmed förvärvet. Den 30 september 2026 offentliggjorde Calviks att Bolaget ingått bindande aktieöverlåtelseavtal om att förvärva 70 procent av aktierna i Safe Bemanning, ett norskt bemanningsföretag med specialistkompetens inom bygg, industri, logistik och ingenjörsverksamhet. Förvärvet är ytterligare ett steg i Bolagets strategi att bygga den norska investeringsplattformen Norvika genom förvärv av entreprenörsledda specialistbolag med starka marknadspositioner. Safe Bemanning har en etablerad position inom rekrytering och bemanning till bygg-, industri- och logistiksektorn och förväntas under 2026 omsätta cirka 150 miljoner norska kronor med ett EBIT om cirka 12 miljoner norska kronor. Efter genomförandet av förvärvet kommer fokus att ligga på integration i Norvika samt ökat samarbete och erfarenhetsutbyte med koncernens övriga norska verksamheter. Förvärvet medför inga förändringar i Safe Bemannings löpande operativa verksamhet. Samtliga villkor för transaktionen, inklusive finansiering, har uppfyllts och Safe Bemanning ingår nu i Calviks norska investeringsplattform Norvika. Vid tillträdet erlades 80 procent av den initiala köpeskillingen för den förvärvade andelen, motsvarande cirka 31,0 miljoner norska kronor, kontant. Därutöver kan upp till tre tilläggsköpeskillingar utgå, baserade på bolagets resultatutveckling efter tillträdet. Dagens tillträde markerar det formella slutförandet av transaktionen. Calviks har ekonomiskt tillträde av bolaget per 1 oktober 2026. ”Med Safe Bemanning får Norvika en stark position inom bygg, industri och logistik, sektorer där efterfrågan på kvalificerad bemanning fortsätter att växa. Vi tillför ett välskött bolag med ett starkt varumärke och nära kundrelationer. Att entreprenörerna fortsätter som delägare är en viktig del av vår modell, och vi ser fram emot att utveckla bolaget vidare tillsammans med ledning och medarbetare”, säger Viktor Rönn, VD för Calviks. Bifogade filer Calviks slutför förvärvet av Safe Bemanning AS Källa MFN",
       "article_facts": {
         "excerpts": [
-          "Calviks completes the acquisition of Safe Bemanning AS 2026-12-04 14:55:00 Calviks AB (publ) (“Calviks” or the “Company”) has today closed the purchase of the shares in the Norwegian company Safe Bemanning AS (“Safe Bemanning”), thereby completing the acquisition.",
-          "On 30 September 2026, Calviks announced that it had entered into a binding share purchase agreement to acquire 70 percent of the shares in Safe Bemanning, a Norwegian staffing company with specialist expertise in construction, industry, logistics, and engineering.",
-          "Safe Bemanning has an established position in recruitment and staffing for the construction, industrial, and logistics sectors, and is expected to generate revenue of approximately NOK 150 million in 2026, with EBIT of approximately NOK 12 million.",
-          "At closing, 80 percent of the initial purchase price for the acquired stake, corresponding to approximately NOK 31.0 million, was paid in cash."
+          "Safe Bemanning har en etablerad position inom rekrytering och bemanning till bygg-, industri- och logistiksektorn och förväntas under 2026 omsätta cirka 150 miljoner norska kronor med ett EBIT om cirka 12 miljoner norska kronor.",
+          "Vid tillträdet erlades 80 procent av den initiala köpeskillingen för den förvärvade andelen, motsvarande cirka 31,0 miljoner norska kronor, kontant."
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: Safe Bemanning has an established position in recruitment and staffing for the construction, industrial, and logistics sectors, and is expected to generate revenue of approximately NOK 150 million in 2026, with EBIT of approximately NOK 12 million.",
+      "summary_sv": "Nyhetstyp: Förvärv. Förvärv kan öka intäkter men även skulder och integrationsrisk. Ekonomiskt underlag ur originaltexten: Samtliga villkor för transaktionen, inklusive finansiering, har uppfyllts och Safe Bemanning ingår nu i Calviks norska investeringsplattform Norvika.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2356,
+      "article_chars": 2213,
       "company_profile": {
         "totalRevenue": 2161448960,
         "marketCap": 441409728,
@@ -21742,14 +21953,13 @@
       },
       "order_comparison": null,
       "analysis_evidence": [
-        "Safe Bemanning has an established position in recruitment and staffing for the construction, industrial, and logistics sectors, and is expected to generate revenue of approximately NOK 150 million in 2026, with EBIT of approximately NOK 12 million.",
-        "At closing, 80 percent of the initial purchase price for the acquired stake, corresponding to approximately NOK 31.0 million, was paid in cash."
+        "Safe Bemanning har en etablerad position inom rekrytering och bemanning till bygg-, industri- och logistiksektorn och förväntas under 2026 omsätta cirka 150 miljoner norska kronor med ett EBIT om cirka 12 miljoner norska kronor.",
+        "Vid tillträdet erlades 80 procent av den initiala köpeskillingen för den förvärvade andelen, motsvarande cirka 31,0 miljoner norska kronor, kontant."
       ],
       "contract_evidence": [],
       "analysis_version": "3.0",
       "economic_evidence": [
-        "Safe Bemanning has an established position in recruitment and staffing for the construction, industrial, and logistics sectors, and is expected to generate revenue of approximately NOK 150 million in 2026, with EBIT of approximately NOK 12 million.",
-        "All conditions for the transaction, including financing, have been satisfied, and Safe Bemanning is now part of Calviks’s Norwegian investment platform Norvika."
+        "Samtliga villkor för transaktionen, inklusive finansiering, har uppfyllts och Safe Bemanning ingår nu i Calviks norska investeringsplattform Norvika."
       ],
       "news_type": "Förvärv",
       "news_score": 60,
@@ -21821,7 +22031,8 @@
       "analysis_signal": "AVVAKTA",
       "ai_status": "Regelbaserad analys – betald AI avstängd"
     },
-    "observations": {}
+    "observations": {},
+    "superseded_by": "NEWS:cf5b9befb1961b9097cf3d44"
   },
   "NEWS:71ba69bd37f3af59e2acf6e4": {
     "first_seen": "2026-12-05T08:21:57.569656+00:00",
@@ -21835,8 +22046,18 @@
       "published": "2026-12-04 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:71ba69bd37f3af59e2acf6e4",
-      "detected_at": "2026-12-05T08:21:28.493178+00:00",
-      "event_key": "event:3507ec744fa4e835b1b91fac8210ed9f",
+      "detected_at": "2026-12-05T08:26:34.421458+00:00",
+      "variants": [
+        {
+          "id": "NEWS:71ba69bd37f3af59e2acf6e4",
+          "title": "Gigasun förlänger löptiden för obligationslånet SOLT4",
+          "url": "https://mfn.se/a/gigasun/gigasun-forlanger-loptiden-for-obligationslanet-solt4",
+          "published": "2026-12-04 13:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:dccb5e446a795ab9f424ffb5e9485d4e",
       "direction": "Oklar",
       "importance": "Ej fastställd",
       "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
@@ -21893,8 +22114,18 @@
       "published": "2026-12-04 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a7e6f029079faca79d8c2896",
-      "detected_at": "2026-12-05T08:21:28.505925+00:00",
-      "event_key": "event:dfc0f351d52ed8f2eb5dbe61f0222dce",
+      "detected_at": "2026-12-05T08:26:34.433870+00:00",
+      "variants": [
+        {
+          "id": "NEWS:a7e6f029079faca79d8c2896",
+          "title": "Gigasun extends the maturity of its SOLT4 bond",
+          "url": "https://mfn.se/a/gigasun/gigasun-extends-the-maturity-of-its-solt4-bond",
+          "published": "2026-12-04 13:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:f0b11156ede494d1efb9cb33832c7ad8",
       "direction": "Osäker",
       "importance": "Låg eller osäker",
       "economic_case": "Kapitaltillskott kan stärka likviditeten men späda ut ägandet.",
@@ -21958,8 +22189,18 @@
       "published": "2026-12-04 09:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2fe0241b75b81e615ef0b739",
-      "detected_at": "2026-12-05T08:21:27.785574+00:00",
-      "event_key": "event:eaa85fdd8a054b910e2b88a1909d8599",
+      "detected_at": "2026-12-05T08:26:33.619715+00:00",
+      "variants": [
+        {
+          "id": "NEWS:2fe0241b75b81e615ef0b739",
+          "title": "Enorama Pharma: KOMMUNIKÉ FRÅN EXTRA BOLAGSSTÄMMA, TILLIKA ANDRA KONTROLLSTÄMMA, I ENORAMA PHARMA AB (PUBL)",
+          "url": "https://news.cision.com/se/enorama-pharma/r/enorama-pharma--kommunike-fran-extra-bolagsstamma--tillika-andra-kontrollstamma--i-enorama-pharma-ab,c4432987",
+          "published": "2026-12-04 09:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:25e4a9c13b82b65246d17bdf7158ae2b",
       "direction": "Neutral",
       "importance": "Låg eller osäker",
       "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
@@ -22019,8 +22260,18 @@
       "published": "2026-12-04 09:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0f511f18bd1f793fa41599b6",
-      "detected_at": "2026-12-05T08:21:27.867861+00:00",
-      "event_key": "event:5a30403c313d29262b4b43edcdcbe615",
+      "detected_at": "2026-12-05T08:26:33.930459+00:00",
+      "variants": [
+        {
+          "id": "NEWS:0f511f18bd1f793fa41599b6",
+          "title": "Enorama Pharma: BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING, AND SECOND MEETING FOR LIQUIDATION PURPOSES, IN ENORAMA PHARMA AB (PUBL)",
+          "url": "https://news.cision.com/enorama-pharma/r/enorama-pharma--bulletin-from-the-extraordinary-general-meeting--and-second-meeting-for-liquidation-,c4432988",
+          "published": "2026-12-04 09:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:fc9e47daf68cdf2facf6489180c81efe",
       "direction": "Neutral",
       "importance": "Låg eller osäker",
       "economic_case": "Administrativ nyhet; besluten kan dock ha ekonomisk betydelse.",
@@ -22060,6 +22311,77 @@
       "economic_evidence": [],
       "news_type": "Bolagsstämma",
       "news_score": 15,
+      "confidence": "Medel",
+      "surprise": "Ej bedömd – historik och konsensus saknas",
+      "analysis_signal": "AVVAKTA",
+      "ai_status": "Regelbaserad analys – betald AI avstängd"
+    },
+    "observations": {}
+  },
+  "NEWS:9de0dc977a6aa725916ced1e": {
+    "first_seen": "2026-12-05T08:27:06.229545+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Gentoo Media",
+      "title": "Gentoo Media - Notification of trade",
+      "description": "MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 29 000 shares in Gentoo Media at an average price of SEK 3.876917 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 802 732 shares, representing 16,93% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 245 758 shares. For further information, please contact: Sebastian Mortensen, Investor Relations,",
+      "url": "https://news.cision.com/gentoo-media-inc/r/gentoo-media---notification-of-trade,c4433161",
+      "published": "2026-12-04 14:52:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:9de0dc977a6aa725916ced1e",
+      "detected_at": "2026-12-05T08:26:33.729875+00:00",
+      "variants": [
+        {
+          "id": "NEWS:9de0dc977a6aa725916ced1e",
+          "title": "Gentoo Media - Notification of trade",
+          "url": "https://news.cision.com/gentoo-media-inc/r/gentoo-media---notification-of-trade,c4433161",
+          "published": "2026-12-04 14:52:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:ad5f796bb7138297cb9c59982c22ddf4",
+      "direction": "Oklar",
+      "importance": "Låg eller osäker",
+      "economic_case": "En insynsaffär förändrar normalt inte bolagets intäkter direkt.",
+      "risk": "Kontrollera köpare, säljare, belopp och transaktionstyp.",
+      "article_status": "ok",
+      "article_text": "Gentoo Media - Notification of trade Fri, Dec 04, 2026 15:52 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 29 000 shares in Gentoo Media at an average price of SEK 3.876917 per share. Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 802 732 shares, representing 16,93% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 245 758 shares. For further information, please contact: Sebastian Mortensen, Investor Relations, sebastian.mortensen@g2m.com About Gentoo Media Gentoo Media is a leading iGaming affiliate connecting operators with high-value players through premium lead generation and compliance solutions. Its portfolio includes AskGamblers, Time2Play, CasinoTopsOnline, WSN and Casinomeister—sites trusted by millions worldwide. Gentoo Media Inc. is listed on Nasdaq Stockholm under the ticker G2M. Visit www.gentoomedia.com to learn more. This information is disclosed pursuant to Article 19 of Regulation (EU) No 596/2014 (the Market Abuse Regulation) and Chapter 4 of the Swedish Financial Instruments Trading Act.",
+      "article_facts": {
+        "excerpts": [
+          "Gentoo Media - Notification of trade Fri, Dec 04, 2026 15:52 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 29 000 shares in Gentoo Media at an average price of SEK 3.876917 per share.",
+          "Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 802 732 shares, representing 16,93% of the total outstanding shares and voting rights in Gentoo Media Inc.",
+          "Total holdings by close associates of Mateusz Juroszek now stand at 29 245 758 shares."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Insynsanmälan: texten indikerar aktieköp. Kontrollera originalet. En insynsaffär påverkar normalt inte bolagets intäkter direkt.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1273,
+      "company_profile": {
+        "totalRevenue": 93259000,
+        "marketCap": 969233600,
+        "operatingMargins": 0.34397,
+        "totalCash": 2130000,
+        "totalDebt": 110877000,
+        "industry": "Gambling",
+        "financialCurrency": "EUR",
+        "currency": "SEK",
+        "longName": "Gentoo Media Inc.",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/G2M.ST/",
+        "symbol": "G2M.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Gentoo Media - Notification of trade Fri, Dec 04, 2026 15:52 CET Report this content MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 29 000 shares in Gentoo Media at an average price of SEK 3.876917 per share."
+      ],
+      "contract_evidence": [],
+      "analysis_version": "3.0",
+      "economic_evidence": [],
+      "news_type": "Insynsaffär",
+      "news_score": 25,
       "confidence": "Medel",
       "surprise": "Ej bedömd – historik och konsensus saknas",
       "analysis_signal": "AVVAKTA",

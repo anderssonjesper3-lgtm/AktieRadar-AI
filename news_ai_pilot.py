@@ -222,17 +222,26 @@ def _event_tokens(item):
         (r'\b(?:förlänger|extends)\b', ' extend '),
         (r'\b(?:löptiden|maturity)\b', ' maturity '),
         (r'\b(?:obligationslånet|bond)\b', ' bond '),
-        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by)\b', ' '),
+        (r'\b(?:provides information|informerar)\b', ' inform '),
+        (r'\b(?:annual general meeting|årsstämma)\b', ' annualmeeting '),
+        (r'\b(?:nomination committee|valberedning)\b', ' nominationcommittee '),
+        (r'\b(?:year[- ]end report|bokslutskommuniké)\b', ' yearendreport '),
+        (r'\b(?:determined subscription price for shares subscribed for through the exercise of|fastställd teckningskurs för teckning av aktier med stöd av)\b', ' subscriptionprice exercise '),
+        (r'\b(?:second meeting for liquidation purposes|andra kontrollstämma)\b', ' secondliquidationmeeting '),
+        (r'\b(?:bulletin|kommuniké)\b', ' bulletin '),
+        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika)\b', ' '),
     ]
     for pattern, replacement in rules:
         title = re.sub(pattern, replacement, title)
-    return ' '.join(sorted(re.findall(r'\w+', title)))
+    # Keep decimals intact: 1.2 and 2.1 must not become the same bag of tokens.
+    title = re.sub(r'(?<=\d),(?=\d)', '.', title)
+    return ' '.join(sorted(re.findall(r'\d+(?:\.\d+)?|[^\W\d_]+', title)))
 
 
 def _identity_sensitive(item):
     # Recurring notices can have identical headlines, even at the same minute.
     # Do not infer identity without a shared original document.
-    return bool(re.search(r'notification of trade|insyns(?:handel|transaktion)|managers.? transactions|pdmr|flaggningsmeddelande|major holdings|major shareholding|major holdings notification|notification of major|notification of transaction|change in shareholding', item.get('title',''), re.I))
+    return bool(re.search(r'notification of trade|insyns(?:handel|transaktion)|managers.? transactions|pdmr|flaggning|flaggningsmeddelande|major holdings|major shareholding|major holdings notification|notification of major|notification of transaction|change in shareholding|insider transaction|transaction by person', item.get('title',''), re.I))
 
 
 def _event_minute(item):
@@ -306,7 +315,13 @@ def generic_headline(item):
 
 
 def _swedish(item):
-    return bool(re.search(r'[åäö]|\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar|slutför|tilldelas|kallelse|öppnar|offentliggör)\b',item.get('title','').casefold()))
+    title = item.get('title','').casefold()
+    # A Finnish or Swedish company/location name alone does not determine language.
+    if re.search(r'\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar|slutför|slutfört|tilldelas|kallelse|öppnar|offentliggör|informerar|förlänger|påbörjar|kommuniké|årsstämma|återköpsprogram|fastställd)\b',title):
+        return True
+    if re.search(r'\b(?:announces|opens|completes|receives|awarded|signs|extends|provides|notice|bulletin|initiates|secures)\b',title):
+        return False
+    return bool(re.search(r'[åäö]',title))
 
 
 def _news_rank(item):

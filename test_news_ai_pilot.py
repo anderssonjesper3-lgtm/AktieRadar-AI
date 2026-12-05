@@ -129,3 +129,63 @@ class CompanyContextTests(unittest.TestCase):
         self.assertEqual(order_comparison(item,profile)['revenue_ratio_pct'],40)
         self.assertIsNone(order_comparison(item,dict(profile,financialCurrency='USD')))
         self.assertIsNone(order_comparison(item,{}))
+
+
+
+class CollectionRegressionTests(unittest.TestCase):
+    def test_mfn_row_dates_and_issuer_links(self):
+        from news_scanner import extract_items, classify_news
+        html = """<html><body>
+        <div><span>2026-12-04</span><span>16:50:00</span>
+        <a href="/all/a/white-pearl">White Pearl Technology Group</a>
+        <a href="/a/white-pearl/wptg-secures-contract">WPTG secures three-year contract valued at SEK 71 million</a></div>
+        <div><span>2026-12-04 15:20:00</span>
+        <a href="/all/a/ortivus">Ortivus</a>
+        <a href="/a/ortivus/contract-dalarna">Ortivus awarded contract by Region Dalarna</a></div>
+        <div><span>2026-12-04 16:00:00</span>
+        <a href="/all/a/byggmastare-anders-j-ahlstrom-holding">Byggmästare Anders J Ahlström Holding</a>
+        <a href="/a/byggmastare-anders-j-ahlstrom-holding/aterkop">Byggmästaren aktiverar nytt återköpsprogram</a></div>
+        </body></html>"""
+        items = extract_items(html, 'https://mfn.se/all')
+        self.assertEqual(len(items), 3)
+        self.assertEqual(items[0]['date'], datetime(2026,12,4,15,50,tzinfo=timezone.utc))
+        self.assertEqual(items[1]['date'], datetime(2026,12,4,14,20,tzinfo=timezone.utc))
+        self.assertTrue(all(i['publication_precision'] == 'exact' for i in items))
+        now = datetime(2026,12,5,8,6,tzinfo=timezone.utc)
+        self.assertIsNotNone(classify_news(items[0], {'name':'White Pearl Technology','aliases':['White Pearl Technology']}, now))
+        self.assertIsNotNone(classify_news(items[2], {'name':'Byggmästare A J Ahlström','aliases':['Byggmästare Anders J Ahlström']}, now))
+
+    def test_mfn_does_not_inherit_previous_row_time(self):
+        from news_scanner import extract_items
+        html = """<html><span>2026-12-04 15:20:00</span>
+        <a href="/a/ortivus/contract">Ortivus awarded contract</a>
+        <a href="/a/calviks/acquisition">Calviks completes acquisition</a></html>"""
+        items = extract_items(html, 'https://mfn.se/all')
+        self.assertIsNone(items[1]['date'])
+
+    def test_swedish_cision_and_wrong_issuer(self):
+        from news_scanner import extract_items, classify_news
+        html = """<html><a href="/se/ovzon/r/order,c123">Ovzon får order fre, dec 04, 2026 15:20 CET</a>
+        <a href="/se/other/r/traction,c456">Other gains traction fre, dec 04, 2026 15:22 CET</a>
+        <a href="/se/ovzon/r/report,c789">Ovzon delårsrapport tor, okt 29, 2026 08:00 CET</a></html>"""
+        items = extract_items(html, 'https://news.cision.com/se')
+        self.assertEqual(len(items), 3)
+        self.assertEqual(items[0]['date'], datetime(2026,12,4,14,20,tzinfo=timezone.utc))
+        self.assertEqual(items[2]['date'], datetime(2026,10,29,7,0,tzinfo=timezone.utc))
+        now = datetime(2026,12,4,15,0,tzinfo=timezone.utc)
+        self.assertIsNotNone(classify_news(items[0], {'name':'Ovzon','aliases':['Ovzon']}, now))
+        self.assertIsNone(classify_news(items[1], {'name':'Traction','aliases':['Traction']}, now))
+
+    def test_empty_individual_feed_is_warning(self):
+        from news_scanner import scan_detailed
+        config = {'companies':[{'name':'Ovzon','aliases':['Ovzon'],'feeds':['https://example.invalid/press']}]}
+        _, _, diagnostics = scan_detailed(config, fetch=lambda _: '<html></html>')
+        self.assertEqual(diagnostics[0]['status'], 'VARNING')
+        self.assertEqual(diagnostics[0]['raw_items'], 0)
+
+    def test_empty_shared_feed_is_failure(self):
+        from news_scanner import scan_detailed
+        config = {'companies':[], 'shared_feeds':['https://mfn.se/all']}
+        _, failures, diagnostics = scan_detailed(config, fetch=lambda _: '<html></html>')
+        self.assertTrue(failures)
+        self.assertEqual(diagnostics[0]['status'], 'FEL')

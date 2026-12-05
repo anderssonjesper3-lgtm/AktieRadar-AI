@@ -124,6 +124,8 @@ def main():
     if args.send:
         now = datetime.now(timezone.utc)
         for entry in followup.values():
+            if entry.get('superseded_by'):
+                continue
             item = entry['item']
             score = item.get('news_score') or 0
             if not 50 <= score < 70 or item.get('direction') != 'Positiv':

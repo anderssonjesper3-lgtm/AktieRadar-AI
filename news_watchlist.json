@@ -284,7 +284,7 @@
     },
     {
       "name": "Eolus",
-      "ticker": "EOLUS B",
+      "ticker": "EOLU B",
       "aliases": [
         "Eolus"
       ],
@@ -292,11 +292,12 @@
       "segment_verified": true,
       "segment_source": "https://view.news.eu.nasdaq.com/view?id=beea8b646fe73fc18cbd50835d7a6b6a6&lang=en",
       "segment_effective": "2026-01-02",
-      "feeds": []
+      "feeds": [],
+      "ticker_source": "https://aktieradar.se/small-cap/"
     },
     {
       "name": "Cinclus Pharma",
-      "ticker": "CINCLUS",
+      "ticker": "CINPHA",
       "aliases": [
         "Cinclus Pharma"
       ],
@@ -304,7 +305,8 @@
       "segment_verified": true,
       "segment_source": "https://view.news.eu.nasdaq.com/view?id=beea8b646fe73fc18cbd50835d7a6b6a6&lang=en",
       "segment_effective": "2026-01-02",
-      "feeds": []
+      "feeds": [],
+      "ticker_source": "https://www.nasdaq.com/press-release/listing-cinclus-pharma-holding-ab-nasdaq-stockholm-2024-06-13"
     },
     {
       "name": "Rottneros",
@@ -5791,10 +5793,3337 @@
       "segment_source": "https://aktieradar.se/first-north/",
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": []
+    },
+    {
+      "name": "Acenta",
+      "ticker": "PADEL",
+      "aliases": [
+        "Acenta"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Africa Energy",
+      "ticker": "AEC",
+      "aliases": [
+        "Africa Energy"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "AI Revenue Assistant",
+      "ticker": "AIRA",
+      "aliases": [
+        "AI Revenue Assistant",
+        "AI Revenue Assistant Software Stockholm"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Arctic Blue Beverages",
+      "ticker": "ARCTIC",
+      "aliases": [
+        "Arctic Blue Beverages"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Arctic Falls",
+      "ticker": "ARFA",
+      "aliases": [
+        "Arctic Falls"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Arctic Minerals",
+      "ticker": "ARCT",
+      "aliases": [
+        "Arctic Minerals"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Arenit Industrie",
+      "ticker": "ARENIT SDB",
+      "aliases": [
+        "Arenit Industrie"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Arlandastad",
+      "ticker": "AGROUP",
+      "aliases": [
+        "Arlandastad",
+        "Arlandastad Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Athanase Innovation",
+      "ticker": "ATIN",
+      "aliases": [
+        "Athanase Innovation"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Avensia",
+      "ticker": "AVEN",
+      "aliases": [
+        "Avensia"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Avtech Sweden",
+      "ticker": "AVT B",
+      "aliases": [
+        "Avtech Sweden",
+        "AVTECH Sweden"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "aXichem",
+      "ticker": "AXIC A",
+      "aliases": [
+        "aXichem"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Axolot Solutions",
+      "ticker": "AXOLOT",
+      "aliases": [
+        "Axolot Solutions"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Axvik",
+      "ticker": "AXVIK",
+      "aliases": [
+        "Axvik"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Bahnhof",
+      "ticker": "BAHN B",
+      "aliases": [
+        "Bahnhof"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Bambuser",
+      "ticker": "BUSER",
+      "aliases": [
+        "Bambuser"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Bawat Water Technologies",
+      "ticker": "BAWAT",
+      "aliases": [
+        "Bawat Water Technologies"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "BeammWave",
+      "ticker": "BEAMMW B",
+      "aliases": [
+        "BeammWave",
+        "BeammWave AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "BIMobject",
+      "ticker": "BIM",
+      "aliases": [
+        "BIMobject"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "BlincVision",
+      "ticker": "BLINC B",
+      "aliases": [
+        "BlincVision"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Botnia Gold",
+      "ticker": "BOTX",
+      "aliases": [
+        "Botnia Gold"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Calviks",
+      "ticker": "CALVIK",
+      "aliases": [
+        "Calviks",
+        "Calviks AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Candles Scandinavia",
+      "ticker": "CANDLE B",
+      "aliases": [
+        "Candles Scandinavia"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Careium",
+      "ticker": "CARE",
+      "aliases": [
+        "Careium"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Case Group",
+      "ticker": "CASE",
+      "aliases": [
+        "Case Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "CDON",
+      "ticker": "CDON",
+      "aliases": [
+        "CDON"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Cedergrenska",
+      "ticker": "CEDER",
+      "aliases": [
+        "Cedergrenska"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Cell Impact",
+      "ticker": "CI",
+      "aliases": [
+        "Cell Impact"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Cereno Scientific",
+      "ticker": "CRNO B",
+      "aliases": [
+        "Cereno Scientific",
+        "Cereno Scientific AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "ChargePanel",
+      "ticker": "CHARGE",
+      "aliases": [
+        "ChargePanel"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Checkin.com",
+      "ticker": "CHECK",
+      "aliases": [
+        "Checkin.com",
+        "Checkin.com Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Cheffelo",
+      "ticker": "CHEF",
+      "aliases": [
+        "Cheffelo"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "CirChem",
+      "ticker": "CIRCHE",
+      "aliases": [
+        "CirChem"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Clean Motion",
+      "ticker": "CLEMO",
+      "aliases": [
+        "Clean Motion"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Clemondo",
+      "ticker": "CLEM",
+      "aliases": [
+        "Clemondo"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Climeon",
+      "ticker": "CLIME B",
+      "aliases": [
+        "Climeon"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Clinical Laserthermia Systems",
+      "ticker": "CLS B",
+      "aliases": [
+        "Clinical Laserthermia Systems"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "CodeMill",
+      "ticker": "CDMIL",
+      "aliases": [
+        "CodeMill"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Collaxio",
+      "ticker": "COLLAX",
+      "aliases": [
+        "Collaxio"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "CombinedX",
+      "ticker": "CX",
+      "aliases": [
+        "CombinedX"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Compodium International",
+      "ticker": "COMPDM",
+      "aliases": [
+        "Compodium International"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Corline Biomedical",
+      "ticker": "CLBIO",
+      "aliases": [
+        "Corline Biomedical"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Crunchfish",
+      "ticker": "CFISH",
+      "aliases": [
+        "Crunchfish"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Desenio",
+      "ticker": "DSNO",
+      "aliases": [
+        "Desenio"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "DevPort",
+      "ticker": "DEVP B",
+      "aliases": [
+        "DevPort"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Devyser Diagnostics",
+      "ticker": "DVYSR",
+      "aliases": [
+        "Devyser Diagnostics"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Diamyd Medical",
+      "ticker": "DMYD B",
+      "aliases": [
+        "Diamyd Medical"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Dicot Pharma",
+      "ticker": "DICOT",
+      "aliases": [
+        "Dicot Pharma"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Disruptive Pharma",
+      "ticker": "DPHA",
+      "aliases": [
+        "Disruptive Pharma"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "DistIT",
+      "ticker": "DIST",
+      "aliases": [
+        "DistIT"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "District Metals",
+      "ticker": "DMXSE SDB",
+      "aliases": [
+        "District Metals"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Divio",
+      "ticker": "DIVIO B",
+      "aliases": [
+        "Divio"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Dlaboratory",
+      "ticker": "DLAB",
+      "aliases": [
+        "Dlaboratory"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Done.ai",
+      "ticker": "DONE",
+      "aliases": [
+        "Done.ai",
+        "Done.ai Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Dormy Corporation",
+      "ticker": "DORMY",
+      "aliases": [
+        "Dormy Corporation"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Doxa",
+      "ticker": "DOXA",
+      "aliases": [
+        "Doxa",
+        "Doxa AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Drillcon",
+      "ticker": "DRIL",
+      "aliases": [
+        "Drillcon"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "eEducation Albert",
+      "ticker": "ALBERT",
+      "aliases": [
+        "eEducation Albert"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Effnetplattformen",
+      "ticker": "EFFH",
+      "aliases": [
+        "Effnetplattformen"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Elicera Therapeutics",
+      "ticker": "ELIC",
+      "aliases": [
+        "Elicera Therapeutics"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "EMB Mission Bound",
+      "ticker": "EMB",
+      "aliases": [
+        "EMB Mission Bound"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Embellence",
+      "ticker": "EMBELL",
+      "aliases": [
+        "Embellence",
+        "Embellence Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Enersize",
+      "ticker": "ENERS",
+      "aliases": [
+        "Enersize"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Enorama Pharma",
+      "ticker": "ERMA",
+      "aliases": [
+        "Enorama Pharma"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Envar",
+      "ticker": "ENVAR",
+      "aliases": [
+        "Envar"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Enzymatica",
+      "ticker": "ENZY",
+      "aliases": [
+        "Enzymatica"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "ES Group",
+      "ticker": "ESGR B",
+      "aliases": [
+        "ES Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "ExpreS2ion Biotech",
+      "ticker": "EXPRS2",
+      "aliases": [
+        "ExpreS2ion Biotech"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Exsitec",
+      "ticker": "EXS",
+      "aliases": [
+        "Exsitec"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Ferroamp",
+      "ticker": "FERRO",
+      "aliases": [
+        "Ferroamp"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Firefly",
+      "ticker": "FIRE",
+      "aliases": [
+        "Firefly"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "First Venture Sweden",
+      "ticker": "FIRST B",
+      "aliases": [
+        "First Venture Sweden"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Flexion Mobile",
+      "ticker": "FLEXM",
+      "aliases": [
+        "Flexion Mobile"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "FlexQube",
+      "ticker": "FLEXQ",
+      "aliases": [
+        "FlexQube"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Flowscape Technology",
+      "ticker": "FLOWS",
+      "aliases": [
+        "Flowscape Technology",
+        "Flowscape"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Fluicell",
+      "ticker": "FLUI",
+      "aliases": [
+        "Fluicell"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "FluoGuide",
+      "ticker": "FLUO",
+      "aliases": [
+        "FluoGuide"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Fractal Gaming",
+      "ticker": "FRACTL",
+      "aliases": [
+        "Fractal Gaming",
+        "Fractal Gaming Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Fragbite",
+      "ticker": "FRAG",
+      "aliases": [
+        "Fragbite",
+        "Fragbite Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Fram Skandinavien",
+      "ticker": "FRAM B",
+      "aliases": [
+        "Fram Skandinavien"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Freemelt",
+      "ticker": "FREEM",
+      "aliases": [
+        "Freemelt"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Freja eID",
+      "ticker": "FREJA",
+      "aliases": [
+        "Freja eID"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "FSport",
+      "ticker": "FSPORT",
+      "aliases": [
+        "FSport"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Gabather",
+      "ticker": "GABA",
+      "aliases": [
+        "Gabather"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Gaming Corps",
+      "ticker": "GCOR",
+      "aliases": [
+        "Gaming Corps"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Gapwaves",
+      "ticker": "GAPW B",
+      "aliases": [
+        "Gapwaves"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Gasporox",
+      "ticker": "GPX",
+      "aliases": [
+        "Gasporox"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Generic Sweden",
+      "ticker": "GENI",
+      "aliases": [
+        "Generic Sweden"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Genovis",
+      "ticker": "GENO",
+      "aliases": [
+        "Genovis"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "GiG Software",
+      "ticker": "GIG SDB",
+      "aliases": [
+        "GiG Software"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Gigasun",
+      "ticker": "GIGA",
+      "aliases": [
+        "Gigasun"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Goldsky Resources",
+      "ticker": "GSKR SDB",
+      "aliases": [
+        "Goldsky Resources"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "GomSpace",
+      "ticker": "GOMX",
+      "aliases": [
+        "GomSpace"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Goodbye Kansas",
+      "ticker": "GBK",
+      "aliases": [
+        "Goodbye Kansas"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Gotlandsbolaget",
+      "ticker": "GOTL B",
+      "aliases": [
+        "Gotlandsbolaget",
+        "Rederi AB Gotland"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Grangex",
+      "ticker": "GRANGX",
+      "aliases": [
+        "Grangex"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Greater Than",
+      "ticker": "GREAT",
+      "aliases": [
+        "Greater Than"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Guideline Geo",
+      "ticker": "GGEO",
+      "aliases": [
+        "Guideline Geo"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Guldbrev",
+      "ticker": "GULD",
+      "aliases": [
+        "Guldbrev"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Haypp",
+      "ticker": "HAYPP",
+      "aliases": [
+        "Haypp",
+        "Haypp Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Hedera Group",
+      "ticker": "HEGR",
+      "aliases": [
+        "Hedera Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Hernö Gin",
+      "ticker": "HERNO B",
+      "aliases": [
+        "Hernö Gin"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Hexicon",
+      "ticker": "HEXI",
+      "aliases": [
+        "Hexicon"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "High Coast Distillery",
+      "ticker": "HIGHCO B",
+      "aliases": [
+        "High Coast Distillery"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Hilbert Group",
+      "ticker": "HILB B",
+      "aliases": [
+        "Hilbert Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "I-Tech",
+      "ticker": "ITECH",
+      "aliases": [
+        "I-Tech"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Iconovo",
+      "ticker": "ICO",
+      "aliases": [
+        "Iconovo"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "IDL Diagnostics",
+      "ticker": "IDLDX",
+      "aliases": [
+        "IDL Diagnostics"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Idun Industrier",
+      "ticker": "IDUN B",
+      "aliases": [
+        "Idun Industrier"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Impact Coatings",
+      "ticker": "IMPC",
+      "aliases": [
+        "Impact Coatings"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Implantica",
+      "ticker": "IMP A SDB",
+      "aliases": [
+        "Implantica"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Klimator",
+      "ticker": "KLIMAT",
+      "aliases": [
+        "Klimator"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Lea Bank",
+      "ticker": "LEA",
+      "aliases": [
+        "Lea Bank"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Leading Edge Materials",
+      "ticker": "LEMSE",
+      "aliases": [
+        "Leading Edge Materials"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Litium",
+      "ticker": "LITI",
+      "aliases": [
+        "Litium"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Loyal Solutions",
+      "ticker": "LOYAL",
+      "aliases": [
+        "Loyal Solutions"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Lucara Diamond",
+      "ticker": "LUC",
+      "aliases": [
+        "Lucara Diamond"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "LumenRadio",
+      "ticker": "LUMEN",
+      "aliases": [
+        "LumenRadio"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Luxbright",
+      "ticker": "LXB",
+      "aliases": [
+        "Luxbright"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Lyckegård",
+      "ticker": "LYGRD",
+      "aliases": [
+        "Lyckegård"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Lyko",
+      "ticker": "LYKO A",
+      "aliases": [
+        "Lyko",
+        "Lyko Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Lärkberget",
+      "ticker": "LARK",
+      "aliases": [
+        "Lärkberget"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "MAG Interactive",
+      "ticker": "MAGI",
+      "aliases": [
+        "MAG Interactive"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Magle Chemoswed",
+      "ticker": "MAGLE",
+      "aliases": [
+        "Magle Chemoswed"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Mantex",
+      "ticker": "MANTEX",
+      "aliases": [
+        "Mantex"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Maven Wireless",
+      "ticker": "MAVEN",
+      "aliases": [
+        "Maven Wireless"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Maximum Entertainment",
+      "ticker": "MAXENT B",
+      "aliases": [
+        "Maximum Entertainment"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Meds Apotek",
+      "ticker": "MEDS",
+      "aliases": [
+        "Meds Apotek"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Mentice",
+      "ticker": "MNTC",
+      "aliases": [
+        "Mentice"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Metacon",
+      "ticker": "META",
+      "aliases": [
+        "Metacon"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Midsummer",
+      "ticker": "MIDS",
+      "aliases": [
+        "Midsummer"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Minesto",
+      "ticker": "MINEST",
+      "aliases": [
+        "Minesto"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "MOBA Network",
+      "ticker": "MOBA",
+      "aliases": [
+        "MOBA Network"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Modelon",
+      "ticker": "MODEL",
+      "aliases": [
+        "Modelon"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Modus Therapeutics",
+      "ticker": "MODTX",
+      "aliases": [
+        "Modus Therapeutics"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "MTI Investment",
+      "ticker": "MTI",
+      "aliases": [
+        "MTI Investment"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nanexa",
+      "ticker": "NANEXA",
+      "aliases": [
+        "Nanexa"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "NanoCap Group",
+      "ticker": "NANOC B",
+      "aliases": [
+        "NanoCap Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nanoform",
+      "ticker": "NANOFS",
+      "aliases": [
+        "Nanoform"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Navigo Invest",
+      "ticker": "NAVIGO STAM",
+      "aliases": [
+        "Navigo Invest"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Neem's Hill",
+      "ticker": "NEEMS B",
+      "aliases": [
+        "Neem's Hill"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Neola Medical",
+      "ticker": "NEOLA",
+      "aliases": [
+        "Neola Medical"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Neovici",
+      "ticker": "NEO B",
+      "aliases": [
+        "Neovici"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nepa",
+      "ticker": "NEPA",
+      "aliases": [
+        "Nepa"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "New Nordic Healthbrands",
+      "ticker": "NNH",
+      "aliases": [
+        "New Nordic Healthbrands"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Newbury Pharmaceuticals",
+      "ticker": "NEWBRY",
+      "aliases": [
+        "Newbury Pharmaceuticals"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nexam Chemical",
+      "ticker": "NEXAM",
+      "aliases": [
+        "Nexam Chemical",
+        "Nexam Chemical Holding"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "NextCell Pharma",
+      "ticker": "NXTCL",
+      "aliases": [
+        "NextCell Pharma"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nicoccino",
+      "ticker": "NICO",
+      "aliases": [
+        "Nicoccino"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nimbus Group",
+      "ticker": "BOAT",
+      "aliases": [
+        "Nimbus Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nitro Games",
+      "ticker": "NITRO",
+      "aliases": [
+        "Nitro Games"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "NordAmps",
+      "ticker": "NRDAMP",
+      "aliases": [
+        "NordAmps"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nordic Flanges",
+      "ticker": "NFGAB",
+      "aliases": [
+        "Nordic Flanges"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nordic Iron Ore",
+      "ticker": "NIO",
+      "aliases": [
+        "Nordic Iron Ore"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nordic Level",
+      "ticker": "LEVEL",
+      "aliases": [
+        "Nordic Level"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Norditek",
+      "ticker": "NOTEK",
+      "aliases": [
+        "Norditek"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nordrest",
+      "ticker": "NREST",
+      "aliases": [
+        "Nordrest"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Nosa Plugs",
+      "ticker": "NOSA",
+      "aliases": [
+        "Nosa Plugs"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Observit",
+      "ticker": "OBSE",
+      "aliases": [
+        "Observit"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Ogunsen",
+      "ticker": "OGUN B",
+      "aliases": [
+        "Ogunsen"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "OncoZenge",
+      "ticker": "ONCOZ",
+      "aliases": [
+        "OncoZenge"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Oneflow",
+      "ticker": "ONEF",
+      "aliases": [
+        "Oneflow"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Online Brands Nordic",
+      "ticker": "OBAB",
+      "aliases": [
+        "Online Brands Nordic"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "OODA AI",
+      "ticker": "OODA",
+      "aliases": [
+        "OODA AI"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Opter",
+      "ticker": "OPTER",
+      "aliases": [
+        "Opter"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "OptiCept Technologies",
+      "ticker": "OPTI",
+      "aliases": [
+        "OptiCept Technologies"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "OrganoClick",
+      "ticker": "ORGC",
+      "aliases": [
+        "OrganoClick"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Ortelius International",
+      "ticker": "ORTIN",
+      "aliases": [
+        "Ortelius International"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Ortivus",
+      "ticker": "ORTI B",
+      "aliases": [
+        "Ortivus",
+        "Ortivus AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Ortoma",
+      "ticker": "ORT B",
+      "aliases": [
+        "Ortoma"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "OssDsign",
+      "ticker": "OSSD",
+      "aliases": [
+        "OssDsign"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "OXE Marine",
+      "ticker": "OXE",
+      "aliases": [
+        "OXE Marine"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Paxman",
+      "ticker": "PAX",
+      "aliases": [
+        "Paxman"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Perpetua Medical",
+      "ticker": "PERP B",
+      "aliases": [
+        "Perpetua Medical"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Physitrack",
+      "ticker": "PTRK",
+      "aliases": [
+        "Physitrack"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Pila Pharma",
+      "ticker": "PILA",
+      "aliases": [
+        "Pila Pharma"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Polygiene",
+      "ticker": "POLYG",
+      "aliases": [
+        "Polygiene"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Precio Fishbone",
+      "ticker": "PRCO B",
+      "aliases": [
+        "Precio Fishbone"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Precomp Solutions",
+      "ticker": "PCOM B",
+      "aliases": [
+        "Precomp Solutions"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Premium Snacks Nordic",
+      "ticker": "SNX",
+      "aliases": [
+        "Premium Snacks Nordic"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Promimic",
+      "ticker": "PRO",
+      "aliases": [
+        "Promimic"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Prostatype Genomics",
+      "ticker": "PROGEN",
+      "aliases": [
+        "Prostatype Genomics"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Qben Infra",
+      "ticker": "QBEN",
+      "aliases": [
+        "Qben Infra"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "QBIM",
+      "ticker": "QBIM",
+      "aliases": [
+        "QBIM"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Qiiwi Games",
+      "ticker": "QIIWI",
+      "aliases": [
+        "Qiiwi Games"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "QleanAir",
+      "ticker": "QAIR",
+      "aliases": [
+        "QleanAir"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "QLife",
+      "ticker": "QLIFE",
+      "aliases": [
+        "QLife"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Qlucore",
+      "ticker": "QCORE",
+      "aliases": [
+        "Qlucore"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Qualisys",
+      "ticker": "QSYS",
+      "aliases": [
+        "Qualisys"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Raketech",
+      "ticker": "RAKE",
+      "aliases": [
+        "Raketech"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Ranplan",
+      "ticker": "RPLAN",
+      "aliases": [
+        "Ranplan"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Realfiction",
+      "ticker": "REALFI",
+      "aliases": [
+        "Realfiction"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "RugVista",
+      "ticker": "RUG",
+      "aliases": [
+        "RugVista"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "S2Medical",
+      "ticker": "S2M",
+      "aliases": [
+        "S2Medical"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Safello",
+      "ticker": "SFL",
+      "aliases": [
+        "Safello"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Safeture",
+      "ticker": "SFTR",
+      "aliases": [
+        "Safeture"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "SaltX Technology",
+      "ticker": "SALT B",
+      "aliases": [
+        "SaltX Technology"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "SaveLend",
+      "ticker": "YIELD",
+      "aliases": [
+        "SaveLend",
+        "SaveLend Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Saxlund",
+      "ticker": "SAXG",
+      "aliases": [
+        "Saxlund"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "ScandBook",
+      "ticker": "SBOK B",
+      "aliases": [
+        "ScandBook"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "ScandiDos",
+      "ticker": "SDOS",
+      "aliases": [
+        "ScandiDos"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Scandinavian Enviro Systems",
+      "ticker": "SES",
+      "aliases": [
+        "Scandinavian Enviro Systems"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Scandinavian Real Heart",
+      "ticker": "HEART",
+      "aliases": [
+        "Scandinavian Real Heart"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "SciBase",
+      "ticker": "SCIB",
+      "aliases": [
+        "SciBase"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "SeaTwirl",
+      "ticker": "STW",
+      "aliases": [
+        "SeaTwirl"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "SenzaGen",
+      "ticker": "SENZA",
+      "aliases": [
+        "SenzaGen"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Serstech",
+      "ticker": "SERT",
+      "aliases": [
+        "Serstech"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "ShaMaran Petroleum",
+      "ticker": "SNM SDB",
+      "aliases": [
+        "ShaMaran Petroleum"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Sibek",
+      "ticker": "SIBEK",
+      "aliases": [
+        "Sibek"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Siljansvik",
+      "ticker": "SIVI",
+      "aliases": [
+        "Siljansvik"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Simris",
+      "ticker": "SIMRIS B",
+      "aliases": [
+        "Simris",
+        "Simris Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Skolon",
+      "ticker": "SKOLON",
+      "aliases": [
+        "Skolon"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Space Nord Invest",
+      "ticker": "SPACEN B",
+      "aliases": [
+        "Space Nord Invest"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Subgen AI",
+      "ticker": "SUBGEN",
+      "aliases": [
+        "Subgen AI"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Summa Defence",
+      "ticker": "SUMMAS",
+      "aliases": [
+        "Summa Defence"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Svevik Industri",
+      "ticker": "SVEVIK",
+      "aliases": [
+        "Svevik Industri"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Sweden BuyersClub",
+      "ticker": "BUY",
+      "aliases": [
+        "Sweden BuyersClub"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Swedencare",
+      "ticker": "SECARE",
+      "aliases": [
+        "Swedencare"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Söder Sportfiske",
+      "ticker": "SODER",
+      "aliases": [
+        "Söder Sportfiske"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "TagMaster",
+      "ticker": "TAGM B",
+      "aliases": [
+        "TagMaster"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "TalkPool",
+      "ticker": "TALK",
+      "aliases": [
+        "TalkPool"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Tellusgruppen",
+      "ticker": "TELLUS",
+      "aliases": [
+        "Tellusgruppen",
+        "Tellusgruppen AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Tempest Security",
+      "ticker": "TSEC",
+      "aliases": [
+        "Tempest Security"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Teneo AI",
+      "ticker": "TENEO",
+      "aliases": [
+        "Teneo AI"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Teqnion",
+      "ticker": "TEQ",
+      "aliases": [
+        "Teqnion"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Terranor",
+      "ticker": "TERNOR",
+      "aliases": [
+        "Terranor"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Tingsvalvet",
+      "ticker": "TINGS B",
+      "aliases": [
+        "Tingsvalvet"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Titania",
+      "ticker": "TITA B",
+      "aliases": [
+        "Titania"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Tourn International",
+      "ticker": "TOURN",
+      "aliases": [
+        "Tourn International"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Train Alliance",
+      "ticker": "TRAIN B",
+      "aliases": [
+        "Train Alliance"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Tribox",
+      "ticker": "TRIBO B",
+      "aliases": [
+        "Tribox"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Unibap",
+      "ticker": "UNIBAP",
+      "aliases": [
+        "Unibap"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Unlimited Travel Group",
+      "ticker": "UTG",
+      "aliases": [
+        "Unlimited Travel Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Upsales",
+      "ticker": "UPSALE",
+      "aliases": [
+        "Upsales",
+        "Upsales Technology"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "USWE Sports",
+      "ticker": "USWE",
+      "aliases": [
+        "USWE Sports"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Verve Group Media",
+      "ticker": "VER",
+      "aliases": [
+        "Verve Group Media",
+        "Verve Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Vetted Assets",
+      "ticker": "VETT",
+      "aliases": [
+        "Vetted Assets"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Viking Supply Ships",
+      "ticker": "VSSAB B",
+      "aliases": [
+        "Viking Supply Ships"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Vimab",
+      "ticker": "VIMAB",
+      "aliases": [
+        "Vimab",
+        "Vimab Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "VO2 Cap",
+      "ticker": "VO2",
+      "aliases": [
+        "VO2 Cap"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Vuxen Group",
+      "ticker": "VUXEN",
+      "aliases": [
+        "Vuxen Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Västra Hamnen Corporate Finance",
+      "ticker": "VH",
+      "aliases": [
+        "Västra Hamnen Corporate Finance"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "W5 Solutions",
+      "ticker": "W5",
+      "aliases": [
+        "W5 Solutions"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Waystream",
+      "ticker": "WAYS",
+      "aliases": [
+        "Waystream"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "WebRock Ventures",
+      "ticker": "WRV",
+      "aliases": [
+        "WebRock Ventures"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "WeSports",
+      "ticker": "WSG",
+      "aliases": [
+        "WeSports",
+        "WS WeSports Group",
+        "WeSports Group"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Westpay",
+      "ticker": "WPAY",
+      "aliases": [
+        "Westpay"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "White Pearl Technology",
+      "ticker": "WPTG B",
+      "aliases": [
+        "White Pearl Technology",
+        "White Pearl Technology Group",
+        "White Pearl Technology Group AB"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Wyld Networks",
+      "ticker": "WYLD",
+      "aliases": [
+        "Wyld Networks"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Xintela",
+      "ticker": "XINT",
+      "aliases": [
+        "Xintela"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "XMReality",
+      "ticker": "XMR",
+      "aliases": [
+        "XMReality"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "XP Chemistries",
+      "ticker": "XPC",
+      "aliases": [
+        "XP Chemistries"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
+    },
+    {
+      "name": "Zinzino",
+      "ticker": "ZZ B",
+      "aliases": [
+        "Zinzino"
+      ],
+      "segment": "First North",
+      "segment_verified": true,
+      "segment_source": "https://aktieradar.se/first-north/",
+      "segment_verification": "third-party list, not exchange-verified",
+      "segment_checked": "2026-12-05",
+      "feeds": []
     }
   ],
   "shared_feeds": [
     "https://news.cision.com/",
     "https://mfn.se/all"
-  ]
+  ],
+  "universe_review": {
+    "checked_on": "2026-12-05",
+    "scope": "Nasdaq Stockholm Mid Cap, Small Cap and First North Sweden",
+    "sources": [
+      "https://aktieradar.se/mid-cap/",
+      "https://aktieradar.se/small-cap/",
+      "https://aktieradar.se/first-north/"
+    ],
+    "note": "Third-party roster snapshot; existing entries preserved including MilDef. Exchange-wide official reconciliation pending. segment_verified denotes accepted roster evidence, not exchange verification."
+  }
 }

@@ -515,9 +515,49 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
         }))
         if fetch is None:
             item['ai_status'] = 'Regelbaserad analys 4.0 – utan betald AI'
+    _apply_order_context_scores(unique.values())
     return dict(items=sorted(unique.values(), key=lambda x: x['published'], reverse=True),
                 eligible_count=len(eligible), failures=failures, diagnostics=diagnostics,
                 duplicates=len(matches)-len(unique), quote_count=0)
+
+def _apply_order_context_scores(items):
+    """Bounded bonus for separately verified positive orders in the preceding 24h.
+    Exact publication times only; never revise an earlier event using later news.
+    """
+    from datetime import datetime, timedelta
+    def stamp(item):
+        if item.get('publication_precision')!='exact':
+            return None
+        try:
+            dt=datetime.fromisoformat(str(item.get('published')).replace('Z','+00:00'))
+            return dt if dt.tzinfo is not None else None
+        except (ValueError,TypeError):
+            return None
+    eligible=[]
+    for item in items:
+        dt=stamp(item)
+        m=item.get('decision_metrics') or {}
+        if (dt and item.get('company') and item.get('news_type')=='Order'
+            and item.get('direction')=='Positiv' and item.get('analysis_signal')=='VAKTA'
+            and (item.get('news_score') or 0)>=70 and m.get('amount') and m.get('currency')
+            and item.get('event_key')):
+            eligible.append((dt,item))
+    for dt,item in sorted(eligible,key=lambda x:x[0]):
+        m=item['decision_metrics']
+        earlier=any(old.get('company')==item.get('company')
+                    and timedelta(0)<dt-old_dt<=timedelta(hours=24)
+                    and old.get('event_key')!=item['event_key']
+                    and not same_news_event(old,item)
+                    and old['decision_metrics']['currency']==m['currency']
+                    and old['decision_metrics']['amount']!=m['amount']
+                    for old_dt,old in eligible)
+        if earlier:
+            components=item.setdefault('score_components',{})
+            if 'Separat positiv order inom 24h' not in components:
+                bonus=max(0,min(7,90-item['news_score']))
+                item['news_score']+=bonus
+                components['Separat positiv order inom 24h']=bonus
+
 
 def detailed_assessment(item, article, profile):
     """Conservative rule-based analysis; scores are not probabilities."""

@@ -300,9 +300,16 @@ def assess_v4(item,article,profile,legacy):
         amount=contract_amount(title,body)
         years=duration_years(title,body)
         award=bool(rx(r'tilldelas|tilldelats|awarded',t+' '+body[:1000]) and not rx(r'has signed|tecknat|undertecknat|signed contract',body[:1200]))
-        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)',t+' '+body[:2200]))
+        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|befintlig(?:a)? kund(?:er)?|existing customer|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)',t+' '+body[:2200]))
         strategic=bool(rx(r'mass production|massproduktion|serieproduktion|fleet deployment|kommersiell volym|industriell serieproduktion',body[:2500]))
-        quick=bool(rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately|fakturering.{0,60}månadsvis|monthly invoicing',body[:2000]))
+        monthly=bool(rx(r'fakturering.{0,80}månadsvis|månadsvis fakturering|monthly invoicing|invoiced monthly|invoicing.{0,80}monthly basis',body[:2500]))
+        start=rx(r'(?:commencing|starting|from|från och med|med start(?: i)?|påbörjas(?: i)?)\s+(?:january|february|march|april|may|june|july|august|september|october|november|december|januari|februari|mars|maj|juni|juli|augusti|oktober)\s+20\d{2}',body[:2500])
+        quick=bool(monthly or rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately',body[:2000]))
+        near_quarter=bool(rx(r'(?:leverans|delivery).{0,120}(?:fakturering|invoicing).{0,100}(?:första kvartalet|first quarter|Q1)\s+20\d{2}',body[:2000]) and rx(r'20\d{2}',str(item.get('published',''))))
+        if near_quarter:
+            qyear=rx(r'(?:första kvartalet|first quarter|Q1)\s+(20\d{2})',body[:2000])
+            pyear=rx(r'(20\d{2})',str(item.get('published','')))
+            near_quarter=bool(qyear and pyear and (int(qyear[1])==int(pyear[1]) or (int(qyear[1])==int(pyear[1])+1 and str(item.get('published',''))[5:7] in ('10','11','12'))))
         late=rx(r'(?:leverans(?:erna)?|deliveries).{0,120}?\b(20\d{2})\b',body[:1800])
         try: pubyear=int(str(item.get('published',''))[:4])
         except ValueError:pubyear=None
@@ -328,24 +335,33 @@ def assess_v4(item,article,profile,legacy):
         if rx(r'befintliga system|existing systems',body[:1600]):
             facts.append('Avtalet avser support eller arbete med befintliga system.')
         if strategic:facts.append('Texten beskriver industriell eller kommersiell uppskalning.')
-        if rx(r'fakturering.{0,60}månadsvis|monthly invoicing|invoiced monthly',body[:1800]):
+        if monthly:
             facts.append('Bolaget anger månadsvis fakturering.')
         elif quick:facts.append('Texten anger tidig leveransstart.')
         if award:facts.append('Tilldelningsbesked; definitivt avtalstecknande ej verifierat.')
         material=metrics.get('annual_revenue_pct',metrics.get('revenue_pct'))
-        size=min(25,round(material*1.5)) if material is not None else 0
-        # A long-dated contract without an explicit annual split is not annual revenue.
+        # More sensitivity to material contracts for smaller issuers; no estimated
+        # ratio when currency or revenue is missing.
+        size=next((points for threshold,points in ((20,25),(10,20),(5,16),(3,12),(1,6),(0.01,3)) if material is not None and material>=threshold),0)
         if far and not years:size=min(size,18)
-        components={'Affärens bindningsgrad':27 if award else 35,'Ekonomisk storlek':size,
+        visibility=10 if amount and years and monthly else 0
+        components={'Affärens bindningsgrad':31 if award else 35,'Ekonomisk storlek':size,
                     'Kundrelation':10 if recurring else 5,'Strategisk betydelse':12 if strategic else 5,
-                    'Leverans och risk':5 if far else 10 if quick else 7}
+                    'Leverans och risk':5 if far else 12 if quick or near_quarter else 7,
+                    'Intäktssynlighet':visibility}
         score=sum(components.values())
-        if award:score=min(score,69)
+        # A concrete award with stated duration, value and billing commencement
+        # may be significant, but still is not verified contract signing.
+        if award:
+            score=min(score,78 if full and not article.get('truncated') and amount and years and monthly and start and material is not None and not prior else 69)
+        if prior:score=min(score,69)
         case='Affären kan ge framtida intäkter. Storlek, löptid och kundrelation avgör betydelsen.'
         risk='Ordervärde är inte vinst eller garanterad årsintäkt. Kontrollera marginal och leveransvillkor.'
         if far:risk+=' Leverans ligger längre fram i tiden.'
         if rx(r'no guaranteed (?:volume|value|orders)|no minimum (?:purchase|volume)|utan garanterad volym|inga garanterade (?:volymer|beställningar)',body):
             score=min(score,55);risk+=' Garanterad volym saknas.'
+        if rx(r'non.binding|icke.bindande|subject to (?:contract signing|final agreement|approval|appeal)|villkorat av|förutsatt att|överprövning pågår',body[:2500]):
+            score=min(score,55)
         if score != sum(components.values()):
             components['Riskjustering']=score-sum(components.values())
         known=True

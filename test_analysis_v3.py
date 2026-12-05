@@ -155,6 +155,25 @@ class AnalysisV4Tests(unittest.TestCase):
         self.assertEqual(v['analysis_signal'],'AVVAKTA')
         self.assertGreaterEqual(v['news_score'],50)
 
+    def test_white_pearl_calibrated_orders(self):
+        p=dict(totalRevenue=629575232,marketCap=390055232,financialCurrency='SEK',currency='SEK')
+        first=self.assess('WPTG receives order worth over SEK 21 million within AI-Factory',
+            'WPTG has received an order from an existing customer. The order relates to infrastructure for AI servers. Delivery and invoicing are expected to take place during the first quarter of 2027. Standard payment terms apply.',p)
+        second=self.assess('WPTG secures three-year contract valued at SEK 71 million',
+            'WPTG has been awarded a three-year contract with a municipal entity. Invoicing will take place on a monthly basis throughout the contract term, with 30-day payment terms, commencing in December 2026.',p)
+        self.assertEqual(first['news_score'],74)
+        self.assertEqual(second['news_score'],75)
+        self.assertEqual(second['analysis_signal'],'VAKTA')
+        self.assertEqual(second['decision_metrics']['duration_years'],3)
+        from news_ai_pilot import _apply_order_context_scores
+        first.update(company='WPTG',event_key='one',title='AI order 21 MSEK',published='2026-12-04T11:30:00+00:00',publication_precision='exact')
+        second.update(company='WPTG',event_key='two',title='Municipal contract 71 MSEK',published='2026-12-04T15:50:00+00:00',publication_precision='exact')
+        _apply_order_context_scores([second,first])
+        self.assertEqual(first['news_score'],74)
+        self.assertEqual(second['news_score'],82)
+        _apply_order_context_scores([first,second])
+        self.assertEqual(second['news_score'],82)
+
     def test_ortivus_body_amount_and_base_term(self):
         title='Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5'
         body='Ortivus har tilldelats kontrakt av Region Dalarna avseende ny hårdvara. Region Dalarna har använt Ortivus MobiMed Monitor i flera år. Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år.'

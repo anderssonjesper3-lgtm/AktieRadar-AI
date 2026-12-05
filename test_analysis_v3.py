@@ -375,5 +375,68 @@ class PresentationTests(unittest.TestCase):
         self.assertEqual(result['a']['item']['news_score'],60)
 
 
+
+class AnalysisV41Tests(AnalysisV4Tests):
+    # Existing v4 tests are inherited deliberately; these new tests exercise v4.1.
+    def v41(self,title,body,profile=None,status='ok',truncated=False,url='https://mfn.se/a/example/release'):
+        from analysis_v4 import assess_v41
+        from news_ai_pilot import detailed_assessment
+        from company_context import order_comparison
+        item=dict(company='Example',title=title,url=url,published='2026-12-04T13:00:00+00:00')
+        profile=profile or {}
+        article=dict(status=status,text=body,truncated=truncated)
+        item['order_comparison']=order_comparison(item,profile)
+        return assess_v41(item,article,profile,detailed_assessment(item,article,profile))
+
+    def test_report_turnaround(self):
+        v=self.v41('Integrum publicerar delårsrapport för andra kvartalet',
+            'ANDRA KVARTALET Nettoomsättningen ökade med 46,7 procent till 32,8 MSEK (22,3). EBITDA uppgick till 1,8 MSEK (-9,4). Rörelseresultatet uppgick till -1,0 MSEK (-11,1). Det operativa kassaflödet uppgick till 3,9 MSEK (-15,5).')
+        self.assertEqual(v['analysis_version'],'4.1')
+        self.assertEqual(v['news_score'],87)
+        self.assertEqual(v['analysis_signal'],'VAKTA')
+
+    def test_report_growth_without_turnaround(self):
+        v=self.v41('Example publishes interim report',
+            'Net sales increased by 46.7 percent. EBITDA amounted to SEK -1.8 million (-0.9). Operating cash flow amounted to SEK -3.9 million (-1.5).')
+        self.assertNotEqual(v['analysis_signal'],'VAKTA')
+
+    def test_report_calendar(self):
+        v=self.v41('Example informerar om datum för delårsrapport',
+            'The company announces the date of the upcoming publication. No results have been published.')
+        self.assertEqual(v['news_score'],15)
+
+    def test_commercial_launch(self):
+        title='Tobii lanserar Tracker 6: nästa generations eyetracking'
+        body='Tracker 6 finns tillgänglig från den 1 december på Amazon och via auktoriserade återförsäljare. Den nya produkten kan köpas av konsumenter.'
+        v=self.v41(title,body)
+        self.assertEqual(v['news_score'],75)
+        self.assertEqual(v['analysis_signal'],'VAKTA')
+        self.assertNotEqual(self.v41(title,body,truncated=True)['analysis_signal'],'VAKTA')
+        self.assertNotEqual(self.v41(title,body,status='unavailable')['analysis_signal'],'VAKTA')
+        self.assertNotEqual(self.v41('Example lanserar demo: nästa generation',body)['analysis_signal'],'VAKTA')
+        self.assertNotEqual(self.v41(title,body,url='https://mfn.se/a/redeye/example')['analysis_signal'],'VAKTA')
+
+    def test_commercial_milestone(self):
+        title='Hela får positivt mottagande från internationella spelmedier och spelare'
+        body='Bolagets flaggskepp lanserades globalt den 1 december. Spelet har nått framträdande placeringar på internationella försäljningslistor. 30 professionella recensioner har sammanställts, med ett genomsnittligt kritikerbetyg om 78 av 100.'
+        v=self.v41(title,body)
+        self.assertEqual(v['news_score'],70)
+        self.assertEqual(v['analysis_signal'],'VAKTA')
+        self.assertNotEqual(self.v41(title,'Bolagets flaggskepp lanserades globalt. Spelarna tycker om spelet, men inga försäljningsdata har rapporterats.')['analysis_signal'],'VAKTA')
+
+    def test_clinical_and_order_rules_preserved(self):
+        from analysis_v4 import assess_v4,assess_v41
+        item=dict(company='Example',title='Example Announces Positive Results from Phase III Study',url='https://mfn.se/a/example/study')
+        article=dict(status='ok',text='The pivotal study met its primary endpoint with a statistically significant result. Additional safety evaluation is ongoing.')
+        legacy=dict(news_type='Fas III-resultat',direction='Positiv',news_score=90,summary_sv='Nyhetstyp: Fas III-resultat')
+        for k in ('news_score','direction','analysis_signal'):
+            self.assertEqual(assess_v4(item,article,{},legacy)[k],assess_v41(item,article,{},legacy)[k])
+        item.update(title='Example signs SEK 73 million follow-on contract',published='2026-12-02T12:00:00+00:00')
+        article=dict(status='ok',text='Deliveries are expected to be completed during the first half of 2029. The agreement represents a binding order for marine systems.')
+        profile=dict(totalRevenue=212082000,financialCurrency='SEK')
+        for k in ('news_score','direction','analysis_signal','decision_metrics'):
+            self.assertEqual(assess_v4(item,article,profile,{})[k],assess_v41(item,article,profile,{})[k])
+
+
 if __name__ == '__main__':
     unittest.main()

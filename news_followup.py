@@ -44,8 +44,9 @@ def observe(frame, published, now, minutes, target=None):
     relative = float(after.Volume.iloc[-1])/normal
     return {'status':'OK','bar_end':end.isoformat(),'age_minutes':round(age,1),
             'close':float(after.Close.iloc[-1]),'interval_minutes':minutes,'change_pct':round(change,2),'relative_volume':round(relative,2),
-            'momentum':'Positivt' if ema9.iloc[-1]>ema21.iloc[-1] else 'Svagt',
-            'reaction':'Positiv reaktion' if change>0 and relative>=1.5 and ema9.iloc[-1]>ema21.iloc[-1] else 'Ingen tydlig positiv bekräftelse'}
+            'momentum':'Positivt' if ema9.iloc[-1]>ema21.iloc[-1] else 'Negativt' if ema9.iloc[-1]<ema21.iloc[-1] else 'Neutralt',
+            'reaction':'Positiv reaktion' if change>0 and relative>=1.5 and ema9.iloc[-1]>ema21.iloc[-1] else
+                       'Negativ reaktion' if change<0 and relative>=1.5 and ema9.iloc[-1]<ema21.iloc[-1] else 'Ingen tydlig bekräftelse'}
 
 def advance(state, items, config, now, fetch=quotes, collect=True):
     state = {k:v for k,v in state.items() if now-stamp(v['first_seen']) < timedelta(days=7)}
@@ -78,6 +79,9 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 alerts = [e['directional_alert_sent'] for _,e in compatible if e.get('directional_alert_sent')]
                 if alerts:
                     entry['directional_alert_sent'] = min(alerts,key=stamp)
+                snapshots = [e['alert_snapshot'] for _,e in compatible if e.get('alert_snapshot',{}).get('sent_at')]
+                if snapshots:
+                    entry['alert_snapshot'] = min(snapshots,key=lambda x:stamp(x['sent_at']))
                 for other_key, other in compatible:
                     if other_key != key:
                         other['superseded_by'] = key

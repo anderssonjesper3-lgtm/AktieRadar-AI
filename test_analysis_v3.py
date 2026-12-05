@@ -128,5 +128,117 @@ class DedupRegressionTests(unittest.TestCase):
         self.assertEqual(result['a']['directional_alert_sent'],'2026-12-04T14:23:00+00:00')
         self.assertEqual(result['b']['observations']['20']['status'],'OK')
 
+
+
+class AnalysisV4Tests(unittest.TestCase):
+    def assess(self,title,body,profile=None,url='https://mfn.se/a/example/release',status='ok'):
+        from analysis_v4 import assess_v4
+        from news_ai_pilot import detailed_assessment
+        from company_context import order_comparison
+        item=dict(company='Example',title=title,url=url,published='2026-12-04T13:00:00+00:00')
+        profile=profile or {}
+        article=dict(status=status,text=body)
+        item['order_comparison']=order_comparison(item,profile)
+        legacy=detailed_assessment(item,article,profile)
+        return assess_v4(item,article,profile,legacy)
+
+    def test_white_pearl_three_years(self):
+        title='WPTG erhåller treårigt avtal med avtalsvärde om 71 MSEK'
+        body='White Pearl Technology Group AB har tilldelats ett treårigt avtal med en kommunal verksamhet i Sydafrika. Avtalsvärdet uppgår till 71 MSEK. Supporten avser befintliga system. Fakturering kommer att ske månadsvis över avtalsperioden.'
+        p=dict(totalRevenue=629575232,marketCap=390055232,financialCurrency='SEK',currency='SEK')
+        v=self.assess(title,body,p)
+        self.assertEqual(v['news_type'],'Order')
+        self.assertEqual(v['decision_metrics']['amount'],71000000)
+        self.assertEqual(v['decision_metrics']['duration_years'],3)
+        self.assertAlmostEqual(v['decision_metrics']['annual_amount'],23666666.67,places=2)
+        self.assertAlmostEqual(v['decision_metrics']['annual_revenue_pct'],3.76,places=2)
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+        self.assertGreaterEqual(v['news_score'],50)
+
+    def test_ortivus_body_amount_and_base_term(self):
+        title='Ortivus tilldelas kontrakt av Region Dalarna för nästa generations patientmonitorering samt MobiMed 5'
+        body='Ortivus har tilldelats kontrakt av Region Dalarna avseende ny hårdvara. Region Dalarna har använt Ortivus MobiMed Monitor i flera år. Det beräknade ordervärdet uppgår till cirka 9,3 MSEK, baserat på en avtalstid om fyra år exklusive optioner, med möjlighet till förlängning upp till totalt åtta år.'
+        v=self.assess(title,body,dict(totalRevenue=76401000,marketCap=115199416,financialCurrency='SEK',currency='SEK'))
+        self.assertEqual(v['decision_metrics']['amount'],9300000)
+        self.assertEqual(v['decision_metrics']['duration_years'],4)
+        self.assertEqual(v['decision_metrics']['annual_amount'],2325000)
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+        self.assertTrue(any('Tilldelningsbesked' in f for f in v['decision_facts']))
+
+    def test_powercell_long_delivery(self):
+        title='PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels'
+        body='PowerCell Group has signed a follow-on contract with Norwegian LH2 Shipping AS for fuel cell systems. The contract, valued at approximately SEK 73 million, covers 26 Marine System 225. Deliveries are expected to be completed during the first half of 2029. Together with the contract announced in June 2026, the agreements represent approximately SEK 123 million in contract value. The new contract supports broader fleet deployment.'
+        p=dict(totalRevenue=212082000,marketCap=1154428160,financialCurrency='SEK',currency='SEK')
+        v=self.assess(title,body,p)
+        self.assertEqual(v['decision_metrics']['amount'],73000000)
+        self.assertNotIn('annual_amount',v['decision_metrics'])
+        self.assertEqual(v['analysis_signal'],'VAKTA')
+        self.assertIn('längre fram',v['risk'])
+
+    def test_norion_sale_capital_not_profit(self):
+        title='Norion Bank har slutfört avyttringen av NPL-portfölj'
+        body='Den 3 augusti 2026 offentliggjorde Norion Bank att avtal hade ingåtts om att avyttra en NPL-portfölj. Samtliga villkor för transaktionen har uppfyllts. Köpeskillingen uppgår till cirka 2,6 MDSEK. Avyttringen förväntas inte medföra några materiella resultatmässiga effekter för Norion Bank. Som tidigare kommunicerats stärker transaktionen Norion Banks kärnprimärkapitalrelation med cirka 1,5 procentenheter, vilket innebär att bankens överskottskapital ökar med cirka 900 MSEK.'
+        v=self.assess(title,body,dict(marketCap=12233492480,currency='SEK'))
+        self.assertEqual(v['decision_metrics']['amount'],2600000000)
+        self.assertEqual(v['decision_metrics']['capital_release'],900000000)
+        self.assertEqual(v['news_type'],'Slutförd avyttring')
+        self.assertTrue(any('ingen materiell resultateffekt' in f for f in v['decision_facts']))
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+
+    def test_no_currency_guess_or_false_duration(self):
+        v=self.assess('Example receives USD 390,000 order from Xinyuan',
+                      'The order relates to a sensor for mass production. Delivery will start immediately. The company was founded five years ago.',
+                      dict(totalRevenue=80415000,marketCap=814714432,financialCurrency='SEK',currency='SEK'))
+        self.assertEqual(v['decision_metrics']['amount'],390000)
+        self.assertNotIn('revenue_pct',v['decision_metrics'])
+        self.assertNotIn('duration_years',v['decision_metrics'])
+
+    def test_prior_buyback_and_routine_calendar(self):
+        v=self.assess('Norion Bank AB påbörjar ett nytt aktieåterköpsprogram om högst 500 MSEK',
+                      'Styrelsen har i enlighet med tidigare kommunicerad avsikt beslutat att initiera ett nytt aktieåterköpsprogram. Syftet är att skifta tillbaka överskottskapital till aktieägarna.',
+                      dict(marketCap=12561792000,currency='SEK'))
+        self.assertEqual(v['news_type'],'Återköpsprogram')
+        self.assertEqual(v['decision_metrics']['amount'],500000000)
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+        v=self.assess('BioInvent informerar om årsstämma, valberedning och bokslutskommuniké 2027',
+                      'Bolaget informerar om årsstämma och datum för bokslutskommuniké 2027. Årsstämman kommer att hållas den 29 april 2027.')
+        self.assertEqual(v['direction'],'Neutral')
+        self.assertEqual(v['news_score'],15)
+
+    def test_mixed_emission_and_research_note(self):
+        t='Xspray’s rights issue oversubscribed, raising a total of approximately SEK 151 million'
+        b='The outcome shows that subscriptions corresponding to approximately 167 percent have been received. Through the Rights Issue and the Over-allotment Issue, Xspray will receive total issue proceeds of approximately SEK 151 million before deduction of transaction costs.'
+        v=self.assess(t,b,dict(marketCap=497592160,currency='SEK'))
+        self.assertEqual(v['news_score'],75)
+        self.assertEqual(v['direction'],'Blandad')
+        self.assertEqual(v['decision_metrics']['amount'],151000000)
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+        v=self.assess('Xspray Pharma: Rights issue oversubscribed','Redeye’s analyst published a Research Note on Xspray Pharma.',url='https://mfn.se/a/redeye/xspray')
+        self.assertEqual(v['news_type'],'Extern analys')
+        self.assertEqual(v['news_score'],20)
+
+    def test_product_and_expansion(self):
+        v=self.assess('Tobii lanserar Tracker 6: nästa generations head- och eyetracking i 120 Hz för PC-spel',
+                      'Tobii Tracker 6 finns tillgänglig från den 1 december på TobiiGaming.com, på Amazon och via auktoriserade partner och återförsäljare.')
+        self.assertEqual(v['news_type'],'Produktlansering')
+        self.assertEqual(v['news_score'],65)
+        v=self.assess('Attendo opens new nursing home in Seinäjoki, Finland',
+                      'Attendo is opening Metsätuuli in December 2026. The home will have room for 44 residents with different care and support needs.')
+        self.assertEqual(v['news_type'],'Verksamhetsexpansion')
+        self.assertTrue(any('44' in f for f in v['decision_facts']))
+
+    def test_unknown_text_no_directional_alert(self):
+        v=self.assess('Example issues profit warning','',status='unavailable')
+        self.assertEqual(v['news_score'],90)
+        self.assertEqual(v['direction'],'Osäker')
+        self.assertEqual(v['analysis_signal'],'AVVAKTA')
+
+    def test_utf8_nordic_article(self):
+        from article_context import extract_article
+        body='Gigasun förlänger löptiden för obligationslånet. Årlig ränta är oförändrad.'
+        v=extract_article(('<html><article>'+body+'</article></html>').encode('utf-8'))
+        self.assertEqual(v['text'],body)
+
+
 if __name__ == '__main__':
     unittest.main()

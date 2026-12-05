@@ -105,7 +105,9 @@ class SharedNewsTests(unittest.TestCase):
         self.assertEqual(calls, [url])
         self.assertEqual(len(result['items']), 1)
         self.assertEqual(result['items'][0]['company'], 'Ovzon')
-        self.assertEqual(result['items'][0]['direction'], 'Positiv')
+        # A fixture without full article text must not become a directional alert.
+        self.assertEqual(result['items'][0]['direction'], 'Osäker')
+        self.assertNotEqual(result['items'][0].get('analysis_signal'), 'VAKTA')
         self.assertEqual(result['quote_count'], 0)
 
 
@@ -115,10 +117,10 @@ class ScheduleTests(unittest.TestCase):
         from zoneinfo import ZoneInfo
         tz = ZoneInfo('Europe/Stockholm')
         for month in (1, 7):
-            for hour, minute, expected in [(6,59,15),(7,0,5),(9,29,5),(9,30,10),(16,29,10),(16,30,5),(18,0,15)]:
+            for hour, minute, expected in [(6,59,5),(7,0,5),(9,29,5),(9,30,5),(16,29,5),(16,30,5),(18,0,5),(9,2,5)]:
                 stamp = datetime(2026,month,15,hour,minute,tzinfo=tz).astimezone(timezone.utc)
                 self.assertEqual(interval_minutes(stamp), expected)
-                self.assertEqual(scheduled_due(stamp), minute % expected == 0)
+                self.assertEqual(scheduled_due(stamp), minute % expected == 2)
 
 
 class CompanyContextTests(unittest.TestCase):

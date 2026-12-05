@@ -169,56 +169,184 @@ def assess_impact(item):
         return dict(direction='Positiv', importance='Möjligen hög', economic_case=case, risk=risk)
     return dict(direction='Oklar', importance='Ej fastställd', economic_case='Rubriken räcker inte för att fastställa ekonomisk påverkan.', risk='Läs originalmeddelandet och kontrollera finansiella uppgifter.')
 
-def news_event_key(item):
-    """Conservative shared fingerprint for cards and alerts."""
+def _event_digest(value):
     import hashlib
-    title = item.get('title','').casefold()
+    return 'event:' + hashlib.sha256(value.encode()).hexdigest()[:32]
+
+
+def _event_tokens(item):
+    """Translate known financial phrases, retaining numbers and counterparties."""
+    title = item.get('title', '').casefold()
+    rules = [
+        (r'\b(?:sek|kr)\s*(\d+(?:[.,]\d+)?)\s*(?:million|miljoner|m)\b', r'\1 msek'),
+        (r'\b(?:miljoner kronor|million sek|sek million|msek)\b', ' msek '),
+        (r'\b(?:treårigt|three[- ]year)\b', ' 3 year '),
+        (r'\b(?:femårigt|five[- ]year)\b', ' 5 year '),
+        (r'\b(?:tvåårigt|two[- ]year)\b', ' 2 year '),
+        (r'\b(?:två|two)\b', ' 2 '),
+        (r'\b(?:tre|three)\b', ' 3 '),
+        (r'\b(?:erhåller|erhållit|mottagit|får|receives|received|secures|wins|vinner|tilldelas|awarded)\b', ' receive '),
+        (r'\b(?:tecknar|signs|signed)\b', ' sign '),
+        (r'\b(?:avtal|contract|agreement|kontrakt)\b', ' contract '),
+        (r'\b(?:uppföljande|follow[- ]on)\b', ' followon '),
+        (r'\b(?:lanserar|launches|release[sd]?)\b', ' launch '),
+        (r'\b(?:slutför|slutfört|completes|completed)\b', ' complete '),
+        (r'\b(?:förvärvar|acquires|to acquire|förvärvet|förvärv|acquisition)\b', ' acquire '),
+        (r'\b(?:avyttringen|avyttring|sale)\b', ' sale '),
+        (r'\b(?:portfölj|portfolio)\b', ' portfolio '),
+        (r'\b(?:påbörjar|initierar|initiates|starts)\b', ' start '),
+        (r'\b(?:aktieåterköpsprogram|återköpsprogram|share buyback program|buyback program)\b', ' buybackprogram '),
+        (r'\b(?:högst|up to)\b', ' maximum '),
+        (r'\b(?:nytt|new)\b', ' new '),
+        (r'\b(?:publicerar|publishes)\b', ' publish '),
+        (r'\b(?:delårsrapport|interim report)\b', ' interimreport '),
+        (r'\b(?:kallelse till extra bolagsstämma|notice of extraordinary general meeting)\b', ' meetingnotice '),
+        (r'\b(?:beslut vid|resolutions at)\b', ' resolutions '),
+        (r'\b(?:extra bolagsstämma|extraordinary general meeting)\b', ' meeting '),
+        (r'\b(?:förändring av (?:det totala )?antalet aktier och röster|change in (?:the total )?number of shares and votes)\b', ' sharecount '),
+        (r'\b(?:höjer utsikterna|upgrades the outlook)\b', ' raiseoutlook '),
+        (r'\b(?:villkorat|conditional)\b', ' conditional '),
+        (r'\b(?:godkännande|approval)\b', ' approval '),
+        (r'\b(?:notering|listing)\b', ' listing '),
+        (r'\b(?:ytterligare|additional)\b', ' additional '),
+        (r'\b(?:hydrogen[- ]powered|vätgasdrivna)\b', ' hydrogenpowered '),
+        (r'\b(?:vessels|fartyg)\b', ' vessel '),
+        (r'\b(?:avtalsvärde|contract value|valued at)\b', ' value '),
+        (r'\b(?:nästa generations|next[- ]generation)\b', ' nextgeneration '),
+        (r'\b(?:patientmonitorering|patient monitoring)\b', ' patientmonitoring '),
+        (r'\b(?:öppnar|opens)\b', ' open '),
+        (r'\b(?:äldreboende|nursing home)\b', ' nursinghome '),
+        (r'\b(?:utfall|outcome)\b', ' outcome '),
+        (r'\b(?:företrädesemissionen|företrädesemission|rights issue)\b', ' rightsissue '),
+        (r'\b(?:offentliggör|announces|meddelar)\b', ' announce '),
+        (r'\b(?:förlänger|extends)\b', ' extend '),
+        (r'\b(?:löptiden|maturity)\b', ' maturity '),
+        (r'\b(?:obligationslånet|bond)\b', ' bond '),
+        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by)\b', ' '),
+    ]
+    for pattern, replacement in rules:
+        title = re.sub(pattern, replacement, title)
+    return ' '.join(sorted(re.findall(r'\w+', title)))
+
+
+def _identity_sensitive(item):
+    # Recurring notices can have identical headlines, even at the same minute.
+    # Do not infer identity without a shared original document.
+    return bool(re.search(r'notification of trade|insyns(?:handel|transaktion)|managers.? transactions|pdmr|flaggningsmeddelande|major holdings|major shareholding|major holdings notification|notification of major|notification of transaction|change in shareholding', item.get('title',''), re.I))
+
+
+def _event_minute(item):
+    if item.get('publication_precision') != 'exact':
+        return None
+    try:
+        dt = datetime.fromisoformat(str(item.get('published')).replace('Z','+00:00'))
+        if dt.tzinfo is None:
+            return None
+        return dt.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M')
+    except (ValueError, TypeError):
+        return None
+
+
+def _event_day(item):
+    minute = _event_minute(item)
+    return minute[:10] if minute else str(item.get('published',''))[:10]
+
+
+def _original_identity(item):
+    from urllib.parse import urlsplit, parse_qsl, urlencode
+    url = item.get('url') or ''
+    if url:
+        p = urlsplit(url)
+        query = urlencode(sorted((k,v) for k,v in parse_qsl(p.query) if not k.startswith('utm_')))
+        return p.netloc.casefold() + p.path.rstrip('/') + ('?' + query if query else '')
+    return str(item.get('id') or item.get('title',''))
+
+
+def news_event_key(item):
     company = item.get('company','').casefold()
-    day = str(item.get('published',''))[:10]
-    if item.get('source') == 'TED':
-        return 'event:' + str(item['id'])
-    for pattern, replacement in [
-        (r'\b(?:erhåller|erhållit|mottagit|får|receives|received|secures|wins|vinner)\b',' receive '),
-        (r'\b(?:tecknar|signs|signed)\b',' sign '),
-        (r'\b(?:avtal|contract|agreement)\b',' contract '),
-        (r'\b(?:uppföljande|follow.on)\b',' followon '),
-        (r'\b(?:miljoner kronor|million sek|sek million|msek)\b',' msek '),
-        (r'\b(?:lanserar|launches|release[sd]?)\b',' launch '),
-        (r'\b(?:förvärvar|acquires|to acquire)\b',' acquire '),
-        (r'\b(?:publicerar|publishes)\b',' publish '),
-        (r'\b(?:delårsrapport|interim report)\b',' interimreport '),
-        (r'\b(?:kallelse till extra bolagsstämma|notice of extraordinary general meeting)\b',' meetingnotice '),
-        (r'\b(?:beslut vid|resolutions at)\b',' resolutions '),
-        (r'\b(?:extra bolagsstämma|extraordinary general meeting)\b',' meeting '),
-        (r'\b(?:förändring av (?:det totala )?antalet aktier och röster|change in (?:the total )?number of shares and votes)\b',' sharecount '),
-        (r'\b(?:höjer utsikterna|upgrades the outlook)\b',' raiseoutlook '),
-        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|i|in|och|and|publ|ab)\b',' '),
-    ]:
-        title = re.sub(pattern,replacement,title)
-    # Match common bilingual follow-on order phrasing without discarding distinct customers.
-    title = re.sub(r'\b(?:avseende|additional|ytterligare|two|två|hydrogen.powered|vätgasdrivna|vessels|fartyg)\b',' ',title)
-    title = re.sub(r'\bsek\s+(\d+(?:[.,]\d+)?)\s+million\b',r'\1 msek',title)
-    title = re.sub(r'\b(?:villkorat|conditional)\b',' conditional ',title)
-    title = re.sub(r'\b(?:godkännande|approval)\b',' approval ',title)
-    title = re.sub(r'\b(?:notering|listing)\b',' listing ',title)
-    tokens = sorted(re.findall(r'\w+',title))
-    return 'event:' + hashlib.sha256((company+'|'+day+'|'+' '.join(tokens)).encode()).hexdigest()[:32]
+    if item.get('source') == 'TED' or _identity_sensitive(item):
+        return _event_digest(company + '|document|' + _original_identity(item))
+    return _event_digest(company + '|' + (_event_minute(item) or _event_day(item)) + '|' + _event_tokens(item))
+
+
+def _variants(item):
+    fields = ('id','title','url','published','publication_precision','source')
+    own = {k:item[k] for k in fields if k in item}
+    return [own] + [v for v in item.get('variants',[]) if isinstance(v,dict)]
+
+
+def _same_document(a,b):
+    return bool((a.get('id') and a['id']==b.get('id')) or
+                (a.get('url') and b.get('url') and _original_identity(a)==_original_identity(b)))
+
+
+def same_news_event(a,b):
+    if a.get('company','').casefold() != b.get('company','').casefold():
+        return False
+    if any(_same_document(x,y) for x in _variants(a) for y in _variants(b)):
+        return True
+    if a.get('source')=='TED' or b.get('source')=='TED' or _identity_sensitive(a) or _identity_sensitive(b):
+        return False
+    if not _event_day(a) or _event_day(a)!=_event_day(b) or _event_tokens(a)!=_event_tokens(b):
+        return False
+    ma, mb = _event_minute(a), _event_minute(b)
+    if ma and mb:
+        return ma == mb
+    # Without a verified time, only merge clearly different language wording,
+    # never two distinct same-title documents. Document identity above still works.
+    return a.get('title','').casefold()!=b.get('title','').casefold()
+
 
 def generic_headline(item):
+    if re.search(r'/all/a/[^/]+/?$', item.get('url','')):
+        return True
     def norm(s):
         return re.sub(r'\b(?:ab|publ|holding|sweden|international)\b|[^\w\s]', ' ', s.casefold()).split()
     return not norm(item.get('title','')) or norm(item.get('title','')) == norm(item.get('company',''))
 
+
+def _swedish(item):
+    return bool(re.search(r'[åäö]|\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar|slutför|tilldelas|kallelse|öppnar|offentliggör)\b',item.get('title','').casefold()))
+
+
+def _news_rank(item):
+    return (bool(item.get('_stored')), item.get('article_status')=='ok' and bool(item.get('article_text')),
+            item.get('news_score') is not None, _swedish(item),
+            item.get('publication_precision')=='exact', len(item.get('description') or ''))
+
+
 def deduplicate_news(items):
-    groups = {}
+    groups = []
     for item in items:
         if generic_headline(item):
             continue
-        key = news_event_key(item)
-        rank = (bool(item.get('news_score') is not None), bool(re.search(r'[åäö]|\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar)\b',item['title'].casefold())), item.get('publication_precision') == 'exact', len(item.get('description') or ''))
-        if key not in groups or rank > groups[key][0]:
-            groups[key] = (rank,item)
-    return [dict(item, event_key=key) for key, (_,item) in groups.items()]
+        # Do not bridge two distinct exact timestamps through an undated variant.
+        candidates = [g for g in groups if any(same_news_event(item,x) for x in g)
+                      and all(not (_event_minute(item) and _event_minute(x)) or
+                              _event_minute(item)==_event_minute(x) or
+                              any(_same_document(v,w) for v in _variants(item) for w in _variants(x))
+                              for x in g)]
+        if len(candidates)==1:
+            candidates[0].append(item)
+        else:
+            groups.append([item])
+    result = []
+    for group in groups:
+        primary = max(group,key=_news_rank)
+        variants = {}
+        for item in group:
+            for variant in _variants(item):
+                identity = _original_identity(variant)
+                if identity not in variants or _event_minute(variant):
+                    variants[identity] = variant
+        best_time = next((v for v in variants.values() if _event_minute(v)),None)
+        merged = dict(primary, variants=list(variants.values()), variant_count=len(variants))
+        if best_time and not _event_minute(merged):
+            merged.update(published=best_time['published'], publication_precision='exact')
+        merged['event_key'] = news_event_key(merged)
+        result.append(merged)
+    return result
+
 
 def ted_awards(companies, now):
     import json, hashlib, unicodedata
@@ -301,6 +429,16 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
     from article_context import read_article, article_facts, swedish_summary
     for item in unique.values():
         article = {'status':'ok','text':item['procurement_text']} if item.get('source') == 'TED' else read_article(item['url']) if fetch is None else {'status':'not requested'}
+        if fetch is None and item.get('source') != 'TED' and (article['status'] != 'ok' or not article.get('text')):
+            for variant in item.get('variants', []):
+                if not variant.get('url') or variant['url'] == item['url']:
+                    continue
+                fallback = read_article(variant['url'])
+                if fallback['status'] == 'ok' and fallback.get('text'):
+                    item.update(title=variant['title'], url=variant['url'])
+                    article = fallback
+                    break
+        item['event_key'] = news_event_key(item)
         item['article_status'] = article['status']
         item['article_text'] = article.get('text', '')
         if item.get('publication_precision') != 'exact' and 'mfn.se/' in item.get('url',''):

@@ -70,17 +70,38 @@ def prepare(state, config):
                  any(v.get('id')==x.get('id') or v.get('url')==x.get('url') for v in i.get('variants',[]))]
         if members:i['_first_seen']=min(x['_first_seen'] for x in members)
         assessed.append(i)
-    return assessed,dict(excluded)
+    # One trading opportunity per company and publication minute, not one
+    # per translation. Retain the earliest identical headline on the same day
+    # (e.g. later redistribution via a partner's press channel).
+    unique=[]
+    for i in sorted(assessed,key=lambda x:(x['published'],x['_first_seen'])):
+        same=[x for x in unique if x['company']==i['company'] and
+              x['published'].astimezone(TZ).date()==i['published'].astimezone(TZ).date() and
+              x['title'].casefold().strip()==i['title'].casefold().strip()]
+        if same:
+            excluded['repeat_headline_same_day']+=1
+            continue
+        unique.append(i)
+    return unique,dict(excluded)
 
 def replay(frame, ready, side, horizon=60):
     """First 5-min open at/after ready; same-session full hour; no actual fill claim."""
     if frame is None or frame.empty or frame.index.tz is None:return None,'no_price_data'
     local=ready.astimezone(TZ)
-    if local.weekday()>=5 or not (9,0)<=(local.hour,local.minute)<(17,30):
-        return None,'outside_session'
-    # Strictly after ready, to avoid using a bar open that precedes the signal.
-    start=pd.Timestamp(ready).ceil('5min')
-    if start==pd.Timestamp(ready):start+=pd.Timedelta(minutes=5)
+    if local.weekday()>=5:return None,'outside_session'
+    # News before opening is actionable only from opening. For after-close
+    # announcements use next weekday opening (this week has no market holidays).
+    # If not enough session time for a full hour, exclude rather than carry a position.
+    opening=local.replace(hour=9,minute=0,second=0,microsecond=0)
+    if (local.hour,local.minute)>=(17,30):
+        opening+=timedelta(days=1)
+        while opening.weekday()>=5:opening+=timedelta(days=1)
+    if opening>local:
+        start=pd.Timestamp(opening).tz_convert('UTC')
+    else:
+        start=pd.Timestamp(ready).ceil('5min')
+        if start==pd.Timestamp(ready):start+=pd.Timedelta(minutes=5)
+    if not START<=start.tz_convert(TZ).date().isoformat()<END:return None,'outside_week'
     end=start+pd.Timedelta(minutes=horizon)
     if end.tz_convert(TZ).time()>datetime.strptime('17:30','%H:%M').time():return None,'insufficient_session_time'
     frame=frame.sort_index()
@@ -88,7 +109,7 @@ def replay(frame, ready, side, horizon=60):
     window=frame.loc[(frame.index>=start)&(frame.index<end)]
     if len(window)!=horizon//5 or window.index[0]!=start or window.index[-1]!=end-pd.Timedelta(minutes=5):
         return None,'missing_bars'
-    if 'Stock Splits' in frame and (frame.loc[frame.index.tz_convert(TZ).date==local.date(),'Stock Splits'].fillna(0)!=0).any():
+    if 'Stock Splits' in frame and (frame.loc[frame.index.tz_convert(TZ).date==start.tz_convert(TZ).date(),'Stock Splits'].fillna(0)!=0).any():
         return None,'split_day'
     prices=window[['Open','High','Low','Close']]
     if prices.isna().any().any() or (prices<=0).any().any() or not all(math.isfinite(float(x)) for x in prices.to_numpy().flatten()):
@@ -130,7 +151,20 @@ def main():
     state=json.loads(Path('news_followup_state.json').read_text())
     config=json.loads(Path('news_watchlist.json').read_text())
     items,excluded=prepare(state,config)
-    directional=[i for i in items if i.get('direction') in ('Positiv','Negativ') and isinstance(i.get('news_score'),(int,float))]
+    directional_all=[i for i in items if i.get('direction') in ('Positiv','Negativ') and isinstance(i.get('news_score'),(int,float))]
+    # A company with several simultaneous headlines is one exposure. Prefer
+    # Swedish when possible; conflicting directional assessments are excluded.
+    from news_ai_pilot import _swedish
+    groups={}
+    for i in directional_all:groups.setdefault((i['company'],i['published'].strftime('%Y-%m-%dT%H:%M')),[]).append(i)
+    directional=[]
+    for g in groups.values():
+        if len({i['direction'] for i in g})>1:
+            excluded['conflicting_simultaneous_direction']=excluded.get('conflicting_simultaneous_direction',0)+len(g)
+            continue
+        primary=max(g,key=lambda i:(_swedish(i),len(i.get('article_text',''))))
+        directional.append(primary)
+        excluded['simultaneous_same_company_exposure']=excluded.get('simultaneous_same_company_exposure',0)+len(g)-1
     # Only directional events are used for strategy statistics, including <50 as a reference.
     import yfinance as yf
     frames={}
@@ -160,7 +194,9 @@ def main():
                              published=i['published'].isoformat(),ready=ready.isoformat(),**r))
         results[mode]=dict(summary=summary(rows),rows=rows)
         skip[mode]=dict(missing)
-    result=dict(method='Exploratory retrospective replay, not point-in-time validation or realized P&L',
+    paired_keys=set((x['company'],x['published']) for x in results['actual_detection']['rows']) & set((x['company'],x['published']) for x in results['publication_plus_5m']['rows'])
+    paired={mode:summary([x for x in res['rows'] if (x['company'],x['published']) in paired_keys]) for mode,res in results.items()}
+    result=dict(paired=paired,paired_count=len(paired_keys),method='Exploratory retrospective replay, not point-in-time validation or realized P&L',
                 period=[START,END],archived=len(state),prepared=len(items),directional=len(directional),
                 score_counts=dict(Counter(str(i.get('news_score')) for i in items)),
                 direction_counts=dict(Counter(i.get('direction') for i in items)),

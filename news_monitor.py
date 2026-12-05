@@ -13,6 +13,16 @@ def alert_text(item):
             + '\nRisk: ' + item['risk'] + '\n' + item['url']
             + '\nRegelbaserad bedömning – inte köpsignal.')
 
+def fresh_for_alert(item, now, max_minutes):
+    # A newly reclassified/recovered old document is not a new trading event.
+    if item.get('publication_precision') != 'exact':
+        return True
+    try:
+        published = datetime.fromisoformat(str(item['published']).replace('Z','+00:00'))
+        return published.tzinfo is not None and timedelta(0) <= now-published <= timedelta(minutes=max_minutes)
+    except (ValueError, KeyError, TypeError):
+        return False
+
 def interval_minutes(now):
     # News may arrive outside trading hours; keep the same target cadence.
     return 5
@@ -103,6 +113,8 @@ def main():
             signal = item.get('analysis_signal')
             if signal not in ('VAKTA', 'BEAR – VAKTA') or not item.get('detected_at'):
                 continue
+            if not fresh_for_alert(item, datetime.now(timezone.utc), 45):
+                continue
             entry = followup.get(item['id'])
             direction_key = 'direction:' + news_event_key(item)
             if not entry or entry.get('directional_alert_sent') or direction_key in seen:
@@ -129,6 +141,8 @@ def main():
             item = entry['item']
             score = item.get('news_score') or 0
             if not 50 <= score < 70 or item.get('direction') != 'Positiv':
+                continue
+            if not fresh_for_alert(item, now, 120):
                 continue
             if now - stamp(entry['first_seen']) > timedelta(minutes=120):
                 continue

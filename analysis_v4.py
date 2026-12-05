@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 MONEY = re.compile(
     r'(?<![\w.,])(?:(SEK|EUR|USD|NOK|DKK|GBP|MSEK|MDSEK|BSEK|MEUR|MUSD)\s*'
     r'(\d+(?:[.,]\d+)?(?:[ \u00a0]\d{3})*)\s*(million(?:s)?|miljoner|billion|miljarder|m\b|bn\b)?'
-    r'|(\d+(?:[.,]\d+)?(?:[ \u00a0]\d{3})*)\s*(MSEK|MDSEK|BSEK|MEUR|MUSD|miljoner(?:\s+(?:svenska\s+)?(?:kronor|SEK|EUR|USD|NOK|DKK))|miljarder\s+(?:kronor|SEK)|million\s+(?:SEK|EUR|USD|NOK|DKK)|billion\s+(?:SEK|EUR|USD)|SEK|EUR|USD|NOK|DKK))\b',re.I)
+    r'|(\d+(?:[.,]\d+)?(?:[ \u00a0]\d{3})*)\s*(MSEK|MDSEK|BSEK|MEUR|MUSD|miljoner(?:\s+(?:(?:svenska|norska|danska)\s+)?(?:kronor|SEK|EUR|USD|NOK|DKK))|miljarder\s+(?:kronor|SEK)|million\s+(?:SEK|EUR|USD|NOK|DKK)|billion\s+(?:SEK|EUR|USD)|SEK|EUR|USD|NOK|DKK))\b',re.I)
 WORDS={'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,'eight':8,'nine':9,'ten':10,
        'ett':1,'en':1,'två':2,'tre':3,'fyra':4,'fem':5,'sex':6,'sju':7,'åtta':8,'nio':9,'tio':10}
 def rx(pattern,text):
@@ -41,7 +41,7 @@ def monetary_values(text):
             if scale:
                 value*=1e9 if scale.lower() in ('billion','miljarder','bn') else 1e6
         else:
-            currency='SEK' if 'KRONOR' in unit else unit.split()[-1]
+            currency='NOK' if 'NORSKA KRONOR' in unit else 'DKK' if 'DANSKA KRONOR' in unit else 'SEK' if 'KRONOR' in unit else unit.split()[-1]
             if unit.startswith(('MILJON','MILLION')): value*=1e6
             if unit.startswith(('MILJARD','BILLION')): value*=1e9
         if positive_number(value):
@@ -132,13 +132,23 @@ def assess_v4(item,article,profile,legacy):
         risk='Jämför tidigare prognos och kontrollera likviditet samt eventuell handelsrisk.'
         facts=[title];known=True
     elif rx(r'\b(?:kontrollstämma|liquidation purposes|control balance sheet|kontrollbalansräkning)\b',t) or (rx(r'bolagsstämma|general meeting',t) and rx(r'första kontrollstämma|andra kontrollstämma|second meeting for liquidation purposes|first meeting for liquidation purposes',body[:1200])):
-        kind,direction,score='Kapitalbrist / kontrollstämma','Negativ',75
-        case='Kontrollstämma indikerar att kapitalbrist behöver hanteras.'
-        risk='Utfallet av stämman och eventuell återställd kapitalbas måste kontrolleras.'
-        if rx(r'fortsätta verksamheten|continue operations|continue its operations|fortsatt drift',body):
-            direction,score='Blandad',65
-            case+=' Texten nämner fortsatt verksamhet; det undanröjer inte finansieringsrisken.'
-        facts=[title];known=True
+        kind,direction,score='Kapitalbrist / kontrollstämma','Blandad',65
+        case='Kontrollstämma visar att kapitalbasen har behövt bedömas.'
+        risk='Utfallet och eventuell återställd kapitalbas måste kontrolleras; finansieringsrisk kan kvarstå.'
+        continued=rx(r'beslutade.{0,150}(?:driva verksamheten vidare|fortsatt ska bedriva verksamhet|inte gå i likvidation)|resolved.{0,150}(?:continue (?:its )?operations|not enter liquidation)',body)
+        restored=rx(r'eget kapital.{0,45}(?:helt återställt|fullt återställt)|equity.{0,45}(?:fully restored|fully recovered)',body)
+        if continued:
+            facts.append('Stämman beslutade att fortsätta verksamheten.')
+            case='Beslut om fortsatt verksamhet minskar omedelbar likvidationsrisk.'
+        if restored:
+            facts.append('Kontrollbalansräkningen anger att eget kapital är återställt.')
+            score=60
+        if rx(r'beslutade att (?:bolaget ska )?gå i likvidation|resolved to liquidate the company|resolved that the company (?:shall|should) enter liquidation',body):
+            direction,score='Negativ',90
+            facts.append('Stämman beslutade om likvidation.')
+            risk='Likvidationsutfall och handelsmöjlighet kan vara osäkra.'
+        if not facts:missing.append('Stämmans faktiska beslut har inte identifierats.')
+        known=True
     elif rx(r'(?:repurchased|repurchases?|repurchase of|återköpt|återköp av).{0,80}(?:own shares|shares|egna aktier|aktier).{0,60}(?:week|vecka|january|february|march|april|may|june|july|august|september|october|november|december|period|during|under|januari|februari|mars|maj|juni|juli|augusti|oktober)',t):
         kind,direction,score='Löpande återköp','Neutral',15
         case='Redovisning av genomförda köp inom ett befintligt program, inte en ny order.'
@@ -187,6 +197,10 @@ def assess_v4(item,article,profile,legacy):
         if not rate: rate=rx(r'(\d+(?:[.,]\d+)?)\s*(?:procent|per cent|percent|%)\s*(?:annual )?interest rate',body)
         if not rate: rate=rx(r'interest rate of\s*(\d+(?:[.,]\d+)?)\s*(?:per cent|percent|%)',body)
         if rate: facts.append('Angiven årlig ränta: '+rate[1]+' %.')
+        maturity=rx(r'(?:slutliga återbetalningsdag|final maturity date).{0,80}(?:till|to)\s+(?:den\s+)?(\d{1,2}\s+[A-Za-zåäöÅÄÖ]+\s+20\d{2})',body)
+        if maturity:facts.append('Ny förfallodag: '+maturity[1]+'.')
+        if not amount:missing.append('Obligationens nominella belopp kunde inte identifieras.')
+        if not rate:missing.append('Räntan kunde inte identifieras.')
         case='Förlängd löptid ger tid att ordna finansiering och minskar akut återbetalningsrisk.'
         risk='Skulden kvarstår. Höga finansieringskostnader och framtida förfall kan belasta aktien.'
         known=True
@@ -223,7 +237,17 @@ def assess_v4(item,article,profile,legacy):
         kind,direction,score='Insynsaffär','Oklar',25
         case='Ägartransaktion, inte intäkt eller utgift för bolaget.'
         risk='Kontrollera person, köp eller försäljning, pris och om affären är marknadsmässig.'
-        facts=[result.get('summary_sv') or title];known=True
+        facts=[result.get('summary_sv') or title]
+        trade=rx(r'(?:purchased|acquired|bought|sold|köpt|förvärvat|sålt)\s+(?:a total of\s+|totalt\s+)?(\d[\d ,\u00a0]*)\s+(?:shares|aktier).{0,140}?(?:price of|pris om|kurs om)\s*(?:SEK|kr)\s*(\d+(?:[.,]\d+)?)\s*(?:per share|per aktie)',body[:1800])
+        if trade:
+            count=int(re.sub(r'[ ,\u00a0]','',trade[1]))
+            price=float(trade[2].replace(',','.'))
+            if count and price:
+                value=count*price
+                metrics.update(amount=value,currency='SEK',amount_label='Beräknat transaktionsvärde')
+                facts.append(f'{count:,} aktier × {price:g} SEK = cirka {value:,.0f} SEK.'.replace(',',' '))
+        else:missing.append('Transaktionsvärde kunde inte beräknas entydigt.')
+        known=True
     elif rx(r'(?:appoints?|utser|tillsätter).{0,100}(?:ceo|cfo|vd|finanschef)',t):
         kind,direction,score='Ledningsförändring','Neutral',30
         case='Ny ledningsperson; direkt ekonomisk effekt har inte fastställts.'
@@ -252,6 +276,18 @@ def assess_v4(item,article,profile,legacy):
         case='Slutfört förvärv kan öka verksamheten och samtidigt medföra integrations- och finansieringsrisk.'
         risk='Köpeskilling, lönsamhet och finansiering behöver vägas samman.'
         novelty='Genomförande av tidigare affär; nyhetens överraskning ej verifierad'
+        stake=rx(r'(?:förvärva|acquire)\s+(\d+(?:[.,]\d+)?)\s*(?:procent|percent|per cent|%)\s+(?:av aktierna|of the shares)',body[:2500])
+        if stake:facts.append('Förvärvad andel: '+stake[1]+' %.')
+        target_rev=amount_near(body,r'förväntas under 20\d{2} omsätta|expected to generate (?:revenue|sales)|expected revenue')
+        target_ebit=amount_near(body,r'(?:ett )?ebit om|ebit of|operating profit of')
+        paid=amount_near(body,r'(?:köpeskillingen för den förvärvade andelen, motsvarande|purchase price.{0,40}equivalent to)')
+        if target_rev:
+            facts.append('Angiven förväntad omsättning i förvärvat bolag: '+fmt_amount(target_rev)+'.')
+        if target_ebit:
+            facts.append('Angivet förväntat EBIT i förvärvat bolag: '+fmt_amount(target_ebit)+'.')
+        if paid:facts.append('Angivet kontantbelopp vid tillträde: '+fmt_amount(paid)+'.')
+        if rx(r'tilläggsköpeskilling|earn.out',body):facts.append('Ytterligare resultatbaserad köpeskilling kan tillkomma.')
+        if not paid:missing.append('Köpeskilling och finansiering behöver kontrolleras.')
         known=True
     elif rx(r'\b(?:ramavtal|framework agreement|letter of intent|avsiktsförklaring|non.binding|icke.bindande)\b',t):
         kind='Avsiktsförklaring' if rx(r'letter of intent|avsiktsförklaring|non.binding|icke.bindande',t) else 'Ramavtal'
@@ -264,7 +300,7 @@ def assess_v4(item,article,profile,legacy):
         amount=contract_amount(title,body)
         years=duration_years(title,body)
         award=bool(rx(r'tilldelas|tilldelats|awarded',t+' '+body[:1000]) and not rx(r'has signed|tecknat|undertecknat|signed contract',body[:1200]))
-        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)|befintliga system',t+' '+body[:2200]))
+        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)',t+' '+body[:2200]))
         strategic=bool(rx(r'mass production|massproduktion|serieproduktion|fleet deployment|kommersiell volym|industriell serieproduktion',body[:2500]))
         quick=bool(rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately|fakturering.{0,60}månadsvis|monthly invoicing',body[:2000]))
         late=rx(r'(?:leverans(?:erna)?|deliveries).{0,120}\b(20\d{2})\b',body[:1800])
@@ -289,8 +325,12 @@ def assess_v4(item,article,profile,legacy):
         else:
             missing.append('Inget entydigt ordervärde identifierat.')
         if recurring:facts.append('Texten indikerar återkommande kund eller befintligt samarbete.')
+        if rx(r'befintliga system|existing systems',body[:1600]):
+            facts.append('Avtalet avser support eller arbete med befintliga system.')
         if strategic:facts.append('Texten beskriver industriell eller kommersiell uppskalning.')
-        if quick:facts.append('Texten anger tidig leveransstart eller löpande fakturering.')
+        if rx(r'fakturering.{0,60}månadsvis|monthly invoicing|invoiced monthly',body[:1800]):
+            facts.append('Bolaget anger månadsvis fakturering.')
+        elif quick:facts.append('Texten anger tidig leveransstart.')
         if award:facts.append('Tilldelningsbesked; definitivt avtalstecknande ej verifierat.')
         material=metrics.get('annual_revenue_pct',metrics.get('revenue_pct'))
         size=min(25,round(material*1.5)) if material is not None else 0

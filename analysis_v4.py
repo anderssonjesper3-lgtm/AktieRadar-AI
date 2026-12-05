@@ -1,0 +1,343 @@
+"""Rule-based event assessment. Facts, economic implications and uncertainty stay separate."""
+import math
+import re
+from urllib.parse import urlparse
+
+MONEY = re.compile(
+    r'(?<![\w.,])(?:(SEK|EUR|USD|NOK|DKK|GBP|MSEK|MDSEK|BSEK|MEUR|MUSD)\s*'
+    r'(\d+(?:[.,]\d+)?(?:[ \u00a0]\d{3})*)\s*(million(?:s)?|miljoner|billion|miljarder|m\b|bn\b)?'
+    r'|(\d+(?:[.,]\d+)?(?:[ \u00a0]\d{3})*)\s*(MSEK|MDSEK|BSEK|MEUR|MUSD|miljoner(?:\s+(?:svenska\s+)?(?:kronor|SEK|EUR|USD|NOK|DKK))|miljarder\s+(?:kronor|SEK)|million\s+(?:SEK|EUR|USD|NOK|DKK)|billion\s+(?:SEK|EUR|USD)|SEK|EUR|USD|NOK|DKK))\b',re.I)
+WORDS={'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,'eight':8,'nine':9,'ten':10,
+       'ett':1,'en':1,'två':2,'tre':3,'fyra':4,'fem':5,'sex':6,'sju':7,'åtta':8,'nio':9,'tio':10}
+def rx(pattern,text):
+    return re.search(pattern,text or '',re.I)
+def positive_number(v):
+    return isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v) and v>0
+def clean_text(text):
+    text=' '.join((text or '').replace('\u00a0',' ').split())
+    # Remove boilerplate following the news, not the headline or financial facts.
+    end=rx(r'\b(?:for further information(?:, please contact)?|för ytterligare information|for more information,? please contact|important information|viktig information|forward-looking statements|framåtblickande uttalanden)\s*[:.]',text)
+    if end and end.start()>200:
+        text=text[:end.start()]
+    return text
+def monetary_values(text):
+    out=[]
+    for m in MONEY.finditer(text or ''):
+        prefix,n,scale,suffix_n,suffix=m.groups()
+        unit=(prefix or suffix).upper()
+        number=n or suffix_n
+        try:
+            number=number.replace(' ','').replace('\u00a0','')
+            if prefix and not scale and re.fullmatch(r'\d{1,3}(?:,\d{3})+',number):
+                number=number.replace(',','')
+            value=float(number.replace(',','.'))
+        except ValueError:
+            continue
+        if unit in ('MSEK','MEUR','MUSD','MDSEK','BSEK'):
+            currency={'MSEK':'SEK','MEUR':'EUR','MUSD':'USD','MDSEK':'SEK','BSEK':'SEK'}[unit]
+            value*=1e9 if unit in ('MDSEK','BSEK') else 1e6
+        elif prefix:
+            currency=unit
+            if scale:
+                value*=1e9 if scale.lower() in ('billion','miljarder','bn') else 1e6
+        else:
+            currency='SEK' if 'KRONOR' in unit else unit.split()[-1]
+            if unit.startswith(('MILJON','MILLION')): value*=1e6
+            if unit.startswith(('MILJARD','BILLION')): value*=1e9
+        if positive_number(value):
+            out.append(dict(amount=value,currency=currency,original=m.group(),start=m.start(),end=m.end()))
+    return out
+def amount_near(text,pattern):
+    """Only take unambiguous amounts in the same short clause as the label."""
+    for match in re.finditer(pattern,text,re.I):
+        following=text[match.end():match.end()+110]
+        vals=monetary_values(following)
+        if vals and vals[0]['start']<=65:
+            # Stop at an intervening sentence boundary.
+            before=following[:vals[0]['start']]
+            if not rx(r'[.!?]\s+[A-ZÅÄÖ]',before):
+                return vals[0]
+    return None
+def contract_amount(title,body):
+    # A single stated amount in the contract headline is safest.
+    vals=monetary_values(title)
+    if len(vals)==1: return vals[0]
+    if len(vals)>1: return None
+    return amount_near(body,r'\b(?:beräknat ordervärde|beräknade ordervärdet|ordervärdet|ordervärde|avtalsvärdet|avtalsvärde|estimated order value|total contract value|contract value|order value|contract,?\s+valued at|order,?\s+valued at|avtalet är värt|avtalet uppgår till)\b')
+def duration_years(title,body):
+    num=r'(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|ett|en|två|tre|fyra|fem|sex|sju|åtta|nio|tio)'
+    patterns=[num+r'[- ]year\s+(?:contract|agreement|term)',
+              num+r'årig(?:t|a)?\s+(?:avtal|kontrakt)',
+              r'(?:avtalstid|löptid|contract duration|contract term|contract has a|agreement has a|term of)\s*(?:om|på|of|is|a)?\s*'+num+r'[- ]*(?:år|years?)',
+              r'(?:contract|agreement)\s+(?:has a|runs for|for a period of)\s*'+num+r'[- ]*(?:year|years)',
+              r'(?:under en|over a)\s*'+num+r'[- ]*(?:årsperiod|year period)']
+    for text in (title,body[:3000]):
+        for p in patterns:
+            m=rx(p,text)
+            if m:
+                v=m[1].lower();y=int(v) if v.isdigit() else WORDS.get(v)
+                if y and 1<=y<=30:return y
+    return None
+def ratio(amount,profile,key,currency_key):
+    v=profile.get(key)
+    return round(100*amount['amount']/v,2) if amount and positive_number(v) and str(profile.get(currency_key,'')).upper()==amount['currency'] else None
+def fmt_amount(v):
+    a=v['amount']; c=v['currency']
+    n=f'{a/1e6:,.2f}'.rstrip('0').rstrip('.').replace(',',' ').replace('.',',')
+    return n+' miljoner '+c
+def fmt_pct(v):
+    return f'{v:.2f}'.replace('.',',')+' %'
+def evidence(body,patterns,limit=3):
+    parts=re.split(r'(?<=[.!?])\s+(?=[A-ZÅÄÖ“”])|\n+',body)
+    out=[]
+    for p in patterns:
+        for sent in parts:
+            sent=sent.strip()
+            if sent and len(sent)<=950 and rx(p,sent) and sent not in out:
+                out.append(sent[:650]);break
+        if len(out)>=limit: break
+    return out
+
+def assess_v4(item,article,profile,legacy):
+    """Inputs are already retrieved; no network, no paid API. Scores are heuristic."""
+    title=item.get('title','')
+    t=title.casefold()
+    raw=article.get('text','') or ''
+    body=clean_text(raw) if article.get('status')=='ok' else ''
+    full=bool(body and len(body)>len(title)+35)
+    url=item.get('url','')
+    path=urlparse(url).path.lower()
+    result=dict(legacy)
+    kind=result.get('news_type','Övrigt')
+    direction=result.get('direction',item.get('direction','Oklar'))
+    score=result.get('news_score')
+    case=result.get('economic_case','Ingen tydlig direkt ekonomisk effekt identifierad.')
+    risk=result.get('risk','Kontrollera originalmeddelandet.')
+    facts=[]; missing=[]; components={}; metrics={}; known=False
+    novelty='Ny information; tidigare förväntningar ej verifierade'
+    # Actual source identity, not incidental mention of a research house.
+    research=bool(rx(r'/a/(?:redeye|carnegie|dnb-carnegie|analysguiden|kalqyl|penser|abg-sundal-collier|naventus)/',path)
+        or rx(r'redeye.s analyst published a research note|this is a press release from (?:redeye|dnb carnegie)|a new dnb carnegie commissioned research report',body[:1100]))
+    prior=bool(rx(r'som tidigare kommunicerats|as previously announced|previously communicated intention|offentliggjorde.{0,100}att avtal hade ingåtts|previously announced.{0,100}agreement',body[:2500]))
+    if prior: novelty='Tidigare aviserad händelse; nytt besked kan minska osäkerhet'
+    if research:
+        kind,direction,score='Extern analys','Neutral',20
+        case='Analyskommentar från tredje part, inte ett nytt bolagsbesked.'
+        risk='Underliggande analys kan vara uppdragsfinansierad eller avse redan känd information.'
+        facts=['Extern analysnotis. Ingen ny bolagshändelse verifierad.']; known=True
+    elif rx(r'\b(?:profit warning|vinstvarning|withdraws guidance|drar tillbaka prognos|lowers guidance|sänker prognosen|files for bankruptcy|ansöker om konkurs|företagsrekonstruktion)\b',t):
+        kind='Finansiell kris' if rx(r'bankruptcy|konkurs|rekonstruktion',t) else 'Vinstvarning'
+        direction,score='Negativ',95 if kind=='Finansiell kris' else 90
+        case='Försämrade resultat- eller finansieringsutsikter kan pressa värderingen.'
+        risk='Jämför tidigare prognos och kontrollera likviditet samt eventuell handelsrisk.'
+        facts=[title];known=True
+    elif rx(r'\b(?:kontrollstämma|liquidation purposes|control balance sheet|kontrollbalansräkning)\b',t) or (rx(r'bolagsstämma|general meeting',t) and rx(r'första kontrollstämma|andra kontrollstämma|second meeting for liquidation purposes|first meeting for liquidation purposes',body[:1200])):
+        kind,direction,score='Kapitalbrist / kontrollstämma','Negativ',75
+        case='Kontrollstämma indikerar att kapitalbrist behöver hanteras.'
+        risk='Utfallet av stämman och eventuell återställd kapitalbas måste kontrolleras.'
+        if rx(r'fortsätta verksamheten|continue operations|continue its operations|fortsatt drift',body):
+            direction,score='Blandad',65
+            case+=' Texten nämner fortsatt verksamhet; det undanröjer inte finansieringsrisken.'
+        facts=[title];known=True
+    elif rx(r'(?:repurchased|repurchases?|repurchase of|återköpt|återköp av).{0,80}(?:own shares|shares|egna aktier|aktier).{0,60}(?:week|vecka|november|december|period|during|under)',t):
+        kind,direction,score='Löpande återköp','Neutral',15
+        case='Redovisning av genomförda köp inom ett befintligt program, inte en ny order.'
+        risk='Ny information kan finnas om programmet ändras.';facts=[title];known=True
+    elif rx(r'aktieåterköpsprogram|återköpsprogram|share buy[- ]?back program|normal course issuer bid',t):
+        kind,direction,score='Återköpsprogram','Positiv',55
+        amount=monetary_values(title)
+        amount=amount[0] if len(amount)==1 else amount_near(body,r'(?:program(?:met|me)?\s+(?:av egna aktier\s+)?(?:om|of|up to|på upp till)|upp till|not exceed)')
+        if amount:
+            metrics.update(amount=amount['amount'],currency=amount['currency'],amount_label='Maximalt återköpsbelopp')
+            cap=ratio(amount,profile,'marketCap','currency')
+            if cap is not None: metrics['market_cap_pct']=cap;score=60 if cap>=5 else 55
+            facts.append('Programbelopp: '+fmt_amount(amount)+'.')
+        case='Återköp kan stödja efterfrågan på aktien och återföra kapital till ägarna.'
+        risk='Ett maximalt programbelopp är inte ett genomfört köp. Likviditet och pris spelar roll.'
+        if prior or rx(r'renewal|förnyar',t): score=min(score,55)
+        known=True
+    elif rx(r'(?:slutför|slutfört|completes|completed).{0,80}(?:avyttring|sale|divestment)',t):
+        kind,direction,score='Slutförd avyttring','Positiv',60
+        sale=amount_near(body,r'köpeskillingen|purchase price|consideration amounts to')
+        surplus=amount_near(body,r'överskottskapital(?:et)?\s+ökar|increase(?:s)? (?:the bank.s )?excess capital|excess capital (?:increases|will increase)')
+        if sale:
+            facts.append('Köpeskilling: '+fmt_amount(sale)+'.')
+            metrics.update(amount=sale['amount'],currency=sale['currency'],amount_label='Köpeskilling')
+        if surplus:
+            facts.append('Angiven ökning av överskottskapital: '+fmt_amount(surplus)+'.')
+            metrics['capital_release']=surplus['amount'];metrics['capital_currency']=surplus['currency']
+            cap=ratio(surplus,profile,'marketCap','currency')
+            if cap is not None: metrics['capital_to_market_cap_pct']=cap
+            score=70 if cap is not None and cap>=5 else 65
+        cet=rx(r'(?:kärnprimärkapitalrelation|cet1 ratio).{0,65}?(\d+(?:[.,]\d+)?)\s*(?:procentenheter|percentage points)',body)
+        if cet: facts.append('Kärnprimärkapitalrelation: +'+cet[1]+' procentenheter enligt bolaget.')
+        if rx(r'inga materiella resultatmässiga effekter|no material impact on (?:the )?(?:earnings|profit|results)',body):
+            facts.append('Bolaget väntar ingen materiell resultateffekt.')
+        if prior: score=min(score,65)
+        case='Slutförd avyttring kan frigöra kapital och minska risk utan att ge motsvarande resultateffekt.'
+        risk='Avyttringen kan redan vara inprisad. Köpeskilling är inte vinst.'
+        known=True
+    elif rx(r'(?:förlänger|extends).{0,50}(?:löptid|maturity).{0,40}(?:obligation|bond)|(?:obligationslån|bond).{0,60}(?:förläng|extension)',t):
+        kind,direction,score='Skuldfinansiering','Blandad',65
+        amount=amount_near(body,r'utestående nominella obligationsbeloppet|outstanding nominal amount of the bond')
+        if amount:
+            metrics.update(amount=amount['amount'],currency=amount['currency'],amount_label='Utestående obligationsbelopp')
+            facts.append('Utestående obligation: '+fmt_amount(amount)+'.')
+        rate=rx(r'(\d+(?:[.,]\d+)?)\s*(?:procent|per cent|percent|%)',body[body.lower().find('ränta'):] if 'ränta' in body.lower() else '')
+        if not rate: rate=rx(r'(\d+(?:[.,]\d+)?)\s*(?:procent|per cent|percent|%)\s*(?:annual )?interest rate',body)
+        if not rate: rate=rx(r'interest rate of\s*(\d+(?:[.,]\d+)?)\s*(?:per cent|percent|%)',body)
+        if rate: facts.append('Angiven årlig ränta: '+rate[1]+' %.')
+        case='Förlängd löptid ger tid att ordna finansiering och minskar akut återbetalningsrisk.'
+        risk='Skulden kvarstår. Höga finansieringskostnader och framtida förfall kan belasta aktien.'
+        known=True
+    elif rx(r'företrädesemission|rights issue|share issue|nyemission|övertilldelningsemission|teckningskurs|subscription price|warrant exercise',t):
+        kind,direction,score='Emission / kapitalanskaffning','Blandad',65
+        oversub=rx(r'övertecknad|oversubscribed',t+' '+body[:2500])
+        outcome=rx(r'utfall|outcome|övertecknad|oversubscribed|raising a total|tillförs totalt',t)
+        if outcome:score=75 if oversub else 65
+        elif rx(r'teckningskurs|subscription price',t):score=50
+        amt=amount_near(body,r'emissionslikvid om totalt|total issue proceeds of|emissionslikvid om|gross proceeds of|tillförs totalt|raising a total of')
+        if not amt:
+            vals=monetary_values(title)
+            if len(vals)==1 and outcome:amt=vals[0]
+        if amt:
+            metrics.update(amount=amt['amount'],currency=amt['currency'],amount_label='Angiven emissionslikvid')
+            facts.append('Emissionslikvid: '+fmt_amount(amt)+'.')
+            cap=ratio(amt,profile,'marketCap','currency')
+            if cap is not None:metrics['market_cap_pct']=cap
+        if oversub:facts.append('Emissionen anges vara övertecknad.')
+        case='Kapitaltillskott kan minska finansieringsrisken. Överteckning kan indikera efterfrågan.'
+        risk='Nya aktier kan späda ut befintliga ägare. Bedöm rabatt, utspädning och kapitalbehov.'
+        missing.append('Utspädning och emissionsrabatt behöver kontrolleras.')
+        known=True
+    elif rx(r'(?:information|informerar|datum|date|calendar|kalender).{0,140}(?:årsstämma|annual general meeting|bokslutskommuniké|year.end report|delårsrapport|interim report)|kallelse till|notice of (?:an )?(?:extraordinary|annual) general meeting|financial calendar|finansiell kalender',t):
+        kind,direction,score='Kalender / bolagsstämma','Neutral',15
+        case='Meddelandet avser datum eller kallelse, inte publicerade resultatsiffror.'
+        risk='Eventuella materiella beslut behöver bedömas separat.'
+        facts=[title];known=True
+    elif rx(r'bjuder in|invites?.{0,50}(?:presentation|webinar)|investerarpresentation|bolagspresentation|investor conference|investor summit',t):
+        kind,direction,score='Investerarevent','Neutral',15
+        case='Presentation eller möte; ingen ny ekonomisk effekt fastställd.'
+        risk='Eventuella nya prognoser bedöms när de publiceras.';facts=[title];known=True
+    elif rx(r'notification of trade|insyns(?:handel|transaktion)|insider transaction|pdmr',t):
+        kind,direction,score='Insynsaffär','Oklar',25
+        case='Ägartransaktion, inte intäkt eller utgift för bolaget.'
+        risk='Kontrollera person, köp eller försäljning, pris och om affären är marknadsmässig.'
+        facts=[result.get('summary_sv') or title];known=True
+    elif rx(r'(?:appoints?|utser|tillsätter).{0,100}(?:ceo|cfo|vd|finanschef)',t):
+        kind,direction,score='Ledningsförändring','Neutral',30
+        case='Ny ledningsperson; direkt ekonomisk effekt har inte fastställts.'
+        risk='Kontrollera skälet till förändringen.';facts=[title];known=True
+    elif rx(r'(?:opens?|opening|öppnar).{0,100}(?:nursing home|äldreboende|facility|fabrik|anläggning|store|butik)',t):
+        kind,direction,score='Verksamhetsexpansion','Positiv',45
+        case='Ny verksamhet kan öka kapacitet och framtida intäkter.'
+        risk='Beläggning, investeringskostnad och lönsamhet är inte fastställda.'
+        capacity=rx(r'(\d+)\s+(?:residents|apartments|platser|lägenheter)',body[:1600])
+        if capacity:facts.append('Angiven kapacitet: '+capacity[1]+' platser/lägenheter.')
+        known=True
+    elif rx(r'(?:launches|lanserar|introduces|introducerar)\b',t) and not rx(r'launches? (?:a )?(?:share|rights|buyback|study|trial)|lanserar (?:en )?(?:emission|studie)',t):
+        kind,direction,score='Produktlansering','Positiv',55
+        available=rx(r'available from|available today|now available|finns tillgänglig|finns att köpa|tillgänglig från',body[:3500])
+        if available:score=65;facts.append('Produkten anges vara kommersiellt tillgänglig.')
+        case='Kommersiell lansering kan skapa ny försäljning.'
+        risk='Efterfrågan, marginaler och volymer är ännu okända.'
+        known=True
+    elif rx(r'(?:patentskydd|patent protection|patent granted|beviljat patent|patent approval)',t):
+        kind,direction,score='Patent / immaterialrätt','Positiv',55
+        case='Stärkt immaterialrätt kan förbättra konkurrensskydd och framtida kommersiella möjligheter.'
+        risk='Patent är inte marknadsgodkännande eller försäljningsintäkt.'
+        known=True
+    elif rx(r'(?:slutför|completes).{0,60}(?:förvärv|acquisition)',t):
+        kind,direction,score='Slutfört förvärv','Blandad',55
+        case='Slutfört förvärv kan öka verksamheten och samtidigt medföra integrations- och finansieringsrisk.'
+        risk='Köpeskilling, lönsamhet och finansiering behöver vägas samman.'
+        novelty='Genomförande av tidigare affär; nyhetens överraskning ej verifierad'
+        known=True
+    elif rx(r'\b(?:ramavtal|framework agreement|letter of intent|avsiktsförklaring|non.binding|icke.bindande)\b',t):
+        kind='Avsiktsförklaring' if rx(r'letter of intent|avsiktsförklaring|non.binding|icke.bindande',t) else 'Ramavtal'
+        direction,score=('Osäker',40) if kind=='Avsiktsförklaring' else ('Positiv',55)
+        case='Möjlig framtida affär; avrop och garanterade intäkter är inte fastställda.'
+        risk='Ett takvärde eller en avsiktsförklaring är inte en bindande beställning.'
+        known=True
+    elif rx(r'(?:erhåller|får|tecknar|ingår|vinner|tilldelas|receives|secures|signs|awarded|wins).{0,120}(?:order|avtal|kontrakt|contract|agreement|beställning)\b',t) and not rx(r'loses|lost|förlorar|uppsägning|terminated|termination',t):
+        kind,direction='Order','Positiv'
+        amount=contract_amount(title,body)
+        years=duration_years(title,body)
+        award=bool(rx(r'tilldelas|tilldelats|awarded',t+' '+body[:1000]) and not rx(r'has signed|tecknat|undertecknat|signed contract',body[:1200]))
+        recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|(?:använt|used).{0,70}(?:flera år|several years)|befintliga system',t+' '+body[:2200]))
+        strategic=bool(rx(r'mass production|massproduktion|serieproduktion|fleet deployment|kommersiell volym|industriell serieproduktion',body[:2500]))
+        quick=bool(rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately|fakturering.{0,60}månadsvis|monthly invoicing',body[:2000]))
+        late=rx(r'(?:leverans(?:erna)?|deliveries).{0,120}\b(20\d{2})\b',body[:1800])
+        try: pubyear=int(str(item.get('published',''))[:4])
+        except ValueError:pubyear=None
+        far=bool(late and pubyear and int(late[1])>=pubyear+2 and not quick)
+        if amount:
+            metrics.update(amount=amount['amount'],currency=amount['currency'],amount_label='Angivet ordervärde')
+            facts.append('Angivet ordervärde: '+fmt_amount(amount)+'.')
+            rev=ratio(amount,profile,'totalRevenue','financialCurrency')
+            cap=ratio(amount,profile,'marketCap','currency')
+            if rev is not None:metrics['revenue_pct']=rev
+            else:missing.append('Jämförbar omsättning i avtalets valuta saknas.')
+            if cap is not None:metrics['market_cap_pct']=cap
+            if years:
+                metrics.update(duration_years=years,annual_amount=round(amount['amount']/years,2))
+                facts.append(f'Angiven löptid: {years} år; genomsnittligt avtalsvärde per år: '+fmt_amount(dict(amount=amount['amount']/years,currency=amount['currency']))+'.')
+                if rev is not None:metrics['annual_revenue_pct']=round(rev/years,2)
+            else:missing.append('Avtalstid eller intäktsfördelning är inte säkert fastställd.')
+        else:
+            missing.append('Inget entydigt ordervärde identifierat.')
+        if recurring:facts.append('Texten indikerar återkommande kund eller befintligt samarbete.')
+        if strategic:facts.append('Texten beskriver industriell eller kommersiell uppskalning.')
+        if quick:facts.append('Texten anger tidig leveransstart eller löpande fakturering.')
+        if award:facts.append('Tilldelningsbesked; definitivt avtalstecknande ej verifierat.')
+        material=metrics.get('annual_revenue_pct',metrics.get('revenue_pct'))
+        size=min(25,round(material*1.5)) if material is not None else 0
+        # A long-dated contract without an explicit annual split is not annual revenue.
+        if far and not years:size=min(size,18)
+        components={'Affärens bindningsgrad':27 if award else 35,'Ekonomisk storlek':size,
+                    'Kundrelation':10 if recurring else 5,'Strategisk betydelse':12 if strategic else 5,
+                    'Leverans och risk':5 if far else 10 if quick else 7}
+        score=sum(components.values())
+        if award:score=min(score,69)
+        case='Affären kan ge framtida intäkter. Storlek, löptid och kundrelation avgör betydelsen.'
+        risk='Ordervärde är inte vinst eller garanterad årsintäkt. Kontrollera marginal och leveransvillkor.'
+        if far:risk+=' Leverans ligger längre fram i tiden.'
+        if rx(r'no guaranteed (?:volume|value|orders)|no minimum (?:purchase|volume)|utan garanterad volym|inga garanterade (?:volymer|beställningar)',body):
+            score=min(score,55);risk+=' Garanterad volym saknas.'
+        known=True
+    elif rx(r'(?:strategiskt samarbete|strategic partnership|collaboration|kundsamarbete|gemensam utveckling|joint development)',t):
+        kind,direction,score='Samarbete','Positiv',50
+        case='Samarbete kan stödja framtida affärer men är inte samma sak som en order.'
+        risk='Bindande intäkter och kommersiella villkor behöver verifieras.'
+        known=True
+    # Retain established rules for other events, but replace generic body-only
+    # classifications with an explicit unclassified state rather than a false fact.
+    elif kind!='Övrigt' and score is not None and not str(result.get('summary_sv','')).startswith('Möjlig nyhetstyp:'):
+        known=True
+    else:
+        kind,direction,score='Ej klassificerad','Oklar',None
+        case='Ingen säker händelsetyp identifierad automatiskt.'
+        risk='Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.'
+        missing.append('Händelsetyp behöver manuell granskning.')
+    if not facts and known:facts=[title]
+    evidence_rows=evidence(body,[r'ordervärde|avtalsvärde|contract value|order value|purchase price|köpeskillingen|överskottskapital|excess capital|emissionslikvid|issue proceeds',
+                                  r'leverans|deliveries|fakturering|månadsvis|avtalstid|duration|maturity|ränta|interest rate|löptid',
+                                  r'primär.*effektmått|primary endpoint|approved|godkänt|aktier|shares|tillgänglig|available'])
+    if item.get('source')=='TED':
+        return dict(result,analysis_version='4.0',decision_facts=[item.get('procurement_text',title)],decision_missing=['Avtalstecknande och leverantörens faktiska andel behöver verifieras.'],decision_metrics={},decision_evidence=[],decision_novelty='Tilldelningsbesked',decision_basis='Strukturerad upphandlingsinformation',potential_label='Intressant – inväntar bekräftelse')
+    if not full:
+        missing.insert(0,'Originaltext inte tillräckligt tillgänglig; endast preliminär rubrikbedömning.')
+        # Retain significance estimate separately from the executable alert gate.
+        direction='Osäker' if direction not in ('Neutral','Oklar') else direction
+    confidence='Medel' if full and known else 'Låg'
+    if full and known and (metrics or direction=='Neutral') and not missing:confidence='Hög'
+    # No certainty about price movement; only verified directional materiality.
+    signal=('VAKTA' if direction=='Positiv' else 'BEAR – VAKTA') if full and direction in ('Positiv','Negativ') and score is not None and score>=70 else 'AVVAKTA'
+    potential='Hög betydelse – riktad bevakning' if signal!='AVVAKTA' else 'Viktig – blandad eller ej bekräftad riktning' if score is not None and score>=70 else 'Intressant – följ kursreaktion' if score is not None and score>=50 else 'Manuell granskning' if score is None else 'Begränsad identifierad betydelse'
+    if score is not None:score=max(0,min(100,score))
+    return dict(result,analysis_version='4.0',news_type=kind,direction=direction,news_score=score,
+                confidence=confidence,importance='Hög' if (score or 0)>=70 else 'Medel' if (score or 0)>=50 else 'Ej bedömd' if score is None else 'Låg',
+                analysis_signal=signal,summary_sv=' '.join(facts) if facts else title,economic_case=case,risk=risk,
+                surprise=novelty,decision_facts=facts,decision_missing=list(dict.fromkeys(missing)),decision_metrics=metrics,
+                decision_evidence=evidence_rows,decision_novelty=novelty,decision_basis='Hämtad artikeltext' if full else 'Rubrik / begränsad text',
+                potential_label=potential,score_components=components)

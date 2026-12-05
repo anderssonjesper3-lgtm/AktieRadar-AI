@@ -4407,7 +4407,10 @@
       "name": "Byggmästare A J Ahlström",
       "ticker": "AJA B",
       "aliases": [
-        "Byggmästare A J Ahlström"
+        "Byggmästare A J Ahlström",
+        "Byggmästare Anders J Ahlström",
+        "Byggmästare Anders J Ahlström Holding",
+        "Byggmästaren"
       ],
       "segment": "Mid Cap",
       "segment_verified": true,
@@ -9114,7 +9117,11 @@
   ],
   "shared_feeds": [
     "https://news.cision.com/",
-    "https://mfn.se/all"
+    "https://mfn.se/all",
+    "https://news.cision.com/?pageIx=2",
+    "https://news.cision.com/se",
+    "https://news.cision.com/se?pageIx=2",
+    "https://api.news.eu.nasdaq.com/news/rss/nasdaqNordicNews"
   ],
   "universe_review": {
     "checked_on": "2026-12-05",

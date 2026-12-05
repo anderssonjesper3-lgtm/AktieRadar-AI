@@ -59,6 +59,11 @@ class DedupRegressionTests(unittest.TestCase):
             ('Calviks','Calviks completes the acquisition of Safe Bemanning AS','Calviks slutför förvärvet av Safe Bemanning AS'),
             ('PowerCell','PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels','PowerCell tecknar uppföljande avtal med LH2 Shipping värt 73 MSEK avseende ytterligare två vätgasdrivna fartyg'),
             ('InCoax Networks','InCoax Networks AB announces the outcome of the Rights Issue','InCoax Networks AB offentliggör utfall av företrädesemissionen'),
+            ('Gigasun','Gigasun extends the maturity of its SOLT4 bond','Gigasun förlänger löptiden för obligationslånet SOLT4'),
+            ('BioInvent','BioInvent provides information on the Annual General Meeting, Nomination Committee and Year-end Report 2027','BioInvent informerar om årsstämma, valberedning och bokslutskommuniké 2027'),
+            ('Prostatype Genomics','Prostatype Genomics AB announces the determined subscription price for shares subscribed for through the exercise of TO7','Prostatype Genomics AB meddelar fastställd teckningskurs för teckning av aktier med stöd av TO7'),
+            ('Enorama Pharma','Enorama Pharma: BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING, AND SECOND MEETING FOR LIQUIDATION PURPOSES, IN ENORAMA PHARMA AB (PUBL)','Enorama Pharma: KOMMUNIKÉ FRÅN EXTRA BOLAGSSTÄMMA, TILLIKA ANDRA KONTROLLSTÄMMA, I ENORAMA PHARMA AB (PUBL)'),
+            ('Attendo','Attendo opens new nursing home in Seinäjoki, Finland','Attendo öppnar nytt äldreboende i Seinäjoki, Finland'),
         ]
         for n,(company,en,sv) in enumerate(cases):
             with self.subTest(company=company,title=sv):
@@ -85,6 +90,11 @@ class DedupRegressionTests(unittest.TestCase):
         c=self.item('PowerCell','PowerCell tecknar avtal värt 73 MSEK med customer Y','c')
         d=self.item('PowerCell','PowerCell tecknar avtal värt 73 MSEK med customer X','d','14:21')
         self.assertEqual(len(deduplicate_news([a,b,c,d])),4)
+
+    def test_decimal_values_are_distinct(self):
+        a=self.item('Example','Example signs SEK 1.2 million contract','a')
+        b=self.item('Example','Example tecknar avtal värt 2,1 MSEK','b')
+        self.assertEqual(len(deduplicate_news([a,b])),2)
 
     def test_cross_source_same_event(self):
         a=self.item('Ortivus','Ortivus awarded contract by Region Dalarna','a')

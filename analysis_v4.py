@@ -181,7 +181,7 @@ def assess_v4(item,article,profile,legacy):
             score=70 if cap is not None and cap>=5 else 65
         cet=rx(r'(?:kärnprimärkapitalrelation|cet1 ratio).{0,65}?(\d+(?:[.,]\d+)?)\s*(?:procentenheter|percentage points)',body)
         if cet: facts.append('Kärnprimärkapitalrelation: +'+cet[1]+' procentenheter enligt bolaget.')
-        if rx(r'inga materiella resultatmässiga effekter|no material impact on (?:the )?(?:earnings|profit|results)',body):
+        if rx(r'inga materiella resultatmässiga effekter|inte medföra några materiella resultatmässiga effekter|no material impact on (?:the )?(?:earnings|profit|results)',body):
             facts.append('Bolaget väntar ingen materiell resultateffekt.')
         if prior: score=min(score,65)
         case='Slutförd avyttring kan frigöra kapital och minska risk utan att ge motsvarande resultateffekt.'
@@ -303,7 +303,7 @@ def assess_v4(item,article,profile,legacy):
         recurring=bool(rx(r'uppföljande|follow.on|repeat order|återkommande kund|collaboration with.{0,80}began|samarbetet med.{0,80}inleddes|(?:använt|used).{0,70}(?:flera år|several years)',t+' '+body[:2200]))
         strategic=bool(rx(r'mass production|massproduktion|serieproduktion|fleet deployment|kommersiell volym|industriell serieproduktion',body[:2500]))
         quick=bool(rx(r'omgående leverans|omedelbar leverans|delivery will start immediately|deliveries start immediately|fakturering.{0,60}månadsvis|monthly invoicing',body[:2000]))
-        late=rx(r'(?:leverans(?:erna)?|deliveries).{0,120}\b(20\d{2})\b',body[:1800])
+        late=rx(r'(?:leverans(?:erna)?|deliveries).{0,120}?\b(20\d{2})\b',body[:1800])
         try: pubyear=int(str(item.get('published',''))[:4])
         except ValueError:pubyear=None
         far=bool(late and pubyear and int(late[1])>=pubyear+2 and not quick)

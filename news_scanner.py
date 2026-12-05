@@ -2,6 +2,9 @@
 import hashlib
 import json
 import re
+import unicodedata
+from functools import lru_cache
+from urllib.error import HTTPError, URLError
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
@@ -157,16 +160,87 @@ class _CompanyNewsHTMLParser(HTMLParser):
         return results
 
 
+def extract_mfn_html(raw, source_url):
+    """Use the time preceding each MFN news row, not the closest date in the page."""
+    class Parser(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.pending = []
+            self.active = None
+            self.issuer = None
+            self.items = []
+            self.ignored = 0
+
+        def handle_starttag(self, tag, attrs):
+            if tag in ('script', 'style'):
+                self.ignored += 1
+            if self.ignored:
+                return
+            if tag == 'a':
+                self.active = [dict(attrs).get('href', ''), [], ' '.join(self.pending)[-2000:]]
+
+        def handle_data(self, data):
+            if self.ignored:
+                return
+            if self.active is not None:
+                self.active[1].append(data)
+            else:
+                self.pending.append(data)
+
+        def handle_endtag(self, tag):
+            if tag in ('script', 'style'):
+                self.ignored = max(0, self.ignored - 1)
+                return
+            if self.ignored or tag != 'a' or self.active is None:
+                return
+            href, parts, prefix = self.active
+            self.active = None
+            link = urljoin(source_url, href)
+            parsed = urlparse(link)
+            path = unquote(parsed.path).strip('/').split('/')
+            title = ' '.join(' '.join(parts).split())
+            if parsed.hostname != urlparse(source_url).hostname:
+                return
+            if len(path) == 3 and path[:2] == ['all', 'a']:
+                self.issuer = (path[2], title)
+                return
+            if len(path) < 3 or path[0] != 'a' or not title:
+                return
+            stamp = None
+            precision = 'unknown'
+            dates = list(re.finditer(r'\b(20\d{2}-\d{2}-\d{2})\s+(\d{2}:\d{2}(?::\d{2})?)\b', prefix))
+            if dates:
+                try:
+                    stamp = datetime.fromisoformat(' '.join(dates[-1].groups())).replace(
+                        tzinfo=ZoneInfo('Europe/Stockholm')).astimezone(timezone.utc)
+                    precision = 'exact'
+                except ValueError:
+                    pass
+            if stamp is None:
+                day = re.findall(r'\b20\d{2}-\d{2}-\d{2}\b', prefix)
+                if day:
+                    stamp = parse_date(day[-1])
+                    precision = 'day'
+            issuer = self.issuer[1] if self.issuer and self.issuer[0] == path[1] else ''
+            self.items.append(dict(title=title, link=link, date=stamp,
+                publication_precision=precision, description='', issuer=issuer,
+                issuer_slug=path[1], metadata=issuer))
+            self.pending = []
+            self.issuer = None
+
+    parser = Parser()
+    parser.feed(raw)
+    return list({item['link']: item for item in parser.items}.values())
+
+
 def extract_items(xml_bytes, source_url=None):
     raw = xml_bytes.decode('utf-8', errors='replace') if isinstance(xml_bytes, bytes) else str(xml_bytes)
+    if urlparse(source_url or '').hostname == 'mfn.se' and ('<html' in raw[:3000].casefold() or '<!doctype html' in raw[:3000].casefold()):
+        return extract_mfn_html(raw, source_url)
     if urlparse(source_url or '').hostname == 'news.cision.com' and ('<html' in raw[:3000].casefold() or '<!doctype html' in raw[:3000].casefold()):
         return extract_cision_html(raw, source_url)
     if '<html' in raw[:3000].casefold() or '<!doctype html' in raw[:3000].casefold():
         parser = _CompanyNewsHTMLParser(source_url or 'https://example.invalid/')
-        parser.feed(raw)
-        return parser.items()
-    if 'mfn.se/' in (source_url or '') and '<' in raw[:1000]:
-        parser = _CompanyNewsHTMLParser(source_url)
         parser.feed(raw)
         return parser.items()
     root = ET.fromstring(raw.encode('utf-8'))
@@ -179,13 +253,14 @@ def extract_items(xml_bytes, source_url=None):
             key = child.tag.split('}')[-1]
             if key == 'link':
                 fields['link'] = child.attrib.get('href') or (child.text or '')
-            elif key in ('title', 'pubDate', 'published', 'updated', 'description', 'summary'):
+            elif key in ('title', 'pubDate', 'published', 'updated', 'description', 'summary', 'company', 'issuer', 'author'):
                 fields[key] = ''.join(child.itertext()).strip()
         entries.append({'title': unescape(fields.get('title', '')),
                         'link': fields.get('link', ''),
                         'date': parse_date(fields.get('pubDate') or fields.get('published') or fields.get('updated')),
                         'publication_precision': 'exact' if re.search(r'\d{1,2}:\d{2}.*(?:Z|[+-]\d{2}:?\d{2}|GMT|UTC)$', fields.get('pubDate') or fields.get('published') or fields.get('updated') or '') else 'unknown',
                         'description': unescape(fields.get('description') or fields.get('summary') or ''),
+                        'issuer': fields.get('company') or fields.get('issuer') or '',
                         'metadata': ' '.join(' '.join(node.itertext()).split()) + ' ' +
                                     ' '.join(str(v) for el in node.iter() for v in el.attrib.values())})
     return entries
@@ -193,6 +268,40 @@ def extract_items(xml_bytes, source_url=None):
 
 def has_phrase(text, phrase):
     return bool(re.search(r'(?<!\w)' + re.escape(phrase.casefold()) + r'(?!\w)', text.casefold()))
+
+
+def normalize_issuer(value):
+    value = unicodedata.normalize('NFKD', str(value).casefold())
+    return ' '.join(re.findall(r'[a-z0-9]+', ''.join(c for c in value if not unicodedata.combining(c))))
+
+
+@lru_cache(maxsize=8192)
+def issuer_pattern(value):
+    return re.compile(r'^' + re.escape(value) + r'(?:$| (?:ab|as|asa|oyj|oy|plc|inc|ltd|publ|group|holding|sweden|international|corp|corporation|sa|limited|se|ag|a s|b v|press|news)\b)')
+
+
+def issuer_matches(item, company):
+    if item.get('_feed_company') == company['name']:
+        return True
+    pairs = [(normalize_issuer(a), a) for a in company['aliases'] if normalize_issuer(a)]
+    names = [a for a, _ in pairs]
+    issuer = normalize_issuer(item.get('issuer', ''))
+    slug = normalize_issuer(item.get('issuer_slug', ''))
+    if issuer or slug:
+        if any(issuer_pattern(a).match(value) for a in names for value in (issuer, slug)):
+            return True
+        # Research houses are not the issuer; allow explicit subject names in the title.
+        if slug not in ('redeye', 'analysguiden', 'kalqyl', 'penser', 'carnegie', 'abg sundal collier', 'naventus'):
+            return False
+    title = normalize_issuer(item.get('title', ''))
+    # For issuer-less RSS and research articles, require the company at the
+    # beginning of the headline, rather than a mention anywhere in the body.
+    if not issuer and not slug:
+        # Legacy per-company RSS feeds may name the issuer in structured metadata.
+        return any(title == a or title.startswith(a + ' ') or
+                   has_phrase(item.get('metadata', ''), alias)
+                   for a, alias in pairs)
+    return any(title == a or title.startswith(a + ' ') for a in names)
 
 
 def classify_news_detailed(item, company, now, max_age_hours=24):
@@ -207,10 +316,7 @@ def classify_news_detailed(item, company, now, max_age_hours=24):
     if parsed.scheme != 'https' or not parsed.hostname:
         return None, 'ogiltig_länk'
     text = item.get('title', '') + ' ' + item.get('description', '')
-    issuer_text = item.get('title', '') + ' ' + item.get('metadata', '') + ' ' + ' '.join(re.split(r'[/_-]+', unquote(parsed.path)))
-    issuer_match = item.get('_feed_company') == company['name'] or any(
-        has_phrase(issuer_text, alias) for alias in company['aliases']
-    )
+    issuer_match = issuer_matches(item, company)
     if not issuer_match:
         return None, 'bolag_matchar_inte'
     if any(has_phrase(text, word) for word in RISK_WORDS):
@@ -238,8 +344,19 @@ def scan_detailed(config=None, now=None, fetch=None, max_age_hours=24, on_match=
 
     def default_fetch(url):
         request = Request(url, headers={'User-Agent': 'AktieRadar/6.0 NewsMonitor'})
-        with urlopen(request, timeout=15) as response:
-            return response.read(2_000_000)
+        for attempt in range(2):
+            try:
+                with urlopen(request, timeout=8) as response:
+                    data = response.read(4_000_001)
+                    if len(data) > 4_000_000:
+                        raise ValueError('Feed exceeds safe size limit')
+                    return data
+            except HTTPError as exc:
+                if attempt or not 500 <= exc.code < 600:
+                    raise
+            except (URLError, TimeoutError, OSError):
+                if attempt:
+                    raise
 
     fetch = fetch or default_fetch
     feed_companies = {}
@@ -300,8 +417,20 @@ def scan_detailed(config=None, now=None, fetch=None, max_age_hours=24, on_match=
                  'url': item.get('link', '')[:220], 'matched_companies': item.get('_matched_companies', []), 'rejection_reasons': item.get('_rejection_reasons', [])}
                 for item in items
             ]
+            diagnostic_now = now if fixed_now is not None or fetch is not default_fetch else datetime.now(timezone.utc)
+            recent = sum(i.get('date') is not None and
+                         timedelta(0) <= diagnostic_now - i['date'] <= timedelta(hours=max_age_hours)
+                         for i in items)
+            warnings = []
+            if not raw_count:
+                warnings.append('Inga tolkningsbara poster')
+            if raw_count and rejects['datum_saknas']:
+                warnings.append('Poster saknar publiceringsdatum')
+            if raw_count and not recent:
+                warnings.append('Inga poster inom tidsfönstret')
             diagnostics.append({'feed': url, 'companies': ', '.join(c['name'] for c in companies),
-                                'status': 'OK', 'raw_items': raw_count,
+                                'status': 'VARNING' if warnings else 'OK', 'raw_items': raw_count,
+                                'recent_items': recent, 'warnings': warnings,
                                 'matched': len(results) - before_count, **rejects,
                                 'sample_headlines': samples, 'error': ''})
 
@@ -336,14 +465,21 @@ def extract_cision_html(raw, source_url):
             if urlparse(link).hostname != 'news.cision.com' or ',c' not in link:
                 return
             body = ' '.join(' '.join(parts).split())
-            match = re.search(r'(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+([A-Za-z]{3}\s+\d{1,2},\s+20\d{2}\s+\d{2}:\d{2})\s+(?:CET|CEST)', body)
+            match = re.search(r'(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun|mån|tis|ons|tor|fre|lör|sön)\.?,\s+([A-Za-zåäöÅÄÖ]{3}\.?\s+\d{1,2},\s+20\d{2}\s+\d{2}:\d{2})\s+(?:CET|CEST)', body, re.I)
             if not match:
                 return
-            date = datetime.strptime(match.group(1), '%b %d, %Y %H:%M').replace(tzinfo=ZoneInfo('Europe/Stockholm')).astimezone(timezone.utc)
+            months = {'jan':'Jan','feb':'Feb','mar':'Mar','apr':'Apr','maj':'May','may':'May','jun':'Jun','jul':'Jul','aug':'Aug','sep':'Sep','okt':'Oct','oct':'Oct','nov':'Nov','dec':'Dec'}
+            raw_date = match.group(1)
+            month, remainder = raw_date.split(' ', 1)
+            month = months.get(month.casefold().rstrip('.'))
+            if month is None:
+                return
+            date = datetime.strptime(month + ' ' + remainder, '%b %d, %Y %H:%M').replace(tzinfo=ZoneInfo('Europe/Stockholm')).astimezone(timezone.utc)
             title = body[:match.start()].strip()
             if title:
                 self.items.append(dict(title=title, link=link, date=date,
-                    publication_precision='exact', description=body[match.end():].strip(), metadata=urlparse(link).path))
+                    publication_precision='exact', description=body[match.end():].strip(),
+                    issuer_slug=urlparse(link).path.split('/r/')[0].strip('/').split('/')[-1], metadata=urlparse(link).path))
     parser = Parser()
     parser.feed(raw)
     return parser.items

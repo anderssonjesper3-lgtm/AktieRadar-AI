@@ -438,5 +438,66 @@ class AnalysisV41Tests(AnalysisV4Tests):
             self.assertEqual(assess_v4(item,article,profile,{})[k],assess_v41(item,article,profile,{})[k])
 
 
+
+class YellowAlertTests(unittest.TestCase):
+    def setUp(self):
+        from datetime import datetime, timezone
+        self.now=datetime(2026,12,7,7,32,7,tzinfo=timezone.utc)
+        self.item=dict(company='PowerCell',id='a',title='PowerCell secures SEK 15 million engineering contract',
+            url='https://mfn.se/a/powercell-sweden/example',published='2026-12-07T07:30:00+00:00',
+            publication_precision='exact',news_score=68,direction='Positiv',confidence='Medel',
+            article_status='ok',article_text='PowerCell has secured an engineering contract worth SEK 15 million.')
+        self.entry=dict(first_seen=self.now.isoformat(),item=self.item,observations={})
+
+    def test_yellow_threshold_and_direction(self):
+        from news_monitor import yellow_candidate
+        for score in (65,68,69):
+            for side in ('Positiv','Negativ'):
+                self.assertTrue(yellow_candidate(dict(self.item,news_score=score,direction=side),self.entry,self.now,set()))
+        for score in (None,64,70,90):
+            self.assertFalse(yellow_candidate(dict(self.item,news_score=score),self.entry,self.now,set()))
+        for side in ('Blandad','Neutral','Osäker','Oklar'):
+            self.assertFalse(yellow_candidate(dict(self.item,direction=side),self.entry,self.now,set()))
+
+    def test_no_stale_or_incomplete_alerts(self):
+        from datetime import timedelta
+        from news_monitor import yellow_candidate
+        self.assertFalse(yellow_candidate(self.item,self.entry,self.now+timedelta(minutes=46),set()))
+        self.assertFalse(yellow_candidate(dict(self.item,publication_precision='day'),self.entry,self.now,set()))
+        self.assertFalse(yellow_candidate(dict(self.item,article_text=''),self.entry,self.now,set()))
+        self.assertFalse(yellow_candidate(dict(self.item,confidence='Låg'),self.entry,self.now,set()))
+        self.assertFalse(yellow_candidate(self.item,dict(self.entry,superseded_by='b'),self.now,set()))
+
+    def test_dedup_and_upgrade_are_independent(self):
+        from news_monitor import yellow_candidate
+        from news_ai_pilot import news_event_key
+        from news_presentation import format_alert,momentum_candidate
+        from datetime import timedelta
+        event=news_event_key(self.item)
+        self.assertFalse(yellow_candidate(self.item,self.entry,self.now,{'yellow:'+event}))
+        self.assertFalse(yellow_candidate(self.item,self.entry,self.now,{'direction:'+event}))
+        self.assertFalse(yellow_candidate(self.item,dict(self.entry,pre_alert_sent=self.now.isoformat()),self.now,set()))
+        self.assertFalse(yellow_candidate(self.item,dict(self.entry,directional_alert_sent=self.now.isoformat()),self.now,set()))
+        self.assertTrue(format_alert(self.item,pre_alert=True).startswith('🟡 BULL – FÖRHANDSVAKTA'))
+        self.assertTrue(format_alert(dict(self.item,direction='Negativ'),pre_alert=True).startswith('🟡 BEAR – FÖRHANDSVAKTA'))
+        obs=dict(status='OK',change_pct=6.22,relative_volume=1.63,reaction='Positiv reaktion',bar_end=(self.now+timedelta(minutes=33)).isoformat())
+        self.assertIsNotNone(momentum_candidate(self.item,{'35':obs},self.now+timedelta(minutes=40)))
+        self.assertTrue(format_alert(self.item,obs).startswith('🟢 BULL – MOMENTUM VAKTA'))
+        self.assertTrue(format_alert(dict(self.item,news_score=72)).startswith('🟢 BULL – VAKTA'))
+
+    def test_preserve_both_alert_snapshots_during_merge(self):
+        from news_followup import advance
+        from datetime import timedelta
+        pre=dict(sent_at=self.now.isoformat(),mode='FÖRHANDSVAKTA',text='yellow')
+        later=(self.now+timedelta(minutes=35)).isoformat()
+        green=dict(sent_at=later,mode='MOMENTUM VAKTA',text='green')
+        entry=dict(self.entry,pre_alert_sent=self.now.isoformat(),pre_alert_snapshot=pre,
+            directional_alert_sent=later,alert_snapshot=green)
+        new=dict(self.item,news_score=69)
+        result=advance({'a':entry},[new],{'companies':[]},self.now+timedelta(minutes=40),collect=False)
+        self.assertEqual(result['a']['pre_alert_snapshot'],pre)
+        self.assertEqual(result['a']['alert_snapshot'],green)
+
+
 if __name__ == '__main__':
     unittest.main()

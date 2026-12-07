@@ -82,6 +82,12 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 snapshots = [e['alert_snapshot'] for _,e in compatible if e.get('alert_snapshot',{}).get('sent_at')]
                 if snapshots:
                     entry['alert_snapshot'] = min(snapshots,key=lambda x:stamp(x['sent_at']))
+                pre_alerts = [e['pre_alert_sent'] for _,e in compatible if e.get('pre_alert_sent')]
+                if pre_alerts:
+                    entry['pre_alert_sent'] = min(pre_alerts,key=stamp)
+                pre_snapshots = [e['pre_alert_snapshot'] for _,e in compatible if e.get('pre_alert_snapshot',{}).get('sent_at')]
+                if pre_snapshots:
+                    entry['pre_alert_snapshot'] = min(pre_snapshots,key=lambda x:stamp(x['sent_at']))
                 for other_key, other in compatible:
                     if other_key != key:
                         other['superseded_by'] = key

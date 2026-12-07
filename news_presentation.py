@@ -58,11 +58,13 @@ def decision_view(item):
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
         novelty=short(item.get('decision_novelty'),220),url=item.get('url',''))
 
-def format_alert(item,observation=None):
+def format_alert(item,observation=None,*,pre_alert=False):
     v=decision_view(item)
     side=v['side']
     emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
     mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
+    if pre_alert:
+        emoji,mode='🟡','FÖRHANDSVAKTA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
            f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",
@@ -75,6 +77,8 @@ def format_alert(item,observation=None):
         lines+=['','UR ORIGINALTEXTEN','”'+v['excerpts'][0]+'”']
     lines+=['','BOLAGSPÅVERKAN',v['impact'],'','RISK / MOTARGUMENT',v['risk']]
     if v['missing']:lines+=['Att kontrollera: '+v['missing'][0]]
+    if pre_alert:
+        lines+=['','Förhandsnotis: kursreaktion ännu inte bekräftad. En separat momentum- eller stark nyhetsnotis kan följa.']
     if observation is not None:
         lines+=['',f"Kursreaktion: {observation['change_pct']:+.2f} % · Volym: {observation['relative_volume']:.2f}×",
                 'Stapelslut: '+local_time(observation.get('bar_end'))+' · Fördröjd kursdata']

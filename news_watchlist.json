@@ -2245,8 +2245,27 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-07",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://storage.mfn.se/96646520-7b22-4e85-bc0e-39575037e2ed/inwido-se-annual-report-2025.pdf#page=170",
+          "https://www.inwido.com/business-areas-business-units"
+        ],
+        "note": "Ten directly held 100% subsidiaries from note 27, p.170, company-published Swedish PDF (not formal ESEF version). Current business-unit page corroborates operating presence of Pihla, Lyssand-Frekhaug, Sokolka, A-Lackering and WinBas, not legal ownership percentages. German shelf company omitted pending name/status confirmation. Indirect subsidiaries and changes after 2025-12-31 not verified; not exhaustive."
+      },
+      "subsidiaries": [
+        "Inwido Sverige AB",
+        "Pihla Group OY",
+        "Lyssand Frekhaug AS",
+        "Inwido Denmark A/S",
+        "Sokółka Okna i Drzwi SA",
+        "Inwido UK Ltd",
+        "Inwido Ireland Ltd",
+        "Inwido Europe AB",
+        "A-lackering AB",
+        "UAB WinBas"
+      ]
     },
     {
       "name": "ITAB Group",

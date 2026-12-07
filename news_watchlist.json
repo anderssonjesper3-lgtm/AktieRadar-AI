@@ -4527,8 +4527,31 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-07",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/17/668530_SmartCraft_ASA_Annual_report_2025.pdf?VersionId=qOEooZ_HmvOT83hVmvEvZhoJq82Iq6Ho#page=60",
+          "https://storage.mfn.se/9d08d605-986d-4fcc-bad0-751eb14ba6c8/smartcraft-group-ab-publ-q3-2026-interim-report-eng.pdf#page=19"
+        ],
+        "note": "13 legal names from predecessor SmartCraft ASA annual report 2025 note 25, direct and indirect, including minority interests (89%, 85%, 99.8%). Q3 2026 note 1 confirms March 2026 merger into SmartCraft Group AB (publ), surviving parent; excluded that parent from subsidiary names. Q3 note 5 confirms 100% acquisition of Ground Up Software Limited on 2026-09-02, consolidated through 2026-09-30. Historical names not individually reconfirmed after merger; current legal status, reorganisations and completeness remain uncertain. PDF annual report reviewed, not ESEF. Historical goodwill names not added."
+      },
+      "subsidiaries": [
+        "SMCRT MGMT 1 AS",
+        "SMCRT MGMT 2 AS",
+        "SmartCraft Software AS",
+        "SmartCraft Tech AS",
+        "SmartCraft Tech Sweden AB",
+        "SmartCraft Norway AS",
+        "SmartCraft Sweden AB",
+        "Bygglet AB",
+        "El-Info i Växjö AB",
+        "Coredination AB",
+        "Locka Software AB",
+        "SmartCraft Finland Oy",
+        "SmartCraft Software UK Limited",
+        "Ground Up Software Limited"
+      ]
     },
     {
       "name": "Stendörren Fastigheter",

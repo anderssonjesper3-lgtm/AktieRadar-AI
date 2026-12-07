@@ -6,7 +6,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from news_scanner import load_config
 from news_ai_pilot import run_news_only, news_event_key, generic_headline
-from news_presentation import format_alert, momentum_candidate, decision_view
+from news_presentation import format_alert, momentum_candidate, decision_view, number
 
 def alert_text(item):
     return format_alert(item)
@@ -20,6 +20,27 @@ def fresh_for_alert(item, now, max_minutes):
         return published.tzinfo is not None and timedelta(0) <= now-published <= timedelta(minutes=max_minutes)
     except (ValueError, KeyError, TypeError):
         return False
+
+def yellow_candidate(item, entry, now, seen):
+    """Early directional alert, distinct from the existing confirmed alert."""
+    if not entry or entry.get('superseded_by') or entry.get('pre_alert_sent') or entry.get('directional_alert_sent'):
+        return False
+    score = item.get('news_score')
+    if not number(score) or not 65 <= score < 70 or item.get('direction') not in ('Positiv', 'Negativ'):
+        return False
+    if item.get('article_status') != 'ok' or not item.get('article_text') or item.get('confidence') not in ('Medel', 'Hög'):
+        return False
+    if item.get('publication_precision') != 'exact' or not fresh_for_alert(item, now, 45):
+        return False
+    try:
+        first = datetime.fromisoformat(str(entry['first_seen']).replace('Z','+00:00'))
+        if first.tzinfo is None or not timedelta(0) <= now-first <= timedelta(minutes=45):
+            return False
+    except (ValueError, KeyError, TypeError):
+        return False
+    event = news_event_key(item)
+    return 'yellow:' + event not in seen and 'direction:' + event not in seen
+
 
 def interval_minutes(now):
     # News may arrive outside trading hours; keep the same target cadence.
@@ -65,6 +86,8 @@ def main():
                 seen.add(news_event_key(previous))
             if old.get('directional_alert_sent'):
                 seen.add('direction:' + news_event_key(previous))
+            if old.get('pre_alert_sent'):
+                seen.add('yellow:' + news_event_key(previous))
         def persist_seen():
             temp = state.with_suffix('.tmp')
             temp.write_text(json.dumps(sorted(seen)))
@@ -131,6 +154,30 @@ def main():
             entry['alert_snapshot'] = dict(sent_at=entry['directional_alert_sent'], mode='VAKTA',
                                            view=decision_view(item), text=message)
             record(dict(event='directional_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'], detected_at=item.get('detected_at'), published=str(item['published']) if item.get('publication_precision') == 'exact' else None))
+            save_state(followup)
+    if args.send:
+        # Send preliminary yellow alerts before any price collection; use a
+        # separate event key so an eventual green/red alert remains possible.
+        for item in result['items']:
+            entry = followup.get(item['id'])
+            now = datetime.now(timezone.utc)
+            if not yellow_candidate(item, entry, now, seen):
+                continue
+            message = format_alert(item, pre_alert=True)
+            try:
+                telegram_send(message)
+            except Exception as exc:
+                print('Yellow alert failed:', type(exc).__name__, flush=True)
+                continue
+            confirmed = datetime.now(timezone.utc).isoformat()
+            entry['pre_alert_sent'] = confirmed
+            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='FÖRHANDSVAKTA',
+                                              view=decision_view(item), text=message)
+            seen.add('yellow:' + news_event_key(item))
+            persist_seen()
+            record(dict(event='yellow_telegram_confirmed', id=item['id'], confirmed=confirmed,
+                        detected_at=item.get('detected_at'), published=str(item['published']),
+                        direction=item.get('direction'), score=item.get('news_score')))
             save_state(followup)
     followup = advance(followup, [], config, datetime.now(timezone.utc))
     if args.send:

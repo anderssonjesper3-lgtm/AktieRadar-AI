@@ -315,6 +315,11 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                     st.caption(comparison['note'])
         st.markdown('**Marknadens reaktion**')
         entry = stored.get(item['id'],{})
+        preliminary = entry.get('pre_alert_snapshot') or {}
+        if preliminary.get('text'):
+            with st.expander('🟡 Telegram – förhandsnotis'):
+                st.caption('Bekräftat av Telegram: '+local_time(preliminary.get('sent_at')))
+                st.text(preliminary['text'])
         sent = entry.get('alert_snapshot') or {}
         if sent.get('text'):
             with st.expander('Telegram – exakt skickat meddelande'):

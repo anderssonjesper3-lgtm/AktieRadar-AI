@@ -23349,7 +23349,7 @@
         "result-framework-maximum-value-notice": "2800000",
         "result-framework-maximum-value-cur-notice": "SEK"
       },
-      "detected_at": "2026-12-07T08:26:34.534410+00:00",
+      "detected_at": "2026-12-07T08:31:46.591931+00:00",
       "variants": [
         {
           "id": "TED:f20ec9fb1c2f7874b2198a75",
@@ -23377,7 +23377,7 @@
       "article_chars": 226,
       "company_profile": {
         "totalRevenue": 6815000064,
-        "marketCap": 790425664,
+        "marketCap": 774617152,
         "operatingMargins": 0.03786,
         "totalCash": 495000000,
         "totalDebt": 2783000064,
@@ -23404,14 +23404,14 @@
           "amount": 2800000.0,
           "currency": "SEK",
           "revenue_pct": 0.04,
-          "market_cap_pct": 0.35
+          "market_cap_pct": 0.36
         },
         {
           "label": "Ramavtalets maximala värde",
           "amount": 2800000.0,
           "currency": "SEK",
           "revenue_pct": 0.04,
-          "market_cap_pct": 0.35
+          "market_cap_pct": 0.36
         }
       ],
       "decision_facts": [
@@ -23430,35 +23430,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:36:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:51:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:06:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -23488,7 +23488,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-07T08:26:34.534428+00:00",
+      "detected_at": "2026-12-07T08:31:46.591947+00:00",
       "variants": [
         {
           "id": "TED:489f2ffba4739f824e616f19",
@@ -23554,35 +23554,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:36:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:51:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:06:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -23612,7 +23612,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-07T08:26:34.534431+00:00",
+      "detected_at": "2026-12-07T08:31:46.591950+00:00",
       "variants": [
         {
           "id": "TED:7b4fdeffb750ebac173be721",
@@ -23640,7 +23640,7 @@
       "article_chars": 288,
       "company_profile": {
         "totalRevenue": 20938000384,
-        "marketCap": 13344575488,
+        "marketCap": 13402096640,
         "operatingMargins": 0.09729,
         "totalCash": 935000000,
         "totalDebt": 15541000192,
@@ -23678,35 +23678,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:36:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:51:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:06:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -23736,7 +23736,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-07T08:26:34.534432+00:00",
+      "detected_at": "2026-12-07T08:31:46.591951+00:00",
       "variants": [
         {
           "id": "TED:f631c2dcdf8a67724a842eab",
@@ -23802,35 +23802,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:36:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:51:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:06:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -23860,7 +23860,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-07T08:26:34.534434+00:00",
+      "detected_at": "2026-12-07T08:31:46.591953+00:00",
       "variants": [
         {
           "id": "TED:c936db5cd1ee2a6341b14055",
@@ -23932,35 +23932,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:36:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T00:51:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:06:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T01:21:42.476591+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -23979,7 +23979,7 @@
       "published": "2026-12-07 03:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cd3e274d58b233e4cc6c9cc0",
-      "detected_at": "2026-12-07T08:26:25.478065+00:00",
+      "detected_at": "2026-12-07T08:31:34.986246+00:00",
       "variants": [
         {
           "id": "NEWS:cd3e274d58b233e4cc6c9cc0",
@@ -24050,35 +24050,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T03:21:49.735034+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T03:36:49.735034+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T03:51:49.735034+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T04:06:49.735034+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T04:21:49.735034+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24097,7 +24097,7 @@
       "published": "2026-12-07 06:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1ea181bab1b8b2b87917289e",
-      "detected_at": "2026-12-07T08:26:25.985151+00:00",
+      "detected_at": "2026-12-07T08:31:35.503360+00:00",
       "variants": [
         {
           "id": "NEWS:1ea181bab1b8b2b87917289e",
@@ -24127,7 +24127,7 @@
       "article_chars": 4702,
       "company_profile": {
         "totalRevenue": 696000000,
-        "marketCap": 4936758784,
+        "marketCap": 4985316864,
         "operatingMargins": 0.71552,
         "totalCash": 417000000,
         "totalDebt": 6793999872,
@@ -24180,35 +24180,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:21:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:36:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:51:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:06:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24227,7 +24227,7 @@
       "published": "2026-12-07 06:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ddaec0ec3aa9171a64058364",
-      "detected_at": "2026-12-07T08:26:25.990348+00:00",
+      "detected_at": "2026-12-07T08:31:35.510718+00:00",
       "variants": [
         {
           "id": "NEWS:ddaec0ec3aa9171a64058364",
@@ -24256,7 +24256,7 @@
       "article_chars": 4294,
       "company_profile": {
         "totalRevenue": 696000000,
-        "marketCap": 4936758784,
+        "marketCap": 4985316864,
         "operatingMargins": 0.71552,
         "totalCash": 417000000,
         "totalDebt": 6793999872,
@@ -24304,35 +24304,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:21:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:36:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:51:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:06:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:42.431135+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24351,7 +24351,7 @@
       "published": "2026-12-07 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f3143324d48f6e6785610406",
-      "detected_at": "2026-12-07T08:26:25.968169+00:00",
+      "detected_at": "2026-12-07T08:31:35.480465+00:00",
       "variants": [
         {
           "id": "NEWS:f3143324d48f6e6785610406",
@@ -24378,7 +24378,7 @@
       "article_chars": 16156,
       "company_profile": {
         "totalRevenue": -324685,
-        "marketCap": 128957880,
+        "marketCap": 128310176,
         "operatingMargins": 263.70178,
         "totalCash": 40238568,
         "totalDebt": 175000000,
@@ -24424,35 +24424,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:51:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:06:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24471,7 +24471,7 @@
       "published": "2026-12-07 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2f6ad76f49733a329f66a617",
-      "detected_at": "2026-12-07T08:26:25.973339+00:00",
+      "detected_at": "2026-12-07T08:31:35.487383+00:00",
       "variants": [
         {
           "id": "NEWS:2f6ad76f49733a329f66a617",
@@ -24498,7 +24498,7 @@
       "article_chars": 14994,
       "company_profile": {
         "totalRevenue": -324685,
-        "marketCap": 128957880,
+        "marketCap": 128310176,
         "operatingMargins": 263.70178,
         "totalCash": 40238568,
         "totalDebt": 175000000,
@@ -24547,35 +24547,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T06:51:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:06:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:40.556066+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24594,7 +24594,7 @@
       "published": "2026-12-07 06:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:feda0b4f71b1bd873f2db0c2",
-      "detected_at": "2026-12-07T08:26:25.457692+00:00",
+      "detected_at": "2026-12-07T08:31:34.956955+00:00",
       "variants": [
         {
           "id": "NEWS:feda0b4f71b1bd873f2db0c2",
@@ -24667,28 +24667,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:06:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24722,7 +24722,7 @@
       "published": "2026-12-07 06:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ab456bffd2c5f3df05dc9782",
-      "detected_at": "2026-12-07T08:26:25.165683+00:00",
+      "detected_at": "2026-12-07T08:31:34.879113+00:00",
       "variants": [
         {
           "id": "NEWS:ab456bffd2c5f3df05dc9782",
@@ -24795,28 +24795,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:06:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:51.794632+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24846,23 +24846,23 @@
       "company": "Studsvik",
       "title": "Studsvik and Acculon Energy Partner to Bring Lithium-Ion Backup Power to U.S. Nuclear Plants",
       "description": "The systems are designed to replace lead-acid station batteries in nuclear plants. The partners are now testing them against the fire safety requirements of the latest U.S. standard and expect to make them available to U.S. nuclear operators in 2027. Nyköping, December 7, 2026 - Studsvik and Acculon Energy, an American battery manufacturer, have entered into a partnership to bring lithium iron phosphate (LFP) backup power systems to the U.S. nuclear power market. BlackStarTech® products became a part of Studsvik’s offerings in 2025 through the acquisition of the product line from",
-      "url": "https://news.cision.com/studsvik-ab/r/studsvik-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-u-s--nuclear-plants,c4433513",
+      "url": "https://news.cision.com/se/studsvik-ab/r/studsvik-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-u-s--nuclear-plants,c4433512",
       "published": "2026-12-07 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ffd6f5af67db8f4bca17a651",
-      "detected_at": "2026-12-07T08:26:25.052889+00:00",
+      "detected_at": "2026-12-07T08:31:34.873554+00:00",
       "variants": [
-        {
-          "id": "NEWS:ffd6f5af67db8f4bca17a651",
-          "title": "Studsvik and Acculon Energy Partner to Bring Lithium-Ion Backup Power to U.S. Nuclear Plants",
-          "url": "https://news.cision.com/studsvik-ab/r/studsvik-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-u-s--nuclear-plants,c4433513",
-          "published": "2026-12-07 07:00:00+00:00",
-          "publication_precision": "exact"
-        },
         {
           "id": "NEWS:afd5f54cc00fda923adc882a",
           "title": "Studsvik and Acculon Energy Partner to Bring Lithium-Ion Backup Power to U.S. Nuclear Plants",
           "url": "https://news.cision.com/se/studsvik-ab/r/studsvik-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-u-s--nuclear-plants,c4433512",
+          "published": "2026-12-07 07:00:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:ffd6f5af67db8f4bca17a651",
+          "title": "Studsvik and Acculon Energy Partner to Bring Lithium-Ion Backup Power to U.S. Nuclear Plants",
+          "url": "https://news.cision.com/studsvik-ab/r/studsvik-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-u-s--nuclear-plants,c4433513",
           "published": "2026-12-07 07:00:00+00:00",
           "publication_precision": "exact"
         }
@@ -24874,7 +24874,7 @@
       "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
       "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
       "article_status": "ok",
-      "article_text": "Studsvik and Acculon Energy Partner to Bring Lithium-Ion Backup Power to U.S. Nuclear Plants Mon, Dec 07, 2026 08:00 CET Report this content The systems are designed to replace lead-acid station batteries in nuclear plants. The partners are now testing them against the fire safety requirements of the latest U.S. standard and expect to make them available to U.S. nuclear operators in 2027. Nyköping, December 7, 2026 - Studsvik and Acculon Energy, an American battery manufacturer, have entered into a partnership to bring lithium iron phosphate (LFP) backup power systems to the U.S. nuclear power market. BlackStarTech® products became a part of Studsvik’s offerings in 2025 through the acquisition of the product line from Constellation Energy Generation. By combining proven energy storage technology with Studsvik's software, monitoring capabilities and nuclear expertise, the business supports the modernization and long-term reliability of nuclear power plants. Studsvik and Acculon Energy are testing the systems under UL 9540A, the industry test method for fire safety in battery energy storage, to demonstrate compliance with the 2026 edition of NFPA 855, the latest U.S. standard for installing stationary energy storage systems. BlackStarTech has completed comparable testing with earlier systems, and the new design builds on that experience and on Acculon’s battery technology, developed and manufactured in the United States. BlackStarTech’s QuantumCore® Battery and UPS Systems and Genesis® Deployable Emergency Power Systems are designed to provide backup power for critical plant operations, replacing the large lead-acid battery banks and temporary power arrangements that nuclear plants have relied on for decades. Station batteries provide essential backup power to mission-critical systems during loss-of-power events. Genesis® mobile power solutions can also be deployed during refueling outages, reducing operational risk and maintenance work. \"The world is asking nuclear power to carry more of the load, and to do it sooner than anyone planned,\" said Keith Drudy, Acting President, Studsvik Scandpower. \"Backup power is one of the quietest parts of a nuclear station, but when it is called on, it has to perform without exception. Partnering with Acculon gives operators a modern, more resilient option for that job, built to the standards this industry demands.\" Under the partnership, Studsvik will contribute nuclear qualification expertise, monitoring software and access to its operator relationships, while Acculon will supply the core battery technology and design, certify and manufacture the battery systems. Compared with the vented lead-acid batteries common in nuclear plants today, BlackStarTech backup power solutions offer: A smaller footprint: More than 2.5x the energy per square foot of legacy systems. Longer service life: More than 7x the cycle life of legacy lead-acid batteries. Low maintenance: Continuous monitoring through Studsvik’s monitoring interface and Acculon’s proprietary battery management system. Designed to support routine regulatory-required load and capacity testing. Domestic manufacturing and support: Designed, validated and manufactured in Ohio, with U.S.-based service \"Nuclear operators have relied on lead-acid batteries for decades because, until now, nothing else cleared the bar,\" said Andrew Thomas, CEO of Acculon Energy. \"This partnership clears it. It’s rare to replace legacy technology with something that is a true win-win, with resiliency going up and the cost of it going down.\" BlackStarTech solutions deploying Acculon’s innovative core battery technology are expected to be available to U.S. nuclear operators in 2027. This announcement is not expected to have a financial impact of such materiality that it significantly affects Studsvik Group's results during 2026. ## For more information, please contact: Studsvik media.relations@studsvik.com, +46 155 22 10 00 Acculon Energy Kegan Sims media@acculonenergy.com About Studsvik Studsvik is an independent nuclear technology company active across the full nuclear lifecycle, from new build development to existing fleet services, operations support and decommissioning. It is a leading supplier of vendor-independent reactor analysis software, and its hot cell laboratories in Nyköping test fuel and materials for fission and fusion applications worldwide. Studsvik also provides radiation protection services and technology for treating radioactive waste, and handles and packages radioisotopes for healthcare and industry. ReFirm is Studsvik’s platform for new nuclear development in Sweden. Founded in 1947 as the centre of Sweden’s national nuclear programme, Studsvik today serves operators, fuel vendors, technology developers and regulators in more than 20 countries, has approximately 500 employees in six countries, and is listed on Nasdaq Stockholm (SVIK). www.studsvik.com https://www.linkedin.com/company/studsvik/ About Acculon Energy Acculon Energy designs and manufactures battery systems for industrial equipment and critical power applications, from drop-in packs in standard BCI footprints to high-voltage systems. The company builds its lithium-ion and sodium-ion products at a 2GWh automated manufacturing plant in Mason, Ohio, and runs R&D, engineering and an in-house testing and validation lab at its headquarters in Columbus. www.acculonenergy.com",
+      "article_text": "Studsvik and Acculon Energy Partner to Bring Lithium-Ion Backup Power to U.S. Nuclear Plants mån, dec 07, 2026 08:00 CET Report this content The systems are designed to replace lead-acid station batteries in nuclear plants. The partners are now testing them against the fire safety requirements of the latest U.S. standard and expect to make them available to U.S. nuclear operators in 2027. Nyköping, December 7, 2026 - Studsvik and Acculon Energy, an American battery manufacturer, have entered into a partnership to bring lithium iron phosphate (LFP) backup power systems to the U.S. nuclear power market. BlackStarTech® products became a part of Studsvik’s offerings in 2025 through the acquisition of the product line from Constellation Energy Generation. By combining proven energy storage technology with Studsvik's software, monitoring capabilities and nuclear expertise, the business supports the modernization and long-term reliability of nuclear power plants. Studsvik and Acculon Energy are testing the systems under UL 9540A, the industry test method for fire safety in battery energy storage, to demonstrate compliance with the 2026 edition of NFPA 855, the latest U.S. standard for installing stationary energy storage systems. BlackStarTech has completed comparable testing with earlier systems, and the new design builds on that experience and on Acculon’s battery technology, developed and manufactured in the United States. BlackStarTech’s QuantumCore® Battery and UPS Systems and Genesis® Deployable Emergency Power Systems are designed to provide backup power for critical plant operations, replacing the large lead-acid battery banks and temporary power arrangements that nuclear plants have relied on for decades. Station batteries provide essential backup power to mission-critical systems during loss-of-power events. Genesis® mobile power solutions can also be deployed during refueling outages, reducing operational risk and maintenance work. \"The world is asking nuclear power to carry more of the load, and to do it sooner than anyone planned,\" said Keith Drudy, Acting President, Studsvik Scandpower. \"Backup power is one of the quietest parts of a nuclear station, but when it is called on, it has to perform without exception. Partnering with Acculon gives operators a modern, more resilient option for that job, built to the standards this industry demands.\" Under the partnership, Studsvik will contribute nuclear qualification expertise, monitoring software and access to its operator relationships, while Acculon will supply the core battery technology and design, certify and manufacture the battery systems. Compared with the vented lead-acid batteries common in nuclear plants today, BlackStarTech backup power solutions offer: A smaller footprint: More than 2.5x the energy per square foot of legacy systems. Longer service life: More than 7x the cycle life of legacy lead-acid batteries. Low maintenance: Continuous monitoring through Studsvik’s monitoring interface and Acculon’s proprietary battery management system. Designed to support routine regulatory-required load and capacity testing. Domestic manufacturing and support: Designed, validated and manufactured in Ohio, with U.S.-based service \"Nuclear operators have relied on lead-acid batteries for decades because, until now, nothing else cleared the bar,\" said Andrew Thomas, CEO of Acculon Energy. \"This partnership clears it. It’s rare to replace legacy technology with something that is a true win-win, with resiliency going up and the cost of it going down.\" BlackStarTech solutions deploying Acculon’s innovative core battery technology are expected to be available to U.S. nuclear operators in 2027. This announcement is not expected to have a financial impact of such materiality that it significantly affects Studsvik Group's results during 2026. ## For more information, please contact: Studsvik media.relations@studsvik.com, +46 155 22 10 00 Acculon Energy Kegan Sims media@acculonenergy.com About Studsvik Studsvik is an independent nuclear technology company active across the full nuclear lifecycle, from new build development to existing fleet services, operations support and decommissioning. It is a leading supplier of vendor-independent reactor analysis software, and its hot cell laboratories in Nyköping test fuel and materials for fission and fusion applications worldwide. Studsvik also provides radiation protection services and technology for treating radioactive waste, and handles and packages radioisotopes for healthcare and industry. ReFirm is Studsvik’s platform for new nuclear development in Sweden. Founded in 1947 as the centre of Sweden’s national nuclear programme, Studsvik today serves operators, fuel vendors, technology developers and regulators in more than 20 countries, has approximately 500 employees in six countries, and is listed on Nasdaq Stockholm (SVIK). www.studsvik.com https://www.linkedin.com/company/studsvik/ About Acculon Energy Acculon Energy designs and manufactures battery systems for industrial equipment and critical power applications, from drop-in packs in standard BCI footprints to high-voltage systems. The company builds its lithium-ion and sodium-ion products at a 2GWh automated manufacturing plant in Mason, Ohio, and runs R&D, engineering and an in-house testing and validation lab at its headquarters in Columbus. www.acculonenergy.com",
       "article_facts": {
         "excerpts": [],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
@@ -24884,7 +24884,7 @@
       "article_chars": 5412,
       "company_profile": {
         "totalRevenue": 923696000,
-        "marketCap": 1658701696,
+        "marketCap": 1667045248,
         "operatingMargins": 0.0396,
         "totalCash": 43300000,
         "totalDebt": 220100000,
@@ -24923,21 +24923,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -24986,7 +24986,7 @@
       "published": "2026-12-07 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2223c6b42225ac3d5aed5094",
-      "detected_at": "2026-12-07T08:26:25.157584+00:00",
+      "detected_at": "2026-12-07T08:31:34.867360+00:00",
       "variants": [
         {
           "id": "NEWS:2223c6b42225ac3d5aed5094",
@@ -25060,21 +25060,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25123,7 +25123,7 @@
       "published": "2026-12-07 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fb596508019ca0182cff6c9d",
-      "detected_at": "2026-12-07T08:26:25.914711+00:00",
+      "detected_at": "2026-12-07T08:31:35.405462+00:00",
       "variants": [
         {
           "id": "NEWS:fb596508019ca0182cff6c9d",
@@ -25155,7 +25155,7 @@
       "article_chars": 1770,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10345228288,
+        "marketCap": 10368321536,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -25197,21 +25197,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25260,7 +25260,7 @@
       "published": "2026-12-07 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6e6d80daf20218cb78078358",
-      "detected_at": "2026-12-07T08:26:25.918943+00:00",
+      "detected_at": "2026-12-07T08:31:35.412711+00:00",
       "variants": [
         {
           "id": "NEWS:6e6d80daf20218cb78078358",
@@ -25292,7 +25292,7 @@
       "article_chars": 1847,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10345228288,
+        "marketCap": 10368321536,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -25334,21 +25334,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25397,7 +25397,7 @@
       "published": "2026-12-07 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5e31658105290a736bc4d3b5",
-      "detected_at": "2026-12-07T08:26:25.934778+00:00",
+      "detected_at": "2026-12-07T08:31:35.435064+00:00",
       "variants": [
         {
           "id": "NEWS:5e31658105290a736bc4d3b5",
@@ -25481,21 +25481,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:21:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:36:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:51:49.560598+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25544,7 +25544,7 @@
       "published": "2026-12-07 07:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:83410bb557a3958f06258c6c",
-      "detected_at": "2026-12-07T08:26:25.889955+00:00",
+      "detected_at": "2026-12-07T08:31:35.369877+00:00",
       "variants": [
         {
           "id": "NEWS:83410bb557a3958f06258c6c",
@@ -25612,21 +25612,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:32:15.731783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:47:15.731783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T08:02:15.731783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25660,7 +25660,7 @@
       "published": "2026-12-07 07:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cba75ffafb5d16d9acd6133c",
-      "detected_at": "2026-12-07T08:26:25.894322+00:00",
+      "detected_at": "2026-12-07T08:31:35.376140+00:00",
       "variants": [
         {
           "id": "NEWS:cba75ffafb5d16d9acd6133c",
@@ -25728,21 +25728,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:32:15.731783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:47:15.731783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T08:02:15.731783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25776,7 +25776,7 @@
       "published": "2026-12-07 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:22939ce1004946025358a6be",
-      "detected_at": "2026-12-07T08:26:24.979026+00:00",
+      "detected_at": "2026-12-07T08:31:35.062300+00:00",
       "variants": [
         {
           "id": "NEWS:22939ce1004946025358a6be",
@@ -25808,7 +25808,7 @@
       "article_chars": 2290,
       "company_profile": {
         "totalRevenue": 1019000000,
-        "marketCap": 468698912,
+        "marketCap": 468626880,
         "operatingMargins": 0.02915,
         "totalCash": 133000000,
         "totalDebt": 33000000,
@@ -25850,7 +25850,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:52:07.148947+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -25899,7 +25899,7 @@
       "published": "2026-12-07 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:789b7555101e528e48742cc4",
-      "detected_at": "2026-12-07T08:26:25.135052+00:00",
+      "detected_at": "2026-12-07T08:31:34.833819+00:00",
       "variants": [
         {
           "id": "NEWS:789b7555101e528e48742cc4",
@@ -25931,7 +25931,7 @@
       "article_chars": 2257,
       "company_profile": {
         "totalRevenue": 1019000000,
-        "marketCap": 468698912,
+        "marketCap": 468626880,
         "operatingMargins": 0.02915,
         "totalCash": 133000000,
         "totalDebt": 33000000,
@@ -25973,7 +25973,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:52:07.148947+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -26022,7 +26022,7 @@
       "published": "2026-12-07 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:71a765ebb3e39a13c5ed99de",
-      "detected_at": "2026-12-07T08:26:25.857950+00:00",
+      "detected_at": "2026-12-07T08:31:35.324705+00:00",
       "variants": [
         {
           "id": "NEWS:71a765ebb3e39a13c5ed99de",
@@ -26054,7 +26054,7 @@
       "article_chars": 3473,
       "company_profile": {
         "totalRevenue": 212082000,
-        "marketCap": 1242246144,
+        "marketCap": 1249225088,
         "operatingMargins": -0.62022996,
         "totalCash": 18102000,
         "totalDebt": 50373000,
@@ -26104,7 +26104,7 @@
         "currency": "SEK",
         "amount_label": "Angivet ordervärde",
         "revenue_pct": 7.07,
-        "market_cap_pct": 1.21
+        "market_cap_pct": 1.2
       },
       "decision_evidence": [
         "PowerCell secures SEK 15 million engineering contract within hydrogen-electric aviation 2026-12-07 08:30:00 PowerCell Group has secured an engineering contract valued at approximately MSEK 15 within the hydrogen-electric aviation sector."
@@ -26117,7 +26117,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:52:07.148947+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -26208,7 +26208,7 @@
       "published": "2026-12-07 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:76643cb48e4ed779457bf3b8",
-      "detected_at": "2026-12-07T08:26:25.863016+00:00",
+      "detected_at": "2026-12-07T08:31:35.332100+00:00",
       "variants": [
         {
           "id": "NEWS:76643cb48e4ed779457bf3b8",
@@ -26238,7 +26238,7 @@
       "article_chars": 3418,
       "company_profile": {
         "totalRevenue": 212082000,
-        "marketCap": 1242246144,
+        "marketCap": 1249225088,
         "operatingMargins": -0.62022996,
         "totalCash": 18102000,
         "totalDebt": 50373000,
@@ -26278,7 +26278,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:52:07.148947+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -26327,7 +26327,7 @@
       "published": "2026-12-07 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:44fd61f8b3e94bf01874a82f",
-      "detected_at": "2026-12-07T08:26:25.868701+00:00",
+      "detected_at": "2026-12-07T08:31:35.340252+00:00",
       "variants": [
         {
           "id": "NEWS:44fd61f8b3e94bf01874a82f",
@@ -26354,7 +26354,7 @@
       "article_chars": 5151,
       "company_profile": {
         "totalRevenue": 103500000,
-        "marketCap": 681545280,
+        "marketCap": 679819840,
         "operatingMargins": -1.78924,
         "totalCash": 116837000,
         "totalDebt": 140416000,
@@ -26398,7 +26398,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:52:07.148947+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -26447,7 +26447,7 @@
       "published": "2026-12-07 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c19b5377cc50601549639172",
-      "detected_at": "2026-12-07T08:26:25.873330+00:00",
+      "detected_at": "2026-12-07T08:31:35.346930+00:00",
       "variants": [
         {
           "id": "NEWS:c19b5377cc50601549639172",
@@ -26474,7 +26474,7 @@
       "article_chars": 5292,
       "company_profile": {
         "totalRevenue": 103500000,
-        "marketCap": 681545280,
+        "marketCap": 679819840,
         "operatingMargins": -1.78924,
         "totalCash": 116837000,
         "totalDebt": 140416000,
@@ -26513,7 +26513,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-07T08:27:00.546231+00:00",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
         "target_at": "2026-12-07T07:52:07.148947+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -26562,7 +26562,7 @@
       "published": "2026-12-07 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d3240693062f230a71caa5ce",
-      "detected_at": "2026-12-07T08:26:25.854702+00:00",
+      "detected_at": "2026-12-07T08:31:35.319916+00:00",
       "variants": [
         {
           "id": "NEWS:d3240693062f230a71caa5ce",
@@ -26594,7 +26594,7 @@
       "article_chars": 3799,
       "company_profile": {
         "totalRevenue": 178103008,
-        "marketCap": 4409715712,
+        "marketCap": 4414897152,
         "operatingMargins": 0.1309,
         "totalCash": 40892000,
         "totalDebt": 7781000,
@@ -26683,7 +26683,7 @@
       "published": "2026-12-07 07:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7e75ef580f08433c411904ec",
-      "detected_at": "2026-12-07T08:26:25.846846+00:00",
+      "detected_at": "2026-12-07T08:31:35.307977+00:00",
       "variants": [
         {
           "id": "NEWS:7e75ef580f08433c411904ec",
@@ -26715,7 +26715,7 @@
       "article_chars": 9262,
       "company_profile": {
         "totalRevenue": 805000,
-        "marketCap": 16956954,
+        "marketCap": 16879170,
         "operatingMargins": -46.53292,
         "totalCash": 392000,
         "totalDebt": 0,
@@ -26776,6 +26776,21 @@
         "target_at": "2026-12-07T08:12:02.007196+00:00",
         "baseline_type": "publication",
         "reconstructed": true
+      },
+      "35": {
+        "status": "OK",
+        "bar_end": "2026-12-07T09:25:00+01:00",
+        "age_minutes": 2.0,
+        "close": 0.10899999737739563,
+        "interval_minutes": 5,
+        "change_pct": -6.84,
+        "relative_volume": 0.02,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
+        "target_at": "2026-12-07T08:27:02.007196+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
       }
     }
   },
@@ -26791,7 +26806,7 @@
       "published": "2026-12-07 07:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:17df37c7ef068e584f5e8b9a",
-      "detected_at": "2026-12-07T08:26:25.851694+00:00",
+      "detected_at": "2026-12-07T08:31:35.315465+00:00",
       "variants": [
         {
           "id": "NEWS:17df37c7ef068e584f5e8b9a",
@@ -26823,7 +26838,7 @@
       "article_chars": 9277,
       "company_profile": {
         "totalRevenue": 805000,
-        "marketCap": 16956954,
+        "marketCap": 16879170,
         "operatingMargins": -46.53292,
         "totalCash": 392000,
         "totalDebt": 0,
@@ -26884,6 +26899,21 @@
         "target_at": "2026-12-07T08:12:02.007196+00:00",
         "baseline_type": "publication",
         "reconstructed": true
+      },
+      "35": {
+        "status": "OK",
+        "bar_end": "2026-12-07T09:25:00+01:00",
+        "age_minutes": 2.0,
+        "close": 0.10899999737739563,
+        "interval_minutes": 5,
+        "change_pct": -6.84,
+        "relative_volume": 0.02,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-07T08:32:06.879065+00:00",
+        "target_at": "2026-12-07T08:27:02.007196+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
       }
     }
   },
@@ -26899,7 +26929,7 @@
       "published": "2026-12-07 08:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7a08fa383d390256964dad11",
-      "detected_at": "2026-12-07T08:26:25.830544+00:00",
+      "detected_at": "2026-12-07T08:31:35.283543+00:00",
       "variants": [
         {
           "id": "NEWS:7a08fa383d390256964dad11",
@@ -26985,5 +27015,154 @@
         "reconstructed": true
       }
     }
+  },
+  "NEWS:b954786e73f4e40217951bdc": {
+    "first_seen": "2026-12-07T08:32:06.824189+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Fram Skandinavien",
+      "title": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB",
+      "description": "",
+      "url": "https://mfn.se/a/fram-skandinavien/fram-skandinavien-terminates-liquidity-guarantee-agreement-with-pareto-securities-ab",
+      "published": "2026-12-07 08:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:b954786e73f4e40217951bdc",
+      "detected_at": "2026-12-07T08:31:35.223185+00:00",
+      "variants": [
+        {
+          "id": "NEWS:b954786e73f4e40217951bdc",
+          "title": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB",
+          "url": "https://mfn.se/a/fram-skandinavien/fram-skandinavien-terminates-liquidity-guarantee-agreement-with-pareto-securities-ab",
+          "published": "2026-12-07 08:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:53be15936b0d411485dbb16f0d4cfc8f",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB 2026-12-07 09:30:00 Fram Skandinavien AB (\"Fram\" or the \"Company\") today announces that the Company has terminated the liquidity guarantee agreement with Pareto Securities AB (\"Pareto\"). The service will continue until 31 January 2027. The liquidity guarantee was to improve trading liquidity in the Company's share and reduce its volatility. The board now considers the share's liquidity sufficiently strong that a guarantee is no longer as necessary. Should the bid-ask spread widen significantly after the notice period, the board will reassess the need for a liquidity provider. Fram gave Pareto notice of termination today, and the agreement will end on 2027-01-31. For further information, please contact Christopher Beselin, Chairman & IR Phone: + 84-34-71273 14 Email: christopher.beselin@fram.asia Ngoc Sec, Group Finance Director Phone: + 84-98-7885617 Email: ngoc.sec@fram.asia Per Rundblom, CEO Phone: + 46-708445900 Email: per.rundblom@fram.asia Certified Adviser Svensk Kapitalmarknadsgranskning AB (SKMG),  https://www.skmg.se About Fram Skandinavien AB (publ) Fram Skandinavien AB (publ) is a listed investment company focused on businesses & assets with economics that are fundamentally robust and enduring. The board and management have long track records of company building and investments, both in emerging and developed markets. The collective experiences span both global and regional leaders such as Cevian Capital, Endurance Capital, Boston Consulting Group, Ericsson and Lazada. Attachments Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1696,
+      "company_profile": {
+        "totalRevenue": 6526000,
+        "marketCap": 7483211,
+        "operatingMargins": -0.99402,
+        "totalCash": 2555000,
+        "totalDebt": 9514000,
+        "industry": "Information Technology Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Fram Skandinavien AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/FRAM-B.ST/",
+        "symbol": "FRAM-B.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "analysis_version": "4.1",
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
+    },
+    "observations": {}
+  },
+  "NEWS:4138ce05c879084e0d138b4b": {
+    "first_seen": "2026-12-07T08:32:06.824189+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Adtraction",
+      "title": "Adtraction: Genomgång investeringscase",
+      "description": "",
+      "url": "https://mfn.se/a/kalqyl/adtraction-genomgang-investeringscase",
+      "published": "2026-12-07 08:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:4138ce05c879084e0d138b4b",
+      "detected_at": "2026-12-07T08:31:35.229146+00:00",
+      "variants": [
+        {
+          "id": "NEWS:4138ce05c879084e0d138b4b",
+          "title": "Adtraction: Genomgång investeringscase",
+          "url": "https://mfn.se/a/kalqyl/adtraction-genomgang-investeringscase",
+          "published": "2026-12-07 08:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:3589359db199abf573b4364d1291c274",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Analyskommentar från tredje part, inte ett nytt bolagsbesked.",
+      "risk": "Underliggande analys kan vara uppdragsfinansierad eller avse redan känd information.",
+      "article_status": "ok",
+      "article_text": "Adtraction: Genomgång investeringscase 2026-12-07 09:30:00 Vi har gått igenom investeringscaset i Adtraction. I videon presenterar vi bolaget, ett affiliate-nätverk som kopplar ihop annonsörer med partners som genererar försäljning, och hur affärsmodellen fungerar där bolaget får betalt först när något händer. Vidare lyfter vi huvudpunkterna i vårt investeringscase: en accelererande tillväxt inom e-handel, en finansvertikal på väg tillbaka, fler ben att stå på efter förvärvet av Affiliate Future och den operationella hävstången när bruttoresultatet växer. Vi går också igenom hur bolaget har anpassat sig till nya spelregler kring spårning, AI som både hot och möjlighet samt den starka kassan och förvärvsoptionen. Avslutningsvis går vi igenom vad vi bevakar framåt och vårt motiverade värde i huvudscenariot. Se hela genomgången här! För mer information, vänligen kontakta: Mattias Folkesson, vd (mattias.folkesson@fairvalue.se) Erik Lundberg , analytiker (erik.lundberg@kalqyl.se) Gustav Gabinus , analytiker (gustav@kalqyl.se) Pontus Fredriksson , analytiker (pontus@kalqyl.se) Adam Sommensjö, analytiker (adam@kalqyl.se) Alvin Hägg , analytiker (alvin@kalqyl.se) Om Kalqyl Kalqyl är ett nytänkande analysbolag med en snabbväxande plattform och en unik räckvidd bland nordiska investerare. Med djup expertis och fokus på kvalitativt innehåll levererar vi analyser och intervjuer som engagerar och skapar värde. Bifogade filer Adtraction: Genomgång investeringscase Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Extern analysnotis. Ingen ny bolagshändelse verifierad.",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1484,
+      "company_profile": {
+        "totalRevenue": 1340000896,
+        "marketCap": 680892864,
+        "operatingMargins": 0.00074,
+        "totalCash": 135132000,
+        "totalDebt": 0,
+        "industry": "Advertising Agencies",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Adtraction Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/ADTR.ST/",
+        "symbol": "ADTR.ST"
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "analysis_version": "4.1",
+      "economic_evidence": [],
+      "news_type": "Extern analys",
+      "news_score": 20,
+      "confidence": "Hög",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [
+        "Extern analysnotis. Ingen ny bolagshändelse verifierad."
+      ],
+      "decision_missing": [],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {},
+      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
+    },
+    "observations": {}
   }
 }

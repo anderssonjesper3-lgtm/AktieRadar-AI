@@ -2421,8 +2421,25 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-08",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://www.karnovgroup.com/sv/wp-content/uploads/sites/3/2026/03/karnovgroup-karnov-group-publicerar-ars-och-hallbarhetsredovisning-for-2025-260327.pdf#page=127",
+          "https://www.karnovgroup.com/en/contact/",
+          "https://www.karnovgroup.com/en/karnov-group-assumes-ownership-of-juridika-as/"
+        ],
+        "note": "Seven legal names in annual report note 3.6, p.127, 100% equity and voting rights at 2025-12-31, also listed on current official contact page checked 2026-12-08. Current operating presence corroborated, exact current legal ownership not independently confirmed. Other report entities omitted pending current corroboration. DIBkunnskap AS and Karnov Group Norway AS omitted pending confirmation of Norwegian restructuring; Juridika AS acquisition by Karnov Norway completed 2026-12-01, but consolidation/control of Norwegian structure requires further verification. Not exhaustive."
+      },
+      "subsidiaries": [
+        "Norstedts Juridik AB",
+        "DIB Kunskap AB",
+        "Karnov Group Denmark A/S",
+        "DIB Viden A/S",
+        "BELLA Intelligence ApS",
+        "Lamy Liaisons SAS",
+        "Aranzadi La Ley, S.A.U."
+      ]
     },
     {
       "name": "Knowit",

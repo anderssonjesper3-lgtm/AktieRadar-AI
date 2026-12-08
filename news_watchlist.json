@@ -1445,8 +1445,22 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-08",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://www.elanders.com/wp-content/uploads/2026/03/Elanders-2025-12-31-sv.pdf#page=160",
+          "https://www.elanders.com/sv/kontakt/",
+          "https://www.elanders.com/swe/kontakt/"
+        ],
+        "note": "Four legal names listed as 100% direct or indirect holdings in 2025 annual report note 9, page 160, and corroborated by current group subsidiary contact page. Swedish registration number 556262-1689 also matches local contact page. Current operating presence corroborated, exact ownership after 2025-12-31 not independently verified. Other subsidiaries not yet reviewed; not exhaustive."
+      },
+      "subsidiaries": [
+        "Elanders Sverige AB",
+        "Elanders Ltd",
+        "Elanders Italy S.r.l.",
+        "Elanders Polska Sp. z o.o."
+      ]
     },
     {
       "name": "Emilshus",

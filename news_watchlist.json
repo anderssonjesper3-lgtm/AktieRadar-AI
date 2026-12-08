@@ -920,8 +920,26 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-08",
+        "as_of": "2026-03-31",
+        "sources": [
+          "https://storage.mfn.se/a/bergman-and-beving/bb157eb1-0b8b-490d-badf-179a6eb7a33d/bergman-beving-arsredovisning-2025-2026.pdf#page=125",
+          "https://storage.mfn.se/8250b6d9-a5f0-4813-a644-85af7043fc3b/bergman-beving-delarsrapport-1-april-2026-30-september-2026.pdf#page=23",
+          "https://www.bergmanbeving.com/en/our-companies"
+        ],
+        "note": "Annual report p.125 legal names and holdings as of 2026-03-31; interim report p.23 and current portfolio corroborate operating units, not current legal ownership percentages. Kiilax 75%, other seven 100% at reporting date. Excludes divested Skydda Nordic and Luna Baltic operations. Limited Nordic subset; other subsidiaries and current ownership remain to be verified."
+      },
+      "subsidiaries": [
+        "BVS Brannvernsystemer AS",
+        "H.M. Albretsen Verktøysikring AS",
+        "Tema Norge AS",
+        "Kiilax Oy",
+        "Labsense Oy",
+        "Levypinta Finland Oy",
+        "Ontec Oy",
+        "Retco Oy"
+      ]
     },
     {
       "name": "Besqab",

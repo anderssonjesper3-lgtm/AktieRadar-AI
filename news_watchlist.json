@@ -2770,8 +2770,25 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-09",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://meko.com/media/brrnc3w4/meko-annual-and-sustainability-report-2025.pdf#page=105",
+          "https://meko.com/about-us/brands/"
+        ],
+        "note": "Eight selected legal names from note 28, pages 105–106, all listed at 100% equity at year-end 2025 (Norwegian entities in indirect holdings). Current official brands page supports continued operations of corresponding brands, not exact current legal ownership. FTZ name appears twice for different registration numbers; retained once as search name. Franchisees not inferred to be subsidiaries. Remaining entities and current ownership require verification."
+      },
+      "subsidiaries": [
+        "FTZ Autodele & Værktøj A/S",
+        "Inter-Team Sp. z o.o.",
+        "Mekonomen Poland Sp. z o.o.",
+        "Mekonomen Oy",
+        "Mekonomen AS",
+        "Sørensen og Balchen AS",
+        "MECA Scandinavia AB",
+        "Speedy Autoservice AB"
+      ]
     },
     {
       "name": "Meren Energy",

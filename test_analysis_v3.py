@@ -451,10 +451,10 @@ class YellowAlertTests(unittest.TestCase):
 
     def test_yellow_threshold_and_direction(self):
         from news_monitor import yellow_candidate
-        for score in (50,52,55,64,65,68,69):
+        for score in (65,68,69):
             for side in ('Positiv','Negativ'):
                 self.assertTrue(yellow_candidate(dict(self.item,news_score=score,direction=side),self.entry,self.now,set()))
-        for score in (None,0,49,70,90):
+        for score in (None,0,49,50,52,55,64,70,90):
             self.assertFalse(yellow_candidate(dict(self.item,news_score=score),self.entry,self.now,set()))
         for side in ('Blandad','Neutral','Osäker','Oklar'):
             self.assertFalse(yellow_candidate(dict(self.item,direction=side),self.entry,self.now,set()))
@@ -479,8 +479,6 @@ class YellowAlertTests(unittest.TestCase):
         self.assertFalse(yellow_candidate(self.item,dict(self.entry,pre_alert_sent=self.now.isoformat()),self.now,set()))
         self.assertFalse(yellow_candidate(self.item,dict(self.entry,directional_alert_sent=self.now.isoformat()),self.now,set()))
         self.assertTrue(format_alert(self.item,pre_alert=True).startswith('🟡 BULL – FÖRHANDSVAKTA'))
-        self.assertTrue(format_alert(dict(self.item,news_score=52),pre_alert=True).startswith('🟠 BULL – FÖRHANDSVAKTA'))
-        self.assertTrue(format_alert(dict(self.item,news_score=55,direction='Negativ'),pre_alert=True).startswith('🟠 BEAR – FÖRHANDSVAKTA'))
         self.assertTrue(format_alert(dict(self.item,direction='Negativ'),pre_alert=True).startswith('🟡 BEAR – FÖRHANDSVAKTA'))
         obs=dict(status='OK',change_pct=6.22,relative_volume=1.63,reaction='Positiv reaktion',bar_end=(self.now+timedelta(minutes=33)).isoformat())
         self.assertIsNotNone(momentum_candidate(self.item,{'35':obs},self.now+timedelta(minutes=40)))
@@ -500,6 +498,52 @@ class YellowAlertTests(unittest.TestCase):
         result=advance({'a':entry},[new],{'companies':[]},self.now+timedelta(minutes=40),collect=False)
         self.assertEqual(result['a']['pre_alert_snapshot'],pre)
         self.assertEqual(result['a']['alert_snapshot'],green)
+
+
+
+class AnalysisV42Tests(unittest.TestCase):
+    def assess(self,title,body,profile=None,status='ok',truncated=False):
+        from analysis_v4 import assess_v42
+        from news_ai_pilot import detailed_assessment
+        item=dict(company='Example',title=title,url='https://mfn.se/a/example/release',published='2026-12-09T09:00:00+00:00')
+        profile=profile or {}
+        article=dict(status=status,text=body,truncated=truncated)
+        return assess_v42(item,article,profile,detailed_assessment(item,article,profile))
+
+    def test_december_commercial_examples(self):
+        cases=[
+            ('Physitrack wins contract with a large U.S. public healthcare provider',
+             'The company has entered into an agreement with a large public healthcare provider, one of the largest municipal health systems in the country. The agreement has an annual value of approximately US$67,000. It will initially support the prescription and delivery of home exercise programmes to patients. Physitrack and the health system are also exploring remote therapeutic monitoring.',
+             dict(marketCap=192941008,currency='SEK',totalRevenue=14298542,financialCurrency='EUR'),52,65),
+            ('FSport lanserar nytt tävlingsverktyg för Tippa.se och livesändningarna',
+             'FSport lanserar i dag ett nytt tävlingsverktyg som gör det möjligt att arrangera tipstävlingar inom helt olika sporter. Verktyget är integrerat med Bolagets livesändningssida, så att besökare kan delta direkt på Tippa.se/live medan de tittar, och har stöd för säsongsspel.',
+             dict(marketCap=3745361,currency='SEK'),55,69),
+            ('Arctic Blue Beverages Signs Gin Portfolio Importer Agreement with Newly Established Importer Amica Wines & Delights in Texas, USA',
+             "Arctic Blue Beverages is pleased to announce that it has entered into a gin portfolio import agreement with Amica Wines & Delights, a newly established Texas-based import company, marking an important step in expanding its presence in the United States with gin portfolio. Under the agreement, Amica Wines & Delights will import Arctic Blue Beverages's gin portfolio in the Texas market.",
+             dict(marketCap=12575082,currency='SEK'),52,69)]
+        for title,body,profile,old,new in cases:
+            with self.subTest(title=title):
+                v=self.assess(title,body,profile)
+                self.assertEqual(v['analysis_version'],'4.2')
+                self.assertEqual(v['base_news_score'],old)
+                self.assertEqual(v['news_score'],new)
+                self.assertEqual(v['catalyst_bonus'],new-old)
+                self.assertEqual(v['analysis_signal'],'AVVAKTA')
+                self.assertEqual(v['direction'],'Positiv')
+
+    def test_no_bonus_for_size_alone_or_incomplete_or_conditional_news(self):
+        p=dict(marketCap=4000000,currency='SEK')
+        title='Example signs contract'
+        body='The company has signed an agreement with a customer. The commercial terms are confidential and the parties will review the results later.'
+        self.assertEqual(self.assess(title,body,p)['catalyst_bonus'],0)
+        title='Example launches a new product'
+        body='The company launches today a new product integrated with its website. Customers can participate directly. The product is described as a demo and no commercial outcome is established.'
+        self.assertEqual(self.assess(title,body,p)['catalyst_bonus'],0)
+        self.assertEqual(self.assess(title,body,p,truncated=True)['catalyst_bonus'],0)
+        self.assertEqual(self.assess(title,body,p,status='unavailable')['catalyst_bonus'],0)
+        title='Example signs distribution agreement'
+        body='The company has signed a distribution agreement subject to approval. It will distribute products in a new territory, expanding its presence internationally.'
+        self.assertEqual(self.assess(title,body,p)['catalyst_bonus'],0)
 
 
 if __name__ == '__main__':

@@ -64,7 +64,7 @@ def format_alert(item,observation=None,*,pre_alert=False):
     emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
     mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
     if pre_alert:
-        emoji,mode=('🟠' if number(v['score']) and v['score'] < 65 else '🟡'),'FÖRHANDSVAKTA'
+        emoji,mode='🟡','FÖRHANDSVAKTA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
            f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",
@@ -77,6 +77,8 @@ def format_alert(item,observation=None,*,pre_alert=False):
         lines+=['','UR ORIGINALTEXTEN','”'+v['excerpts'][0]+'”']
     lines+=['','BOLAGSPÅVERKAN',v['impact'],'','RISK / MOTARGUMENT',v['risk']]
     if v['missing']:lines+=['Att kontrollera: '+v['missing'][0]]
+    if item.get('catalyst_bonus',0):
+        lines+=['',f"Nyhetsgrund: {item['base_news_score']}/100 · Kommersiell trigger: +{item['catalyst_bonus']} (ej momentum)"]
     if pre_alert:
         lines+=['','Förhandsnotis: kursreaktion ännu inte bekräftad. En separat momentum- eller stark nyhetsnotis kan följa.']
     if observation is not None:

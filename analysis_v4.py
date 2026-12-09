@@ -494,3 +494,81 @@ def assess_v41(item,article,profile,legacy):
         potential_label='Hög betydelse – riktad bevakning' if signal=='VAKTA' else 'Intressant – följ kursreaktion',
         score_components=points)
     return out
+
+
+def assess_v42(item, article, profile, legacy):
+    """Experimental commercial catalyst adjustment; never uses momentum."""
+    base = assess_v41(item, article, profile, legacy)
+    score = base.get('news_score')
+    out = dict(base, analysis_version='4.2', base_news_score=score,
+               catalyst_bonus=0, catalyst_components={})
+    title = item.get('title','')
+    body = clean_text(article.get('text','')) if article.get('status') == 'ok' else ''
+    kind = base.get('news_type')
+    if (item.get('source') == 'TED' or len(body) <= len(title)+35 or article.get('truncated')
+        or base.get('direction') != 'Positiv' or base.get('confidence') not in ('Medel','Hög')
+        or not positive_number(score) or not 50 <= score < 65
+        or kind not in ('Order','Produktlansering')
+        or base.get('decision_novelty','').startswith('Tidigare aviserad')):
+        return out
+    # Limit to event-specific text, excluding corporate boilerplate.
+    event = re.split(r'\b(?:About (?:the company|[A-Z])|Om (?:bolaget|[A-Z])|För ytterligare information|For more information)\b',body,maxsplit=1)[0][:3500]
+    if rx(r'non.binding|icke.bindande|avsiktsförklaring|letter of intent|subject to (?:contract signing|final agreement|approval|appeal)|villkorat av|förutsatt att|överprövning|no guaranteed (?:volume|value|orders)|no minimum (?:purchase|volume)|utan garanterad volym|inga garanterade (?:volymer|beställningar)|akut likviditetsbrist|severe liquidity constraints|going concern|vinstvarning|profit warning|withdraws guidance|sänker prognosen|previously announced|som tidigare kommunicerats|\b(?:demo|prototype|prototyp|pilotprojekt|pilot program|pre.order|förhandsbokning)\b',event):
+        return out
+    if (base.get('score_components') or {}).get('Riskjustering',0) < 0:
+        return out
+    points = {}
+    patterns = []
+    def add(label,weight,pattern):
+        points[label]=weight
+        patterns.append(pattern)
+    if kind == 'Order':
+        signed=r'entered into an agreement|has signed|signed an agreement|signs? .{0,100}agreement|tecknat|ingått (?:ett )?avtal|tecknar .{0,80}avtal'
+        if not rx(signed,event):
+            return out
+        reference=r'(?:one of the largest|en av de största).{0,100}(?:health systems|healthcare|providers?|customers?|retailers?|sjukvård|vårdgivare|kunder|återförsäljare)'
+        application=r'will (?:initially )?(?:support|provide|deliver)|ska (?:initialt )?(?:stödja|leverera|tillhandahålla)'
+        if rx(reference,event) and rx(application,event):
+            add('Betydande kundreferens',8,reference)
+            expansion=r'potential to expand into|exploring remote therapeutic monitoring|möjlighet att utöka .{0,100}|undersöker .{0,100}(?:ytterligare|utökad)'
+            if rx(expansion,event):
+                add('Möjlig konkret merförsäljning (ej säkrad)',5,expansion)
+        channel=r'import(?:er)? agreement|distribution agreement|importavtal|distributionsavtal'
+        execution=r'will import|will distribute|ska importera|ska distribuera'
+        geography=r'expanding its presence|expand its presence|entering the .{0,60}market|expanding into|etablera sig på|utöka sin närvaro|expandera på'
+        if rx(channel,event) and rx(execution,event):
+            add('Avtalad distributionskanal',8,execution)
+            if rx(geography,event):
+                add('Geografisk expansion',5,geography)
+    else:
+        launch=r'lanserar i dag|lanserar idag|launches today|launched today|now available|finns tillgänglig'
+        integration=r'integrerat med|integrerad med|integrated with|integrated into'
+        actual_use=r'kan delta direkt|can participate directly|första tävlingen genomförs|first competition will take place|available today'
+        scale=r'året runt|year.round|flera produkter|more products|flera sporter|olika sporter|skilda sporter|multiple sports|different sports|säsongsspel|season.long'
+        if rx(launch,event) and rx(integration,event) and rx(actual_use,event):
+            add('Lanserad produkt i befintlig kanal',8,integration)
+            if rx(scale,event):
+                add('Skalbar eller återkommande användning',5,scale)
+    if not points:
+        return out
+    # Small market cap is only an amplifier, not evidence of liquidity.
+    cap=profile.get('marketCap')
+    if positive_number(cap) and str(profile.get('currency','')).upper()=='SEK' and cap<=100_000_000:
+        points['Litet börsvärde (möjlig kurskänslighet)']=5
+    bonus=min(69-score,sum(points.values()))
+    components=dict(base.get('score_components') or {'Nyhetsbedömning 4.1':score})
+    components.update(points)
+    if bonus != sum(points.values()):
+        components['Tak för obekräftad ekonomisk effekt']=bonus-sum(points.values())
+    risk=base.get('risk','')+' Strategisk möjlighet är inte garanterad försäljning. Kontrollera spread, likviditet och finansieringsrisk.'
+    if rx(r'newly established|nystartad|nyetablerad',event):
+        risk+=' Motparten beskrivs som nystartad.'
+    gaps=list(base.get('decision_missing') or [])
+    gaps.append('Kortsiktig kurspotential och framtida intäkter är inte verifierade.')
+    out.update(news_score=score+bonus,catalyst_bonus=bonus,catalyst_components=points,
+               score_components=components,importance='Medel',analysis_signal='AVVAKTA',
+               potential_label='Kommersiell kurstrigger – förhandsbevakning',
+               economic_case=base.get('economic_case','')+' Möjlig strategisk tillväxt genom '+', '.join(k.lower() for k in points if not k.startswith('Litet börsvärde'))+'.',
+               risk=risk,decision_missing=gaps,
+               decision_evidence=list(dict.fromkeys((base.get('decision_evidence') or [])+evidence(event,patterns))))
+    return out

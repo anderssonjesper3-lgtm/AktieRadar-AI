@@ -509,12 +509,12 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
             item.update(analysis_signal='AVVAKTA', confidence='Låg', importance='Låg eller osäker')
             if item.get('news_score') is not None:
                 item['news_score'] = min(49, item['news_score'])
-        from analysis_v4 import assess_v41
-        item.update(assess_v41(item, article, profiles[name], {
+        from analysis_v4 import assess_v42
+        item.update(assess_v42(item, article, profiles[name], {
             k:item[k] for k in ('news_type','news_score','direction','importance','economic_case','risk','summary_sv','confidence','surprise','analysis_signal') if k in item
         }))
         if fetch is None:
-            item['ai_status'] = 'Regelbaserad analys 4.1 – utan betald AI'
+            item['ai_status'] = 'Regelbaserad analys 4.2 – utan betald AI'
     _apply_order_context_scores(unique.values())
     return dict(items=sorted(unique.values(), key=lambda x: x['published'], reverse=True),
                 eligible_count=len(eligible), failures=failures, diagnostics=diagnostics,

@@ -236,7 +236,7 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
         else:
             publication_label = publication.date().isoformat() + ' (exakt tid ej verifierad)'
         st.caption(f"Publicerad: {publication_label} · {item['direction']} · Betydelse: {item['importance']}")
-        is_v4 = item.get('analysis_version') in ('4.0', '4.1')
+        is_v4 = item.get('analysis_version') in ('4.0', '4.1', '4.2')
         if is_v4:
             st.write('**Bedömning:** ' + item.get('potential_label','AVVAKTA'))
             st.caption('Signal: '+signal_label+' · Tillförlitlighet: '+item.get('confidence','Ej bedömd'))

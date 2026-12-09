@@ -3205,8 +3205,27 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-09",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://attachment.news.eu.nasdaq.com/a0a47f9c78b879974551415ec24dd9467#page=136",
+          "https://storage.mfn.se/a/ratos/8b6073d0-f65c-402c-99a1-ed07f7f1669c/interim-report-q3-2026.pdf#page=15",
+          "https://www.ratosgroup.nu/en/about/strategy-and-concept/"
+        ],
+        "note": "Nine legal subgroup names from annual report 2025 p.134, corroborated at subgroup level by Q3 2026 report and official strategy page. Q3 holdings respectively 100, 89.8, 96.8, 97.5, 100, 64.3, 70, 78.5 and 96.9 percent. Exact current legal entity ownership not independently confirmed. Minority holdings Aibel and Sentia excluded; Expin, Airteam, KVD and Plantasjen omitted due to divestments or announced exits. Operating subsidiaries not exhaustively mapped."
+      },
+      "subsidiaries": [
+        "Aleido Group AB",
+        "Knightec Group AB",
+        "HL Display Holding AB",
+        "Diab Group AB",
+        "TFS Trial Form Support International AB",
+        "Ledil Group Oy",
+        "Speed Group Holding AB",
+        "Sunrise TopCo ApS",
+        "Presis Infra Holdco AS"
+      ]
     },
     {
       "name": "RaySearch Laboratories",

@@ -1126,8 +1126,23 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-09",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://ir.bts.com/static-files/99c85309-8449-4baf-8074-47f410c42373#page=88",
+          "https://bts.com/contact"
+        ],
+        "note": "Six direct holdings listed at 100% in note 15, page 86 of opened 2025 annual report; current contact page corroborates operations in Stockholm, USA, London, Singapore, Bilbao and Portsmouth, not exact legal ownership or identity of local operating entity. Other direct holdings without matching current office evidence and indirect holdings omitted pending verification. Bates Communications omitted because no 2025 holding is shown; associates excluded. Not exhaustive; current legal ownership not independently confirmed."
+      },
+      "subsidiaries": [
+        "BTS Sverige AB",
+        "BTS USA, Inc.",
+        "BTS in London Ltd.",
+        "BTS Asia Pacific PTE Ltd.",
+        "Business Training Solutions Headquarters S.L.",
+        "BTS Coach in a Box Holdings Ltd."
+      ]
     },
     {
       "name": "Byggmax",

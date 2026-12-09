@@ -983,8 +983,25 @@
       "segment_verification": "third-party list, not exchange-verified",
       "feeds": [],
       "subsidiary_verification": {
-        "status": "pending"
-      }
+        "status": "partial_historical",
+        "checked_on": "2026-12-09",
+        "as_of": "2025-12-31",
+        "sources": [
+          "https://storage.mfn.se/d0d9a8fb-20e4-498c-b79e-c37955d3f6f2/bico-group-ab-annual-report-2025.pdf#page=117",
+          "https://bico.com/se/vad-vi-gor/dotterbolag/",
+          "https://storage.mfn.se/1f719b0b-7b7a-4731-a410-5e90bd167e07/bico-provides-further-detail-on-bico-2030-and-discloses-financials-for-core-bico-and-biosero.pdf"
+        ],
+        "note": "Seven legal names in annual report 2025 note 26, p.117, all 100% direct or indirect at 2025-12-31; corresponding operating businesses listed on current official subsidiary page, and November 25 2026 strategy release confirms seven core businesses. Current exact legal ownership percentages not independently verified. Biosero excluded conservatively pending planned separation, not confirmed divested; MatTek, Visikol and BICO Real Estate Oy excluded following divestments. Other legal entities require current corroboration; not exhaustive."
+      },
+      "subsidiaries": [
+        "CELLINK Bioprinting AB",
+        "Dispendix GmbH",
+        "CYTENA GmbH",
+        "SCIENION GmbH",
+        "QInstruments GmbH",
+        "Advanced BioMatrix Inc",
+        "Discover Echo Inc"
+      ]
     },
     {
       "name": "BioGaia",

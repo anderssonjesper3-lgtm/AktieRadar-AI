@@ -64,7 +64,7 @@ def format_alert(item,observation=None,*,pre_alert=False):
     emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
     mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
     if pre_alert:
-        emoji,mode='🟡','FÖRHANDSVAKTA'
+        emoji,mode=('🟠' if number(v['score']) and v['score'] < 65 else '🟡'),'FÖRHANDSVAKTA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
            f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",

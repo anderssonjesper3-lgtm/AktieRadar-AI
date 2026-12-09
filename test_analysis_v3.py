@@ -451,10 +451,10 @@ class YellowAlertTests(unittest.TestCase):
 
     def test_yellow_threshold_and_direction(self):
         from news_monitor import yellow_candidate
-        for score in (65,68,69):
+        for score in (50,52,55,64,65,68,69):
             for side in ('Positiv','Negativ'):
                 self.assertTrue(yellow_candidate(dict(self.item,news_score=score,direction=side),self.entry,self.now,set()))
-        for score in (None,64,70,90):
+        for score in (None,0,49,70,90):
             self.assertFalse(yellow_candidate(dict(self.item,news_score=score),self.entry,self.now,set()))
         for side in ('Blandad','Neutral','Osäker','Oklar'):
             self.assertFalse(yellow_candidate(dict(self.item,direction=side),self.entry,self.now,set()))
@@ -479,9 +479,12 @@ class YellowAlertTests(unittest.TestCase):
         self.assertFalse(yellow_candidate(self.item,dict(self.entry,pre_alert_sent=self.now.isoformat()),self.now,set()))
         self.assertFalse(yellow_candidate(self.item,dict(self.entry,directional_alert_sent=self.now.isoformat()),self.now,set()))
         self.assertTrue(format_alert(self.item,pre_alert=True).startswith('🟡 BULL – FÖRHANDSVAKTA'))
+        self.assertTrue(format_alert(dict(self.item,news_score=52),pre_alert=True).startswith('🟠 BULL – FÖRHANDSVAKTA'))
+        self.assertTrue(format_alert(dict(self.item,news_score=55,direction='Negativ'),pre_alert=True).startswith('🟠 BEAR – FÖRHANDSVAKTA'))
         self.assertTrue(format_alert(dict(self.item,direction='Negativ'),pre_alert=True).startswith('🟡 BEAR – FÖRHANDSVAKTA'))
         obs=dict(status='OK',change_pct=6.22,relative_volume=1.63,reaction='Positiv reaktion',bar_end=(self.now+timedelta(minutes=33)).isoformat())
         self.assertIsNotNone(momentum_candidate(self.item,{'35':obs},self.now+timedelta(minutes=40)))
+        self.assertIsNotNone(momentum_candidate(dict(self.item,news_score=52),{'35':obs},self.now+timedelta(minutes=40)))
         self.assertTrue(format_alert(self.item,obs).startswith('🟢 BULL – MOMENTUM VAKTA'))
         self.assertTrue(format_alert(dict(self.item,news_score=72)).startswith('🟢 BULL – VAKTA'))
 

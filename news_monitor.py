@@ -26,7 +26,7 @@ def yellow_candidate(item, entry, now, seen):
     if not entry or entry.get('superseded_by') or entry.get('pre_alert_sent') or entry.get('directional_alert_sent'):
         return False
     score = item.get('news_score')
-    if not number(score) or not 65 <= score < 70 or item.get('direction') not in ('Positiv', 'Negativ'):
+    if not number(score) or not 50 <= score < 70 or item.get('direction') not in ('Positiv', 'Negativ'):
         return False
     if item.get('article_status') != 'ok' or not item.get('article_text') or item.get('confidence') not in ('Medel', 'Hög'):
         return False

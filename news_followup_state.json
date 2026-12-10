@@ -1,438 +1,4 @@
 {
-  "TED:87cd0d6d19f9221ce091b7f9": {
-    "first_seen": "2026-12-03T01:34:00.402408+00:00",
-    "item": {
-      "id": "TED:87cd0d6d19f9221ce091b7f9",
-      "company": "Attendo",
-      "title": "Attendo: tilldelningsbeslut – Finnország – Szociális gondozás és kapcsolódó szolgáltatások – Jälki-ilmoitus / Sosiaalihuoltolain mukainen tilapäinen asuminen",
-      "description": "TED anger A-klinikka Oy som vinnande leverantör. Beställare: Varsinais-Suomen hyvinvointialue. Upphandling: Finnország – Szociális gondozás és kapcsolódó szolgáltatások – Jälki-ilmoitus / Sosiaalihuoltolain mukainen tilapäinen asuminen. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "published": "2026-12-03 00:00:00+00:00",
-      "publication_precision": "day",
-      "url": "https://ted.europa.eu/sv/notice/-/detail/839723-2026",
-      "kind": "NYHET-VAKTA",
-      "category": "UPPHANDLING",
-      "source": "TED",
-      "procurement_buyer": "Varsinais-Suomen hyvinvointialue",
-      "procurement_winner": "A-klinikka Oy",
-      "procurement_number": "839723-2026",
-      "procurement_text": "TED anger A-klinikka Oy som vinnande leverantör. Beställare: Varsinais-Suomen hyvinvointialue. Upphandling: Finnország – Szociális gondozás és kapcsolódó szolgáltatások – Jälki-ilmoitus / Sosiaalihuoltolain mukainen tilapäinen asuminen. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "procurement_values": {
-        "result-value-notice": "6500000",
-        "result-value-cur-notice": "EUR",
-        "result-framework-maximum-value-notice": null,
-        "result-framework-maximum-value-cur-notice": null
-      },
-      "detected_at": "2026-12-03T23:56:51.140295+00:00",
-      "event_key": "event:TED:87cd0d6d19f9221ce091b7f9",
-      "direction": "Positiv",
-      "importance": "Medel",
-      "economic_case": "Annonsvärdet kan jämföras med koncernens storlek, men leverantörens andel och årliga intäkt är inte verifierade.",
-      "risk": "Kontrollera avtalstecknande, överprövning, avrop och leverantörens andel. Exakt publiceringstid saknas.",
-      "article_status": "ok",
-      "article_text": "TED anger A-klinikka Oy som vinnande leverantör. Beställare: Varsinais-Suomen hyvinvointialue. Upphandling: Finnország – Szociális gondozás és kapcsolódó szolgáltatások – Jälki-ilmoitus / Sosiaalihuoltolain mukainen tilapäinen asuminen. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "TED anger A-klinikka Oy som vinnande leverantör. Beställare: Varsinais-Suomen hyvinvointialue. Upphandling: Finnország – Szociális gondozás és kapcsolódó szolgáltatások – Jälki-ilmoitus / Sosiaalihuoltolain mukainen tilapäinen asuminen. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "analysis_scope": "Strukturerad TED-information – ej fullständig avtalstext",
-      "article_chars": 297,
-      "company_profile": {
-        "totalRevenue": 19118999552,
-        "marketCap": 19092449280,
-        "operatingMargins": 0.10557,
-        "totalCash": 1108000000,
-        "totalDebt": 16833999872,
-        "industry": "Medical Care Facilities",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Attendo AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ATT.ST/",
-        "symbol": "ATT.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "3.0",
-      "news_type": "Offentlig upphandling",
-      "news_score": 55,
-      "confidence": "Medel",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "procurement_comparisons": [
-        {
-          "label": "Annonsens tilldelningsvärde",
-          "amount": 6500000.0,
-          "currency": "EUR"
-        }
-      ],
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T01:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:09:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:24:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:39:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      }
-    }
-  },
-  "TED:ae0bffd70d7c52436c800b29": {
-    "first_seen": "2026-12-03T01:34:00.402408+00:00",
-    "item": {
-      "id": "TED:ae0bffd70d7c52436c800b29",
-      "company": "Knowit",
-      "title": "Knowit: tilldelningsbeslut – Svédország – Rendszer- és műszaki tanácsadó szolgáltatások – Webbpartner - extern webb och intranät",
-      "description": "TED anger Knowit Experience Sverige AB som vinnande leverantör. Beställare: Storstockholms brandförsvar. Upphandling: Svédország – Rendszer- és műszaki tanácsadó szolgáltatások – Webbpartner - extern webb och intranät. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "published": "2026-12-03 00:00:00+00:00",
-      "publication_precision": "day",
-      "url": "https://ted.europa.eu/sv/notice/-/detail/840183-2026",
-      "kind": "NYHET-VAKTA",
-      "category": "UPPHANDLING",
-      "source": "TED",
-      "procurement_buyer": "Storstockholms brandförsvar",
-      "procurement_winner": "Knowit Experience Sverige AB",
-      "procurement_number": "840183-2026",
-      "procurement_text": "TED anger Knowit Experience Sverige AB som vinnande leverantör. Beställare: Storstockholms brandförsvar. Upphandling: Svédország – Rendszer- és műszaki tanácsadó szolgáltatások – Webbpartner - extern webb och intranät. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "procurement_values": {
-        "result-value-notice": "3500000",
-        "result-value-cur-notice": "SEK",
-        "result-framework-maximum-value-notice": null,
-        "result-framework-maximum-value-cur-notice": null
-      },
-      "detected_at": "2026-12-03T23:56:51.140297+00:00",
-      "event_key": "event:TED:ae0bffd70d7c52436c800b29",
-      "direction": "Positiv",
-      "importance": "Medel",
-      "economic_case": "Annonsvärdet kan jämföras med koncernens storlek, men leverantörens andel och årliga intäkt är inte verifierade.",
-      "risk": "Kontrollera avtalstecknande, överprövning, avrop och leverantörens andel. Exakt publiceringstid saknas.",
-      "article_status": "ok",
-      "article_text": "TED anger Knowit Experience Sverige AB som vinnande leverantör. Beställare: Storstockholms brandförsvar. Upphandling: Svédország – Rendszer- és műszaki tanácsadó szolgáltatások – Webbpartner - extern webb och intranät. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "TED anger Knowit Experience Sverige AB som vinnande leverantör. Beställare: Storstockholms brandförsvar. Upphandling: Svédország – Rendszer- és műszaki tanácsadó szolgáltatások – Webbpartner - extern webb och intranät. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "analysis_scope": "Strukturerad TED-information – ej fullständig avtalstext",
-      "article_chars": 279,
-      "company_profile": {
-        "totalRevenue": 5594481152,
-        "marketCap": 3246727680,
-        "operatingMargins": -0.047220003,
-        "totalCash": 261600000,
-        "totalDebt": 780800000,
-        "industry": "Information Technology Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Knowit AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/KNOW.ST/",
-        "symbol": "KNOW.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "3.0",
-      "news_type": "Offentlig upphandling",
-      "news_score": 55,
-      "confidence": "Medel",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "procurement_comparisons": [
-        {
-          "label": "Annonsens tilldelningsvärde",
-          "amount": 3500000.0,
-          "currency": "SEK",
-          "revenue_pct": 0.06,
-          "market_cap_pct": 0.11
-        }
-      ],
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T01:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:09:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:24:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:39:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      }
-    }
-  },
-  "TED:e6923569ba97faac75c8d522": {
-    "first_seen": "2026-12-03T01:34:00.402408+00:00",
-    "item": {
-      "id": "TED:e6923569ba97faac75c8d522",
-      "company": "Rejlers",
-      "title": "Rejlers: tilldelningsbeslut – Finnország – Építészeti, mérnöki és tervezési szolgáltatások – Jyväskylän Seudun Puhdistamo Oy:n suunnittelupalveluiden puitesopimus vuosille 2026–202",
-      "description": "TED anger Rejlers Finland Oy som vinnande leverantör. Beställare: Jyväskylän Seudun Puhdistamo Oy. Upphandling: Finnország – Építészeti, mérnöki és tervezési szolgáltatások – Jyväskylän Seudun Puhdistamo Oy:n suunnittelupalveluiden puitesopimus vuosille 2026–2028 (optio 2028-2030). Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "published": "2026-12-03 00:00:00+00:00",
-      "publication_precision": "day",
-      "url": "https://ted.europa.eu/sv/notice/-/detail/840333-2026",
-      "kind": "NYHET-VAKTA",
-      "category": "UPPHANDLING",
-      "source": "TED",
-      "procurement_buyer": "Jyväskylän Seudun Puhdistamo Oy",
-      "procurement_winner": "Rejlers Finland Oy",
-      "procurement_number": "840333-2026",
-      "procurement_text": "TED anger Rejlers Finland Oy som vinnande leverantör. Beställare: Jyväskylän Seudun Puhdistamo Oy. Upphandling: Finnország – Építészeti, mérnöki és tervezési szolgáltatások – Jyväskylän Seudun Puhdistamo Oy:n suunnittelupalveluiden puitesopimus vuosille 2026–2028 (optio 2028-2030). Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "procurement_values": {
-        "result-value-notice": null,
-        "result-value-cur-notice": null,
-        "result-framework-maximum-value-notice": "1200000",
-        "result-framework-maximum-value-cur-notice": "EUR"
-      },
-      "detected_at": "2026-12-03T23:56:51.140299+00:00",
-      "event_key": "event:TED:e6923569ba97faac75c8d522",
-      "direction": "Positiv",
-      "importance": "Medel",
-      "economic_case": "Annonsvärdet kan jämföras med koncernens storlek, men leverantörens andel och årliga intäkt är inte verifierade.",
-      "risk": "Kontrollera avtalstecknande, överprövning, avrop och leverantörens andel. Exakt publiceringstid saknas.",
-      "article_status": "ok",
-      "article_text": "TED anger Rejlers Finland Oy som vinnande leverantör. Beställare: Jyväskylän Seudun Puhdistamo Oy. Upphandling: Finnország – Építészeti, mérnöki és tervezési szolgáltatások – Jyväskylän Seudun Puhdistamo Oy:n suunnittelupalveluiden puitesopimus vuosille 2026–2028 (optio 2028-2030). Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "TED anger Rejlers Finland Oy som vinnande leverantör. Beställare: Jyväskylän Seudun Puhdistamo Oy. Upphandling: Finnország – Építészeti, mérnöki és tervezési szolgáltatások – Jyväskylän Seudun Puhdistamo Oy:n suunnittelupalveluiden puitesopimus vuosille 2026–2028 (optio 2028-2030). Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "analysis_scope": "Strukturerad TED-information – ej fullständig avtalstext",
-      "article_chars": 343,
-      "company_profile": {
-        "totalRevenue": 4930899968,
-        "marketCap": 3228949248,
-        "operatingMargins": 0.07106,
-        "totalCash": 65200000,
-        "totalDebt": 1206599936,
-        "industry": "Consulting Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Rejlers AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/REJL-B.ST/",
-        "symbol": "REJL-B.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "3.0",
-      "news_type": "Offentlig upphandling",
-      "news_score": 55,
-      "confidence": "Medel",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "procurement_comparisons": [
-        {
-          "label": "Ramavtalets maximala värde",
-          "amount": 1200000.0,
-          "currency": "EUR"
-        }
-      ],
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T01:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:09:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:24:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:39:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      }
-    }
-  },
-  "TED:3ccfdee72e350a3369d60664": {
-    "first_seen": "2026-12-03T01:34:00.402408+00:00",
-    "item": {
-      "id": "TED:3ccfdee72e350a3369d60664",
-      "company": "Arjo",
-      "title": "Arjo: tilldelningsbeslut – Lengyelország – Orvosi felszerelések – Dostawa aparatury medycznej – 14 zadań",
-      "description": "TED anger ArjoHuntleigh Polska Sp. z o.o. som vinnande leverantör. Beställare: Uniwersytecki Szpital Kliniczny nr 4 w Lublinie. Upphandling: Lengyelország – Orvosi felszerelések – Dostawa aparatury medycznej – 14 zadań. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "published": "2026-12-03 00:00:00+00:00",
-      "publication_precision": "day",
-      "url": "https://ted.europa.eu/sv/notice/-/detail/840910-2026",
-      "kind": "NYHET-VAKTA",
-      "category": "UPPHANDLING",
-      "source": "TED",
-      "procurement_buyer": "Uniwersytecki Szpital Kliniczny nr 4 w Lublinie",
-      "procurement_winner": "ArjoHuntleigh Polska Sp. z o.o.",
-      "procurement_number": "840910-2026",
-      "procurement_text": "TED anger ArjoHuntleigh Polska Sp. z o.o. som vinnande leverantör. Beställare: Uniwersytecki Szpital Kliniczny nr 4 w Lublinie. Upphandling: Lengyelország – Orvosi felszerelések – Dostawa aparatury medycznej – 14 zadań. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "procurement_values": {
-        "result-value-notice": "1069054.65",
-        "result-value-cur-notice": "PLN",
-        "result-framework-maximum-value-notice": null,
-        "result-framework-maximum-value-cur-notice": null
-      },
-      "detected_at": "2026-12-03T23:56:51.140300+00:00",
-      "event_key": "event:TED:3ccfdee72e350a3369d60664",
-      "direction": "Positiv",
-      "importance": "Medel",
-      "economic_case": "Annonsvärdet kan jämföras med koncernens storlek, men leverantörens andel och årliga intäkt är inte verifierade.",
-      "risk": "Kontrollera avtalstecknande, överprövning, avrop och leverantörens andel. Exakt publiceringstid saknas.",
-      "article_status": "ok",
-      "article_text": "TED anger ArjoHuntleigh Polska Sp. z o.o. som vinnande leverantör. Beställare: Uniwersytecki Szpital Kliniczny nr 4 w Lublinie. Upphandling: Lengyelország – Orvosi felszerelések – Dostawa aparatury medycznej – 14 zadań. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "TED anger ArjoHuntleigh Polska Sp. z o.o. som vinnande leverantör. Beställare: Uniwersytecki Szpital Kliniczny nr 4 w Lublinie. Upphandling: Lengyelország – Orvosi felszerelések – Dostawa aparatury medycznej – 14 zadań. Publiceringsdatum: 2026-12-03. Exakt publiceringstid saknas.",
-      "analysis_scope": "Strukturerad TED-information – ej fullständig avtalstext",
-      "article_chars": 280,
-      "company_profile": {
-        "totalRevenue": 11120000000,
-        "marketCap": 10170279936,
-        "operatingMargins": 0.084709994,
-        "totalCash": 859000000,
-        "totalDebt": 5390000128,
-        "industry": "Medical Distribution",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Arjo AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ARJO-B.ST/",
-        "symbol": "ARJO-B.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "3.0",
-      "news_type": "Offentlig upphandling",
-      "news_score": 55,
-      "confidence": "Medel",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "procurement_comparisons": [
-        {
-          "label": "Annonsens tilldelningsvärde",
-          "amount": 1069054.65,
-          "currency": "PLN"
-        }
-      ],
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T01:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:09:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:24:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:39:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T01:32:02.911799+00:00",
-        "target_at": "2026-12-03T02:54:00.402408+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:01801d0d5a4abb31607c4f93": {
     "first_seen": "2026-12-03T06:27:43.096406+00:00",
     "item": {
@@ -29261,35 +28827,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T06:52:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:07:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:22:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:37:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -29384,35 +28950,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T06:52:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:07:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:22:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:37:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:13.657846+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -29502,21 +29068,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:21:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:36:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:51:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -29565,7 +29131,7 @@
       "published": "2026-12-09 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3c18695c189984099c2778b3",
-      "detected_at": "2026-12-10T01:31:34.975584+00:00",
+      "detected_at": "2026-12-10T01:36:34.314997+00:00",
       "variants": [
         {
           "id": "NEWS:3c18695c189984099c2778b3",
@@ -29631,21 +29197,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:21:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:36:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:51:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -29776,21 +29342,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:21:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:36:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:51:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -29911,21 +29477,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:21:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:36:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:51:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30043,21 +29609,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:21:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:36:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:51:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30175,21 +29741,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:21:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:36:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:51:54.859189+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30309,35 +29875,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:42:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:57:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:12:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:27:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:42:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30425,35 +29991,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:42:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:57:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:12:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:27:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:42:13.036751+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30472,7 +30038,7 @@
       "published": "2026-12-09 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:80eaf842cfc03d7c42d904d6",
-      "detected_at": "2026-12-10T01:31:34.943942+00:00",
+      "detected_at": "2026-12-10T01:36:34.267892+00:00",
       "variants": [
         {
           "id": "NEWS:80eaf842cfc03d7c42d904d6",
@@ -30540,7 +30106,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30693,7 +30259,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30844,7 +30410,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -30999,7 +30565,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31154,7 +30720,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31323,14 +30889,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:07:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31368,7 +30934,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31458,7 +31024,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T07:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31511,7 +31077,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:52:14.299057+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31593,7 +31159,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T08:42:15.776870+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31616,7 +31182,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.3,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T09:12:15.776870+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31624,7 +31190,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.3,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T09:27:15.776870+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -31632,7 +31198,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.3,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T09:42:15.776870+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -32268,21 +31834,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T10:42:14.849911+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T10:57:14.849911+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:12:14.849911+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -32395,21 +31961,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T10:42:14.849911+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T10:57:14.849911+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:12:14.849911+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -32560,7 +32126,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 17.3,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:17:20.444283+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -32714,7 +32280,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 17.3,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:17:20.444283+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33144,35 +32710,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:02:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:17:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:32:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:47:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:02:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33413,35 +32979,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:02:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:17:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:32:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:47:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:02:12.422680+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33679,7 +33245,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:07:24.818737+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33702,7 +33268,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:37:24.818737+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33710,7 +33276,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 37.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:52:24.818737+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33718,7 +33284,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 52.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:07:24.818737+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33737,7 +33303,7 @@
       "published": "2026-12-09 10:41:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2165036ef65a25dbb683728c",
-      "detected_at": "2026-12-10T01:31:34.781378+00:00",
+      "detected_at": "2026-12-10T01:36:34.552553+00:00",
       "variants": [
         {
           "id": "NEWS:2165036ef65a25dbb683728c",
@@ -33996,7 +33562,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:37:26.671292+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34152,7 +33718,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:37:26.671292+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34282,7 +33848,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T11:31:08.289862+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34444,7 +34010,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 17.2,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:02:13.255465+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34452,7 +34018,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 32.2,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:17:13.255465+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34460,7 +34026,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 47.2,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:32:13.255465+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34468,7 +34034,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 62.2,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T12:47:13.255465+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34584,7 +34150,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T13:52:22.789085+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34592,7 +34158,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 37.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T14:07:22.789085+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34626,7 +34192,7 @@
       "published": "2026-12-09 13:03:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:831e48b771d9f5fd3a8143b1",
-      "detected_at": "2026-12-10T01:31:35.996936+00:00",
+      "detected_at": "2026-12-10T01:36:35.663953+00:00",
       "variants": [
         {
           "id": "NEWS:831e48b771d9f5fd3a8143b1",
@@ -34786,7 +34352,7 @@
       "published": "2026-12-09 13:03:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:af6ed6b2330b5b78687333ae",
-      "detected_at": "2026-12-10T01:31:36.002113+00:00",
+      "detected_at": "2026-12-10T01:36:35.670274+00:00",
       "variants": [
         {
           "id": "NEWS:af6ed6b2330b5b78687333ae",
@@ -34949,7 +34515,7 @@
       "published": "2026-12-09 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9e081eb105a1795e0f2a1215",
-      "detected_at": "2026-12-10T01:31:35.956566+00:00",
+      "detected_at": "2026-12-10T01:36:35.612931+00:00",
       "variants": [
         {
           "id": "NEWS:9e081eb105a1795e0f2a1215",
@@ -35063,7 +34629,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T15:07:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35124,7 +34690,7 @@
       "published": "2026-12-09 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:828360bc8b5e4061112aee53",
-      "detected_at": "2026-12-10T01:31:35.962521+00:00",
+      "detected_at": "2026-12-10T01:36:35.620188+00:00",
       "variants": [
         {
           "id": "NEWS:828360bc8b5e4061112aee53",
@@ -35236,7 +34802,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T15:07:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35295,7 +34861,7 @@
       "published": "2026-12-09 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9a4a2b3d93b2718f65b81f11",
-      "detected_at": "2026-12-10T01:31:35.965943+00:00",
+      "detected_at": "2026-12-10T01:36:35.624334+00:00",
       "variants": [
         {
           "id": "NEWS:9a4a2b3d93b2718f65b81f11",
@@ -35366,7 +34932,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T14:22:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35389,7 +34955,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T14:52:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35438,7 +35004,7 @@
       "published": "2026-12-09 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:25bc3e1f209e70c82221ddba",
-      "detected_at": "2026-12-10T01:31:35.971712+00:00",
+      "detected_at": "2026-12-10T01:36:35.631374+00:00",
       "variants": [
         {
           "id": "NEWS:25bc3e1f209e70c82221ddba",
@@ -35507,7 +35073,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T14:22:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35530,7 +35096,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T14:52:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35579,7 +35145,7 @@
       "published": "2026-12-09 14:25:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:be4469fe65857f2e5998318b",
-      "detected_at": "2026-12-10T01:31:35.940677+00:00",
+      "detected_at": "2026-12-10T01:36:35.593671+00:00",
       "variants": [
         {
           "id": "NEWS:be4469fe65857f2e5998318b",
@@ -35709,7 +35275,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.1,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T15:47:06.976224+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35728,7 +35294,7 @@
       "published": "2026-12-09 14:25:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d9c4b7b44e58bddaa3378b52",
-      "detected_at": "2026-12-10T01:31:35.946493+00:00",
+      "detected_at": "2026-12-10T01:36:35.600726+00:00",
       "variants": [
         {
           "id": "NEWS:d9c4b7b44e58bddaa3378b52",
@@ -35860,7 +35426,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.1,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T15:47:06.976224+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35879,7 +35445,7 @@
       "published": "2026-12-09 14:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dc487f7bf61b3cb9a9d496bc",
-      "detected_at": "2026-12-10T01:31:35.929345+00:00",
+      "detected_at": "2026-12-10T01:36:35.580068+00:00",
       "variants": [
         {
           "id": "NEWS:dc487f7bf61b3cb9a9d496bc",
@@ -36061,7 +35627,7 @@
       "published": "2026-12-09 14:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a22dea667a4552c5d2ea4b8e",
-      "detected_at": "2026-12-10T01:31:35.896307+00:00",
+      "detected_at": "2026-12-10T01:36:35.539996+00:00",
       "variants": [
         {
           "id": "NEWS:a22dea667a4552c5d2ea4b8e",
@@ -36214,7 +35780,7 @@
       "published": "2026-12-09 14:52:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d1476f26273893ae6d2f273c",
-      "detected_at": "2026-12-10T01:31:35.902803+00:00",
+      "detected_at": "2026-12-10T01:36:35.548015+00:00",
       "variants": [
         {
           "id": "NEWS:d1476f26273893ae6d2f273c",
@@ -36367,7 +35933,7 @@
       "published": "2026-12-09 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d0b8577f55ec247e3aaf8f7b",
-      "detected_at": "2026-12-10T01:31:35.880184+00:00",
+      "detected_at": "2026-12-10T01:36:35.520316+00:00",
       "variants": [
         {
           "id": "NEWS:d0b8577f55ec247e3aaf8f7b",
@@ -36504,7 +36070,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T16:52:26.218390+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36523,7 +36089,7 @@
       "published": "2026-12-09 17:08:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:63662bca6f94e4a130a39d80",
-      "detected_at": "2026-12-10T01:31:35.806642+00:00",
+      "detected_at": "2026-12-10T01:36:35.430751+00:00",
       "variants": [
         {
           "id": "NEWS:63662bca6f94e4a130a39d80",
@@ -36591,35 +36157,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T17:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T17:46:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T18:01:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T18:16:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T18:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36638,7 +36204,7 @@
       "published": "2026-12-09 17:08:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:99afe5cc0267396f08f70eab",
-      "detected_at": "2026-12-10T01:31:35.813297+00:00",
+      "detected_at": "2026-12-10T01:36:35.438907+00:00",
       "variants": [
         {
           "id": "NEWS:99afe5cc0267396f08f70eab",
@@ -36711,35 +36277,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T17:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T17:46:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T18:01:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T18:16:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T18:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36758,7 +36324,7 @@
       "published": "2026-12-09 20:41:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a6982b730da2666a938d9f1c",
-      "detected_at": "2026-12-10T01:31:35.759928+00:00",
+      "detected_at": "2026-12-10T01:36:35.372420+00:00",
       "variants": [
         {
           "id": "NEWS:a6982b730da2666a938d9f1c",
@@ -36856,35 +36422,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:17:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:32:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:47:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T22:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36903,7 +36469,7 @@
       "published": "2026-12-09 20:41:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e85e4e4c14f2e24892e3963b",
-      "detected_at": "2026-12-10T01:31:35.765969+00:00",
+      "detected_at": "2026-12-10T01:36:35.379761+00:00",
       "variants": [
         {
           "id": "NEWS:e85e4e4c14f2e24892e3963b",
@@ -37006,35 +36572,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:17:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:32:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:47:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T22:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37053,7 +36619,7 @@
       "published": "2026-12-09 20:58:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0c269ae6813ee0d47d813f8f",
-      "detected_at": "2026-12-10T01:31:35.737222+00:00",
+      "detected_at": "2026-12-10T01:36:35.344781+00:00",
       "variants": [
         {
           "id": "NEWS:0c269ae6813ee0d47d813f8f",
@@ -37142,35 +36708,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:37:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:52:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T22:07:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T22:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37189,7 +36755,7 @@
       "published": "2026-12-09 20:58:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2e2be7d2543c6434f0c3b4c2",
-      "detected_at": "2026-12-10T01:31:35.743336+00:00",
+      "detected_at": "2026-12-10T01:36:35.352110+00:00",
       "variants": [
         {
           "id": "NEWS:2e2be7d2543c6434f0c3b4c2",
@@ -37273,35 +36839,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:37:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T21:52:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T22:07:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-09T22:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37331,7 +36897,7 @@
         "result-framework-maximum-value-notice": "25400000",
         "result-framework-maximum-value-cur-notice": "EUR"
       },
-      "detected_at": "2026-12-10T01:31:55.058897+00:00",
+      "detected_at": "2026-12-10T01:36:52.666741+00:00",
       "variants": [
         {
           "id": "TED:79d2973e484dcf8f3f69c07c",
@@ -37406,35 +36972,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T00:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T00:37:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T00:52:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T01:07:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T01:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -37464,7 +37030,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-10T01:31:55.058898+00:00",
+      "detected_at": "2026-12-10T01:36:52.666742+00:00",
       "variants": [
         {
           "id": "TED:3225ecfa3d26800bcf387822",
@@ -37533,35 +37099,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T00:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T00:37:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T00:52:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T01:07:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T01:32:15.635846+00:00",
+        "checked_at": "2026-12-10T01:37:13.791184+00:00",
         "target_at": "2026-12-10T01:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true

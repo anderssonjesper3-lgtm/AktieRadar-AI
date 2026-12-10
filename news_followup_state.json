@@ -1,398 +1,4 @@
 {
-  "NEWS:a77332c18a674565b1966114": {
-    "first_seen": "2026-12-03T13:38:17.109280+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Eniro Group",
-      "title": "Eniro launches free tool to help website owners understand tracking on their sites",
-      "description": "In about a minute, website owners can see which external services are active during a visit to their website and which cookies are stored. The report helps you identify connections you may not have known about. In November, Dagens Nyheter revealed that the Russian advertising company Between Digital had been able to collect information about Swedish internet users through 425 Swedish websites, including Eniro. Several website owners were unaware that information was being sent to the company. “It is a serious concern that we did not detect the connection ourselves. We stopped the",
-      "url": "https://news.cision.com/eniro-group/r/eniro-launches-free-tool-to-help-website-owners-understand-tracking-on-their-sites,c4430987",
-      "published": "2026-12-03 13:30:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:a77332c18a674565b1966114",
-      "detected_at": "2026-12-03T13:37:43.359112+00:00",
-      "event_key": "event:a04754b5ac77ba6838ea364e21060836",
-      "direction": "Oklar",
-      "importance": "Ej fastställd",
-      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
-      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
-      "article_status": "ok",
-      "article_text": "Eniro launches free tool to help website owners understand tracking on their sites Thu, Dec 03, 2026 14:30 CET Report this content In about a minute, website owners can see which external services are active during a visit to their website and which cookies are stored. The report helps you identify connections you may not have known about. In November, Dagens Nyheter revealed that the Russian advertising company Between Digital had been able to collect information about Swedish internet users through 425 Swedish websites, including Eniro. Several website owners were unaware that information was being sent to the company. “It is a serious concern that we did not detect the connection ourselves. We stopped the traffic as soon as we became aware of it and are now working to gain better control over our own advertising supply chain,” says Hosni Teque-Omeirat, CEO of Eniro Group. Inviting others to contribute The tool is primarily aimed at website owners, marketing departments and IT managers, but is available to everyone and free to use. The source code will be published openly on GitHub so that others can contribute to its further development. How the tool works Enter a web address. Enter the address of the website you want to examine. Review the visit. The tool first visits the website without accepting cookies. If it supports the website’s consent banner and can select “Accept all”, it then makes a second visit. View the results. You can see which external services were active and which cookies were stored. If both visits were completed, you can compare the results before and after consent. Otherwise, the report shows the results from the first visit and explains why a comparison is unavailable. “As a website owner, you can identify connections you were previously unaware of and be better equipped to ask your suppliers questions. This is a challenge for the entire industry. The tool does not solve every problem, but we hope it can contribute to greater transparency and better collaboration,” says Hosni Teque-Omeirat. The tool provides a snapshot of what happens during a visit to a website. Results may vary depending on factors such as timing and geographical location, and should therefore not be considered a comprehensive security audit. The tool does not store any personal data about visitors to the websites being scanned. Reports are deleted after 90 days. Try the tool here: cookiejarscanner.eniro.com For more information, please contact: Adam Lassoued, Head of Growth Nordic, Eniro Sverige AB E-post: press@eniro.com Eniro exists for companies that want to achieve success and growth in their market. Today, Eniro optimizes the opportunity for companies to create local presence, searchability and marketing digitally. This makes Eniro an important partner for small and medium-sized companies. The company's clear goal is to give SMEs the same conditions and resources that large companies have access to. Eniro offers a platform that optimizes local marketing through intelligence, automation and streamlining of communication. In the digital landscape, Eniro partners with the largest media groups in the world. Eniro Group AB (publ) is listed on Nasdaq Stockholm (ENRO) and operates in Sweden, Denmark, Finland and Norway. In 2025, the Eniro Group had sales of SEK 955 million and approximately 900 employees with headquarters in Stockholm.",
-      "article_facts": {
-        "excerpts": [
-          "In 2025, the Eniro Group had sales of SEK 955 million and approximately 900 employees with headquarters in Stockholm."
-        ],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 3390,
-      "company_profile": {
-        "totalRevenue": 1019000000,
-        "marketCap": 475763296,
-        "operatingMargins": 0.02915,
-        "totalCash": 133000000,
-        "totalDebt": 33000000,
-        "industry": "Internet Content & Information",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Eniro Group AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ENRO.ST/",
-        "symbol": "ENRO.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [
-        "In 2025, the Eniro Group had sales of SEK 955 million and approximately 900 employees with headquarters in Stockholm."
-      ],
-      "contract_evidence": [],
-      "analysis_version": "3.0",
-      "news_type": "Övrigt",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-04T13:36:59.656093+00:00",
-        "target_at": "2026-12-03T13:58:17.109280+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:00:00+01:00",
-        "age_minutes": 13.3,
-        "close": 33.0,
-        "interval_minutes": 15,
-        "change_pct": 0.0,
-        "relative_volume": 0.59,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:13:17.109280+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:15:00+01:00",
-        "age_minutes": 13.3,
-        "close": 32.61000061035156,
-        "interval_minutes": 15,
-        "change_pct": -1.18,
-        "relative_volume": 0.02,
-        "momentum": "Svagt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:28:17.109280+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 28.3,
-        "checked_at": "2026-12-04T13:36:59.656093+00:00",
-        "target_at": "2026-12-03T14:43:17.109280+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:55:00+01:00",
-        "age_minutes": 3.3,
-        "close": 33.125,
-        "interval_minutes": 5,
-        "change_pct": 0.38,
-        "relative_volume": 0.0,
-        "momentum": "Svagt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:58:17.109280+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:fc15f3c90cef73526e77176c": {
-    "first_seen": "2026-12-03T13:38:17.109280+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Alzinova",
-      "title": "Alzinova advances towards global Phase 2a study of ALZ-101 – submits European clinical trial application",
-      "description": "",
-      "url": "https://mfn.se/a/alzinova/alzinova-advances-towards-global-phase-2a-study-of-alz-101-submits-european-clinical-trial-application",
-      "published": "2026-12-03 00:00:00+00:00",
-      "publication_precision": "unknown",
-      "id": "NEWS:fc15f3c90cef73526e77176c",
-      "detected_at": "2026-12-03T13:37:44.132992+00:00",
-      "event_key": "event:a132c472c8d038533fb4af5db67e2bc6",
-      "direction": "Oklar",
-      "importance": "Ej fastställd",
-      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
-      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
-      "article_status": "ok",
-      "article_text": "Alzinova advances towards global Phase 2a study of ALZ-101 – submits European clinical trial application 2026-12-03 14:33:00 Alzinova AB (“Alzinova” or the “Company”) today announces that the Company has submitted a European clinical trial application for authorization to conduct ADVANCE, the Phase 2a clinical study of its vaccine candidate ALZ-101 for the treatment of early Alzheimer’s disease. The application covers 16 clinical trial sites across four European countries and marks another concrete step in the execution of Alzinova’s global clinical development program. Preparations are progressing with the aim of enrolling the first patient around the turn of 2026/2027. The application has been submitted through the Clinical Trials Information System (CTIS), the EU’s centralized application portal for clinical trials, and covers clinical trial sites in Finland, Poland, Spain and Sweden. The application includes the clinical study protocol, information on the clinical trial sites, and documentation relating to the manufacturing, quality and stability of the investigational medicinal product. Next step in the clinical development of ALZ-101 ADVANCE is Alzinova’s global Phase 2a study, designed to evaluate ALZ-101 in approximately 120 patients with early Alzheimer’s disease. The study is planned to be conducted in the US, the EU and the UK and builds on the promising immune responses observed in the previous Phase 1b study. With ADVANCE, Alzinova takes the next step in the clinical development of its oligomer-specific vaccine candidate, with the aim of evaluating its potential to deliver clinically meaningful treatment effects for patients with early Alzheimer’s disease. Tord Labuda, CEO of Alzinova, comments: \" We have a clear clinical development strategy for ALZ-101 and continue to deliver on it. With the European clinical trial application now submitted, we have taken another concrete step towards the execution of our global Phase 2a study, ADVANCE. Preparations are progressing according to plan, and our focus is now on enrolling the first patient around the turn of the year. We are entering one of the most significant phases in Alzinova’s development to date. Building on the promising Phase 1b results, we are well positioned to take the next step and evaluate the clinical potential of our oligomer-specific vaccine strategy. We have a clear direction, a strong scientific foundation and an unwavering focus on execution .\" For further information, please contact: Tord Labuda, CEO E-mail: IR @alzinova.com About Alzinova Alzinova AB is a Swedish biopharmaceutical company in clinical development specializing in the treatment of Alzheimer's disease, with a focus on targeting toxic amyloid-beta oligomers. The lead candidate ALZ-101 is a therapeutic vaccine against Alzheimer's disease. Alzinova's patented AβCC peptide technology makes it possible to develop disease-modifying treatments that target the toxic amyloid-beta oligomers that are central to the onset and development of the disease with great accuracy. From a global perspective, Alzheimer's disease is one of the most common and devastating neurological diseases, with around 40 million people affected today. Based on the same technology, the company is also developing the antibody ALZ-201, which is currently in preclinical development, as well as the diagnostic project ALZ-401, which aims to develop a blood test to identify an increased risk of Alzheimer's disease before symptoms appear. The goal is to further expand the pipeline. The company's Certified Adviser on Nasdaq First North Growth Market is Mangold Fondkommission AB. For more information about Alzinova, please visit: www.alzinova.com Attachments Alzinova advances towards global Phase 2a study of ALZ-101 – submits European clinical trial application Källa MFN",
-      "article_facts": {
-        "excerpts": [
-          "From a global perspective, Alzheimer's disease is one of the most common and devastating neurological diseases, with around 40 million people affected today."
-        ],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 3839,
-      "company_profile": {
-        "totalRevenue": 180000,
-        "marketCap": 124369384,
-        "operatingMargins": -114.03889,
-        "totalCash": 744000,
-        "totalDebt": 800000,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Alzinova AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ALZ.ST/",
-        "symbol": "ALZ.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [
-        "Alzinova advances towards global Phase 2a study of ALZ-101 – submits European clinical trial application 2026-12-03 14:33:00 Alzinova AB (“Alzinova” or the “Company”) today announces that the Company has submitted a European clinical trial application for authorization to conduct ADVANCE, the Phase 2a clinical study of its vaccine candidate ALZ-101 for the treatment of early Alzheimer’s disease.",
-        "From a global perspective, Alzheimer's disease is one of the most common and devastating neurological diseases, with around 40 million people affected today."
-      ],
-      "contract_evidence": [
-        "Preparations are progressing according to plan, and our focus is now on enrolling the first patient around the turn of the year."
-      ],
-      "analysis_version": "3.0",
-      "news_type": "Övrigt",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-03T14:55:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.38199999928474426,
-        "interval_minutes": 5,
-        "change_pct": -2.92,
-        "relative_volume": 0.77,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T13:58:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:10:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.39250001311302185,
-        "interval_minutes": 5,
-        "change_pct": -0.25,
-        "relative_volume": 1.38,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:13:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:15:00+01:00",
-        "age_minutes": 13.3,
-        "close": 0.3894999921321869,
-        "interval_minutes": 15,
-        "change_pct": 2.5,
-        "relative_volume": 3.82,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:28:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:40:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.3889999985694885,
-        "interval_minutes": 5,
-        "change_pct": -1.14,
-        "relative_volume": 33.96,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:43:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:55:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.38499999046325684,
-        "interval_minutes": 5,
-        "change_pct": -2.16,
-        "relative_volume": 1.72,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:58:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:dd6e752a9198729195130929": {
-    "first_seen": "2026-12-03T13:38:17.109280+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Alzinova",
-      "title": "Alzinova avancerar mot global fas 2a-studie med ALZ-101 – lämnar in europeisk prövningsansökan",
-      "description": "",
-      "url": "https://mfn.se/a/alzinova/alzinova-avancerar-mot-global-fas-2a-studie-med-alz-101-lamnar-in-europeisk-provningsansokan",
-      "published": "2026-12-03 00:00:00+00:00",
-      "publication_precision": "unknown",
-      "id": "NEWS:dd6e752a9198729195130929",
-      "detected_at": "2026-12-03T13:37:44.138200+00:00",
-      "event_key": "event:dbc7c8ef088c0ded124da676d6889151",
-      "direction": "Oklar",
-      "importance": "Ej fastställd",
-      "economic_case": "Rubriken räcker inte för att fastställa ekonomisk påverkan.",
-      "risk": "Läs originalmeddelandet och kontrollera finansiella uppgifter.",
-      "article_status": "ok",
-      "article_text": "Alzinova avancerar mot global fas 2a-studie med ALZ-101 – lämnar in europeisk prövningsansökan 2026-12-03 14:33:00 Alzinova AB (”Alzinova” eller ”Bolaget”) meddelar idag att Bolaget har lämnat in en europeisk ansökan om tillstånd att genomföra den kliniska fas 2a-studien ADVANCE med vaccinkandidaten ALZ-101 för behandling av tidig Alzheimers sjukdom. Ansökan omfattar 16 prövningskliniker i fyra europeiska länder och markerar ytterligare ett konkret steg i genomförandet av Alzinovas globala kliniska utvecklingsprogram. Förberedelserna fortskrider med målsättningen att inkludera den första patienten omkring årsskiftet 2026/2027. Ansökan har lämnats in via CTIS (Clinical Trials Information System), EU:s gemensamma ansökningsportal för kliniska prövningar, och omfattar prövningskliniker i Finland, Polen, Spanien och Sverige. Ansökan inkluderar kliniskt studieprotokoll, information om prövningsklinikerna samt dokumentation avseende prövningsläkemedlets tillverkning, kvalitet och stabilitet. Nästa steg i den kliniska utvecklingen av ALZ-101 ADVANCE är Alzinovas globala fas 2a-studie, utformad för att utvärdera ALZ-101 i cirka 120 patienter med tidig Alzheimers sjukdom. Studien planeras att genomföras i USA, EU och Storbritannien och bygger vidare på de lovande immunsvar som observerats i den tidigare fas 1b-studien. Med ADVANCE tar Alzinova nästa steg i den kliniska utvecklingen av sin oligomerspecifika vaccinkandidat, med målet att undersöka dess potential att ge kliniskt betydelsefulla behandlingseffekter för patienter med tidig Alzheimers sjukdom. Tord Labuda, vd för Alzinova, kommenterar: ” Vi har en tydlig klinisk utvecklingsstrategi för ALZ-101 och fortsätter att leverera på den. Med den europeiska prövningsansökan på plats har vi tagit ytterligare ett konkret steg mot genomförandet av vår globala fas 2a-studie ADVANCE. Förberedelserna fortskrider enligt plan och vårt fokus ligger fortsatt på att inkludera den första patienten omkring årsskiftet. Vi går in i en av de mest betydelsefulla faserna i Alzinovas utveckling hittills. Med de lovande resultaten från fas 1b som grund är vi väl positionerade för att ta nästa steg och utvärdera den kliniska potentialen i vår oligomerspecifika vaccinstrategi. Vi har en tydlig riktning, ett starkt vetenskapligt fundament och fullt fokus på genomförandet .” För ytterligare information, vänligen kontakta: Tord Labuda, VD E-post: IR@alzinova.com Om Alzinova AB Alzinova AB är ett svenskt biofarmabolag i klinisk utvecklingsfas specialiserat på behandling av Alzheimers sjukdom, där utgångspunkten är att angripa toxiska amyloid-beta-oligomerer. Huvudkandidaten ALZ-101 är ett terapeutiskt vaccin mot Alzheimers sjukdom. Alzinovas patenterade AβCC-peptidteknologi gör det möjligt att utveckla sjukdomsmodifierande behandlingar som med stor träffsäkerhet angriper de toxiska amyloid-beta-oligomerer som är centrala i sjukdomens uppkomst och utveckling. I ett globalt perspektiv är Alzheimers sjukdom en av de vanligaste och mest förödande neurologiska sjukdomarna, med i storleksordningen 40 miljoner drabbade idag. Baserat på samma teknologi utvecklar företaget även antikroppen ALZ-201, som idag är i preklinisk utvecklingsfas, samt diagnostikprojektet ALZ-401, som syftar till att utveckla ett blodtest för att identifiera en förhöjd risk för Alzheimers sjukdom innan symtom uppträder. Målet är att utöka pipelinen ytterligare. Företagets Certified Adviser på Nasdaq First North Growth Market är Mangold Fondkommission AB. För mer information om Alzinova, besök gärna: www.alzinova.com Bifogade filer Alzinova avancerar mot global fas 2a-studie med ALZ-101 – lämnar in europeisk prövningsansökan Källa MFN",
-      "article_facts": {
-        "excerpts": [
-          "I ett globalt perspektiv är Alzheimers sjukdom en av de vanligaste och mest förödande neurologiska sjukdomarna, med i storleksordningen 40 miljoner drabbade idag."
-        ],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Bolaget har publicerat ett meddelande. Innehållet kan inte sammanfattas säkert automatiskt; se originalutdragen.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 3682,
-      "company_profile": {
-        "totalRevenue": 180000,
-        "marketCap": 124369384,
-        "operatingMargins": -114.03889,
-        "totalCash": 744000,
-        "totalDebt": 800000,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Alzinova AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ALZ.ST/",
-        "symbol": "ALZ.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [
-        "Alzinova avancerar mot global fas 2a-studie med ALZ-101 – lämnar in europeisk prövningsansökan 2026-12-03 14:33:00 Alzinova AB (”Alzinova” eller ”Bolaget”) meddelar idag att Bolaget har lämnat in en europeisk ansökan om tillstånd att genomföra den kliniska fas 2a-studien ADVANCE med vaccinkandidaten ALZ-101 för behandling av tidig Alzheimers sjukdom.",
-        "Ansökan omfattar 16 prövningskliniker i fyra europeiska länder och markerar ytterligare ett konkret steg i genomförandet av Alzinovas globala kliniska utvecklingsprogram.",
-        "Ansökan har lämnats in via CTIS (Clinical Trials Information System), EU:s gemensamma ansökningsportal för kliniska prövningar, och omfattar prövningskliniker i Finland, Polen, Spanien och Sverige.",
-        "Ansökan inkluderar kliniskt studieprotokoll, information om prövningsklinikerna samt dokumentation avseende prövningsläkemedlets tillverkning, kvalitet och stabilitet.",
-        "I ett globalt perspektiv är Alzheimers sjukdom en av de vanligaste och mest förödande neurologiska sjukdomarna, med i storleksordningen 40 miljoner drabbade idag."
-      ],
-      "contract_evidence": [],
-      "analysis_version": "3.0",
-      "news_type": "Övrigt",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ej bedömd",
-      "analysis_signal": "AVVAKTA",
-      "ai_status": "Regelbaserad analys – betald AI avstängd"
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-03T14:55:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.38199999928474426,
-        "interval_minutes": 5,
-        "change_pct": -2.92,
-        "relative_volume": 0.77,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T13:58:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:10:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.39250001311302185,
-        "interval_minutes": 5,
-        "change_pct": -0.25,
-        "relative_volume": 1.38,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:13:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:15:00+01:00",
-        "age_minutes": 13.3,
-        "close": 0.3894999921321869,
-        "interval_minutes": 15,
-        "change_pct": 2.5,
-        "relative_volume": 3.82,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:28:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:40:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.3889999985694885,
-        "interval_minutes": 5,
-        "change_pct": -1.14,
-        "relative_volume": 33.96,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:43:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-03T15:55:00+01:00",
-        "age_minutes": 3.3,
-        "close": 0.38499999046325684,
-        "interval_minutes": 5,
-        "change_pct": -2.16,
-        "relative_volume": 1.72,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig positiv bekräftelse",
-        "checked_at": "2026-12-03T16:06:21.652539+00:00",
-        "target_at": "2026-12-03T14:58:17.109280+00:00",
-        "baseline_type": "detection",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:61d007169aeb1f98f4054fb2": {
     "first_seen": "2026-12-03T16:06:21.652539+00:00",
     "item": {
@@ -33174,7 +32780,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T15:07:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33347,7 +32953,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T15:07:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33477,7 +33083,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T14:22:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33500,7 +33106,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T14:52:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33618,7 +33224,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T14:22:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33641,7 +33247,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T14:52:25.956362+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33820,7 +33426,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.1,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T15:47:06.976224+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -33971,7 +33577,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.1,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T15:47:06.976224+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34615,7 +34221,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T16:52:26.218390+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34702,35 +34308,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T17:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T17:46:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T18:01:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T18:16:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T18:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34822,35 +34428,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T17:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T17:46:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T18:01:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T18:16:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T18:31:58.054580+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -34967,35 +34573,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:17:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:32:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:47:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T22:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35117,35 +34723,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:17:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:32:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:47:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T22:02:12.162000+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35253,35 +34859,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:37:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:52:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T22:07:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T22:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35384,35 +34990,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:37:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T21:52:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T22:07:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-09T22:22:11.287994+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35442,7 +35048,7 @@
         "result-framework-maximum-value-notice": "25400000",
         "result-framework-maximum-value-cur-notice": "EUR"
       },
-      "detected_at": "2026-12-10T13:36:55.265438+00:00",
+      "detected_at": "2026-12-10T13:42:04.030759+00:00",
       "variants": [
         {
           "id": "TED:79d2973e484dcf8f3f69c07c",
@@ -35470,7 +35076,7 @@
       "article_chars": 395,
       "company_profile": {
         "totalRevenue": 4913361920,
-        "marketCap": 3900591872,
+        "marketCap": 3890551808,
         "operatingMargins": 0.07145,
         "totalCash": 542000000,
         "totalDebt": 651000000,
@@ -35517,35 +35123,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T00:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T00:37:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T00:52:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T01:07:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T01:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -35575,7 +35181,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-10T13:36:55.265440+00:00",
+      "detected_at": "2026-12-10T13:42:04.030761+00:00",
       "variants": [
         {
           "id": "TED:3225ecfa3d26800bcf387822",
@@ -35644,35 +35250,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T00:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T00:37:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T00:52:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T01:07:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T01:22:14.822294+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -35795,35 +35401,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T06:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:07:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -35944,35 +35550,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T06:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:07:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36061,35 +35667,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T06:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:07:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36184,35 +35790,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T06:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:07:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:21.867654+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36308,28 +35914,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:07:08.410349+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:08.410349+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:08.410349+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:08.410349+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36363,7 +35969,7 @@
       "published": "2026-12-10 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:383be95532b391020880ffae",
-      "detected_at": "2026-12-10T13:36:34.972359+00:00",
+      "detected_at": "2026-12-10T13:41:43.471817+00:00",
       "variants": [
         {
           "id": "NEWS:383be95532b391020880ffae",
@@ -36392,7 +35998,7 @@
       "article_chars": 5631,
       "company_profile": {
         "totalRevenue": 56681000,
-        "marketCap": 105898400,
+        "marketCap": 103921632,
         "operatingMargins": -1.83125,
         "totalCash": 13532000,
         "totalDebt": 22499000,
@@ -36439,21 +36045,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36578,21 +36184,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36724,21 +36330,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36787,7 +36393,7 @@
       "published": "2026-12-10 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5faffc565781d93e07f773cd",
-      "detected_at": "2026-12-10T13:36:36.012483+00:00",
+      "detected_at": "2026-12-10T13:41:42.656517+00:00",
       "variants": [
         {
           "id": "NEWS:5faffc565781d93e07f773cd",
@@ -36853,21 +36459,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -36916,7 +36522,7 @@
       "published": "2026-12-10 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:961f8fe5193778e5147a5690",
-      "detected_at": "2026-12-10T13:36:36.013506+00:00",
+      "detected_at": "2026-12-10T13:41:42.657610+00:00",
       "variants": [
         {
           "id": "NEWS:961f8fe5193778e5147a5690",
@@ -36945,7 +36551,7 @@
       "article_chars": 3072,
       "company_profile": {
         "totalRevenue": 27301000,
-        "marketCap": 668282624,
+        "marketCap": 672936448,
         "operatingMargins": -13.0316105,
         "totalCash": 281352992,
         "totalDebt": 57070000,
@@ -36991,21 +36597,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37079,7 +36685,7 @@
       "published": "2026-12-10 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6371629e9f9e36ecd7cf5d56",
-      "detected_at": "2026-12-10T13:36:36.022735+00:00",
+      "detected_at": "2026-12-10T13:41:42.668004+00:00",
       "variants": [
         {
           "id": "NEWS:6371629e9f9e36ecd7cf5d56",
@@ -37108,7 +36714,7 @@
       "article_chars": 3021,
       "company_profile": {
         "totalRevenue": 27301000,
-        "marketCap": 668282624,
+        "marketCap": 672936448,
         "operatingMargins": -13.0316105,
         "totalCash": 281352992,
         "totalDebt": 57070000,
@@ -37154,21 +36760,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37242,7 +36848,7 @@
       "published": "2026-12-10 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4c1442887a26f3ffa4be5949",
-      "detected_at": "2026-12-10T13:36:36.051228+00:00",
+      "detected_at": "2026-12-10T13:41:42.699617+00:00",
       "variants": [
         {
           "id": "NEWS:4c1442887a26f3ffa4be5949",
@@ -37272,7 +36878,7 @@
       "article_chars": 5189,
       "company_profile": {
         "totalRevenue": 1953000,
-        "marketCap": 30307746,
+        "marketCap": 29192744,
         "operatingMargins": -38.65079,
         "totalCash": 19624000,
         "totalDebt": 2932000,
@@ -37315,21 +36921,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37449,21 +37055,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37580,21 +37186,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:22:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:37:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:03.160895+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37643,7 +37249,7 @@
       "published": "2026-12-10 07:02:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fb7bc04edcd5e44f4b75c34c",
-      "detected_at": "2026-12-10T13:36:35.971857+00:00",
+      "detected_at": "2026-12-10T13:41:42.611736+00:00",
       "variants": [
         {
           "id": "NEWS:fb7bc04edcd5e44f4b75c34c",
@@ -37728,28 +37334,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:27:15.128131+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:42:15.128131+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:57:15.128131+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T08:12:15.128131+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37783,7 +37389,7 @@
       "published": "2026-12-10 07:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b9a23052394361470f8aebfb",
-      "detected_at": "2026-12-10T13:36:35.904996+00:00",
+      "detected_at": "2026-12-10T13:41:42.522369+00:00",
       "variants": [
         {
           "id": "NEWS:b9a23052394361470f8aebfb",
@@ -37815,7 +37421,7 @@
       "article_chars": 4892,
       "company_profile": {
         "totalRevenue": 2161448960,
-        "marketCap": 495904768,
+        "marketCap": 490455264,
         "operatingMargins": 0.04533,
         "totalCash": 172300000,
         "totalDebt": 384028992,
@@ -37880,7 +37486,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -37959,7 +37565,7 @@
       "published": "2026-12-10 07:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fe1987f7812db546ec69254c",
-      "detected_at": "2026-12-10T13:36:35.913139+00:00",
+      "detected_at": "2026-12-10T13:41:42.531838+00:00",
       "variants": [
         {
           "id": "NEWS:fe1987f7812db546ec69254c",
@@ -37991,7 +37597,7 @@
       "article_chars": 4907,
       "company_profile": {
         "totalRevenue": 2161448960,
-        "marketCap": 495904768,
+        "marketCap": 490455264,
         "operatingMargins": 0.04533,
         "totalCash": 172300000,
         "totalDebt": 384028992,
@@ -38051,7 +37657,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -38130,7 +37736,7 @@
       "published": "2026-12-10 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:773e37d217f9934eff1b0c52",
-      "detected_at": "2026-12-10T13:36:34.902319+00:00",
+      "detected_at": "2026-12-10T13:41:43.394955+00:00",
       "variants": [
         {
           "id": "NEWS:773e37d217f9934eff1b0c52",
@@ -38213,7 +37819,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -38377,7 +37983,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -38456,7 +38062,7 @@
       "published": "2026-12-10 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cc93bb626aa069439eba6d87",
-      "detected_at": "2026-12-10T13:36:35.918632+00:00",
+      "detected_at": "2026-12-10T13:41:42.543409+00:00",
       "variants": [
         {
           "id": "NEWS:cc93bb626aa069439eba6d87",
@@ -38545,7 +38151,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -38624,7 +38230,7 @@
       "published": "2026-12-10 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:8ee7e08e5e1c647e0a496098",
-      "detected_at": "2026-12-10T13:36:35.927164+00:00",
+      "detected_at": "2026-12-10T13:41:42.562060+00:00",
       "variants": [
         {
           "id": "NEWS:8ee7e08e5e1c647e0a496098",
@@ -38720,7 +38326,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -38799,7 +38405,7 @@
       "published": "2026-12-10 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:43333c805f66e6ccdd51983f",
-      "detected_at": "2026-12-10T13:36:35.947816+00:00",
+      "detected_at": "2026-12-10T13:41:42.584691+00:00",
       "variants": [
         {
           "id": "NEWS:43333c805f66e6ccdd51983f",
@@ -38874,28 +38480,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T07:52:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T08:07:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T08:22:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T08:37:20.101523+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -38929,7 +38535,7 @@
       "published": "2026-12-10 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2a1826915b5666fb59a929c7",
-      "detected_at": "2026-12-10T13:36:35.899776+00:00",
+      "detected_at": "2026-12-10T13:41:42.516570+00:00",
       "variants": [
         {
           "id": "NEWS:2a1826915b5666fb59a929c7",
@@ -39035,7 +38641,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T08:37:24.723176+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -39043,7 +38649,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 37.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T08:52:24.723176+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -39051,7 +38657,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 52.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T09:07:24.723176+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -39070,7 +38676,7 @@
       "published": "2026-12-10 08:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:978016f5300b329e2d2da47d",
-      "detected_at": "2026-12-10T13:36:35.868768+00:00",
+      "detected_at": "2026-12-10T13:41:42.481385+00:00",
       "variants": [
         {
           "id": "NEWS:978016f5300b329e2d2da47d",
@@ -39099,7 +38705,7 @@
       "article_chars": 2869,
       "company_profile": {
         "totalRevenue": 763020032,
-        "marketCap": 5223489024,
+        "marketCap": 5247340544,
         "operatingMargins": 0.22965999,
         "totalCash": 218536000,
         "totalDebt": 49813000,
@@ -39230,7 +38836,7 @@
       "published": "2026-12-10 08:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0b3c5485f2ba937d12656505",
-      "detected_at": "2026-12-10T13:36:35.876859+00:00",
+      "detected_at": "2026-12-10T13:41:42.490697+00:00",
       "variants": [
         {
           "id": "NEWS:0b3c5485f2ba937d12656505",
@@ -39259,7 +38865,7 @@
       "article_chars": 2850,
       "company_profile": {
         "totalRevenue": 763020032,
-        "marketCap": 5223489024,
+        "marketCap": 5247340544,
         "operatingMargins": 0.22965999,
         "totalCash": 218536000,
         "totalDebt": 49813000,
@@ -39393,7 +38999,7 @@
       "published": "2026-12-10 08:18:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a9a82cc5032b90fa519671ef",
-      "detected_at": "2026-12-10T13:36:35.853518+00:00",
+      "detected_at": "2026-12-10T13:41:42.464020+00:00",
       "variants": [
         {
           "id": "NEWS:a9a82cc5032b90fa519671ef",
@@ -39420,7 +39026,7 @@
       "article_chars": 4790,
       "company_profile": {
         "totalRevenue": 16120000512,
-        "marketCap": 6494949888,
+        "marketCap": 6501310464,
         "operatingMargins": 0.35211,
         "totalCash": 2937999872,
         "totalDebt": 38413000704,
@@ -39557,7 +39163,7 @@
       "published": "2026-12-10 08:18:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:8344493f9fe50b051829c585",
-      "detected_at": "2026-12-10T13:36:35.861350+00:00",
+      "detected_at": "2026-12-10T13:41:42.472926+00:00",
       "variants": [
         {
           "id": "NEWS:8344493f9fe50b051829c585",
@@ -39589,7 +39195,7 @@
       "article_chars": 4518,
       "company_profile": {
         "totalRevenue": 16120000512,
-        "marketCap": 6494949888,
+        "marketCap": 6501310464,
         "operatingMargins": 0.35211,
         "totalCash": 2937999872,
         "totalDebt": 38413000704,
@@ -39725,7 +39331,7 @@
       "published": "2026-12-10 08:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:42a0237ea6eaa7e7d66236e3",
-      "detected_at": "2026-12-10T13:36:35.831786+00:00",
+      "detected_at": "2026-12-10T13:41:42.439459+00:00",
       "variants": [
         {
           "id": "NEWS:42a0237ea6eaa7e7d66236e3",
@@ -39943,7 +39549,7 @@
       "published": "2026-12-10 08:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fcb180bce448ec24b68b41b2",
-      "detected_at": "2026-12-10T13:36:35.825287+00:00",
+      "detected_at": "2026-12-10T13:41:42.432017+00:00",
       "variants": [
         {
           "id": "NEWS:fcb180bce448ec24b68b41b2",
@@ -40100,7 +39706,7 @@
       "published": "2026-12-10 09:23:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:8fca0a95bb4def354fc7cb64",
-      "detected_at": "2026-12-10T13:36:35.800468+00:00",
+      "detected_at": "2026-12-10T13:41:42.403841+00:00",
       "variants": [
         {
           "id": "NEWS:8fca0a95bb4def354fc7cb64",
@@ -40130,7 +39736,7 @@
       "article_chars": 1655,
       "company_profile": {
         "totalRevenue": 199362000,
-        "marketCap": 70406792,
+        "marketCap": 70982720,
         "operatingMargins": 0.04384,
         "totalCash": 15933000,
         "totalDebt": 8212000,
@@ -40183,7 +39789,7 @@
         "currency": "SEK",
         "amount_label": "Angivet ordervärde",
         "revenue_pct": 4.51,
-        "market_cap_pct": 12.78
+        "market_cap_pct": 12.68
       },
       "decision_evidence": [
         "Saxlunds leverans omfattar specialiserad utrustning för lagring och hantering av avloppsslam."
@@ -40215,7 +39821,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 17.3,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T10:02:20.455405+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40238,7 +39844,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 17.3,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T10:32:20.455405+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40246,7 +39852,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 32.3,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T10:47:20.455405+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40265,7 +39871,7 @@
       "published": "2026-12-10 09:35:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:16d9c9790644dae7041bc002",
-      "detected_at": "2026-12-10T13:36:35.779991+00:00",
+      "detected_at": "2026-12-10T13:41:42.380739+00:00",
       "variants": [
         {
           "id": "NEWS:16d9c9790644dae7041bc002",
@@ -40335,7 +39941,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T09:57:07.816374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40388,7 +39994,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T10:57:07.816374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40407,7 +40013,7 @@
       "published": "2026-12-10 09:35:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6d907bb82f42918ade04506d",
-      "detected_at": "2026-12-10T13:36:35.788192+00:00",
+      "detected_at": "2026-12-10T13:41:42.390065+00:00",
       "variants": [
         {
           "id": "NEWS:6d907bb82f42918ade04506d",
@@ -40477,7 +40083,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T09:57:07.816374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40530,7 +40136,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T10:57:07.816374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40549,7 +40155,7 @@
       "published": "2026-12-10 09:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7c8d154ed06f0b82fe5cc160",
-      "detected_at": "2026-12-10T13:36:35.765727+00:00",
+      "detected_at": "2026-12-10T13:41:42.364554+00:00",
       "variants": [
         {
           "id": "NEWS:7c8d154ed06f0b82fe5cc160",
@@ -40576,7 +40182,7 @@
       "article_chars": 1568,
       "company_profile": {
         "totalRevenue": 24370000,
-        "marketCap": 370470048,
+        "marketCap": 369056032,
         "operatingMargins": -3.2821898,
         "totalCash": 26559000,
         "totalDebt": 1390446976,
@@ -40702,7 +40308,7 @@
       "published": "2026-12-10 09:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b08ee0edc44d50537b0c4c14",
-      "detected_at": "2026-12-10T13:36:35.774119+00:00",
+      "detected_at": "2026-12-10T13:41:42.373989+00:00",
       "variants": [
         {
           "id": "NEWS:b08ee0edc44d50537b0c4c14",
@@ -40729,7 +40335,7 @@
       "article_chars": 1521,
       "company_profile": {
         "totalRevenue": 24370000,
-        "marketCap": 370470048,
+        "marketCap": 369056032,
         "operatingMargins": -3.2821898,
         "totalCash": 26559000,
         "totalDebt": 1390446976,
@@ -40855,7 +40461,7 @@
       "published": "2026-12-10 09:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:96b4bff97353bbccd882151e",
-      "detected_at": "2026-12-10T13:36:35.008095+00:00",
+      "detected_at": "2026-12-10T13:41:42.746247+00:00",
       "variants": [
         {
           "id": "NEWS:96b4bff97353bbccd882151e",
@@ -40989,7 +40595,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 27.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:12:22.145871+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41008,7 +40614,7 @@
       "published": "2026-12-10 09:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2ee2f1328c9ac8130b97ba37",
-      "detected_at": "2026-12-10T13:36:35.439494+00:00",
+      "detected_at": "2026-12-10T13:41:43.717057+00:00",
       "variants": [
         {
           "id": "NEWS:2ee2f1328c9ac8130b97ba37",
@@ -41144,7 +40750,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 27.4,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:12:22.145871+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41163,7 +40769,7 @@
       "published": "2026-12-10 10:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7fafb3f9c84dd49dcbf6c730",
-      "detected_at": "2026-12-10T13:36:35.740995+00:00",
+      "detected_at": "2026-12-10T13:41:42.336676+00:00",
       "variants": [
         {
           "id": "NEWS:7fafb3f9c84dd49dcbf6c730",
@@ -41229,35 +40835,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:12:20.299711+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:27:20.299711+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:42:20.299711+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:57:20.299711+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T12:12:20.299711+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41276,7 +40882,7 @@
       "published": "2026-12-10 11:04:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7befb54a5fe579271d4e2d0c",
-      "detected_at": "2026-12-10T13:36:35.357361+00:00",
+      "detected_at": "2026-12-10T13:41:43.640158+00:00",
       "variants": [
         {
           "id": "NEWS:7befb54a5fe579271d4e2d0c",
@@ -41305,7 +40911,7 @@
       "article_chars": 3084,
       "company_profile": {
         "totalRevenue": 1019000000,
-        "marketCap": 454111648,
+        "marketCap": 463264832,
         "operatingMargins": 0.02915,
         "totalCash": 133000000,
         "totalDebt": 33000000,
@@ -41346,7 +40952,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:27:06.239899+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41384,7 +40990,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T12:12:06.239899+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41418,7 +41024,7 @@
       "published": "2026-12-10 11:04:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2c8ebd255955bb9c9e78f405",
-      "detected_at": "2026-12-10T13:36:35.593703+00:00",
+      "detected_at": "2026-12-10T13:41:43.917365+00:00",
       "variants": [
         {
           "id": "NEWS:2c8ebd255955bb9c9e78f405",
@@ -41447,7 +41053,7 @@
       "article_chars": 3141,
       "company_profile": {
         "totalRevenue": 1019000000,
-        "marketCap": 454111648,
+        "marketCap": 463264832,
         "operatingMargins": 0.02915,
         "totalCash": 133000000,
         "totalDebt": 33000000,
@@ -41488,7 +41094,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T11:27:06.239899+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41526,7 +41132,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T12:12:06.239899+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41560,7 +41166,7 @@
       "published": "2026-12-10 11:13:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cc3894be9a9e974db947ac62",
-      "detected_at": "2026-12-10T13:36:35.351637+00:00",
+      "detected_at": "2026-12-10T13:41:43.633827+00:00",
       "variants": [
         {
           "id": "NEWS:cc3894be9a9e974db947ac62",
@@ -41587,7 +41193,7 @@
       "article_chars": 5285,
       "company_profile": {
         "totalRevenue": -117670,
-        "marketCap": 149823152,
+        "marketCap": 147821072,
         "operatingMargins": 256.5673,
         "totalCash": 50995296,
         "totalDebt": 0,
@@ -41717,7 +41323,7 @@
       "published": "2026-12-10 11:13:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b4261603b412a97013aff9e9",
-      "detected_at": "2026-12-10T13:36:35.587762+00:00",
+      "detected_at": "2026-12-10T13:41:43.910754+00:00",
       "variants": [
         {
           "id": "NEWS:b4261603b412a97013aff9e9",
@@ -41744,7 +41350,7 @@
       "article_chars": 5501,
       "company_profile": {
         "totalRevenue": -117670,
-        "marketCap": 149823152,
+        "marketCap": 147821072,
         "operatingMargins": 256.5673,
         "totalCash": 50995296,
         "totalDebt": 0,
@@ -41874,7 +41480,7 @@
       "published": "2026-12-10 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f4230ffb5872b2203140af67",
-      "detected_at": "2026-12-10T13:36:35.309040+00:00",
+      "detected_at": "2026-12-10T13:41:43.586833+00:00",
       "variants": [
         {
           "id": "NEWS:f4230ffb5872b2203140af67",
@@ -41906,7 +41512,7 @@
       "article_chars": 2063,
       "company_profile": {
         "totalRevenue": 1019000000,
-        "marketCap": 454111648,
+        "marketCap": 463264832,
         "operatingMargins": 0.02915,
         "totalCash": 133000000,
         "totalDebt": 33000000,
@@ -41967,7 +41573,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 23.0,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T12:38:01.454844+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41990,7 +41596,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 23.0,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:08:01.454844+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -41998,7 +41604,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 38.0,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:23:01.454844+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42017,7 +41623,7 @@
       "published": "2026-12-10 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1546bf6860d07a7937f0d41b",
-      "detected_at": "2026-12-10T13:36:35.551965+00:00",
+      "detected_at": "2026-12-10T13:41:43.871540+00:00",
       "variants": [
         {
           "id": "NEWS:1546bf6860d07a7937f0d41b",
@@ -42049,7 +41655,7 @@
       "article_chars": 2024,
       "company_profile": {
         "totalRevenue": 1019000000,
-        "marketCap": 454111648,
+        "marketCap": 463264832,
         "operatingMargins": 0.02915,
         "totalCash": 133000000,
         "totalDebt": 33000000,
@@ -42110,7 +41716,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 23.0,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T12:38:01.454844+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42133,7 +41739,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 23.0,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:08:01.454844+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42141,7 +41747,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 38.0,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:23:01.454844+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42160,7 +41766,7 @@
       "published": "2026-12-10 12:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:8db7703c94f5b1182c22dd60",
-      "detected_at": "2026-12-10T13:36:35.498945+00:00",
+      "detected_at": "2026-12-10T13:41:43.811842+00:00",
       "variants": [
         {
           "id": "NEWS:8db7703c94f5b1182c22dd60",
@@ -42248,7 +41854,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:07:12.652008+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42256,7 +41862,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 37.2,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:22:12.652008+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42264,7 +41870,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 52.2,
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:37:12.652008+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42283,7 +41889,7 @@
       "published": "2026-12-10 12:41:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7416b1f1e25584f3d42f5f38",
-      "detected_at": "2026-12-10T13:36:35.286909+00:00",
+      "detected_at": "2026-12-10T13:41:43.562605+00:00",
       "variants": [
         {
           "id": "NEWS:7416b1f1e25584f3d42f5f38",
@@ -42350,7 +41956,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-10T13:37:34.913762+00:00",
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
         "target_at": "2026-12-10T13:07:38.675998+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -42369,6 +41975,14 @@
         "target_at": "2026-12-10T13:22:38.675998+00:00",
         "baseline_type": "publication",
         "reconstructed": true
+      },
+      "50": {
+        "status": "För gammal kursdata",
+        "age_minutes": 22.6,
+        "checked_at": "2026-12-10T13:42:34.026469+00:00",
+        "target_at": "2026-12-10T13:37:38.675998+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
       }
     }
   },
@@ -42384,7 +41998,7 @@
       "published": "2026-12-10 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:073642f7a041fbf99127d95c",
-      "detected_at": "2026-12-10T13:36:35.705996+00:00",
+      "detected_at": "2026-12-10T13:41:42.297003+00:00",
       "variants": [
         {
           "id": "NEWS:073642f7a041fbf99127d95c",
@@ -42411,7 +42025,7 @@
       "article_chars": 1856,
       "company_profile": {
         "totalRevenue": 70000000,
-        "marketCap": 5161118208,
+        "marketCap": 5142519296,
         "operatingMargins": -6.39714,
         "totalCash": 266500000,
         "totalDebt": 73900000,
@@ -42494,7 +42108,7 @@
       "published": "2026-12-10 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5b13e34e1173e02e039e6c10",
-      "detected_at": "2026-12-10T13:36:35.714928+00:00",
+      "detected_at": "2026-12-10T13:41:42.307416+00:00",
       "variants": [
         {
           "id": "NEWS:5b13e34e1173e02e039e6c10",
@@ -42521,7 +42135,7 @@
       "article_chars": 1960,
       "company_profile": {
         "totalRevenue": 70000000,
-        "marketCap": 5161118208,
+        "marketCap": 5142519296,
         "operatingMargins": -6.39714,
         "totalCash": 266500000,
         "totalDebt": 73900000,
@@ -42602,7 +42216,7 @@
       "published": "2026-12-10 13:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:38547a531bee1add1d026114",
-      "detected_at": "2026-12-10T13:36:35.264656+00:00",
+      "detected_at": "2026-12-10T13:41:43.537091+00:00",
       "variants": [
         {
           "id": "NEWS:38547a531bee1add1d026114",

@@ -76,7 +76,10 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                     group = dict(preferred, variants=group['variants'], variant_count=group['variant_count'],
                                  published=group['published'], publication_precision=group['publication_precision'])
                     if item.get('market_context'):
-                        group['market_context']=item['market_context']
+                        context=dict(item['market_context'])
+                        if context.get('adjustment') is not None and isinstance(group.get('news_score'),(int,float)):
+                            context['candidate_score']=max(0,min(100,group['news_score']+context['adjustment']))
+                        group['market_context']=context
                 elif item.get('article_status')=='ok' and item.get('article_text'):
                     group = dict(item, variants=group['variants'], variant_count=group['variant_count'],
                                  published=group['published'], publication_precision=group['publication_precision'])

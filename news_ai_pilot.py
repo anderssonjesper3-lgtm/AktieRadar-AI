@@ -232,7 +232,7 @@ def _event_tokens(item, title_override=None):
         (r'\b(?:determined subscription price for shares subscribed for through the exercise of|fastställd teckningskurs för teckning av aktier med stöd av)\b', ' subscriptionprice exercise '),
         (r'\b(?:second meeting for liquidation purposes|andra kontrollstämma)\b', ' secondliquidationmeeting '),
         (r'\b(?:bulletin|kommuniké)\b', ' bulletin '),
-        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika)\b', ' '),
+        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|värd|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika)\b', ' '),
     ]
     for pattern, replacement in rules:
         title = re.sub(pattern, replacement, title)

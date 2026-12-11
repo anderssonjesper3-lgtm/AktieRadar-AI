@@ -180,7 +180,6 @@ def _event_tokens(item, title_override=None):
     rules = [
         (r'\b(?:leverans|delivery)\b', ' delivery '),
         (r'\b(?:fordonsindustrin|fordonsindustri|automotive industry)\b', ' automotive '),
-        (r'\b(?:till|to)\b', ' '),
         (r'\b(?:sek|kr)\s*(\d+(?:[.,]\d+)?)\s*(?:million|miljoner|m)\b', r'\1 msek'),
         (r'\b(?:miljoner kronor|million sek|sek million|msek)\b', ' msek '),
         (r'\b(?:treårigt|three[- ]year)\b', ' 3 year '),
@@ -232,7 +231,7 @@ def _event_tokens(item, title_override=None):
         (r'\b(?:determined subscription price for shares subscribed for through the exercise of|fastställd teckningskurs för teckning av aktier med stöd av)\b', ' subscriptionprice exercise '),
         (r'\b(?:second meeting for liquidation purposes|andra kontrollstämma)\b', ' secondliquidationmeeting '),
         (r'\b(?:bulletin|kommuniké)\b', ' bulletin '),
-        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|värd|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika)\b', ' '),
+        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|värd|till|to|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika)\b', ' '),
     ]
     for pattern, replacement in rules:
         title = re.sub(pattern, replacement, title)

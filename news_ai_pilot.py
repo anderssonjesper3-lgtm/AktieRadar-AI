@@ -154,11 +154,8 @@ def update_paper_journal(journal, candidates, observations, fee=0, slippage_pct=
 
 def assess_impact(item):
     """Conservative headline-based assessment; not a price forecast."""
-    title = (item.get('title', '') if title_override is None else title_override).casefold()
+    title = item.get('title', '').casefold()
     rules = [
-        (r'\b(?:leverans|delivery)\b', ' delivery '),
-        (r'\b(?:fordonsindustrin|fordonsindustri|automotive industry)\b', ' automotive '),
-        (r'\b(?:till|to)\b', ' '),
         (('vinstvarning', 'profit warning', 'sänker prognosen', 'lowers guidance'), 'Negativ', 'Hög', 'Lägre förväntat resultat kan minska värderingen.', 'Kontrollera prognosändringens storlek.'),
         (('nyemission', 'share issue', 'rights issue'), 'Blandad', 'Hög', 'Nytt kapital stärker likviditeten men kan späda ut ägandet.', 'Kontrollera emissionsvillkor och kapitalbehov.'),
         (('avsiktsförklaring', 'letter of intent', 'non-binding', 'icke-bindande'), 'Osäker', 'Medel', 'Möjlig framtida affär, ännu inte säkerställda intäkter.', 'Kontrollera bindande avtal.'),
@@ -179,8 +176,11 @@ def _event_digest(value):
 
 def _event_tokens(item, title_override=None):
     """Translate known financial phrases, retaining numbers and counterparties."""
-    title = item.get('title', '').casefold()
+    title = (item.get('title', '') if title_override is None else title_override).casefold()
     rules = [
+        (r'\b(?:leverans|delivery)\b', ' delivery '),
+        (r'\b(?:fordonsindustrin|fordonsindustri|automotive industry)\b', ' automotive '),
+        (r'\b(?:till|to)\b', ' '),
         (r'\b(?:sek|kr)\s*(\d+(?:[.,]\d+)?)\s*(?:million|miljoner|m)\b', r'\1 msek'),
         (r'\b(?:miljoner kronor|million sek|sek million|msek)\b', ' msek '),
         (r'\b(?:treårigt|three[- ]year)\b', ' 3 year '),

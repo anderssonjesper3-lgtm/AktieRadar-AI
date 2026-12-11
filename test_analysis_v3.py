@@ -546,5 +546,38 @@ class AnalysisV42Tests(unittest.TestCase):
         self.assertEqual(self.assess(title,body,p)['catalyst_bonus'],0)
 
 
+
+class PersistenceTests(unittest.TestCase):
+    def test_conflicting_state_keeps_alerts_and_good_observations(self):
+        from persist_news_state import merge_followup
+        first='2026-12-11T06:00:00+00:00'
+        early='2026-12-11T06:01:00+00:00'
+        late='2026-12-11T06:25:00+00:00'
+        entry=dict(first_seen=first,item={'id':'a'},observations={})
+        local=dict(entry,pre_alert_sent=early,pre_alert_snapshot=dict(sent_at=early,text='yellow'),
+                   observations={'20':dict(status='OK',checked_at=late)})
+        remote=dict(entry,directional_alert_sent=late,alert_snapshot=dict(sent_at=late,text='green'),
+                    observations={'20':dict(status='missing',checked_at=late),'35':dict(status='OK')})
+        merged=merge_followup({'a':entry},{'a':local},{'a':remote,'b':entry})
+        self.assertEqual(merged['a']['pre_alert_snapshot']['text'],'yellow')
+        self.assertEqual(merged['a']['alert_snapshot']['text'],'green')
+        self.assertEqual(merged['a']['observations']['20']['status'],'OK')
+        self.assertIn('35',merged['a']['observations'])
+        self.assertIn('b',merged)
+
+    def test_seen_union_and_latency_dedup(self):
+        from persist_news_state import merge_file
+        self.assertEqual(merge_file('news_seen.json',['a'],['a','b'],['a','c']),['a','b','c'])
+        old={'event':'scan_started','scan_started':'2026-12-11T06:00:00+00:00'}
+        a={'event':'scan_started','scan_started':'2026-12-11T06:05:00+00:00'}
+        b={'event':'scan_started','scan_started':'2026-12-11T06:10:00+00:00'}
+        self.assertEqual(merge_file('news_latency.json',[old],[old,b],[old,a]),[old,a,b])
+
+    def test_expired_entries_not_resurrected(self):
+        from persist_news_state import merge_followup
+        old={'first_seen':'2026-12-01T06:00:00+00:00','item':{},'observations':{}}
+        self.assertEqual(merge_followup({'old':old},{},{'old':old}),{})
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -14,6 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -27,22 +29,24 @@ jobs:
           echo "RADAR_RUN_CREATED_AT=$created" >> "$GITHUB_ENV"
           echo "RADAR_RUN_ID=$GITHUB_RUN_ID" >> "$GITHUB_ENV"
           echo "RADAR_EVENT=$GITHUB_EVENT_NAME" >> "$GITHUB_ENV"
+      - name: Refresh main before scanning
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
       - run: python news_monitor.py --live-check --send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Persist observations
+        id: persist
         if: always()
         run: |
-          if [ -f news_followup_state.json ]; then
-            git config user.name "news-radar[bot]"
-            git config user.email "news-radar@users.noreply.github.com"
-            git add news_followup_state.json
-            if [ -f news_seen.json ]; then git add news_seen.json; fi
-            if [ -f news_latency.json ]; then git add news_latency.json; fi
-            if ! git diff --cached --quiet; then
-              git commit -m "Update news observation state"
-              git pull --rebase origin main
-              git push origin HEAD:main
-            fi
-          fi
+          python persist_news_state.py
+      - name: Preserve unsaved observations for recovery
+        if: failure() && steps.persist.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: unsaved-news-state-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/radar-state-backup/
+          retention-days: 7
+          if-no-files-found: warn

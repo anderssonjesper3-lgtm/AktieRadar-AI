@@ -1,0 +1,133 @@
+"""Persist radar state without rerunning Telegram or overwriting concurrent state."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import time
+from datetime import datetime, timezone
+
+FILES = ('news_followup_state.json', 'news_seen.json', 'news_latency.json')
+
+def timestamp(value):
+    try:
+        dt = datetime.fromisoformat(str(value).replace('Z', '+00:00'))
+        return dt.astimezone(timezone.utc) if dt.tzinfo else datetime.min.replace(tzinfo=timezone.utc)
+    except (ValueError, TypeError):
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+def merge_entry(local, remote):
+    # Local scan is newer than its base, but preserve confirmed sends from both.
+    result = dict(remote, **local)
+    first = min((local, remote), key=lambda e: timestamp(e['first_seen']))
+    result['first_seen'] = first['first_seen']
+    observations = {}
+    for entry in (remote, local):
+        if entry['first_seen'] != result['first_seen']:
+            continue  # Slots have different anchors; do not mix them.
+        for slot, obs in entry.get('observations', {}).items():
+            old = observations.get(slot)
+            if (old is None or
+                (obs.get('status') == 'OK', timestamp(obs.get('checked_at'))) >
+                (old.get('status') == 'OK', timestamp(old.get('checked_at')))):
+                observations[slot] = obs
+    result['observations'] = observations
+    for sent, snapshot in (('pre_alert_sent','pre_alert_snapshot'),
+                           ('directional_alert_sent','alert_snapshot')):
+        times = [e[sent] for e in (local,remote) if e.get(sent)]
+        snaps = [e[snapshot] for e in (local,remote) if e.get(snapshot,{}).get('sent_at')]
+        if times:
+            result[sent] = min(times,key=timestamp)
+        if snaps:
+            result[snapshot] = min(snaps,key=lambda s:timestamp(s['sent_at']))
+    return result
+
+def merge_followup(base, local, remote):
+    result = {}
+    for key in sorted(set(base) | set(local) | set(remote)):
+        b,l,r = base.get(key),local.get(key),remote.get(key)
+        if l == b:
+            chosen = r
+        elif r == b or l == r:
+            chosen = l
+        elif l is None or r is None:
+            chosen = l if r is None else r
+        else:
+            chosen = merge_entry(l,r)
+        if chosen is not None:
+            result[key] = chosen
+    return result
+
+def merge_latency(local,remote):
+    # Full records are immutable; shared history is deduplicated.
+    unique = {}
+    for event in remote + local:
+        unique[json.dumps(event, sort_keys=True, ensure_ascii=False)] = event
+    return sorted(unique.values(),key=lambda e: timestamp(e.get('confirmed') or e.get('scan_started') or e.get('detected_at')))[-2000:]
+
+def merge_file(name,base,local,remote):
+    if local == base:
+        return remote
+    if remote == base or remote == local:
+        return local
+    if name == FILES[0]:
+        return merge_followup(base,local,remote)
+    if name == FILES[1]:
+        return sorted(set(local) | set(remote))
+    return merge_latency(local,remote)
+
+def git(*args, check=True):
+    return subprocess.run(['git',*args],check=check,capture_output=True,text=True,encoding='utf-8')
+
+def read_commit(ref,name):
+    proc=git('show',f'{ref}:{name}',check=False)
+    if proc.returncode:
+        # Distinguish an absent file from other git errors.
+        exists=git('ls-tree',ref,'--',name)
+        if not exists.stdout.strip():
+            return {} if name==FILES[0] else []
+        raise RuntimeError(proc.stderr)
+    return json.loads(proc.stdout)
+
+def main():
+    original=git('rev-parse','HEAD').stdout.strip()
+    backup=Path(os.environ['RUNNER_TEMP'])/'radar-state-backup'
+    backup.mkdir(parents=True,exist_ok=True)
+    local={}
+    base={}
+    for name in FILES:
+        path=Path(name)
+        if path.exists():
+            (backup/name).write_bytes(path.read_bytes())
+            local[name]=json.loads(path.read_text(encoding='utf-8'))
+            base[name]=read_commit(original,name)
+    (backup/'base_commit.txt').write_text(original+'\n')
+    if not local or all(local[n]==base[n] for n in local):
+        return
+    git('config','user.name','news-radar[bot]')
+    git('config','user.email','news-radar@users.noreply.github.com')
+    # Retry only persistence; the scan and Telegram calls are never repeated.
+    for attempt in range(5):
+        git('fetch','origin','main')
+        latest=git('rev-parse','origin/main').stdout.strip()
+        merged={n:merge_file(n,base[n],local[n],read_commit(latest,n)) for n in local}
+        git('reset','--hard',latest)
+        for name,value in merged.items():
+            Path(name).write_text(json.dumps(value,ensure_ascii=False,indent=2 if name==FILES[0] else None,allow_nan=False),encoding='utf-8')
+        git('add','--',*local)
+        diff=git('diff','--cached','--quiet',check=False)
+        if diff.returncode==0:
+            print('Observation state is already up to date.')
+            return
+        if diff.returncode!=1:
+            raise RuntimeError(diff.stderr)
+        git('commit','-m','Update news observation state')
+        pushed=git('push','origin','HEAD:main',check=False)
+        if pushed.returncode==0:
+            print('Observation state saved successfully.')
+            return
+        print(f'Push attempt {attempt+1} failed: {pushed.stderr}',flush=True)
+        time.sleep(2*(attempt+1))
+    raise RuntimeError('Could not persist observation state; original scan backup retained.')
+
+if __name__=='__main__':
+    main()

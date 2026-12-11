@@ -523,7 +523,7 @@ def assess_v42(item, article, profile, legacy):
         points[label]=weight
         patterns.append(pattern)
     if kind == 'Order':
-        signed=r'entered into an agreement|has signed|signed an agreement|signs? .{0,100}agreement|tecknat|ingått (?:ett )?avtal|tecknar .{0,80}avtal'
+        signed=r'entered into an? (?:[\w-]+ ){0,6}agreement|has signed|signed an agreement|signs? .{0,100}agreement|tecknat|ingått (?:ett )?avtal|tecknar .{0,80}avtal'
         if not rx(signed,event):
             return out
         reference=r'(?:one of the largest|en av de största).{0,100}(?:health systems|healthcare|providers?|customers?|retailers?|sjukvård|vårdgivare|kunder|återförsäljare)'

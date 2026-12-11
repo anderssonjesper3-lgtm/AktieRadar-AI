@@ -245,6 +245,22 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 cols = st.columns(2)
                 for col,(label,value) in zip(cols,cards[offset:offset+2]):
                     col.metric(label,value)
+            context=view.get('market_context') or {}
+            if context:
+                st.markdown('**Historisk kontext 4.3 (testläge)**')
+                returns=context.get('returns',{})
+                if returns:
+                    cols=st.columns(3)
+                    for col,n in zip(cols,('1','5','20')):
+                        col.metric(n+' börsdagar',f"{returns[n]:+.1f} %" if n in returns else '–')
+                    st.caption('Stängningskurs t.o.m. '+context['price_asof'])
+                else:st.caption('Historiska kursdata saknas eller är inaktuella.')
+                st.caption(f"Arkiverade tidigare nyheter: {context.get('prior_count_30d',0)} senaste 30 dagar, {context.get('prior_count_90d',0)} senaste 90 dagar. Arkivet är inte komplett.")
+                for note in context.get('notes',[]):st.write('• '+note)
+                for old in context.get('similar_events',[]):st.write(old['published'][:10]+' · '+old['title'])
+                if context.get('adjustment') is not None:
+                    st.caption(f"Experimentell justering: {context['adjustment']:+d} · Testpoäng: {context['candidate_score']} (styr inte Telegram).")
+                st.caption('Förväntningar är en hypotes, inte verifierad konsensus.')
             st.markdown('**Vad har hänt?**')
             for fact in view['facts']:
                 st.write('• '+fact)

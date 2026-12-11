@@ -42,6 +42,15 @@ def financial_rows(item):
     pct('revenue_pct','Avtalsvärde / årsomsättning')
     pct('annual_revenue_pct','Årligt snitt / årsomsättning')
     pct('market_cap_pct','Belopp / börsvärde')
+    profile=item.get('company_profile') or {}
+    rates=profile.get('_fx_rates') or {}
+    if currency and any(k in m for k in ('revenue_pct','market_cap_pct')):
+        for target in sorted({profile.get('financialCurrency') or '',profile.get('currency') or ''}-{currency,''}):
+            from market_context import converted
+            rate=converted(1,currency,target,rates)
+            if rate is not None:
+                dates=[rates[c]['date'] for c in (currency,target) if c!='SEK' and c in rates]
+                rows.append(('Valutakurs (historisk)',f"1 {currency} ≈ {sv_number(rate,4)} {target} · {min(dates) if dates else ''}"))
     money('capital_release','Frigjort överskottskapital',m.get('capital_currency'))
     pct('capital_to_market_cap_pct','Frigjort kapital / börsvärde')
     return rows
@@ -56,7 +65,7 @@ def decision_view(item):
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        novelty=short(item.get('decision_novelty'),220),url=item.get('url',''))
+        novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def format_alert(item,observation=None,*,pre_alert=False):
     v=decision_view(item)
@@ -79,6 +88,19 @@ def format_alert(item,observation=None,*,pre_alert=False):
     if v['missing']:lines+=['Att kontrollera: '+v['missing'][0]]
     if item.get('catalyst_bonus',0):
         lines+=['',f"Nyhetsgrund: {item['base_news_score']}/100 · Kommersiell trigger: +{item['catalyst_bonus']} (ej momentum)"]
+    context=v['market_context']
+    if context:
+        lines+=['','HISTORISK KONTEXT (test, påverkar inte poängen)']
+        returns=context.get('returns',{})
+        if returns:
+            lines+=['Stängningskurser t.o.m. '+context['price_asof']+': '+ ' · '.join(f"{n}d {returns[n]:+.1f} %" for n in ('1','5','20') if n in returns)]
+        else:lines+=['Historiska kursdata saknas/är inaktuella.']
+        lines+=['• '+short(note,160) for note in context.get('notes',[])[:3]]
+        if context.get('similar_events'):
+            lines+=['Tidigare: '+short(context['similar_events'][0]['title'],150)]
+        if context.get('adjustment') is not None:
+            lines+=[f"Testjustering: {context['adjustment']:+d} (ej aktiv)"]
+        lines+=['Förväntningar är en hypotes, inte verifierad konsensus.']
     if pre_alert:
         lines+=['','Förhandsnotis: kursreaktion ännu inte bekräftad. En separat momentum- eller stark nyhetsnotis kan följa.']
     if observation is not None:

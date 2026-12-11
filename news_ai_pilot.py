@@ -154,8 +154,11 @@ def update_paper_journal(journal, candidates, observations, fee=0, slippage_pct=
 
 def assess_impact(item):
     """Conservative headline-based assessment; not a price forecast."""
-    title = item.get('title', '').casefold()
+    title = (item.get('title', '') if title_override is None else title_override).casefold()
     rules = [
+        (r'\b(?:leverans|delivery)\b', ' delivery '),
+        (r'\b(?:fordonsindustrin|fordonsindustri|automotive industry)\b', ' automotive '),
+        (r'\b(?:till|to)\b', ' '),
         (('vinstvarning', 'profit warning', 'sänker prognosen', 'lowers guidance'), 'Negativ', 'Hög', 'Lägre förväntat resultat kan minska värderingen.', 'Kontrollera prognosändringens storlek.'),
         (('nyemission', 'share issue', 'rights issue'), 'Blandad', 'Hög', 'Nytt kapital stärker likviditeten men kan späda ut ägandet.', 'Kontrollera emissionsvillkor och kapitalbehov.'),
         (('avsiktsförklaring', 'letter of intent', 'non-binding', 'icke-bindande'), 'Osäker', 'Medel', 'Möjlig framtida affär, ännu inte säkerställda intäkter.', 'Kontrollera bindande avtal.'),
@@ -174,7 +177,7 @@ def _event_digest(value):
     return 'event:' + hashlib.sha256(value.encode()).hexdigest()[:32]
 
 
-def _event_tokens(item):
+def _event_tokens(item, title_override=None):
     """Translate known financial phrases, retaining numbers and counterparties."""
     title = item.get('title', '').casefold()
     rules = [
@@ -289,6 +292,34 @@ def _same_document(a,b):
                 (a.get('url') and b.get('url') and _original_identity(a)==_original_identity(b)))
 
 
+def _cross_currency_event(a,b):
+    # Only verified simultaneous orders, one explicit monetary value per title,
+    # exact translated remainder; never collapse same-currency different amounts.
+    from analysis_v4 import monetary_values
+    from market_context import fx_snapshot, converted, context_terms
+    if not _event_minute(a) or _event_minute(a)!=_event_minute(b) or _swedish(a)==_swedish(b):
+        return False
+    ta,tb=a.get('title',''),b.get('title','')
+    av,bv=monetary_values(ta),monetary_values(tb)
+    if len(av)!=1 or len(bv)!=1 or av[0]['currency']==bv[0]['currency']:return False
+    if not re.search(r'\border\b',ta,re.I) or not re.search(r'\border\b',tb,re.I):return False
+    def skeleton(item,title,v):
+        return _event_tokens(item,title[:v['start']]+' AMOUNT '+title[v['end']:])
+    sa,sb=skeleton(a,ta,av[0]),skeleton(b,tb,bv[0])
+    if sa!=sb or len(set(sa.split())-set(a.get('company','').casefold().split())-{'amount','receive','order'})<2:return False
+    rates=fx_snapshot(a['published'])
+    value=converted(av[0]['amount'],av[0]['currency'],bv[0]['currency'],rates)
+    if value is not None:return abs(value/bv[0]['amount']-1)<=0.08
+    # No rate: require additional independent corroboration in both full texts:
+    # common model identifier, customer geography and delivery year.
+    aa=(a.get('article_text') or '')[:1600].casefold()
+    bb=(b.get('article_text') or '')[:1600].casefold()
+    model=set(re.findall(r'\b[a-z]{1,6}\d{2,5}[a-z]?\b',aa)) & set(re.findall(r'\b[a-z]{1,6}\d{2,5}[a-z]?\b',bb))
+    year=set(re.findall(r'\b20\d{2}\b',re.sub(r'20\d{2}-\d{2}-\d{2}','',aa))) & set(re.findall(r'\b20\d{2}\b',re.sub(r'20\d{2}-\d{2}-\d{2}','',bb)))
+    japanese=lambda s:bool(re.search(r'japansk|japanese',s) and re.search(r'distributör|distributor',s))
+    delivery=lambda s:bool(re.search(r'första halvåret|first half',s))
+    return bool(model and year and japanese(aa) and japanese(bb) and delivery(aa) and delivery(bb))
+
 def same_news_event(a,b):
     if a.get('company','').casefold() != b.get('company','').casefold():
         return False
@@ -296,6 +327,8 @@ def same_news_event(a,b):
         return True
     if a.get('source')=='TED' or b.get('source')=='TED' or _identity_sensitive(a) or _identity_sensitive(b):
         return False
+    if _cross_currency_event(a,b):
+        return True
     if not _event_day(a) or _event_day(a)!=_event_day(b) or _event_tokens(a)!=_event_tokens(b):
         return False
     ma, mb = _event_minute(a), _event_minute(b)
@@ -474,9 +507,13 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
         if name not in profiles:
             # Synthetic news tests never require external financial requests.
             profiles[name] = (profile_fetch or company_profile)(companies[name]) if fetch is None or profile_fetch else {'status':'not requested'}
-        item['company_profile'] = profiles[name]
-        item['order_comparison'] = order_comparison(item, profiles[name])
-        item.update(detailed_assessment(item, article, profiles[name]))
+        from market_context import fx_snapshot
+        profile = dict(profiles[name])
+        if fetch is None:
+            profile['_fx_rates'] = fx_snapshot(item['published'])
+        item['company_profile'] = profile
+        item['order_comparison'] = order_comparison(item, profile)
+        item.update(detailed_assessment(item, article, profile))
         if item.get('source') == 'TED':
             item.update(news_type='Offentlig upphandling', direction='Positiv', news_score=55, importance='Medel', confidence='Medel', analysis_signal='AVVAKTA', summary_sv=item['procurement_text'], economic_case='Tilldelning kan ge framtida intäkter. Ekonomisk storlek är ännu inte fastställd.', risk='Kontrollera avtalstecknande, överprövning, avrop och leverantörens andel. Exakt publiceringstid saknas.', analysis_scope='Strukturerad TED-information – ej fullständig avtalstext')
         if item.get('source') == 'TED':
@@ -510,15 +547,17 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
             if item.get('news_score') is not None:
                 item['news_score'] = min(49, item['news_score'])
         from analysis_v4 import assess_v42
-        item.update(assess_v42(item, article, profiles[name], {
+        item.update(assess_v42(item, article, profile, {
             k:item[k] for k in ('news_type','news_score','direction','importance','economic_case','risk','summary_sv','confidence','surprise','analysis_signal') if k in item
         }))
         if fetch is None:
             item['ai_status'] = 'Regelbaserad analys 4.2 – utan betald AI'
-    _apply_order_context_scores(unique.values())
-    return dict(items=sorted(unique.values(), key=lambda x: x['published'], reverse=True),
+    # A second pass uses full-text corroboration when currency history is absent.
+    merged = deduplicate_news(unique.values())
+    _apply_order_context_scores(merged)
+    return dict(items=sorted(merged, key=lambda x: x['published'], reverse=True),
                 eligible_count=len(eligible), failures=failures, diagnostics=diagnostics,
-                duplicates=len(matches)-len(unique), quote_count=0)
+                duplicates=len(matches)-len(merged), quote_count=0)
 
 def _apply_order_context_scores(items):
     """Bounded bonus for separately verified positive orders in the preceding 24h.

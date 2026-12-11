@@ -68,7 +68,16 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 group = grouped[0]
                 # Current full text analysis is authoritative; retain a previously
                 # available analysis if all current article retrievals failed.
-                if item.get('article_status')=='ok' and item.get('article_text'):
+                from news_ai_pilot import _swedish
+                # Preserve a complete Swedish analysis if a later English-only
+                # translation would replace it; keep the latest shadow context.
+                preferred = next((x for x in old_items if _swedish(x) and x.get('article_status')=='ok' and x.get('article_text')),None)
+                if preferred and not _swedish(item):
+                    group = dict(preferred, variants=group['variants'], variant_count=group['variant_count'],
+                                 published=group['published'], publication_precision=group['publication_precision'])
+                    if item.get('market_context'):
+                        group['market_context']=item['market_context']
+                elif item.get('article_status')=='ok' and item.get('article_text'):
                     group = dict(item, variants=group['variants'], variant_count=group['variant_count'],
                                  published=group['published'], publication_precision=group['publication_precision'])
                 elif not group.get('article_text') and item.get('news_score') is not None:

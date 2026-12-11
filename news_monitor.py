@@ -127,7 +127,10 @@ def main():
     # Only send assessed directional alerts; retain all items for research.
     result = run_news_only(config, on_match=None)
     from news_followup import advance, load_state, save_state, stamp
-    followup = advance(load_state(), result['items'], config, datetime.now(timezone.utc), collect=False)
+    previous_state = load_state()
+    from market_context import attach_context
+    attach_context(result['items'], previous_state, config)
+    followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
         for item in result['items']:
@@ -138,7 +141,7 @@ def main():
                 continue
             entry = followup.get(item['id'])
             direction_key = 'direction:' + news_event_key(item)
-            if not entry or entry.get('directional_alert_sent') or direction_key in seen:
+            if not entry or entry.get('superseded_by') or entry.get('directional_alert_sent') or direction_key in seen:
                 continue
             if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
                 continue

@@ -80,7 +80,10 @@ def duration_years(title,body):
     return None
 def ratio(amount,profile,key,currency_key):
     v=profile.get(key)
-    return round(100*amount['amount']/v,2) if amount and positive_number(v) and str(profile.get(currency_key,'')).upper()==amount['currency'] else None
+    if not amount or not positive_number(v):return None
+    from market_context import converted
+    value=converted(amount['amount'],amount['currency'],str(profile.get(currency_key,'')).upper(),profile.get('_fx_rates',{}))
+    return round(100*value/v,2) if positive_number(value) else None
 def fmt_amount(v):
     a=v['amount']; c=v['currency']
     n=f'{a/1e6:,.2f}'.rstrip('0').rstrip('.').replace(',',' ').replace('.',',')

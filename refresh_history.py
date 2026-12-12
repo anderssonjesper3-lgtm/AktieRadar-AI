@@ -77,11 +77,19 @@ def refresh():
             print('Snapshot unavailable:',sha,type(exc).__name__)
     events=[e for e in archive_events(load_state(),recovered)
             if stamp(e.get('published')) and now-stamp(e['published'])<=timedelta(days=90)]
+    from backfill_history import backfill
+    progress=old.get('archive_progress',{})
+    archive_coverage={}
+    try:
+        events,progress,archive_coverage=backfill(events,now,progress)
+    except Exception as exc:
+        print('Historical backfill unavailable:',type(exc).__name__,flush=True)
     data=dict(generated_at=now.isoformat(),prices=prices,fx=fx,events=events,daily_ohlcv=daily,
+              archive_progress=progress,archive_coverage=archive_coverage,
               coverage=dict(requested=len(symbols),downloaded=good,fx_downloaded=good_fx,ohlcv_symbols=len(daily),restored_snapshots=restored))
     temp=CACHE.with_suffix('.tmp')
     temp.write_text(json.dumps(data,ensure_ascii=False,allow_nan=False,separators=(',',':')),encoding='utf-8')
     temp.replace(CACHE)
-    print('History coverage:',data['coverage'],'archived news:',len(events),flush=True)
+    print('History coverage:',data['coverage'],'archived news:',len(events),'external backfill:',archive_coverage,flush=True)
 
 if __name__=='__main__':refresh()

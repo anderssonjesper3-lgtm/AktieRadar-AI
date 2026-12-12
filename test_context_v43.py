@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime, timezone
-from context_v43 import features, analyze, reaction_profile, daily_risk
+from context_v43 import features, analyze, reaction_profile, daily_risk, expectation_indicator
 from news_ai_pilot import same_news_event
 from news_followup import trading_anchor
 
@@ -45,3 +45,36 @@ class Context43Tests(unittest.TestCase):
     def test_after_hours_anchor(self):
         self.assertEqual(trading_anchor(datetime(2026,12,11,18,tzinfo=timezone.utc)),datetime(2026,12,14,8,tzinfo=timezone.utc))
         self.assertEqual(trading_anchor(datetime(2026,12,10,18,tzinfo=timezone.utc)),datetime(2026,12,11,8,tzinfo=timezone.utc))
+
+    def test_expectation_no_future_and_baseline(self):
+        from datetime import timedelta
+        start=PUB.date()-timedelta(days=30)
+        rows=[[(start+timedelta(days=i)).isoformat(),11,9,10,100] for i in range(30)]
+        for row in rows[-5:]:
+            row[3]=12;row[4]=300
+        rows.append([PUB.date().isoformat(),999,999,999,999999])
+        result=expectation_indicator(rows,PUB,'Positiv')
+        self.assertEqual(result['label'],'Förhöjd förväntansrisk')
+        self.assertEqual(result['volume_5d_ratio'],3)
+        self.assertEqual(result['return_5d'],20)
+        self.assertEqual(expectation_indicator(rows,PUB,'Negativ')['label'],'Ovanligt hög handelsvolym')
+        self.assertEqual(expectation_indicator(rows[:5],PUB,'Positiv')['label'],'Otillräcklig historik')
+
+    def test_backfill_timestamp_and_provenance(self):
+        from backfill_history import backfill,known_issuers
+        from datetime import timedelta
+        from unittest.mock import patch
+        old=dict(id='old',company='Acconeer',published='2026-12-01T10:00:00+00:00',first_seen='2026-12-01T10:01:00+00:00',url='https://mfn.se/a/acconeer/old',title='Old unrelated announcement',publication_precision='exact')
+        title='Acconeer receives order worth SEK 5 million for delivery to automotive industry'
+        pub=PUB-timedelta(days=35)
+        row=dict(title=title,link='https://mfn.se/a/acconeer/november-order',date=pub,publication_precision='exact')
+        from market_context import TZ
+        body=title+' '+pub.astimezone(TZ).strftime('%Y-%m-%d %H:%M:%S')+' The order is a binding order for SEK 5 million for A121 radar sensors for delivery to the automotive industry.'
+        with patch('backfill_history.detailed_assessment',return_value={}):
+            result,progress,stats=backfill([old],PUB,fetch=lambda slug:[row],article_fetch=lambda url:dict(status='ok',text=body))
+        self.assertEqual(stats['imported'],1)
+        added=next(e for e in result if e.get('history_only'))
+        self.assertEqual(added['first_seen'],PUB.isoformat())
+        self.assertEqual(added['observations'],[])
+        self.assertEqual(added['amount'],5000000)
+        self.assertEqual(known_issuers([old]),{'acconeer':'Acconeer'})

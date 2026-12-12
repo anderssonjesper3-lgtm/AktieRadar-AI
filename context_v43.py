@@ -29,7 +29,7 @@ def features(item):
     )
 
 def daily_risk(rows, pub):
-    # Raw daily OHLC/volume; exclude current day, even for evening news.
+    # Adjusted daily OHLC and reported volume; turnover is a proxy, not actual traded value.
     day=pub.astimezone(TZ).date().isoformat()
     valid=sorted({r[0]:r for r in rows if len(r)==5 and r[0]<day and all(positive(v) for v in r[1:4]) and finite(r[4]) and r[4]>=0 and r[1]>=r[2]}.values())
     if len(valid)<15 or (pub.astimezone(TZ).date()-date.fromisoformat(valid[-1][0])).days>7:return {}
@@ -38,6 +38,36 @@ def daily_risk(rows, pub):
     values=[r[3]*r[4] for r in sample[-20:]]
     return dict(asof=sample[-1][0],sessions=len(values),atr14_pct=round(100*statistics.mean(tr[-14:])/sample[-1][3],2),
                 median_turnover_sek=round(statistics.median(values)),zero_volume_days=sum(v==0 for v in values))
+
+def expectation_indicator(rows,pub,side):
+    """Compare last five completed sessions with the preceding 20.
+    No same-day data, no assertion about information leakage."""
+    day=pub.astimezone(TZ).date().isoformat()
+    valid=sorted({r[0]:r for r in rows if len(r)==5 and r[0]<day and positive(r[3]) and finite(r[4]) and r[4]>=0}.values())
+    if len(valid)<26 or (pub.astimezone(TZ).date()-date.fromisoformat(valid[-1][0])).days>7:
+        return {'label':'Otillräcklig historik'}
+    baseline=valid[-25:-5]
+    recent=valid[-5:]
+    median=statistics.median(r[4] for r in baseline)
+    if not positive(median) or sum(r[4]>0 for r in baseline)<16:
+        return {'label':'Otillräcklig likviditet/historik'}
+    one=recent[-1][4]/median
+    five=statistics.mean(r[4] for r in recent)/median
+    ret1=100*(recent[-1][3]/recent[-2][3]-1)
+    ret5=100*(recent[-1][3]/baseline[-1][3]-1)
+    old_returns=[abs(100*(r[3]/p[3]-1)) for p,r in zip(valid[-26:-6],baseline)]
+    normal=statistics.median(old_returns)
+    sign=1 if side=='Positiv' else -1 if side=='Negativ' else 0
+    unusual_price=bool(sign and (sign*ret1>=max(5,3*normal) or sign*ret5>=max(12,5*normal)))
+    unusual_volume=one>=2.5 or five>=2
+    label='Ingen tydlig avvikelse'
+    if unusual_price and unusual_volume:label='Förhöjd förväntansrisk'
+    elif unusual_price:label='Ovanlig kursrörelse i nyhetens riktning'
+    elif unusual_volume:label='Ovanligt hög handelsvolym'
+    return dict(label=label,asof=recent[-1][0],volume_1d_ratio=round(one,2),volume_5d_ratio=round(five,2),
+        return_1d=round(ret1,2),return_5d=round(ret5,2),normal_daily_abs_return=round(normal,2),
+        unusual_price=unusual_price,unusual_volume=unusual_volume,baseline_sessions=20,
+        method='Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage.')
 
 def reaction_profile(prior,pub,side):
     # Only consistent, traded observations measured against the publication baseline.
@@ -104,4 +134,5 @@ def analyze(item, prior, similar, ticker, cache, pub):
                 related_3d_count=len(recent),related_3d=[r['title'] for r in recent[:3]],
                 cash_timing=cash_timing,health=health,
                 daily_risk=daily_risk(cache.get('daily_ohlcv',{}).get(ticker,[]),pub),
+                expectation=expectation_indicator(cache.get('daily_ohlcv',{}).get(ticker,[]),pub,item.get('direction')),
                 reaction=reaction_profile(prior,pub,item.get('direction')))

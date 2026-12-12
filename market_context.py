@@ -87,7 +87,8 @@ def compact_event(entry):
                 title=i.get('title',''),url=i.get('url',''),kind=i.get('news_type'),direction=i.get('direction'),
                 amount=metrics.get('amount'),currency=metrics.get('currency'),
                 terms=context_terms(i.get('title','')+' '+(i.get('article_text') or '')[:1600]),
-                observations=obs,features=features(i),source=i.get('source'),publication_precision='exact')
+                observations=obs,features=features(i),source=i.get('source'),publication_precision='exact',
+                archive_origin=entry.get('archive_origin','radar'),history_only=bool(entry.get('history_only')))
 
 def archive_events(state, existing=None):
     out={x['id']:x for x in (existing or []) if x.get('id')}
@@ -100,7 +101,8 @@ def archive_events(state, existing=None):
     # Deduplicate translations in historical counts, not merely identical IDs.
     from news_ai_pilot import same_news_event
     groups={}
-    for row in sorted(out.values(),key=lambda x:(x.get('published',''),x.get('first_seen',''))):
+    for raw in sorted(out.values(),key=lambda x:(x.get('published',''),x.get('first_seen',''))):
+        row=dict(raw)
         k=(row.get('company'),row.get('published','')[:16])
         group=groups.setdefault(k,[])
         match=next((x for x in group if same_news_event(x,row)),None)
@@ -111,6 +113,8 @@ def archive_events(state, existing=None):
                 match['observations']=row['observations']
             if not match.get('amount') and row.get('amount'):
                 match.update(amount=row['amount'],currency=row.get('currency'))
+            if match.get('history_only') and not row.get('history_only'):
+                match.update(history_only=False,archive_origin=row.get('archive_origin','radar'))
     return [r for g in groups.values() for r in g]
 
 def evaluate_context(item, ticker, history, cache=None):
@@ -144,7 +148,7 @@ def evaluate_context(item, ticker, history, cache=None):
         old=set(row.get('terms',[]))
         sectors={'fordon','försvar','sjukvård','vätgas'}
         if terms&sectors and old&sectors and not terms&old&sectors:return False
-        return bool((terms&old)-{'distribution','radarsensor'})
+        return bool((terms&old)-{'distribution','radarsensor','distribution'})
     similar=[x for x in prior if x.get('kind')==item.get('news_type') and x.get('direction')==side and comparable(x)]
     from context_v43 import analyze
     out['research']=analyze(item,prior,similar,ticker,cache,pub)

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['refresh_history.py', 'market_context.py', 'context_v43.py', '.github/workflows/market_history.yml']
+    paths: ['refresh_history.py', 'market_context.py', 'context_v43.py', 'backfill_history.py', '.github/workflows/market_history.yml']
 permissions:
   contents: write
 concurrency:

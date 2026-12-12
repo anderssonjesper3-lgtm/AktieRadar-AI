@@ -263,6 +263,12 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 research=context.get('research') or {}
                 if research:
                     st.write('**Överraskningsvärde (hypotes):** '+research['novelty'])
+                    expectation=research.get('expectation',{})
+                    if expectation:
+                        st.write('Förväntansindikator (test): '+expectation['label'])
+                        if 'volume_5d_ratio' in expectation:
+                            st.caption(f"Volym 1d {expectation['volume_1d_ratio']:.2f}× · 5d {expectation['volume_5d_ratio']:.2f}× tidigare 20 dagars median. Till och med {expectation['asof']}.")
+                            st.caption('Ovanlig handel är inte belägg för informationsläckage.')
                     acc=research.get('acceleration',{})
                     if acc:st.write(f"Mot föregående jämförbara order: {acc['change_pct']:+.1f} % · {acc['previous_title']}")
                     st.write('Intäktshastighet: '+research['cash_timing'])

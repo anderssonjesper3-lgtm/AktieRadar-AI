@@ -76,7 +76,7 @@ def main():
                 missing[f'{delay}m:{why}']+=1
                 continue
             results.append(dict(company=i['company'],title=i['title'],published=i['published'].isoformat(),side=i['direction'],score=i['news_score'],direct=i['direct'],delay=delay,
-                novelty=research.get('novelty'),shadow_score=context.get('candidate_score'),returns=context.get('returns'),**row))
+                novelty=research.get('novelty'),expectation=research.get('expectation',{}).get('label'),shadow_score=context.get('candidate_score'),returns=context.get('returns'),**row))
     summary=[]
     for delay in DELAYS:
         for gate in ('direct','all_directional'):
@@ -87,7 +87,16 @@ def main():
     # Matched delay cohort prevents changing coverage from masquerading as benefit.
     pairs=set.intersection(*[{(r['company'],r['published']) for r in results if r['delay']==d and r['direct']} for d in DELAYS])
     paired=[dict(delay=d,n=len(pairs),hits=sum(r['best_close']>=2+COST_BUFFER_PCT for r in results if r['delay']==d and (r['company'],r['published']) in pairs and r['direct'])) for d in DELAYS]
-    out=dict(period=[START,END],reading_minutes=READING_MINUTES,cost_buffer_pct=COST_BUFFER_PCT,
+    # Feature comparisons use one fixed delay and the same eligible cohort.
+    # Descriptive only: no fitted coefficients and no in-sample threshold optimization.
+    cohort=[r for r in results if r['delay']==5 and r['direct']]
+    feature_summary=[]
+    for field in ('novelty','expectation'):
+        for label in sorted({str(r.get(field) or 'Saknas') for r in cohort}):
+            group=[r for r in cohort if str(r.get(field) or 'Saknas')==label]
+            feature_summary.append(dict(feature=field,label=label,n=len(group),hits=sum(r['best_close']>=2+COST_BUFFER_PCT for r in group),
+                mean_end=round(sum(r['last'] for r in group)/len(group),3)))
+    out=dict(feature_summary=feature_summary,period=[START,END],reading_minutes=READING_MINUTES,cost_buffer_pct=COST_BUFFER_PCT,
         method='Exploratory: next 5-minute open after modeled notification and reading delay, 60 minutes, no simulated Smart Exit, no actual fill or spread verification. Direct/yellow only; momentum control group. Incomplete archive, stored profiles may be post-event. Extreme moves and incomplete bars excluded by existing replay.',
         prepared=len(items),directional=len(candidates),tickers_with_prices=len(frames),tickers_requested=len(tickers),excluded=excluded,missing=dict(missing),summary=summary,paired=paired,rows=results)
     Path('replay_v43_result.json').write_text(json.dumps(out,ensure_ascii=False,indent=2,allow_nan=False))

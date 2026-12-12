@@ -82,6 +82,9 @@ def format_alert(item,observation=None,*,pre_alert=False):
     research=v['market_context'].get('research') or {}
     if research:
         lines+=['4.3 TEST: '+short(research.get('novelty'),100)]
+        expectation=research.get('expectation',{})
+        if 'volume_5d_ratio' in expectation:
+            lines+=[f"Före nyheten: {expectation['label']} · volym 1d {expectation['volume_1d_ratio']:.1f}× / 5d {expectation['volume_5d_ratio']:.1f}× normal"]
         acceleration=research.get('acceleration',{})
         if acceleration:
             lines+=[f"Mot föregående jämförbara order: {acceleration['change_pct']:+.1f} %"]

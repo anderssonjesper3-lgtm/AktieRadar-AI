@@ -72,6 +72,12 @@ def compact_event(entry):
     if entry.get('superseded_by') or not pub or not seen or i.get('publication_precision')!='exact':
         return None
     metrics=i.get('decision_metrics') or {}
+    # Recover explicitly stated historical order amounts even if older
+    # economic scoring did not extract them.
+    if i.get('news_type')=='Order' and not positive(metrics.get('amount')):
+        from analysis_v4 import contract_amount
+        amount=contract_amount(i.get('title',''),i.get('article_text') or '')
+        if amount:metrics=dict(metrics,amount=amount['amount'],currency=amount['currency'])
     from context_v43 import features
     obs=[]
     for o in entry.get('observations',{}).values():

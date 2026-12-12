@@ -44,6 +44,9 @@ def refresh():
     # Restore known prior snapshots without changing production observation state.
     # Exact publication can be recovered from archived MFN text, not invented.
     from historical_replay import exact_publication
+    from news_ai_pilot import detailed_assessment
+    from analysis_v4 import assess_v42
+    from market_context import fx_snapshot
     recovered=old.get('events',[])
     snapshots=('42afe6f3398caa729ce7eca840a4bcf553a6b6ae','3ca865486e4726345ac603caf88e2d4b7992e48f')
     restored=0
@@ -56,6 +59,18 @@ def refresh():
                 if i.get('publication_precision')!='exact':
                     pub=exact_publication(i,i.get('article_text') or '')
                     if pub:i.update(published=pub.isoformat(),publication_precision='exact')
+                # Old archive entries may have an erroneous legacy news type or
+                # missing currency/amount. Reclassify from the original text
+                # and the stored financial profile, not current financials.
+                body=i.get('article_text') or ''
+                if i.get('publication_precision')=='exact' and i.get('article_status')=='ok' and len(body)>len(i.get('title',''))+35:
+                    try:
+                        profile=dict(i.get('company_profile') or {})
+                        profile['_fx_rates']=fx_snapshot(i['published'],{'fx':fx})
+                        article=dict(status='ok',text=body)
+                        i.update(assess_v42(i,article,profile,detailed_assessment(i,article,profile)))
+                    except (ValueError,TypeError,KeyError) as exc:
+                        print('Archived classification unavailable:',i.get('id'),type(exc).__name__)
             recovered=archive_events(entries,recovered)
             restored+=1
         except (OSError,ValueError,subprocess.SubprocessError) as exc:

@@ -49012,7 +49012,7 @@
       "published": "2026-12-11 14:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:eb363d67ebb9e66749501b1b",
-      "detected_at": "2026-12-12T14:06:31.846701+00:00",
+      "detected_at": "2026-12-12T14:07:42.750001+00:00",
       "variants": [
         {
           "id": "NEWS:eb363d67ebb9e66749501b1b",
@@ -49145,7 +49145,13 @@
             "totalDebt": 144298000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 3.87,
+            "median_turnover_sek": 57665,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -49156,21 +49162,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T14:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T15:07:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T15:22:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49193,7 +49199,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.6,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T15:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49212,7 +49218,7 @@
       "published": "2026-12-11 14:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9a0fe0a49f1c561d8c11ac4c",
-      "detected_at": "2026-12-12T14:06:31.853423+00:00",
+      "detected_at": "2026-12-12T14:07:42.756616+00:00",
       "variants": [
         {
           "id": "NEWS:9a0fe0a49f1c561d8c11ac4c",
@@ -49358,7 +49364,13 @@
             "totalDebt": 144298000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 3.87,
+            "median_turnover_sek": 57665,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -49369,21 +49381,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T14:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T15:07:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T15:22:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49406,7 +49418,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.6,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T15:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49425,7 +49437,7 @@
       "published": "2026-12-11 14:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f44a2b8622f24ac28b1e6756",
-      "detected_at": "2026-12-12T14:06:31.812188+00:00",
+      "detected_at": "2026-12-12T14:07:42.715898+00:00",
       "variants": [
         {
           "id": "NEWS:f44a2b8622f24ac28b1e6756",
@@ -49537,11 +49549,11 @@
           "5": -27.7,
           "20": -35.9
         },
-        "prior_count_30d": 2,
-        "prior_count_90d": 2,
+        "prior_count_30d": 4,
+        "prior_count_90d": 4,
         "similar_events": [],
         "notes": [],
-        "history_start": "2026-12-04",
+        "history_start": "2026-12-03",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -49568,7 +49580,13 @@
             "totalDebt": 96337000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 8.81,
+            "median_turnover_sek": 1102693,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -49666,7 +49684,7 @@
       "published": "2026-12-11 14:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0b5537a3624655886306be2c",
-      "detected_at": "2026-12-12T14:06:31.819181+00:00",
+      "detected_at": "2026-12-12T14:07:42.722707+00:00",
       "variants": [
         {
           "id": "NEWS:0b5537a3624655886306be2c",
@@ -49775,11 +49793,11 @@
           "5": -27.7,
           "20": -35.9
         },
-        "prior_count_30d": 2,
-        "prior_count_90d": 2,
+        "prior_count_30d": 4,
+        "prior_count_90d": 4,
         "similar_events": [],
         "notes": [],
-        "history_start": "2026-12-04",
+        "history_start": "2026-12-03",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -49806,7 +49824,13 @@
             "totalDebt": 96337000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 8.81,
+            "median_turnover_sek": 1102693,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -49904,7 +49928,7 @@
       "published": "2026-12-11 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:12bf86513371b0e3faa3ee6a",
-      "detected_at": "2026-12-12T14:06:31.740032+00:00",
+      "detected_at": "2026-12-12T14:07:42.645219+00:00",
       "variants": [
         {
           "id": "NEWS:12bf86513371b0e3faa3ee6a",
@@ -50055,7 +50079,13 @@
             "totalDebt": 216500000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 17.85,
+            "median_turnover_sek": 297256,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 2,
             "label": "Otillräcklig historik",
@@ -50130,7 +50160,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:52:23.183661+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50149,7 +50179,7 @@
       "published": "2026-12-11 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:635b3dced5ba51e69c0ce901",
-      "detected_at": "2026-12-12T14:06:31.747139+00:00",
+      "detected_at": "2026-12-12T14:07:42.652249+00:00",
       "variants": [
         {
           "id": "NEWS:635b3dced5ba51e69c0ce901",
@@ -50283,7 +50313,13 @@
             "totalDebt": 216500000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 17.85,
+            "median_turnover_sek": 297256,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -50355,7 +50391,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:52:23.183661+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50374,7 +50410,7 @@
       "published": "2026-12-11 15:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7bfb87e7372c3038be58c638",
-      "detected_at": "2026-12-12T14:06:31.695999+00:00",
+      "detected_at": "2026-12-12T14:07:42.604868+00:00",
       "variants": [
         {
           "id": "NEWS:7bfb87e7372c3038be58c638",
@@ -50480,11 +50516,11 @@
           "5": -20.37,
           "20": -29.12
         },
-        "prior_count_30d": 2,
-        "prior_count_90d": 2,
+        "prior_count_30d": 7,
+        "prior_count_90d": 7,
         "similar_events": [],
         "notes": [],
-        "history_start": "2026-12-11",
+        "history_start": "2026-11-27",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -50511,7 +50547,13 @@
             "totalDebt": 27780000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 17.56,
+            "median_turnover_sek": 206288,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -50522,7 +50564,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:16:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50545,7 +50587,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 17.0,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:46:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50553,7 +50595,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 32.0,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:01:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50561,7 +50603,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 47.0,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:16:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50580,7 +50622,7 @@
       "published": "2026-12-11 16:01:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d99ca1b67685a4c019b80e3e",
-      "detected_at": "2026-12-12T14:06:31.649698+00:00",
+      "detected_at": "2026-12-12T14:07:42.559563+00:00",
       "variants": [
         {
           "id": "NEWS:d99ca1b67685a4c019b80e3e",
@@ -50718,7 +50760,13 @@
             "totalDebt": 82800000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 3.82,
+            "median_turnover_sek": 228502,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -50729,35 +50777,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:37:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:52:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:07:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50776,7 +50824,7 @@
       "published": "2026-12-11 16:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6e4bda210dc5d756eafae0ce",
-      "detected_at": "2026-12-12T14:06:31.680297+00:00",
+      "detected_at": "2026-12-12T14:07:42.589524+00:00",
       "variants": [
         {
           "id": "NEWS:6e4bda210dc5d756eafae0ce",
@@ -50912,7 +50960,13 @@
             "totalDebt": 22499000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 5.47,
+            "median_turnover_sek": 69910,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -50923,35 +50977,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:37:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:52:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:07:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50970,7 +51024,7 @@
       "published": "2026-12-11 16:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4a93998bca3f4ae9ecd92481",
-      "detected_at": "2026-12-12T14:06:31.622175+00:00",
+      "detected_at": "2026-12-12T14:07:42.532882+00:00",
       "variants": [
         {
           "id": "NEWS:4a93998bca3f4ae9ecd92481",
@@ -51105,7 +51159,13 @@
             "totalDebt": 70422000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 3.35,
+            "median_turnover_sek": 2608760,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 2,
             "label": "Otillräcklig historik",
@@ -51150,7 +51210,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51158,7 +51218,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51166,7 +51226,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51185,7 +51245,7 @@
       "published": "2026-12-11 16:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7edb12cbdf95aa5c6f59bdc4",
-      "detected_at": "2026-12-12T14:06:31.631399+00:00",
+      "detected_at": "2026-12-12T14:07:42.541795+00:00",
       "variants": [
         {
           "id": "NEWS:7edb12cbdf95aa5c6f59bdc4",
@@ -51320,7 +51380,13 @@
             "totalDebt": 1354000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 9.66,
+            "median_turnover_sek": 44589,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -51331,35 +51397,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:42:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51378,7 +51444,7 @@
       "published": "2026-12-11 16:03:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a19b118c3a71e1830a1c73f1",
-      "detected_at": "2026-12-12T14:06:31.367129+00:00",
+      "detected_at": "2026-12-12T14:07:41.746552+00:00",
       "variants": [
         {
           "id": "NEWS:a19b118c3a71e1830a1c73f1",
@@ -51492,11 +51558,11 @@
           "5": 17.5,
           "20": -5.91
         },
-        "prior_count_30d": 7,
-        "prior_count_90d": 7,
+        "prior_count_30d": 11,
+        "prior_count_90d": 11,
         "similar_events": [],
         "notes": [],
-        "history_start": "2026-12-04",
+        "history_start": "2026-11-30",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -51523,7 +51589,13 @@
             "totalDebt": 110877000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 6.81,
+            "median_turnover_sek": 887273,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -51565,7 +51637,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51573,7 +51645,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51581,7 +51653,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51600,7 +51672,7 @@
       "published": "2026-12-11 16:03:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e1af4db65a2db0543bcf27f1",
-      "detected_at": "2026-12-12T14:06:31.641003+00:00",
+      "detected_at": "2026-12-12T14:07:42.551144+00:00",
       "variants": [
         {
           "id": "NEWS:e1af4db65a2db0543bcf27f1",
@@ -51739,7 +51811,13 @@
             "totalDebt": 6180000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 8.5,
+            "median_turnover_sek": 487370,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -51781,7 +51859,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51789,7 +51867,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51797,7 +51875,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.1,
-        "checked_at": "2026-12-12T14:06:56.549314+00:00",
+        "checked_at": "2026-12-12T14:08:19.879575+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51816,7 +51894,7 @@
       "published": "2026-12-11 16:35:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9750a0283505f109ba86b9a5",
-      "detected_at": "2026-12-12T14:06:31.255113+00:00",
+      "detected_at": "2026-12-12T14:07:41.660214+00:00",
       "variants": [
         {
           "id": "NEWS:9750a0283505f109ba86b9a5",
@@ -51987,7 +52065,13 @@
             "totalDebt": 0,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 21.79,
+            "median_turnover_sek": 55616,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -52045,7 +52129,7 @@
       "published": "2026-12-11 16:35:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b2dc0aad3f72c500bb6572bc",
-      "detected_at": "2026-12-12T14:06:31.598959+00:00",
+      "detected_at": "2026-12-12T14:07:42.510389+00:00",
       "variants": [
         {
           "id": "NEWS:b2dc0aad3f72c500bb6572bc",
@@ -52149,11 +52233,11 @@
           "5": -32.33,
           "20": -24.85
         },
-        "prior_count_30d": 1,
-        "prior_count_90d": 1,
+        "prior_count_30d": 4,
+        "prior_count_90d": 4,
         "similar_events": [],
         "notes": [],
-        "history_start": "2026-12-09",
+        "history_start": "2026-12-02",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -52180,7 +52264,13 @@
             "totalDebt": 948283008,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 9.88,
+            "median_turnover_sek": 59023102,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 1,
             "label": "Otillräcklig historik",
@@ -52241,7 +52331,7 @@
       "published": "2026-12-11 16:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7733f69269387f95db382995",
-      "detected_at": "2026-12-12T14:06:31.248249+00:00",
+      "detected_at": "2026-12-12T14:07:41.648904+00:00",
       "variants": [
         {
           "id": "NEWS:7733f69269387f95db382995",
@@ -52386,7 +52476,13 @@
             "totalDebt": 0,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 21.79,
+            "median_turnover_sek": 55616,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -52444,7 +52540,7 @@
       "published": "2026-12-11 16:43:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7bf51bc2fc9f5440ad5958c3",
-      "detected_at": "2026-12-12T14:06:31.595542+00:00",
+      "detected_at": "2026-12-12T14:07:42.507051+00:00",
       "variants": [
         {
           "id": "NEWS:7bf51bc2fc9f5440ad5958c3",
@@ -52612,7 +52708,13 @@
             "totalDebt": 0,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 6.06,
+            "median_turnover_sek": 709373,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -52670,7 +52772,7 @@
       "published": "2026-12-11 18:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2b6ef64c0596df739da57d43",
-      "detected_at": "2026-12-12T14:06:31.560529+00:00",
+      "detected_at": "2026-12-12T14:07:42.472657+00:00",
       "variants": [
         {
           "id": "NEWS:2b6ef64c0596df739da57d43",
@@ -52785,11 +52887,11 @@
           "5": 1.56,
           "20": -3.79
         },
-        "prior_count_30d": 0,
-        "prior_count_90d": 0,
+        "prior_count_30d": 2,
+        "prior_count_90d": 2,
         "similar_events": [],
         "notes": [],
-        "history_start": null,
+        "history_start": "2026-12-02",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -52816,7 +52918,13 @@
             "totalDebt": 19300000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 4.21,
+            "median_turnover_sek": 606732,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -52874,7 +52982,7 @@
       "published": "2026-12-11 18:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0b8e5d84ebd52990095b4b65",
-      "detected_at": "2026-12-12T14:06:31.567432+00:00",
+      "detected_at": "2026-12-12T14:07:42.479451+00:00",
       "variants": [
         {
           "id": "NEWS:0b8e5d84ebd52990095b4b65",
@@ -52990,11 +53098,11 @@
           "5": 1.56,
           "20": -3.79
         },
-        "prior_count_30d": 0,
-        "prior_count_90d": 0,
+        "prior_count_30d": 2,
+        "prior_count_90d": 2,
         "similar_events": [],
         "notes": [],
-        "history_start": null,
+        "history_start": "2026-12-02",
         "price_asof": "2026-12-10",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
@@ -53021,7 +53129,13 @@
             "totalDebt": 19300000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 4.21,
+            "median_turnover_sek": 606732,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -53079,7 +53193,7 @@
       "published": "2026-12-11 20:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:22a95990fa67340d5ae0e70a",
-      "detected_at": "2026-12-12T14:06:31.549680+00:00",
+      "detected_at": "2026-12-12T14:07:42.462087+00:00",
       "variants": [
         {
           "id": "NEWS:22a95990fa67340d5ae0e70a",
@@ -53216,7 +53330,13 @@
             "totalDebt": 0,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 16.91,
+            "median_turnover_sek": 362044,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 2,
             "label": "Otillräcklig historik",
@@ -53277,7 +53397,7 @@
       "published": "2026-12-11 20:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6201c17eef9368721a9a7702",
-      "detected_at": "2026-12-12T14:06:31.556927+00:00",
+      "detected_at": "2026-12-12T14:07:42.469099+00:00",
       "variants": [
         {
           "id": "NEWS:6201c17eef9368721a9a7702",
@@ -53414,7 +53534,13 @@
             "totalDebt": 0,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-10",
+            "sessions": 20,
+            "atr14_pct": 16.91,
+            "median_turnover_sek": 362044,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -53472,7 +53598,7 @@
       "published": "2026-12-12 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:34e39706504ee70bdb823303",
-      "detected_at": "2026-12-12T14:06:31.521433+00:00",
+      "detected_at": "2026-12-12T14:07:42.434261+00:00",
       "variants": [
         {
           "id": "NEWS:34e39706504ee70bdb823303",
@@ -53517,28 +53643,28 @@
             "source": "SEK"
           },
           "USD": {
-            "rate": 10.322239875793457,
-            "date": "2026-12-10",
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close USDSEK=X"
           },
           "EUR": {
-            "rate": 11.242300033569336,
-            "date": "2026-12-10",
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close EURSEK=X"
           },
           "GBP": {
-            "rate": 13.468799591064453,
-            "date": "2026-12-10",
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close GBPSEK=X"
           },
           "NOK": {
-            "rate": 1.050469994544983,
-            "date": "2026-12-10",
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close NOKSEK=X"
           },
           "DKK": {
-            "rate": 1.5040199756622314,
-            "date": "2026-12-10",
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close DKKSEK=X"
           }
         }
@@ -53575,9 +53701,9 @@
         "adjustment": -5,
         "candidate_score": 45,
         "returns": {
-          "1": 0.0,
-          "5": -2.14,
-          "20": -14.55
+          "1": -1.31,
+          "5": -2.59,
+          "20": -14.72
         },
         "prior_count_30d": 0,
         "prior_count_90d": 0,
@@ -53586,7 +53712,7 @@
           "Bolaget hänvisar till tidigare besked/affär; graden av inprisning är okänd."
         ],
         "history_start": null,
-        "price_asof": "2026-12-10",
+        "price_asof": "2026-12-11",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
           "novelty": "Ej fastställt",
@@ -53612,7 +53738,13 @@
             "totalDebt": 44663000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 4.49,
+            "median_turnover_sek": 456539,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"
@@ -53656,7 +53788,7 @@
       "published": "2026-12-12 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ddcd161b7e39fcac0e89bb70",
-      "detected_at": "2026-12-12T14:06:31.527951+00:00",
+      "detected_at": "2026-12-12T14:07:42.440568+00:00",
       "variants": [
         {
           "id": "NEWS:ddcd161b7e39fcac0e89bb70",
@@ -53705,28 +53837,28 @@
             "source": "SEK"
           },
           "USD": {
-            "rate": 10.322239875793457,
-            "date": "2026-12-10",
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close USDSEK=X"
           },
           "EUR": {
-            "rate": 11.242300033569336,
-            "date": "2026-12-10",
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close EURSEK=X"
           },
           "GBP": {
-            "rate": 13.468799591064453,
-            "date": "2026-12-10",
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close GBPSEK=X"
           },
           "NOK": {
-            "rate": 1.050469994544983,
-            "date": "2026-12-10",
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close NOKSEK=X"
           },
           "DKK": {
-            "rate": 1.5040199756622314,
-            "date": "2026-12-10",
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
             "source": "Yahoo Finance daily close DKKSEK=X"
           }
         }
@@ -53766,9 +53898,9 @@
         "adjustment": -5,
         "candidate_score": null,
         "returns": {
-          "1": 0.0,
-          "5": -2.14,
-          "20": -14.55
+          "1": -1.31,
+          "5": -2.59,
+          "20": -14.72
         },
         "prior_count_30d": 0,
         "prior_count_90d": 0,
@@ -53777,7 +53909,7 @@
           "Bolaget hänvisar till tidigare besked/affär; graden av inprisning är okänd."
         ],
         "history_start": null,
-        "price_asof": "2026-12-10",
+        "price_asof": "2026-12-11",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "research": {
           "novelty": "Ej fastställt",
@@ -53803,7 +53935,13 @@
             "totalDebt": 44663000,
             "prior_risk_titles": []
           },
-          "daily_risk": {},
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 4.49,
+            "median_turnover_sek": 456539,
+            "zero_volume_days": 0
+          },
           "reaction": {
             "n": 0,
             "label": "Otillräcklig historik"

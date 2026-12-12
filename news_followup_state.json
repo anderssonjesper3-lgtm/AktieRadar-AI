@@ -49012,7 +49012,7 @@
       "published": "2026-12-11 14:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:eb363d67ebb9e66749501b1b",
-      "detected_at": "2026-12-12T14:01:41.756765+00:00",
+      "detected_at": "2026-12-12T14:06:31.846701+00:00",
       "variants": [
         {
           "id": "NEWS:eb363d67ebb9e66749501b1b",
@@ -49120,27 +49120,57 @@
         "notes": [],
         "history_start": "2026-12-11",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.3194,
+            "totalCash": 41828000,
+            "totalDebt": 144298000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T14:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T15:07:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T15:22:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49163,7 +49193,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.6,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T15:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49182,7 +49212,7 @@
       "published": "2026-12-11 14:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9a0fe0a49f1c561d8c11ac4c",
-      "detected_at": "2026-12-12T14:01:41.762195+00:00",
+      "detected_at": "2026-12-12T14:06:31.853423+00:00",
       "variants": [
         {
           "id": "NEWS:9a0fe0a49f1c561d8c11ac4c",
@@ -49303,27 +49333,57 @@
         "notes": [],
         "history_start": "2026-12-11",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.3194,
+            "totalCash": 41828000,
+            "totalDebt": 144298000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T14:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T15:07:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T15:22:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49346,7 +49406,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.6,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T15:52:36.398110+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49365,7 +49425,7 @@
       "published": "2026-12-11 14:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f44a2b8622f24ac28b1e6756",
-      "detected_at": "2026-12-12T14:01:41.728924+00:00",
+      "detected_at": "2026-12-12T14:06:31.812188+00:00",
       "variants": [
         {
           "id": "NEWS:f44a2b8622f24ac28b1e6756",
@@ -49483,7 +49543,37 @@
         "notes": [],
         "history_start": "2026-12-04",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -18.828459,
+            "totalCash": 88840000,
+            "totalDebt": 96337000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -49576,7 +49666,7 @@
       "published": "2026-12-11 14:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0b5537a3624655886306be2c",
-      "detected_at": "2026-12-12T14:01:41.734537+00:00",
+      "detected_at": "2026-12-12T14:06:31.819181+00:00",
       "variants": [
         {
           "id": "NEWS:0b5537a3624655886306be2c",
@@ -49691,7 +49781,37 @@
         "notes": [],
         "history_start": "2026-12-04",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -18.828459,
+            "totalCash": 88840000,
+            "totalDebt": 96337000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -49784,7 +49904,7 @@
       "published": "2026-12-11 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:12bf86513371b0e3faa3ee6a",
-      "detected_at": "2026-12-12T14:01:41.670635+00:00",
+      "detected_at": "2026-12-12T14:06:31.740032+00:00",
       "variants": [
         {
           "id": "NEWS:12bf86513371b0e3faa3ee6a",
@@ -49906,37 +50026,44 @@
         },
         "prior_count_30d": 5,
         "prior_count_90d": 5,
-        "similar_events": [
-          {
-            "title": "The subscription period in Boule Diagnostics AB's rights issue begins today",
-            "published": "2026-12-10T07:30:00+00:00",
-            "url": "https://mfn.se/a/boule-diagnostics/the-subscription-period-in-boule-diagnostics-abs-rights-issue-begins-today",
-            "amount": null,
-            "currency": null,
-            "observed_reaction_pct": -6.13
-          },
-          {
-            "title": "Idag inleds teckningsperioden i Boule Diagnostics AB:s företrädesemission",
-            "published": "2026-12-10T07:30:00+00:00",
-            "url": "https://mfn.se/a/boule-diagnostics/idag-inleds-teckningsperioden-i-boule-diagnostics-ab-s-foretradesemission",
-            "amount": 93200000.0,
-            "currency": "SEK",
-            "observed_reaction_pct": -6.13
-          },
-          {
-            "title": "Boule Diagnostics AB publishes information document regarding the rights issue",
-            "published": "2026-12-08T16:30:00+00:00",
-            "url": "https://mfn.se/a/boule-diagnostics/boule-diagnostics-ab-publishes-information-document-regarding-the-rights-issue",
-            "amount": null,
-            "currency": null
-          }
-        ],
-        "notes": [
-          "Liknande tidigare besked i radarns arkiv – kan påverka förväntningarna."
-        ],
+        "similar_events": [],
+        "notes": [],
         "history_start": "2026-12-07",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.02397,
+            "totalCash": 13500000,
+            "totalDebt": 216500000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 2,
+            "label": "Otillräcklig historik",
+            "median_retention_pct": 93.7,
+            "median_peak_pct": 6.54,
+            "median_last_pct": 6.13
+          }
+        }
       }
     },
     "observations": {
@@ -50003,7 +50130,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:52:23.183661+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50022,7 +50149,7 @@
       "published": "2026-12-11 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:635b3dced5ba51e69c0ce901",
-      "detected_at": "2026-12-12T14:01:41.676401+00:00",
+      "detected_at": "2026-12-12T14:06:31.747139+00:00",
       "variants": [
         {
           "id": "NEWS:635b3dced5ba51e69c0ce901",
@@ -50131,7 +50258,37 @@
         "notes": [],
         "history_start": "2026-12-07",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.02397,
+            "totalCash": 13500000,
+            "totalDebt": 216500000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -50198,7 +50355,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:52:23.183661+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50217,7 +50374,7 @@
       "published": "2026-12-11 15:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7bfb87e7372c3038be58c638",
-      "detected_at": "2026-12-12T14:01:41.636652+00:00",
+      "detected_at": "2026-12-12T14:06:31.695999+00:00",
       "variants": [
         {
           "id": "NEWS:7bfb87e7372c3038be58c638",
@@ -50329,13 +50486,43 @@
         "notes": [],
         "history_start": "2026-12-11",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -103.31038,
+            "totalCash": 41250000,
+            "totalDebt": 27780000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:16:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50358,7 +50545,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 17.0,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:46:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50366,7 +50553,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 32.0,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:01:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50374,7 +50561,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 47.0,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:16:57.302783+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50393,7 +50580,7 @@
       "published": "2026-12-11 16:01:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d99ca1b67685a4c019b80e3e",
-      "detected_at": "2026-12-12T14:01:41.599720+00:00",
+      "detected_at": "2026-12-12T14:06:31.649698+00:00",
       "variants": [
         {
           "id": "NEWS:d99ca1b67685a4c019b80e3e",
@@ -50506,41 +50693,71 @@
         "notes": [],
         "history_start": "2026-12-10",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.21882999,
+            "totalCash": 97000000,
+            "totalDebt": 82800000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:37:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:52:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:07:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50559,7 +50776,7 @@
       "published": "2026-12-11 16:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6e4bda210dc5d756eafae0ce",
-      "detected_at": "2026-12-12T14:01:41.624459+00:00",
+      "detected_at": "2026-12-12T14:06:31.680297+00:00",
       "variants": [
         {
           "id": "NEWS:6e4bda210dc5d756eafae0ce",
@@ -50670,41 +50887,71 @@
         "notes": [],
         "history_start": "2026-12-10",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -1.83125,
+            "totalCash": 13532000,
+            "totalDebt": 22499000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:37:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:52:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:07:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:22:18.577614+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50723,7 +50970,7 @@
       "published": "2026-12-11 16:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4a93998bca3f4ae9ecd92481",
-      "detected_at": "2026-12-12T14:01:41.577373+00:00",
+      "detected_at": "2026-12-12T14:06:31.622175+00:00",
       "variants": [
         {
           "id": "NEWS:4a93998bca3f4ae9ecd92481",
@@ -50833,7 +51080,40 @@
         "notes": [],
         "history_start": "2026-12-08",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.16608,
+            "totalCash": 163012000,
+            "totalDebt": 70422000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 2,
+            "label": "Otillräcklig historik",
+            "median_retention_pct": 100.0,
+            "median_peak_pct": 2.22,
+            "median_last_pct": 2.22
+          }
+        }
       }
     },
     "observations": {
@@ -50870,7 +51150,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50878,7 +51158,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50886,7 +51166,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50905,7 +51185,7 @@
       "published": "2026-12-11 16:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7edb12cbdf95aa5c6f59bdc4",
-      "detected_at": "2026-12-12T14:01:41.584808+00:00",
+      "detected_at": "2026-12-12T14:06:31.631399+00:00",
       "variants": [
         {
           "id": "NEWS:7edb12cbdf95aa5c6f59bdc4",
@@ -51015,41 +51295,71 @@
         "notes": [],
         "history_start": "2026-12-09",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -1.9328799,
+            "totalCash": 23963000,
+            "totalDebt": 1354000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:42:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51068,7 +51378,7 @@
       "published": "2026-12-11 16:03:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a19b118c3a71e1830a1c73f1",
-      "detected_at": "2026-12-12T14:01:41.091200+00:00",
+      "detected_at": "2026-12-12T14:06:31.367129+00:00",
       "variants": [
         {
           "id": "NEWS:a19b118c3a71e1830a1c73f1",
@@ -51188,7 +51498,37 @@
         "notes": [],
         "history_start": "2026-12-04",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.34397,
+            "totalCash": 2130000,
+            "totalDebt": 110877000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -51225,7 +51565,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51233,7 +51573,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51241,7 +51581,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51260,7 +51600,7 @@
       "published": "2026-12-11 16:03:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e1af4db65a2db0543bcf27f1",
-      "detected_at": "2026-12-12T14:01:41.592676+00:00",
+      "detected_at": "2026-12-12T14:06:31.641003+00:00",
       "variants": [
         {
           "id": "NEWS:e1af4db65a2db0543bcf27f1",
@@ -51374,7 +51714,37 @@
         "notes": [],
         "history_start": "2026-12-07",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -0.82825,
+            "totalCash": 47011000,
+            "totalDebt": 6180000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -51411,7 +51781,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T16:57:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51419,7 +51789,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:12:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51427,7 +51797,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.1,
-        "checked_at": "2026-12-12T14:02:16.950974+00:00",
+        "checked_at": "2026-12-12T14:06:56.549314+00:00",
         "target_at": "2026-12-11T17:27:06.974488+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51446,7 +51816,7 @@
       "published": "2026-12-11 16:35:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9750a0283505f109ba86b9a5",
-      "detected_at": "2026-12-12T14:01:41.232676+00:00",
+      "detected_at": "2026-12-12T14:06:31.255113+00:00",
       "variants": [
         {
           "id": "NEWS:9750a0283505f109ba86b9a5",
@@ -51457,7 +51827,7 @@
         }
       ],
       "variant_count": 1,
-      "event_key": "event:103d35db50185991a5cc079bb8288ce5",
+      "event_key": "event:8d173802c461ff9012eddc6997333251",
       "direction": "Blandad",
       "importance": "Medel",
       "economic_case": "Kapitaltillskott kan minska finansieringsrisken. Överteckning kan indikera efterfrågan.",
@@ -51592,7 +51962,37 @@
         "notes": [],
         "history_start": null,
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.0,
+            "totalCash": 2065000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -51645,7 +52045,7 @@
       "published": "2026-12-11 16:35:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b2dc0aad3f72c500bb6572bc",
-      "detected_at": "2026-12-12T14:01:41.558389+00:00",
+      "detected_at": "2026-12-12T14:06:31.598959+00:00",
       "variants": [
         {
           "id": "NEWS:b2dc0aad3f72c500bb6572bc",
@@ -51755,7 +52155,40 @@
         "notes": [],
         "history_start": "2026-12-09",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -1.95307,
+            "totalCash": 1337185024,
+            "totalDebt": 948283008,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 1,
+            "label": "Otillräcklig historik",
+            "median_retention_pct": 84.6,
+            "median_peak_pct": 2.6,
+            "median_last_pct": 2.2
+          }
+        }
       }
     },
     "observations": {
@@ -51808,7 +52241,7 @@
       "published": "2026-12-11 16:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7733f69269387f95db382995",
-      "detected_at": "2026-12-12T14:01:41.227476+00:00",
+      "detected_at": "2026-12-12T14:06:31.248249+00:00",
       "variants": [
         {
           "id": "NEWS:7733f69269387f95db382995",
@@ -51928,7 +52361,37 @@
         "notes": [],
         "history_start": "2026-12-11",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Kommersiell lansering",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": true,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.0,
+            "totalCash": 2065000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -51981,7 +52444,7 @@
       "published": "2026-12-11 16:43:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7bf51bc2fc9f5440ad5958c3",
-      "detected_at": "2026-12-12T14:01:41.555623+00:00",
+      "detected_at": "2026-12-12T14:06:31.595542+00:00",
       "variants": [
         {
           "id": "NEWS:7bf51bc2fc9f5440ad5958c3",
@@ -52124,7 +52587,37 @@
         "notes": [],
         "history_start": null,
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Återkommande affär",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": true,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": true,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -2.28459,
+            "totalCash": 33386000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -52177,7 +52670,7 @@
       "published": "2026-12-11 18:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2b6ef64c0596df739da57d43",
-      "detected_at": "2026-12-12T14:01:41.527078+00:00",
+      "detected_at": "2026-12-12T14:06:31.560529+00:00",
       "variants": [
         {
           "id": "NEWS:2b6ef64c0596df739da57d43",
@@ -52298,7 +52791,37 @@
         "notes": [],
         "history_start": null,
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.18122,
+            "totalCash": 96200000,
+            "totalDebt": 19300000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -52351,7 +52874,7 @@
       "published": "2026-12-11 18:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0b8e5d84ebd52990095b4b65",
-      "detected_at": "2026-12-12T14:01:41.532707+00:00",
+      "detected_at": "2026-12-12T14:06:31.567432+00:00",
       "variants": [
         {
           "id": "NEWS:0b8e5d84ebd52990095b4b65",
@@ -52473,7 +52996,37 @@
         "notes": [],
         "history_start": null,
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.18122,
+            "totalCash": 96200000,
+            "totalDebt": 19300000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -52526,7 +53079,7 @@
       "published": "2026-12-11 20:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:22a95990fa67340d5ae0e70a",
-      "detected_at": "2026-12-12T14:01:41.518353+00:00",
+      "detected_at": "2026-12-12T14:06:31.549680+00:00",
       "variants": [
         {
           "id": "NEWS:22a95990fa67340d5ae0e70a",
@@ -52638,7 +53191,40 @@
         "notes": [],
         "history_start": "2026-12-04",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -46.53292,
+            "totalCash": 392000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 2,
+            "label": "Otillräcklig historik",
+            "median_retention_pct": 94.7,
+            "median_peak_pct": 8.12,
+            "median_last_pct": 7.69
+          }
+        }
       }
     },
     "observations": {
@@ -52691,7 +53277,7 @@
       "published": "2026-12-11 20:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6201c17eef9368721a9a7702",
-      "detected_at": "2026-12-12T14:01:41.524137+00:00",
+      "detected_at": "2026-12-12T14:06:31.556927+00:00",
       "variants": [
         {
           "id": "NEWS:6201c17eef9368721a9a7702",
@@ -52803,7 +53389,37 @@
         "notes": [],
         "history_start": "2026-12-04",
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -46.53292,
+            "totalCash": 392000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -52856,7 +53472,7 @@
       "published": "2026-12-12 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:34e39706504ee70bdb823303",
-      "detected_at": "2026-12-12T14:01:41.495038+00:00",
+      "detected_at": "2026-12-12T14:06:31.521433+00:00",
       "variants": [
         {
           "id": "NEWS:34e39706504ee70bdb823303",
@@ -52971,7 +53587,37 @@
         ],
         "history_start": null,
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.101339996,
+            "totalCash": 47064000,
+            "totalDebt": 44663000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {
@@ -53010,7 +53656,7 @@
       "published": "2026-12-12 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ddcd161b7e39fcac0e89bb70",
-      "detected_at": "2026-12-12T14:01:41.500409+00:00",
+      "detected_at": "2026-12-12T14:06:31.527951+00:00",
       "variants": [
         {
           "id": "NEWS:ddcd161b7e39fcac0e89bb70",
@@ -53021,7 +53667,7 @@
         }
       ],
       "variant_count": 1,
-      "event_key": "event:b5b57798669de8138a3c41535448c838",
+      "event_key": "event:165191b93bcc1d10964f1fc6bb1f1ad5",
       "direction": "Oklar",
       "importance": "Ej bedömd",
       "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
@@ -53132,7 +53778,37 @@
         ],
         "history_start": null,
         "price_asof": "2026-12-10",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.101339996,
+            "totalCash": 47064000,
+            "totalDebt": 44663000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {},
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
       }
     },
     "observations": {

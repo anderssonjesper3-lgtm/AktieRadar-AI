@@ -1,0 +1,27 @@
+name: Two-week 4.3 research replay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['replay_v43.py', '.github/workflows/replay_v43.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: git fetch --no-tags --depth=1 origin 3ca865486e4726345ac603caf88e2d4b7992e48f
+      - run: python replay_v43.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: replay-v43-result
+          path: replay_v43_result.json

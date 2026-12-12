@@ -260,6 +260,22 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 for old in context.get('similar_events',[]):st.write(old['published'][:10]+' · '+old['title'])
                 if context.get('adjustment') is not None:
                     st.caption(f"Experimentell justering: {context['adjustment']:+d} · Testpoäng: {context['candidate_score']} (styr inte Telegram).")
+                research=context.get('research') or {}
+                if research:
+                    st.write('**Överraskningsvärde (hypotes):** '+research['novelty'])
+                    acc=research.get('acceleration',{})
+                    if acc:st.write(f"Mot föregående jämförbara order: {acc['change_pct']:+.1f} % · {acc['previous_title']}")
+                    st.write('Intäktshastighet: '+research['cash_timing'])
+                    st.write(f"Tidigare positiva kommersiella besked, 3 dagar: {research['related_3d_count']}")
+                    for title in research.get('related_3d',[]):st.caption(title)
+                    reaction=research['reaction']
+                    st.write(f"Reaktionshistorik: {reaction['label']} (n={reaction['n']})")
+                    if reaction.get('median_retention_pct') is not None:st.caption(f"Median bibehållen observerad reaktion: {reaction['median_retention_pct']} %")
+                    daily=research.get('daily_risk',{})
+                    if daily:st.caption(f"ATR14: {daily['atr14_pct']} % · Normal dagsomsättning (estimat): {daily['median_turnover_sek']:,} kr")
+                    health=research.get('health',{})
+                    if 'operatingMargins' in health:st.caption(f"Rapporterad rörelsemarginal (profil): {100*health['operatingMargins']:.1f} %")
+                    for title in health.get('prior_risk_titles',[]):st.caption('Tidigare riskbesked: '+title)
                 st.caption('Förväntningar är en hypotes, inte verifierad konsensus.')
             st.markdown('**Vad har hänt?**')
             for fact in view['facts']:

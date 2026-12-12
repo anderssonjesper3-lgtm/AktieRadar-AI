@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['refresh_history.py', 'market_context.py', '.github/workflows/market_history.yml']
+    paths: ['refresh_history.py', 'market_context.py', 'context_v43.py', '.github/workflows/market_history.yml']
 permissions:
   contents: write
 concurrency:
@@ -24,6 +24,9 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Fetch known historical snapshots
+        run: |
+          git fetch --no-tags --depth=1 origin 42afe6f3398caa729ce7eca840a4bcf553a6b6ae 3ca865486e4726345ac603caf88e2d4b7992e48f
       - run: python refresh_history.py
       - name: Save daily cache only
         run: |

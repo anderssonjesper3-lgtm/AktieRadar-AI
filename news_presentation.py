@@ -78,7 +78,19 @@ def format_alert(item,observation=None,*,pre_alert=False):
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
            f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",
            f"Publicerad: {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
-           '',v['title'],'','VIKTIGASTE FAKTA']
+           '',v['title']]
+    research=v['market_context'].get('research') or {}
+    if research:
+        lines+=['4.3 TEST: '+short(research.get('novelty'),100)]
+        acceleration=research.get('acceleration',{})
+        if acceleration:
+            lines+=[f"Mot föregående jämförbara order: {acceleration['change_pct']:+.1f} %"]
+        if research.get('cash_timing')!='Ej fastställt':lines+=[research['cash_timing']]
+        reaction=research.get('reaction',{})
+        if reaction.get('n',0)>=3:lines+=[f"Historisk reaktion: {reaction['label']} (n={reaction['n']})"]
+        daily=research.get('daily_risk',{})
+        if daily:lines+=[f"Normal dagsomsättning (estimat): {sv_number(daily['median_turnover_sek']/1e6)} Mkr · ATR {daily['atr14_pct']:.1f} %"]
+    lines+=['','VIKTIGASTE FAKTA']
     lines+=['• '+f for f in v['facts'][:4]]
     if v['financial_rows']:
         lines+=['','EKONOMISK STORLEK']+[f'{k}: {value}' for k,value in v['financial_rows'][:7]]

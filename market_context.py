@@ -72,15 +72,16 @@ def compact_event(entry):
     if entry.get('superseded_by') or not pub or not seen or i.get('publication_precision')!='exact':
         return None
     metrics=i.get('decision_metrics') or {}
+    from context_v43 import features
     obs=[]
     for o in entry.get('observations',{}).values():
         if o.get('status')=='OK' and stamp(o.get('bar_end')) and stamp(o.get('checked_at')) and isinstance(o.get('change_pct'),(int,float)) and math.isfinite(o['change_pct']):
-            obs.append({k:o.get(k) for k in ('bar_end','checked_at','change_pct')})
+            obs.append({k:o.get(k) for k in ('bar_end','checked_at','change_pct','relative_volume','baseline_type','close')})
     return dict(id=i.get('id'),company=i.get('company'),published=pub.isoformat(),first_seen=seen.isoformat(),
                 title=i.get('title',''),url=i.get('url',''),kind=i.get('news_type'),direction=i.get('direction'),
                 amount=metrics.get('amount'),currency=metrics.get('currency'),
                 terms=context_terms(i.get('title','')+' '+(i.get('article_text') or '')[:1600]),
-                observations=obs)
+                observations=obs,features=features(i),source=i.get('source'),publication_precision='exact')
 
 def archive_events(state, existing=None):
     out={x['id']:x for x in (existing or []) if x.get('id')}
@@ -90,7 +91,21 @@ def archive_events(state, existing=None):
             continue
         row=compact_event(entry)
         if row and row.get('id'):out[row['id']]=row
-    return list(out.values())
+    # Deduplicate translations in historical counts, not merely identical IDs.
+    from news_ai_pilot import same_news_event
+    groups={}
+    for row in sorted(out.values(),key=lambda x:(x.get('published',''),x.get('first_seen',''))):
+        k=(row.get('company'),row.get('published','')[:16])
+        group=groups.setdefault(k,[])
+        match=next((x for x in group if same_news_event(x,row)),None)
+        if match is None:group.append(row)
+        else:
+            match['first_seen']=min(match['first_seen'],row['first_seen'])
+            if len(row.get('observations',[]))>len(match.get('observations',[])):
+                match['observations']=row['observations']
+            if not match.get('amount') and row.get('amount'):
+                match.update(amount=row['amount'],currency=row.get('currency'))
+    return [r for g in groups.values() for r in g]
 
 def evaluate_context(item, ticker, history, cache=None):
     cache=load_cache() if cache is None else cache
@@ -117,7 +132,16 @@ def evaluate_context(item, ticker, history, cache=None):
     out['prior_count_90d']=len(prior)
     out['prior_count_30d']=sum(pub-stamp(x['published'])<=timedelta(days=30) for x in prior)
     if prior:out['history_start']=prior[-1]['published'][:10]
-    similar=[x for x in prior if x.get('kind')==item.get('news_type') and x.get('direction')==side and terms.intersection(x.get('terms',[])) and pub-stamp(x['published'])<=timedelta(days=30)]
+    # Broad words such as "distribution" alone are not reliable comparables.
+    # Require a sector or product overlap, and exclude mixed automotive/other sectors.
+    def comparable(row):
+        old=set(row.get('terms',[]))
+        sectors={'fordon','försvar','sjukvård','vätgas'}
+        if terms&sectors and old&sectors and not terms&old&sectors:return False
+        return bool((terms&old)-{'distribution','radarsensor'})
+    similar=[x for x in prior if x.get('kind')==item.get('news_type') and x.get('direction')==side and comparable(x)]
+    from context_v43 import analyze
+    out['research']=analyze(item,prior,similar,ticker,cache,pub)
     for x in similar[:3]:
         row={k:x.get(k) for k in ('title','published','url','amount','currency')}
         obs=[o for o in x.get('observations',[]) if stamp(o.get('bar_end')) and stamp(o.get('checked_at')) and stamp(o['bar_end'])<pub and stamp(o['checked_at'])<pub]
@@ -133,6 +157,8 @@ def evaluate_context(item, ticker, history, cache=None):
     metrics=item.get('decision_metrics') or {}
     larger=any(positive(x.get('amount')) and positive(metrics.get('amount')) and x.get('currency')==metrics.get('currency') and x['amount']>=3*metrics['amount'] for x in similar)
     if larger:out['notes'].append('En liknande tidigare affär hade minst tre gånger större angivet värde.')
+    # New detailed features remain separate from the existing experimental adjustment.
+    # No automatic extra bonus or penalty until out-of-sample validation.
     # Deliberately conservative shadow hypothesis; no automatic penalty for a rally alone,
     # no bonus for a price decline or an empty archive. Calibrate only with out-of-sample tests.
     if out['returns'] or similar or prior_reference:

@@ -178,6 +178,11 @@ def _event_tokens(item, title_override=None):
     """Translate known financial phrases, retaining numbers and counterparties."""
     title = (item.get('title', '') if title_override is None else title_override).casefold()
     rules = [
+        (r'\b(?:betydande|significant)\b', ' significant '),
+        (r'\b(?:cirka|approximately)\b', ' approximately '),
+        (r'\b(?:europeisk|european)\b', ' european '),
+        (r'\b(?:försvarskund|defence customer|defense customer)\b', ' defencecustomer '),
+        (r'\b(?:shelterkoncept|shelter concept)\b', ' shelterconcept '),
         (r'\b(?:leverans|delivery)\b', ' delivery '),
         (r'\b(?:fordonsindustrin|fordonsindustri|automotive industry)\b', ' automotive '),
         (r'\b(?:sek|kr)\s*(\d+(?:[.,]\d+)?)\s*(?:million|miljoner|m)\b', r'\1 msek'),
@@ -199,7 +204,7 @@ def _event_tokens(item, title_override=None):
         (r'\b(?:påbörjar|initierar|initiates|starts)\b', ' start '),
         (r'\b(?:aktieåterköpsprogram|återköpsprogram|share buyback program|buyback program)\b', ' buybackprogram '),
         (r'\b(?:högst|up to)\b', ' maximum '),
-        (r'\b(?:nytt|new)\b', ' new '),
+        (r'\b(?:nytt|ny|new)\b', ' new '),
         (r'\b(?:publicerar|publishes)\b', ' publish '),
         (r'\b(?:delårsrapport|interim report)\b', ' interimreport '),
         (r'\b(?:kallelse till extra bolagsstämma|notice of extraordinary general meeting)\b', ' meetingnotice '),
@@ -328,6 +333,14 @@ def same_news_event(a,b):
         return False
     if _cross_currency_event(a,b):
         return True
+    # Explicit same-minute same-amount order translations may omit "existing".
+    # Never discard amounts, counterparties or exact timestamps.
+    if _event_minute(a) and _event_minute(a)==_event_minute(b) and _swedish(a)!=_swedish(b):
+        if re.search(r'\border\b',a.get('title',''),re.I) and re.search(r'\border\b',b.get('title',''),re.I):
+            def order_tokens(x):
+                return _event_tokens(x,re.sub(r'\b(?:befintlig|existing)\b',' ',x.get('title',''),flags=re.I))
+            if order_tokens(a)==order_tokens(b) and len(order_tokens(a).split())>=5:
+                return True
     if not _event_day(a) or _event_day(a)!=_event_day(b) or _event_tokens(a)!=_event_tokens(b):
         return False
     ma, mb = _event_minute(a), _event_minute(b)

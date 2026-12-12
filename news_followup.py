@@ -7,6 +7,16 @@ import pandas as pd
 STATE = Path(__file__).with_name('news_followup_state.json')
 SLOTS = (20,35,50,65,80)
 
+
+def trading_anchor(anchor):
+    # Weekday session approximation; never fabricate bars on exchange holidays.
+    from zoneinfo import ZoneInfo
+    local=anchor.astimezone(ZoneInfo('Europe/Stockholm'))
+    if local.hour>17 or (local.hour==17 and local.minute>=30):local+=timedelta(days=1);local=local.replace(hour=9,minute=0,second=0,microsecond=0)
+    while local.weekday()>=5:local=(local+timedelta(days=1)).replace(hour=9,minute=0,second=0,microsecond=0)
+    if local.hour<9:local=local.replace(hour=9,minute=0,second=0,microsecond=0)
+    return local.astimezone(timezone.utc)
+
 def stamp(value):
     return datetime.fromisoformat(str(value)).astimezone(timezone.utc)
 
@@ -117,16 +127,16 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
         if entry.get('superseded_by'):
             continue
         item = entry['item']
-        if now-stamp(entry['first_seen']) >= timedelta(hours=24):
+        anchor = trading_anchor(stamp(entry['first_seen']))
+        if now-anchor >= timedelta(hours=24):
             continue
-        elapsed = (now-stamp(entry['first_seen'])).total_seconds()/60
+        elapsed = (now-anchor).total_seconds()/60
         due = [s for s in SLOTS if s<=elapsed and entry['observations'].get(str(s), {}).get('status') != 'OK']
         if not due:
             continue
         ticker = companies.get(item['company'],{}).get('ticker','').replace(' ','-')
-        anchor = stamp(entry['first_seen'])
         exact = item.get('publication_precision') == 'exact'
-        baseline = stamp(item['published']) if exact else anchor
+        baseline = stamp(item['published']) if exact else stamp(entry['first_seen'])
         for slot in due:
             target = anchor + timedelta(minutes=slot)
             result = {'status':'Börssymbol saknas'}

@@ -177,7 +177,13 @@ def _event_digest(value):
 def _event_tokens(item, title_override=None):
     """Translate known financial phrases, retaining numbers and counterparties."""
     title = (item.get('title', '') if title_override is None else title_override).casefold()
+    company=item.get('company','').casefold()
+    if company:
+        title=re.sub(r'^'+re.escape(company)+r"(?:[’']s|s)?(?=\s)",company,title)
     rules = [
+        (r'\b(?:portföljbolag|portfolio company)\b', ' portfoliocompany '),
+        (r'\b(?:ingår|enters into)\b', ' enter '),
+        (r'\b(?:strategiskt partnerskap|strategic partnership)\b', ' strategicpartnership '),
         (r'\b(?:betydande|significant)\b', ' significant '),
         (r'\b(?:cirka|approximately)\b', ' approximately '),
         (r'\b(?:europeisk|european)\b', ' european '),

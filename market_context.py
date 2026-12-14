@@ -1,4 +1,4 @@
-"""4.3 shadow context. No network calls in the alert path; no gate or score changes."""
+"""4.3 historical context and production scoring. No new network calls in the alert path."""
 import json, math, re
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
@@ -179,9 +179,68 @@ def evaluate_context(item, ticker, history, cache=None):
         if isinstance(score,(int,float)) and not isinstance(score,bool):out['candidate_score']=max(0,min(100,score+out['adjustment']))
     return out
 
+def prepare_v43(item):
+    """Retain the 4.2 baseline; recognize a narrowly defined bilingual strategic deal."""
+    item['v42_news_score'] = item.get('news_score')
+    item['v42_analysis_signal'] = item.get('analysis_signal')
+    # No quantified sales assumed: the license can be a cost, and the stake
+    # requires capital. Only a provisional watch, never a green signal.
+    title = item.get('title','')
+    body = item.get('article_text') or ''
+    event = re.split(r'\\b(?:För ytterligare information|For further information|About the company|Om bolaget)\\b',body,maxsplit=1,flags=re.I)[0][:3500]
+    partnership = r'strategiskt partnerskap|strategic partnership'
+    license_deal = r'(?:tecknat|ingått|signed|entered into).{0,90}(?:femårigt|five[- ]year|[5][- ]year).{0,60}(?:licensavtal|licen[cs]ing agreement|licen[cs]e agreement)'
+    equity = r'(?:avtalat om att förvärva|agreed to acquire).{0,65}(?:minoritetspost|minority stake)'
+    risk = r'non.binding|icke.bindande|avsiktsförklaring|letter of intent|subject to (?:approval|contract signing)|villkorat av|vinstvarning|profit warning|going concern|likviditetsbrist|previously announced|tidigare aviserat'
+    if (item.get('source') != 'TED' and item.get('article_status')=='ok'
+        and item.get('decision_basis')=='Hämtad artikeltext'
+        and not any('kapats' in x for x in item.get('decision_missing',[]))
+        and item.get('news_type') in ('Samarbete','Ej klassificerad')
+        and item.get('direction') in ('Positiv','Oklar')
+        and re.search(partnership,title,re.I)
+        and re.search(license_deal,event,re.I)
+        and re.search(equity,event,re.I)
+        and not re.search(risk,event,re.I)):
+        facts=['Tecknat femårigt licensavtal.','Avtalat förvärv av minoritetspost.']
+        item.update(news_type='Strategiskt partnerskap',direction='Positiv',news_score=65,
+                    confidence='Medel',importance='Medel',analysis_signal='AVVAKTA',
+                    decision_facts=facts,summary_sv=' '.join(facts),
+                    decision_missing=['Ekonomiska villkor, intäktseffekt och ägarandel behöver verifieras.'],
+                    economic_case='Långsiktigt strategiskt samarbete med konkreta avtalade åtaganden. Möjlig indirekt affärsnytta, inte verifierad intäkt för det noterade bolaget.',
+                    risk='Licens och ägarinvestering kan medföra kostnader. Intäkter, värdeeffekt och kommersiella villkor är inte verifierade.',
+                    potential_label='Konkret strategiskt samarbete – förhandsbevakning',
+                    score_components={'Avtalat långsiktigt licenssamarbete':50,'Separat avtalad minoritetsinvestering':15})
+    item['v43_news_only_score']=item.get('news_score')
+
+
+def apply_v43(item, context):
+    """Apply the existing bounded point-in-time hypothesis to the live score.
+    No upward historical bonus; never elevate an unverified direction."""
+    old=item.get('v43_news_only_score')
+    score=old
+    if isinstance(old,(int,float)) and not isinstance(old,bool):
+        adj=context.get('adjustment')
+        if isinstance(adj,(int,float)) and not isinstance(adj,bool):
+            score=max(0,min(100,old+max(-20,min(0,adj))))
+        item['news_score']=score
+        if score<70:
+            item['analysis_signal']='AVVAKTA'
+            item['importance']='Medel' if score>=50 else 'Låg'
+            if score!=old:
+                item['potential_label']='Historiskt justerad – följ kursreaktion' if score>=50 else 'Begränsad identifierad betydelse'
+    context=dict(context,version='4.3',status='aktivt underlag' if context.get('adjustment') is not None else 'otillräckligt historiskt underlag',
+                 candidate_score=score, applied_adjustment=score-old if isinstance(score,(int,float)) and isinstance(old,(int,float)) else None)
+    item.update(analysis_version='4.3',market_context=context,
+                ai_status='Regelbaserad analys 4.3 – utan betald AI')
+
+
 def attach_context(items, state, config, cache=None):
     cache=load_cache() if cache is None else cache
     history=archive_events(state,cache.get('events',[]))
     tickers={c['name']:c.get('ticker','').replace(' ','-')+'.ST' for c in config['companies']}
     for item in items:
-        item['market_context']=evaluate_context(item,tickers.get(item['company'],''),history,cache)
+        if item.get('analysis_version')=='4.3':
+            continue
+        prepare_v43(item)
+        context=evaluate_context(item,tickers.get(item['company'],''),history,cache)
+        apply_v43(item,context)

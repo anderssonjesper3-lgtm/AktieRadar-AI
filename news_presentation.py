@@ -81,7 +81,7 @@ def format_alert(item,observation=None,*,pre_alert=False):
            '',v['title']]
     research=v['market_context'].get('research') or {}
     if research:
-        lines+=['4.3 TEST: '+short(research.get('novelty'),100)]
+        lines+=[('4.3: ' if v['market_context'].get('version')=='4.3' else '4.3 TEST: ')+short(research.get('novelty'),100)]
         expectation=research.get('expectation',{})
         if 'volume_5d_ratio' in expectation:
             lines+=[f"Före nyheten: {expectation['label']} · volym 1d {expectation['volume_1d_ratio']:.1f}× / 5d {expectation['volume_5d_ratio']:.1f}× normal"]
@@ -105,7 +105,7 @@ def format_alert(item,observation=None,*,pre_alert=False):
         lines+=['',f"Nyhetsgrund: {item['base_news_score']}/100 · Kommersiell trigger: +{item['catalyst_bonus']} (ej momentum)"]
     context=v['market_context']
     if context:
-        lines+=['','HISTORISK KONTEXT (test, påverkar inte poängen)']
+        lines+=['','HISTORISK KONTEXT (aktiv 4.3)' if context.get('version')=='4.3' else 'HISTORISK KONTEXT (test, påverkar inte poängen)']
         returns=context.get('returns',{})
         if returns:
             lines+=['Stängningskurser t.o.m. '+context['price_asof']+': '+ ' · '.join(f"{n}d {returns[n]:+.1f} %" for n in ('1','5','20') if n in returns)]
@@ -114,7 +114,7 @@ def format_alert(item,observation=None,*,pre_alert=False):
         if context.get('similar_events'):
             lines+=['Tidigare: '+short(context['similar_events'][0]['title'],150)]
         if context.get('adjustment') is not None:
-            lines+=[f"Testjustering: {context['adjustment']:+d} (ej aktiv)"]
+            lines+=[f"Poängjustering 4.3: {context['applied_adjustment']:+g}" if context.get('version')=='4.3' and context.get('applied_adjustment') is not None else f"Testjustering: {context['adjustment']:+d} (ej aktiv)"]
         lines+=['Förväntningar är en hypotes, inte verifierad konsensus.']
     if pre_alert:
         lines+=['','Förhandsnotis: kursreaktion ännu inte bekräftad. En separat momentum- eller stark nyhetsnotis kan följa.']

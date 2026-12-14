@@ -97,7 +97,7 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                     group = dict(item, variants=group['variants'], variant_count=group['variant_count'])
                 group['id'] = key
                 # The scan timestamp may move; first_seen remains the original discovery.
-                group['first_detected_at'] = entry['first_seen']
+                group['first_detected_at'] = entry['item'].get('first_detected_at') or entry['first_seen']
                 group['event_key'] = news_event_key(group)
                 item.update(group)
                 alerts = [e['directional_alert_sent'] for _,e in compatible if e.get('directional_alert_sent')]
@@ -119,7 +119,7 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 continue
         key = item['id']
         if key not in state:
-            item['first_detected_at'] = now.isoformat()
+            item['first_detected_at'] = item.get('detected_at') or now.isoformat()
             state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}}
         elif not state[key].get('superseded_by') and item.get('news_score') is not None:
             state[key]['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))

@@ -56,3 +56,58 @@ class MarketContextTests(unittest.TestCase):
         self.assertIsNone(c['adjustment'])
         self.assertEqual(c['returns'],{})
         self.assertIsNone(ratio(dict(amount=1,currency='USD'),dict(totalRevenue=100,financialCurrency='SEK'),'totalRevenue','financialCurrency'))
+
+
+class ActiveV43Tests(unittest.TestCase):
+    def flat(self, sv):
+        title = ('Flat Capitals portföljbolag Defensor ingår strategiskt partnerskap med Nordan AI' if sv
+                 else 'Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI')
+        body = ('Defensor har tecknat ett femårigt licensavtal för Nordan AI:s AI-plattform. Defensor har även avtalat om att förvärva en minoritetspost i Nordan AI.' if sv
+                else 'Defensor has signed a five-year licensing agreement for Nordan AI’s AI platform. Defensor has also agreed to acquire a minority stake in Nordan AI.')
+        return dict(company='Flat Capital', title=title, id='sv' if sv else 'en',
+                    url='https://mfn.se/a/flatcapital/'+('sv' if sv else 'en'),
+                    published='2026-12-14T07:00:00+00:00', publication_precision='exact',
+                    article_text=title+' '+body, article_status='ok', decision_basis='Hämtad artikeltext',
+                    news_score=None if sv else 50, direction='Oklar' if sv else 'Positiv',
+                    news_type='Ej klassificerad' if sv else 'Samarbete', analysis_version='4.2',
+                    confidence='Låg' if sv else 'Medel', analysis_signal='AVVAKTA')
+
+    def test_flat_bilingual_early_alert(self):
+        from market_context import attach_context
+        from news_monitor import yellow_candidate
+        a,b=self.flat(True),self.flat(False)
+        self.assertTrue(same_news_event(a,b))
+        self.assertFalse(same_news_event(a,dict(b,title=b['title'].replace('Nordan AI','Other AI'))))
+        self.assertEqual(len(deduplicate_news([a,b])),1)
+        for i in (a,b):
+            attach_context([i],{}, {'companies':[]}, cache={})
+            self.assertEqual(i['analysis_version'],'4.3')
+            self.assertEqual(i['news_score'],65)
+            self.assertEqual(i['analysis_signal'],'AVVAKTA')
+            self.assertTrue(yellow_candidate(i,{'first_seen':'2026-12-14T07:02:00+00:00'},
+                          datetime(2026,12,14,7,3,tzinfo=timezone.utc),set()))
+            attach_context([i],{}, {'companies':[]}, cache={})
+            self.assertEqual(i['news_score'],65)
+
+    def test_ordinary_or_unverified_partner_not_promoted(self):
+        from market_context import attach_context
+        for changes in ({'article_text':'A strategic partnership is announced.'},
+                        {'article_status':'error'}, {'decision_basis':'Rubrik / begränsad text'},
+                        {'article_text':self.flat(False)['article_text']+' The deal is non-binding.'}):
+            i=dict(self.flat(False),**changes)
+            attach_context([i],{}, {'companies':[]}, cache={})
+            self.assertEqual(i['news_score'],50)
+
+    def test_context_controls_signal_without_momentum(self):
+        from market_context import prepare_v43, apply_v43
+        i=dict(self.flat(False),news_type='Order',news_score=71,analysis_signal='VAKTA')
+        prepare_v43(i)
+        apply_v43(i,{'adjustment':-8})
+        self.assertEqual(i['news_score'],63)
+        self.assertEqual(i['analysis_signal'],'AVVAKTA')
+        self.assertEqual(i['v42_news_score'],71)
+        self.assertEqual(i['market_context']['applied_adjustment'],-8)
+        apply_v43(i,{'adjustment':-8})
+        self.assertEqual(i['news_score'],63)
+        apply_v43(i,{'adjustment':None})
+        self.assertEqual(i['news_score'],71)

@@ -111,3 +111,11 @@ class ActiveV43Tests(unittest.TestCase):
         self.assertEqual(i['news_score'],63)
         apply_v43(i,{'adjustment':None})
         self.assertEqual(i['news_score'],71)
+
+
+    def test_linjemontage_bilingual_duration_headlines(self):
+        a=dict(self.flat(True),company='Linjemontage',title='Linjemontage vinner en order om cirka 132 MSEK över ett och ett halvt år från Ellevio')
+        b=dict(self.flat(False),company='Linjemontage',title='Linjemontage wins an order worth approximately SEK 132 million over one and a half years from Ellevio')
+        self.assertTrue(same_news_event(a,b))
+        self.assertFalse(same_news_event(a,dict(b,title=b['title'].replace('132','133'))))
+        self.assertFalse(same_news_event(a,dict(b,title=b['title'].replace('Ellevio','Other'))))

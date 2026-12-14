@@ -1,241 +1,4 @@
 {
-  "NEWS:b954786e73f4e40217951bdc": {
-    "first_seen": "2026-12-07T08:32:06.824189+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "ORDER/AVTAL – GRANSKA",
-      "company": "Fram Skandinavien",
-      "title": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB",
-      "description": "",
-      "url": "https://mfn.se/a/fram-skandinavien/fram-skandinavien-terminates-liquidity-guarantee-agreement-with-pareto-securities-ab",
-      "published": "2026-12-07 08:30:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:b954786e73f4e40217951bdc",
-      "detected_at": "2026-12-07T12:56:39.290629+00:00",
-      "variants": [
-        {
-          "id": "NEWS:b954786e73f4e40217951bdc",
-          "title": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB",
-          "url": "https://mfn.se/a/fram-skandinavien/fram-skandinavien-terminates-liquidity-guarantee-agreement-with-pareto-securities-ab",
-          "published": "2026-12-07 08:30:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:53be15936b0d411485dbb16f0d4cfc8f",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
-      "article_status": "ok",
-      "article_text": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB 2026-12-07 09:30:00 Fram Skandinavien AB (\"Fram\" or the \"Company\") today announces that the Company has terminated the liquidity guarantee agreement with Pareto Securities AB (\"Pareto\"). The service will continue until 31 January 2027. The liquidity guarantee was to improve trading liquidity in the Company's share and reduce its volatility. The board now considers the share's liquidity sufficiently strong that a guarantee is no longer as necessary. Should the bid-ask spread widen significantly after the notice period, the board will reassess the need for a liquidity provider. Fram gave Pareto notice of termination today, and the agreement will end on 2027-01-31. For further information, please contact Christopher Beselin, Chairman & IR Phone: + 84-34-71273 14 Email: christopher.beselin@fram.asia Ngoc Sec, Group Finance Director Phone: + 84-98-7885617 Email: ngoc.sec@fram.asia Per Rundblom, CEO Phone: + 46-708445900 Email: per.rundblom@fram.asia Certified Adviser Svensk Kapitalmarknadsgranskning AB (SKMG),  https://www.skmg.se About Fram Skandinavien AB (publ) Fram Skandinavien AB (publ) is a listed investment company focused on businesses & assets with economics that are fundamentally robust and enduring. The board and management have long track records of company building and investments, both in emerging and developed markets. The collective experiences span both global and regional leaders such as Cevian Capital, Endurance Capital, Boston Consulting Group, Ericsson and Lazada. Attachments Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Fram Skandinavien terminates liquidity guarantee agreement with Pareto Securities AB",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 1696,
-      "company_profile": {
-        "totalRevenue": 6526000,
-        "marketCap": 7663965,
-        "operatingMargins": -0.99402,
-        "totalCash": 2555000,
-        "totalDebt": 9514000,
-        "industry": "Information Technology Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Fram Skandinavien AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/FRAM-B.ST/",
-        "symbol": "FRAM-B.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
-      "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T08:52:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T09:07:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T09:22:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T09:37:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T09:52:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:4138ce05c879084e0d138b4b": {
-    "first_seen": "2026-12-07T08:32:06.824189+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Adtraction",
-      "title": "Adtraction: Genomgång investeringscase",
-      "description": "",
-      "url": "https://mfn.se/a/kalqyl/adtraction-genomgang-investeringscase",
-      "published": "2026-12-07 08:30:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:4138ce05c879084e0d138b4b",
-      "detected_at": "2026-12-07T12:56:39.295470+00:00",
-      "variants": [
-        {
-          "id": "NEWS:4138ce05c879084e0d138b4b",
-          "title": "Adtraction: Genomgång investeringscase",
-          "url": "https://mfn.se/a/kalqyl/adtraction-genomgang-investeringscase",
-          "published": "2026-12-07 08:30:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:3589359db199abf573b4364d1291c274",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Analyskommentar från tredje part, inte ett nytt bolagsbesked.",
-      "risk": "Underliggande analys kan vara uppdragsfinansierad eller avse redan känd information.",
-      "article_status": "ok",
-      "article_text": "Adtraction: Genomgång investeringscase 2026-12-07 09:30:00 Vi har gått igenom investeringscaset i Adtraction. I videon presenterar vi bolaget, ett affiliate-nätverk som kopplar ihop annonsörer med partners som genererar försäljning, och hur affärsmodellen fungerar där bolaget får betalt först när något händer. Vidare lyfter vi huvudpunkterna i vårt investeringscase: en accelererande tillväxt inom e-handel, en finansvertikal på väg tillbaka, fler ben att stå på efter förvärvet av Affiliate Future och den operationella hävstången när bruttoresultatet växer. Vi går också igenom hur bolaget har anpassat sig till nya spelregler kring spårning, AI som både hot och möjlighet samt den starka kassan och förvärvsoptionen. Avslutningsvis går vi igenom vad vi bevakar framåt och vårt motiverade värde i huvudscenariot. Se hela genomgången här! För mer information, vänligen kontakta: Mattias Folkesson, vd (mattias.folkesson@fairvalue.se) Erik Lundberg , analytiker (erik.lundberg@kalqyl.se) Gustav Gabinus , analytiker (gustav@kalqyl.se) Pontus Fredriksson , analytiker (pontus@kalqyl.se) Adam Sommensjö, analytiker (adam@kalqyl.se) Alvin Hägg , analytiker (alvin@kalqyl.se) Om Kalqyl Kalqyl är ett nytänkande analysbolag med en snabbväxande plattform och en unik räckvidd bland nordiska investerare. Med djup expertis och fokus på kvalitativt innehåll levererar vi analyser och intervjuer som engagerar och skapar värde. Bifogade filer Adtraction: Genomgång investeringscase Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Extern analysnotis. Ingen ny bolagshändelse verifierad.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 1484,
-      "company_profile": {
-        "totalRevenue": 1340000896,
-        "marketCap": 684214336,
-        "operatingMargins": 0.00074,
-        "totalCash": 135132000,
-        "totalDebt": 0,
-        "industry": "Advertising Agencies",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Adtraction Group AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ADTR.ST/",
-        "symbol": "ADTR.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "economic_evidence": [],
-      "news_type": "Extern analys",
-      "news_score": 20,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Extern analysnotis. Ingen ny bolagshändelse verifierad."
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T08:52:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T09:07:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T08:27:18.806830+00:00",
-        "target_at": "2026-12-07T09:22:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-07T10:35:00+01:00",
-        "age_minutes": 2.1,
-        "close": 41.599998474121094,
-        "interval_minutes": 5,
-        "change_pct": 1.46,
-        "relative_volume": 0.0,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-07T09:37:14.085182+00:00",
-        "target_at": "2026-12-07T09:37:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-07T10:45:00+01:00",
-        "age_minutes": 7.1,
-        "close": 41.599998474121094,
-        "interval_minutes": 15,
-        "change_pct": 1.46,
-        "relative_volume": 0.0,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-07T09:52:08.495044+00:00",
-        "target_at": "2026-12-07T09:52:06.824189+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:a75bca69625088ab3e9ee69e": {
     "first_seen": "2026-12-07T08:47:02.616431+00:00",
     "item": {
@@ -50742,7 +50505,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T08:26:45.805924+00:00",
+      "detected_at": "2026-12-14T08:31:45.964818+00:00",
       "variants": [
         {
           "id": "TED:90c1dbe33c829b224b00bbcd",
@@ -50770,7 +50533,7 @@
       "article_chars": 320,
       "company_profile": {
         "totalRevenue": 17322000384,
-        "marketCap": 17527732224,
+        "marketCap": 17577811968,
         "operatingMargins": 0.0885,
         "totalCash": 17000000,
         "totalDebt": 13838000128,
@@ -50901,7 +50664,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T08:26:45.805939+00:00",
+      "detected_at": "2026-12-14T08:31:45.964835+00:00",
       "variants": [
         {
           "id": "TED:8874aca13e77aed8c4687591",
@@ -52463,7 +52226,7 @@
       "published": "2026-12-14 06:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a3f5961de8e32826f1a2845f",
-      "detected_at": "2026-12-14T08:26:38.036153+00:00",
+      "detected_at": "2026-12-14T08:31:34.054649+00:00",
       "variants": [
         {
           "id": "NEWS:a3f5961de8e32826f1a2845f",
@@ -52665,7 +52428,7 @@
       "published": "2026-12-14 06:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a2346f28f047ee591dc0bc23",
-      "detected_at": "2026-12-14T08:26:37.769820+00:00",
+      "detected_at": "2026-12-14T08:31:34.176258+00:00",
       "variants": [
         {
           "id": "NEWS:a2346f28f047ee591dc0bc23",
@@ -53265,7 +53028,7 @@
       "published": "2026-12-14 06:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e541c81da9f1dec42497c2ee",
-      "detected_at": "2026-12-14T08:26:38.819476+00:00",
+      "detected_at": "2026-12-14T08:31:34.925478+00:00",
       "variants": [
         {
           "id": "NEWS:e541c81da9f1dec42497c2ee",
@@ -53294,7 +53057,7 @@
       "article_chars": 2885,
       "company_profile": {
         "totalRevenue": 2600000,
-        "marketCap": 1139402880,
+        "marketCap": 1130466432,
         "operatingMargins": -12.807691,
         "totalCash": 265100000,
         "totalDebt": 1600000,
@@ -53464,7 +53227,7 @@
       "published": "2026-12-14 06:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:32bb4003ec9ed34706c40c56",
-      "detected_at": "2026-12-14T08:26:38.828078+00:00",
+      "detected_at": "2026-12-14T08:31:34.931806+00:00",
       "variants": [
         {
           "id": "NEWS:32bb4003ec9ed34706c40c56",
@@ -53493,7 +53256,7 @@
       "article_chars": 2843,
       "company_profile": {
         "totalRevenue": 2600000,
-        "marketCap": 1139402880,
+        "marketCap": 1130466432,
         "operatingMargins": -12.807691,
         "totalCash": 265100000,
         "totalDebt": 1600000,
@@ -53665,7 +53428,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:86f7477de68ac05375f83642",
-      "detected_at": "2026-12-14T08:26:38.626007+00:00",
+      "detected_at": "2026-12-14T08:31:34.800562+00:00",
       "variants": [
         {
           "id": "NEWS:86f7477de68ac05375f83642",
@@ -53697,7 +53460,7 @@
       "article_chars": 3329,
       "company_profile": {
         "totalRevenue": 103500000,
-        "marketCap": 681545280,
+        "marketCap": 679819840,
         "operatingMargins": -1.78924,
         "totalCash": 116837000,
         "totalDebt": 140416000,
@@ -53874,7 +53637,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1b0876e85cbf7e63a78bd3f1",
-      "detected_at": "2026-12-14T08:26:38.634829+00:00",
+      "detected_at": "2026-12-14T08:31:34.807287+00:00",
       "variants": [
         {
           "id": "NEWS:1b0876e85cbf7e63a78bd3f1",
@@ -53903,7 +53666,7 @@
       "article_chars": 3237,
       "company_profile": {
         "totalRevenue": 103500000,
-        "marketCap": 681545280,
+        "marketCap": 679819840,
         "operatingMargins": -1.78924,
         "totalCash": 116837000,
         "totalDebt": 140416000,
@@ -54079,7 +53842,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:610898b0d9278d074b9de697",
-      "detected_at": "2026-12-14T08:26:38.643819+00:00",
+      "detected_at": "2026-12-14T08:31:34.814207+00:00",
       "variants": [
         {
           "id": "NEWS:610898b0d9278d074b9de697",
@@ -54268,7 +54031,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1eece71391a7335ded541bb1",
-      "detected_at": "2026-12-14T08:26:38.652831+00:00",
+      "detected_at": "2026-12-14T08:31:34.821149+00:00",
       "variants": [
         {
           "id": "NEWS:1eece71391a7335ded541bb1",
@@ -54472,7 +54235,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0fe478b673bb38d6e77366d7",
-      "detected_at": "2026-12-14T08:26:38.659864+00:00",
+      "detected_at": "2026-12-14T08:31:34.826452+00:00",
       "variants": [
         {
           "id": "NEWS:0fe478b673bb38d6e77366d7",
@@ -54499,7 +54262,7 @@
       "article_chars": 2134,
       "company_profile": {
         "totalRevenue": -5298217984,
-        "marketCap": 5439062016,
+        "marketCap": 5404196352,
         "operatingMargins": 1.00476,
         "totalCash": 226050000,
         "totalDebt": 497820000,
@@ -54759,7 +54522,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2cc14feeb73ee73daa5f16ea",
-      "detected_at": "2026-12-14T08:26:38.669222+00:00",
+      "detected_at": "2026-12-14T08:31:34.833645+00:00",
       "variants": [
         {
           "id": "NEWS:2cc14feeb73ee73daa5f16ea",
@@ -54786,7 +54549,7 @@
       "article_chars": 2036,
       "company_profile": {
         "totalRevenue": -5298217984,
-        "marketCap": 5439062016,
+        "marketCap": 5404196352,
         "operatingMargins": 1.00476,
         "totalCash": 226050000,
         "totalDebt": 497820000,
@@ -54952,7 +54715,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7fc061ba1e6966a1f8fbf428",
-      "detected_at": "2026-12-14T08:26:38.709557+00:00",
+      "detected_at": "2026-12-14T08:31:34.864405+00:00",
       "variants": [
         {
           "id": "NEWS:7fc061ba1e6966a1f8fbf428",
@@ -54979,7 +54742,7 @@
       "article_chars": 2068,
       "company_profile": {
         "totalRevenue": 6526000,
-        "marketCap": 7157854,
+        "marketCap": 7230156,
         "operatingMargins": -0.99402,
         "totalCash": 2555000,
         "totalDebt": 9514000,
@@ -55120,7 +54883,7 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T08:27:12.507928+00:00",
+        "checked_at": "2026-12-14T08:32:08.976182+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55139,7 +54902,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:649ee39091a993b1c7c421cf",
-      "detected_at": "2026-12-14T08:26:38.730199+00:00",
+      "detected_at": "2026-12-14T08:31:34.880260+00:00",
       "variants": [
         {
           "id": "NEWS:649ee39091a993b1c7c421cf",
@@ -55171,7 +54934,7 @@
       "article_chars": 1783,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10150585344,
+        "marketCap": 10139044864,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -55342,7 +55105,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:96ceb7bf09f78c19f380a8a0",
-      "detected_at": "2026-12-14T08:26:38.738386+00:00",
+      "detected_at": "2026-12-14T08:31:34.886440+00:00",
       "variants": [
         {
           "id": "NEWS:96ceb7bf09f78c19f380a8a0",
@@ -55374,7 +55137,7 @@
       "article_chars": 1860,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10150585344,
+        "marketCap": 10139044864,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -55545,7 +55308,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4462c70a2543bbd82857ec39",
-      "detected_at": "2026-12-14T08:26:38.769349+00:00",
+      "detected_at": "2026-12-14T08:31:34.901855+00:00",
       "variants": [
         {
           "id": "NEWS:4462c70a2543bbd82857ec39",
@@ -55737,7 +55500,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:16f3a3b0d4325e08604774a6",
-      "detected_at": "2026-12-14T08:26:37.964582+00:00",
+      "detected_at": "2026-12-14T08:31:33.994948+00:00",
       "variants": [
         {
           "id": "NEWS:16f3a3b0d4325e08604774a6",
@@ -55940,7 +55703,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:615d0dd5eab6b99d8e6fb217",
-      "detected_at": "2026-12-14T08:26:37.982094+00:00",
+      "detected_at": "2026-12-14T08:31:34.007534+00:00",
       "variants": [
         {
           "id": "NEWS:615d0dd5eab6b99d8e6fb217",
@@ -56136,7 +55899,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:88174ba0eec7d53a4c8bf54c",
-      "detected_at": "2026-12-14T08:26:38.274109+00:00",
+      "detected_at": "2026-12-14T08:31:34.312999+00:00",
       "variants": [
         {
           "id": "NEWS:88174ba0eec7d53a4c8bf54c",
@@ -56341,7 +56104,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5f75598398439099e9e56c37",
-      "detected_at": "2026-12-14T08:26:38.298705+00:00",
+      "detected_at": "2026-12-14T08:31:34.331862+00:00",
       "variants": [
         {
           "id": "NEWS:5f75598398439099e9e56c37",
@@ -56539,7 +56302,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d2fc16d4b16824518ce35276",
-      "detected_at": "2026-12-14T08:26:38.601939+00:00",
+      "detected_at": "2026-12-14T08:31:34.782458+00:00",
       "variants": [
         {
           "id": "NEWS:d2fc16d4b16824518ce35276",
@@ -56566,7 +56329,7 @@
       "article_chars": 2680,
       "company_profile": {
         "totalRevenue": 49399708,
-        "marketCap": 445422560,
+        "marketCap": 441473792,
         "operatingMargins": -0.63003,
         "totalCash": 36280000,
         "totalDebt": 0,
@@ -56736,7 +56499,7 @@
       "published": "2026-12-14 07:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d87d837df88c41bc2468687b",
-      "detected_at": "2026-12-14T08:26:38.578080+00:00",
+      "detected_at": "2026-12-14T08:31:34.764293+00:00",
       "variants": [
         {
           "id": "NEWS:d87d837df88c41bc2468687b",
@@ -56768,7 +56531,7 @@
       "article_chars": 3637,
       "company_profile": {
         "totalRevenue": 50237000,
-        "marketCap": 4424754,
+        "marketCap": 4252681,
         "operatingMargins": -1.09362,
         "totalCash": 1331000,
         "totalDebt": 1459000,
@@ -56938,7 +56701,7 @@
       "published": "2026-12-14 07:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7077bf19f28facfc10257d5b",
-      "detected_at": "2026-12-14T08:26:38.587449+00:00",
+      "detected_at": "2026-12-14T08:31:34.771377+00:00",
       "variants": [
         {
           "id": "NEWS:7077bf19f28facfc10257d5b",
@@ -56970,7 +56733,7 @@
       "article_chars": 4031,
       "company_profile": {
         "totalRevenue": 50237000,
-        "marketCap": 4424754,
+        "marketCap": 4252681,
         "operatingMargins": -1.09362,
         "totalCash": 1331000,
         "totalDebt": 1459000,
@@ -57142,7 +56905,7 @@
       "published": "2026-12-14 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:daacf3d31f272194b5d82d6e",
-      "detected_at": "2026-12-14T08:26:38.538452+00:00",
+      "detected_at": "2026-12-14T08:31:34.735454+00:00",
       "variants": [
         {
           "id": "NEWS:daacf3d31f272194b5d82d6e",
@@ -57317,7 +57080,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T08:27:12.507928+00:00",
+        "checked_at": "2026-12-14T08:32:08.976182+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57336,7 +57099,7 @@
       "published": "2026-12-14 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cfa2fc2a080f827b02d5a9f2",
-      "detected_at": "2026-12-14T08:26:38.547496+00:00",
+      "detected_at": "2026-12-14T08:31:34.742052+00:00",
       "variants": [
         {
           "id": "NEWS:cfa2fc2a080f827b02d5a9f2",
@@ -57503,7 +57266,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T08:27:12.507928+00:00",
+        "checked_at": "2026-12-14T08:32:08.976182+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57522,7 +57285,7 @@
       "published": "2026-12-14 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4cc45386d787ca725ac8710e",
-      "detected_at": "2026-12-14T08:26:38.565665+00:00",
+      "detected_at": "2026-12-14T08:31:34.755119+00:00",
       "variants": [
         {
           "id": "NEWS:4cc45386d787ca725ac8710e",
@@ -57554,7 +57317,7 @@
       "article_chars": 3739,
       "company_profile": {
         "totalRevenue": 178103008,
-        "marketCap": 4509850112,
+        "marketCap": 4489163264,
         "operatingMargins": 0.1309,
         "totalCash": 40892000,
         "totalDebt": 7781000,
@@ -57730,7 +57493,7 @@
       "published": "2026-12-14 07:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4326da04a8671e5958cc12c4",
-      "detected_at": "2026-12-14T08:26:37.949993+00:00",
+      "detected_at": "2026-12-14T08:31:33.984494+00:00",
       "variants": [
         {
           "id": "NEWS:4326da04a8671e5958cc12c4",
@@ -57757,7 +57520,7 @@
       "article_chars": 7101,
       "company_profile": {
         "totalRevenue": -735000,
-        "marketCap": 117050232,
+        "marketCap": 112194816,
         "operatingMargins": 40.58231,
         "totalCash": 29937000,
         "totalDebt": 0,
@@ -57926,7 +57689,7 @@
       "published": "2026-12-14 07:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3ad3ebaa5dd4eeb5bd739c5a",
-      "detected_at": "2026-12-14T08:26:38.219684+00:00",
+      "detected_at": "2026-12-14T08:31:34.286872+00:00",
       "variants": [
         {
           "id": "NEWS:3ad3ebaa5dd4eeb5bd739c5a",
@@ -57955,7 +57718,7 @@
       "article_chars": 6297,
       "company_profile": {
         "totalRevenue": -735000,
-        "marketCap": 117050232,
+        "marketCap": 112194816,
         "operatingMargins": 40.58231,
         "totalCash": 29937000,
         "totalDebt": 0,
@@ -58124,7 +57887,7 @@
       "published": "2026-12-14 08:20:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a3180fb68fab5a0030969f8f",
-      "detected_at": "2026-12-14T08:26:38.407904+00:00",
+      "detected_at": "2026-12-14T08:31:34.639437+00:00",
       "variants": [
         {
           "id": "NEWS:a3180fb68fab5a0030969f8f",
@@ -58153,7 +57916,7 @@
       "article_chars": 4345,
       "company_profile": {
         "totalRevenue": 5673000,
-        "marketCap": 8008057,
+        "marketCap": 7959816,
         "operatingMargins": -3.44368,
         "totalCash": 1155000,
         "totalDebt": 12198000,

@@ -112,6 +112,12 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 pre_snapshots = [e['pre_alert_snapshot'] for _,e in compatible if e.get('pre_alert_snapshot',{}).get('sent_at')]
                 if pre_snapshots:
                     entry['pre_alert_snapshot'] = min(pre_snapshots,key=lambda x:stamp(x['sent_at']))
+                updates = [e['momentum_update_sent'] for _,e in compatible if e.get('momentum_update_sent')]
+                if updates:
+                    entry['momentum_update_sent'] = min(updates,key=stamp)
+                update_snapshots = [e['momentum_update_snapshot'] for _,e in compatible if e.get('momentum_update_snapshot',{}).get('sent_at')]
+                if update_snapshots:
+                    entry['momentum_update_snapshot'] = min(update_snapshots,key=lambda x:stamp(x['sent_at']))
                 for other_key, other in compatible:
                     if other_key != key:
                         other['superseded_by'] = key

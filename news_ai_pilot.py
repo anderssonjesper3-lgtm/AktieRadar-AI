@@ -182,6 +182,7 @@ def _event_tokens(item, title_override=None):
         title=re.sub(r'^'+re.escape(company)+r"(?:[’']s|s)?(?=\s)",company,title)
     rules = [
         (r'\b(?:portföljbolag|portfolio company)\b', ' portfoliocompany '),
+        (r'\b(?:över ett och ett halvt år|over one and a half years)\b', ' 1.5 year '),
         (r'\b(?:ingår|enters into)\b', ' enter '),
         (r'\b(?:strategiskt partnerskap|strategic partnership)\b', ' strategicpartnership '),
         (r'\b(?:betydande|significant)\b', ' significant '),

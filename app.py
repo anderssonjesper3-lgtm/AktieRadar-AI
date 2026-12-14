@@ -157,10 +157,13 @@ active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now
 strong = [i for i in active if (i.get('news_score') or 0) >= 70 and
           ((i.get('direction') == 'Positiv' and i.get('analysis_signal') == 'VAKTA') or
            (i.get('direction') == 'Negativ' and i.get('analysis_signal') == 'BEAR – VAKTA'))]
-hidden_count = len(active) - len(strong)
+# News-first notifications are prioritized too; keep other low scores hidden.
+prioritized = [i for i in active if i in strong or
+               stored.get(i['id'],{}).get('pre_alert_snapshot',{}).get('policy')=='news-first-v43']
+hidden_count = len(active) - len(prioritized)
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
-    active = strong
+    active = prioritized
     st.caption(f'{hidden_count} övriga nyheter dolda.')
 result = dict(result,items=active)
 config = load_config()
@@ -365,6 +368,11 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 st.text(sent['text'])
         elif entry.get('directional_alert_sent'):
             st.caption('Telegram bekräftat '+local_time(entry['directional_alert_sent'])+' · Äldre notis utan sparad meddelandetext.')
+        update = entry.get('momentum_update_snapshot') or {}
+        if update.get('text'):
+            with st.expander('📊 Telegram – momentumuppföljning'):
+                st.caption('Bekräftat av Telegram: '+local_time(update.get('sent_at')))
+                st.text(update['text'])
         observations = entry.get('observations',{})
         if not observations:
             st.write('Väntar på schemalagd kurskontroll.')

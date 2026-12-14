@@ -67,11 +67,13 @@ def decision_view(item):
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
         novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
-def format_alert(item,observation=None,*,pre_alert=False):
+def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     v=decision_view(item)
     side=v['side']
     emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
     mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
+    if followup:
+        emoji,mode='📊','MOMENTUM UPPFÖLJNING'
     if pre_alert:
         emoji,mode='🟡','FÖRHANDSVAKTA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
@@ -117,7 +119,9 @@ def format_alert(item,observation=None,*,pre_alert=False):
             lines+=[f"Poängjustering 4.3: {context['applied_adjustment']:+g}" if context.get('version')=='4.3' and context.get('applied_adjustment') is not None else f"Testjustering: {context['adjustment']:+d} (ej aktiv)"]
         lines+=['Förväntningar är en hypotes, inte verifierad konsensus.']
     if pre_alert:
-        lines+=['','Förhandsnotis: kursreaktion ännu inte bekräftad. En separat momentum- eller stark nyhetsnotis kan följa.']
+        lines+=['','Direkt nyhetsnotis: momentum krävs inte. Bedöm kurs, spread och orderdjup. En separat uppföljning kan följa.']
+    if followup:
+        lines+=['','Uppföljning av tidigare nyhetsnotis – inte en ny köpsignal. Kursrörelsen kan redan ha skett.']
     if observation is not None:
         lines+=['',f"Kursreaktion: {observation['change_pct']:+.2f} % · Volym: {observation['relative_volume']:.2f}×",
                 'Stapelslut: '+local_time(observation.get('bar_end'))+' · Fördröjd kursdata']
@@ -129,10 +133,10 @@ def format_alert(item,observation=None,*,pre_alert=False):
         message=message[:3000].rstrip()+'…'+tail
     return message
 
-def momentum_candidate(item, observations, now):
+def momentum_candidate(item, observations, now, *, allow_strong=False):
     score=item.get('news_score')
     side=direction_label(item)
-    if not number(score) or not 50<=score<70 or side not in ('BULL','BEAR'):
+    if not number(score) or not (50<=score<=100 if allow_strong else 50<=score<70) or side not in ('BULL','BEAR'):
         return None
     valid=[]
     for o in observations.values():

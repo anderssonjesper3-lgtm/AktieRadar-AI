@@ -365,6 +365,11 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 st.text(sent['text'])
         elif entry.get('directional_alert_sent'):
             st.caption('Telegram bekräftat '+local_time(entry['directional_alert_sent'])+' · Äldre notis utan sparad meddelandetext.')
+        update = entry.get('momentum_update_snapshot') or {}
+        if update.get('text'):
+            with st.expander('📊 Telegram – momentumuppföljning'):
+                st.caption('Bekräftat av Telegram: '+local_time(update.get('sent_at')))
+                st.text(update['text'])
         observations = entry.get('observations',{})
         if not observations:
             st.write('Väntar på schemalagd kurskontroll.')

@@ -82,7 +82,7 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 # Preserve a complete Swedish analysis if a later English-only
                 # translation would replace it; keep the latest shadow context.
                 preferred = next((x for x in old_items if _swedish(x) and x.get('article_status')=='ok' and x.get('article_text')),None)
-                if preferred and not _swedish(item):
+                if preferred and not _swedish(item) and item.get('analysis_version')!='4.3':
                     group = dict(preferred, variants=group['variants'], variant_count=group['variant_count'],
                                  published=group['published'], publication_precision=group['publication_precision'])
                     if item.get('market_context'):
@@ -96,6 +96,8 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 elif not group.get('article_text') and item.get('news_score') is not None:
                     group = dict(item, variants=group['variants'], variant_count=group['variant_count'])
                 group['id'] = key
+                # The scan timestamp may move; first_seen remains the original discovery.
+                group['first_detected_at'] = entry['first_seen']
                 group['event_key'] = news_event_key(group)
                 item.update(group)
                 alerts = [e['directional_alert_sent'] for _,e in compatible if e.get('directional_alert_sent')]
@@ -117,6 +119,7 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 continue
         key = item['id']
         if key not in state:
+            item['first_detected_at'] = now.isoformat()
             state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}}
         elif not state[key].get('superseded_by') and item.get('news_score') is not None:
             state[key]['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))

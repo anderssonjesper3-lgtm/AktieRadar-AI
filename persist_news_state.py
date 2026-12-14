@@ -32,7 +32,8 @@ def merge_entry(local, remote):
                 observations[slot] = obs
     result['observations'] = observations
     for sent, snapshot in (('pre_alert_sent','pre_alert_snapshot'),
-                           ('directional_alert_sent','alert_snapshot')):
+                           ('directional_alert_sent','alert_snapshot'),
+                           ('momentum_update_sent','momentum_update_snapshot')):
         times = [e[sent] for e in (local,remote) if e.get(sent)]
         snaps = [e[snapshot] for e in (local,remote) if e.get(snapshot,{}).get('sent_at')]
         if times:

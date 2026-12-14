@@ -451,13 +451,52 @@ class YellowAlertTests(unittest.TestCase):
 
     def test_yellow_threshold_and_direction(self):
         from news_monitor import yellow_candidate
-        for score in (65,68,69):
+        for score in (60,64,65,68,69):
             for side in ('Positiv','Negativ'):
                 self.assertTrue(yellow_candidate(dict(self.item,news_score=score,direction=side),self.entry,self.now,set()))
-        for score in (None,0,49,50,52,55,64,70,90):
+        for score in (None,0,49,50,52,55,59,70,90):
             self.assertFalse(yellow_candidate(dict(self.item,news_score=score),self.entry,self.now,set()))
         for side in ('Blandad','Neutral','Osäker','Oklar'):
             self.assertFalse(yellow_candidate(dict(self.item,direction=side),self.entry,self.now,set()))
+
+    def test_news_first_concrete_low_scores(self):
+        from news_monitor import yellow_candidate
+        cases=[
+            ('Order','Biovica receives USD 155,000 order','Biovica received an order worth USD 155,000.',True),
+            ('Order','BlincVision får följdorder från etablerad aktör','Den nya ordern omfattar en systemleverans.',True),
+            ('Order','Heba tecknar avtal om lån','Bolaget har tecknat ett avtal om lån.',False),
+            ('Order','Bolaget erhåller order','A non-binding letter of intent was signed.',False),
+            ('Produktlansering','Fractal launches Torrent 2','Fractal today announces the release of Torrent 2.',True),
+            ('Produktlansering','FSport lanserar nytt verktyg','Bolaget lanserar i dag ett nytt verktyg.',True),
+            ('Produktlansering','BioGaia med planerad lansering 2027','Bolaget presenterar en produkt.',False),
+            ('Patent / immaterialrätt','Cinclus Pharma stärker patentskyddet','Patentverket har utfärdat ett förhandsbesked om godkännande.',True),
+            ('Samarbete','Bolaget ingår samarbete','Parterna diskuterar en framtida möjlighet.',False)]
+        for kind,title,body,expected in cases:
+            with self.subTest(title=title):
+                item=dict(self.item,news_type=kind,title=title,article_text=body,news_score=52)
+                self.assertEqual(yellow_candidate(item,self.entry,self.now,set()),expected)
+
+    def test_momentum_only_after_news_notification(self):
+        from datetime import timedelta
+        from news_monitor import momentum_update_candidate
+        from news_ai_pilot import news_event_key
+        from news_presentation import format_alert
+        now=self.now+timedelta(minutes=30)
+        obs=dict(status='OK',change_pct=3.0,relative_volume=2.0,reaction='Positiv reaktion',bar_end=(now-timedelta(minutes=2)).isoformat())
+        entry=dict(self.entry,observations={'20':obs})
+        self.assertIsNone(momentum_update_candidate(self.item,entry,now,set()))
+        entry['pre_alert_snapshot']=dict(sent_at=self.now.isoformat(),mode='FÖRHANDSVAKTA')
+        self.assertIsNone(momentum_update_candidate(self.item,entry,now,set()))
+        entry['pre_alert_snapshot']['policy']='news-first-v43'
+        self.assertEqual(momentum_update_candidate(self.item,entry,now,set()),obs)
+        self.assertEqual(momentum_update_candidate(dict(self.item,news_score=80),entry,now,set()),obs)
+        self.assertIsNone(momentum_update_candidate(self.item,entry,now,{'momentum-update:'+news_event_key(self.item)}))
+        self.assertIsNone(momentum_update_candidate(self.item,dict(entry,momentum_update_sent=now.isoformat()),now,set()))
+        before=dict(obs,bar_end=(self.now-timedelta(minutes=1)).isoformat())
+        self.assertIsNone(momentum_update_candidate(self.item,dict(entry,observations={'20':before}),now,set()))
+        message=format_alert(self.item,obs,followup=True)
+        self.assertTrue(message.startswith('📊 BULL – MOMENTUM UPPFÖLJNING'))
+        self.assertIn('inte en ny köpsignal',message)
 
     def test_no_stale_or_incomplete_alerts(self):
         from datetime import timedelta
@@ -561,6 +600,9 @@ class PersistenceTests(unittest.TestCase):
         merged=merge_followup({'a':entry},{'a':local},{'a':remote,'b':entry})
         self.assertEqual(merged['a']['pre_alert_snapshot']['text'],'yellow')
         self.assertEqual(merged['a']['alert_snapshot']['text'],'green')
+        local.update(momentum_update_sent=late,momentum_update_snapshot=dict(sent_at=late,text='update'))
+        merged=merge_followup({'a':entry},{'a':local},{'a':remote})
+        self.assertEqual(merged['a']['momentum_update_snapshot']['text'],'update')
         self.assertEqual(merged['a']['observations']['20']['status'],'OK')
         self.assertIn('35',merged['a']['observations'])
         self.assertIn('b',merged)

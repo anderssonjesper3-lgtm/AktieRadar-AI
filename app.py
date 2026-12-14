@@ -236,7 +236,7 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
         else:
             publication_label = publication.date().isoformat() + ' (exakt tid ej verifierad)'
         st.caption(f"Publicerad: {publication_label} · {item['direction']} · Betydelse: {item['importance']}")
-        is_v4 = item.get('analysis_version') in ('4.0', '4.1', '4.2')
+        is_v4 = item.get('analysis_version') in ('4.0', '4.1', '4.2', '4.3')
         if is_v4:
             st.write('**Bedömning:** ' + item.get('potential_label','AVVAKTA'))
             st.caption('Signal: '+signal_label+' · Tillförlitlighet: '+item.get('confidence','Ej bedömd'))
@@ -247,7 +247,7 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                     col.metric(label,value)
             context=view.get('market_context') or {}
             if context:
-                st.markdown('**Historisk kontext 4.3 (testläge)**')
+                st.markdown('**Historisk kontext 4.3 (aktiv)**' if context.get('version')=='4.3' else '**Historisk kontext 4.3 (testläge)**')
                 returns=context.get('returns',{})
                 if returns:
                     cols=st.columns(3)
@@ -259,7 +259,7 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
                 for note in context.get('notes',[]):st.write('• '+note)
                 for old in context.get('similar_events',[]):st.write(old['published'][:10]+' · '+old['title'])
                 if context.get('adjustment') is not None:
-                    st.caption(f"Experimentell justering: {context['adjustment']:+d} · Testpoäng: {context['candidate_score']} (styr inte Telegram).")
+                    st.caption(f"Aktiv justering: {context['applied_adjustment']:+g} · Slutpoäng: {context['candidate_score']}" if context.get('version')=='4.3' and context.get('applied_adjustment') is not None else f"Experimentell justering: {context['adjustment']:+d} · Testpoäng: {context['candidate_score']} (styr inte Telegram).")
                 research=context.get('research') or {}
                 if research:
                     st.write('**Överraskningsvärde (hypotes):** '+research['novelty'])

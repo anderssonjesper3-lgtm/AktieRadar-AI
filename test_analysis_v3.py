@@ -601,7 +601,7 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(merged['a']['pre_alert_snapshot']['text'],'yellow')
         self.assertEqual(merged['a']['alert_snapshot']['text'],'green')
         local.update(momentum_update_sent=late,momentum_update_snapshot=dict(sent_at=late,text='update'))
-        merged=merge_followup({'a':entry},{'a':local},{'a':remote})
+        merged=merge_followup({'a':entry},{'a':local},{'a':remote,'b':entry})
         self.assertEqual(merged['a']['momentum_update_snapshot']['text'],'update')
         self.assertEqual(merged['a']['observations']['20']['status'],'OK')
         self.assertIn('35',merged['a']['observations'])

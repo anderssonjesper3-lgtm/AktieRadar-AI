@@ -53313,7 +53313,7 @@
       "published": "2026-12-13 16:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e749b1bb40131953bc6a60d8",
-      "detected_at": "2026-12-14T06:26:37.068715+00:00",
+      "detected_at": "2026-12-14T06:30:18.571448+00:00",
       "variants": [
         {
           "id": "NEWS:e749b1bb40131953bc6a60d8",
@@ -53492,7 +53492,7 @@
       "published": "2026-12-13 16:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1b28cda4d35a28912cabbd9a",
-      "detected_at": "2026-12-14T06:26:37.077537+00:00",
+      "detected_at": "2026-12-14T06:30:18.578419+00:00",
       "variants": [
         {
           "id": "NEWS:1b28cda4d35a28912cabbd9a",
@@ -53682,7 +53682,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T06:26:46.110278+00:00",
+      "detected_at": "2026-12-14T06:30:22.472385+00:00",
       "variants": [
         {
           "id": "TED:90c1dbe33c829b224b00bbcd",
@@ -53825,7 +53825,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T06:26:46.110295+00:00",
+      "detected_at": "2026-12-14T06:30:22.472403+00:00",
       "variants": [
         {
           "id": "TED:8874aca13e77aed8c4687591",
@@ -53957,7 +53957,7 @@
       "published": "2026-12-14 05:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2512ae7209d3b88ba4ed2d35",
-      "detected_at": "2026-12-14T06:26:37.042329+00:00",
+      "detected_at": "2026-12-14T06:30:18.550798+00:00",
       "variants": [
         {
           "id": "NEWS:2512ae7209d3b88ba4ed2d35",
@@ -54133,7 +54133,7 @@
       "published": "2026-12-14 06:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a1bcd8c62591a069e032f245",
-      "detected_at": "2026-12-14T06:26:37.009729+00:00",
+      "detected_at": "2026-12-14T06:30:18.523841+00:00",
       "variants": [
         {
           "id": "NEWS:a1bcd8c62591a069e032f245",
@@ -54321,7 +54321,7 @@
       "published": "2026-12-14 06:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ae9d880d34c03add90338309",
-      "detected_at": "2026-12-14T06:26:37.019512+00:00",
+      "detected_at": "2026-12-14T06:30:18.531999+00:00",
       "variants": [
         {
           "id": "NEWS:ae9d880d34c03add90338309",
@@ -54493,6 +54493,746 @@
             "return_1d": 1.61,
             "return_5d": 3.95,
             "normal_daily_abs_return": 0.83,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
+      }
+    },
+    "observations": {}
+  },
+  "NEWS:cdddf1615b10e0ef3af1a988": {
+    "first_seen": "2026-12-14T06:30:32.465316+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Cereno Scientific",
+      "title": "Cereno Scientific bekräftar att CS1 fortsatt har högsta prioritet i finansieringen och utvecklingsplanen för 2027",
+      "description": "",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-bekraftar-att-cs1-fortsatt-har-hogsta-prioritet-i-finansieringen-och-utvecklingsplanen-for-2027",
+      "published": "2026-12-14 06:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:cdddf1615b10e0ef3af1a988",
+      "detected_at": "2026-12-14T06:30:18.487180+00:00",
+      "variants": [
+        {
+          "id": "NEWS:cdddf1615b10e0ef3af1a988",
+          "title": "Cereno Scientific bekräftar att CS1 fortsatt har högsta prioritet i finansieringen och utvecklingsplanen för 2027",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-bekraftar-att-cs1-fortsatt-har-hogsta-prioritet-i-finansieringen-och-utvecklingsplanen-for-2027",
+          "published": "2026-12-14 06:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:0df521ce8742cabf87644d240cc96c31",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Cereno Scientific bekräftar att CS1 fortsatt har högsta prioritet i finansieringen och utvecklingsplanen för 2027 2026-12-14 07:30:00 Cereno Scientific (Nasdaq First North: CRNO B), ett innovativt bioteknikbolag som utvecklar banbrytande behandlingar för att förbättra och förlänga livet för människor med sällsynta kardiovaskulära sjukdomar och lungsjukdomar, förtydligar i dag sitt finansieringsförslag och sin utvecklingsplan för 2027. Styrelsen och ledningen har redan begränsat arbetet med CS014 och CS585 för att koncentrera resurserna till EPIMODE, den globala Fas IIb-studien med CS1 vid pulmonell arteriell hypertension (PAH). Redan i pressmeddelandet den 12 november 2026 angav bolaget EPIMODE-studien som sin främsta prioritet och beskrev hur den avsedda emissionslikviden skulle användas vid olika teckningsgrader. Endast vid fullteckning av företrädesemissionen skulle medel avsättas för förberedande aktiviteter inför nya studier med CS014 och CS585. Utvecklingsplanen för 2027 Planen är att slutföra patientrekryteringen i EPIMODE-studien under 2027 utan att samtidigt binda ytterligare kapital i förberedelser inför nya kliniska studier med CS014 och CS585. För CS014 har bolaget pausat allt utvecklingsarbete utom det som krävs för att slutföra IND-processen hos det amerikanska läkemedelsverket FDA. Arbetet med CS585 är begränsat till befintliga avtalsåtaganden gentemot University of Michigan. Insatserna ska bevara värdet i båda läkemedelskandidaterna. Bolagets syn på deras potential och strategin att utveckla en bred portfölj ligger fast. Tillgänglig finansiering styr utvecklingstakten. Finansiering av EPIMODE i flera steg ”Vi har ett ansvar att använda aktieägarnas kapital där vi bedömer att det kan skapa störst värde. Därför har vi koncentrerat resurserna till CS1 och begränsat utgifterna för övriga utvecklingsprogram. Syftet har hela tiden varit att finansiera CS1 fram till topline-resultat. Finansieringen utformades utifrån detta behov och har aldrig förutsatt att det maximala sammanlagda beloppet från emissionen och teckningsoptionerna uppnås. Det kunde vi ha varit tydligare med gentemot aktieägarna” , säger Sten R. Sörensen, vd för Cereno Scientific. Den föreslagna företrädesemissionen och teckningsoptionerna TO6 och TO7 ingår i samma finansieringsplan. Maximibeloppet kräver fullteckning och fullt utnyttjande av båda optionsserierna till högsta möjliga teckningskurs. Bolaget och dess rådgivare utformade den föreslagna företrädesemissionen för att möjliggöra garantiåtaganden på den nivå som krävs för att fortsätta genomförandet av EPIMODE även vid en delvis tecknad emission. Kapital från utnyttjandet av TO6 och TO7 under 2027 kan tillsammans med emissionslikviden bidra till att finansiera EPIMODE fram till topline-resultat. Målet är att rapportera topline-resultat under fjärde kvartalet 2028, förutsatt att patientrekryteringen går enligt plan och att bolaget säkrar tillräcklig finansiering. För mer information, vänligen kontakta: Tove Bergenholt, Head of IR & Communications E-post: tove.bergenholt@cerenoscientific.com Telefon: +46 73- 236 62 46 Om Cereno Scientific AB Cereno Scientific är banbrytande inom behandlingar som förbättrar och förlänger livet. Bolagets innovativa pipeline består av sjukdomsmodifierande läkemedelskandidater som hjälper människor som lider av sällsynta kardiovaskulära sjukdomar och lungsjukdomar att leva sina liv fullt ut. Den ledande läkemedelskandidaten CS1 är en HDAC-hämmare som verkar genom epigenetisk modulering och representerar ett nytt terapeutiskt angreppssätt genom att rikta in sig på de underliggande mekanismerna i sällsynta sjukdomen pulmonell arteriell hypertension (PAH). CS1 är en väl tolererad oral behandling med en gynnsam säkerhetsprofil som i en Fas IIa-studie på patienter med PAH har visat lovande effektsignaler, inklusive förbättrad högerhjärtkammarfunktion, funktionsklass, riskpoäng och livskvalitet, med tidiga tecken i linje med tillbakabildning av kärlförändringar (eng. reverse vascular remodeling). Ett Expanded Access Program bekräftade att CS1 är väl tolererad med en gynnsam säkerhetsprofil under 12 månaders behandling och visade att en majoritet av de patienter som fullföljde behandlingen bibehöll eller förbättrade sin kliniska status. CS1 utvärderas för närvarande i EPIMODE, en global, placebokontrollerad Fas IIb-studie i PAH. CS014 är en ny kemisk substans och HDAC-hämmare som verkar genom en multimodal verkningsmekanism som en epigenetisk modulator med potential att adressera den underliggande patofysiologin hos ett flertal kardiovaskulära sjukdomar och lungsjukdomar med stora medicinska behov. CS014 uppvisade en gynnsam säkerhets- och tolerabilitetsprofil i en Fas I-studie. Resultaten ger stöd för en effektiviserad och FDA-förankrad utvecklingsväg mot en Fas IIb-studie i pulmonell hypertension associerad med interstitiell lungsjukdom (PH-ILD). I Cereno Scientifics pipeline ingår även den prekliniska läkemedelskandidaten CS585, en oral, mycket potent och selektiv prostacyklin (IP)-receptoragonist som har visat förmåga att förebygga trombos utan ökad blödningsrisk och som för närvarande utvärderas vid antifosfolipidsyndrom (APS). Bolaget har huvudkontor i GoCo Health Innovation City i Göteborg, Sverige, och har ett amerikanskt dotterbolag, Cereno Scientific Inc. med kontor på Kendall Square i Boston. Cereno Scientific är noterat på Nasdaq First North Growth Market (CRNO B). Bolagets Certified Adviser är DNB Carnegie Investment Bank AB, certifiedadviser@carnegie.se. Mer information finns på www.cerenoscientific.se . Bifogade filer PDF Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Cereno Scientific bekräftar att CS1 fortsatt har högsta prioritet i finansieringen och utvecklingsplanen för 2027",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5603,
+      "company_profile": {
+        "totalRevenue": -324685,
+        "marketCap": 76299536,
+        "operatingMargins": 263.70178,
+        "totalCash": 40238568,
+        "totalDebt": 175000000,
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Cereno Scientific AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/CRNO-B.ST/",
+        "symbol": "CRNO-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-14",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "analysis_version": "4.2",
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [
+        "Redan i pressmeddelandet den 12 november 2026 angav bolaget EPIMODE-studien som sin främsta prioritet och beskrev hur den avsedda emissionslikviden skulle användas vid olika teckningsgrader.",
+        "Tillgänglig finansiering styr utvecklingstakten."
+      ],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "market_context": {
+        "version": "4.3-shadow",
+        "status": "experimentellt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 2.17,
+          "5": -32.3,
+          "20": -12.61
+        },
+        "prior_count_30d": 4,
+        "prior_count_90d": 4,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-07",
+        "price_asof": "2026-12-11",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 263.70178,
+            "totalCash": 40238568,
+            "totalDebt": 175000000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 29.32,
+            "median_turnover_sek": 3233214,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-11",
+            "volume_1d_ratio": 0.38,
+            "volume_5d_ratio": 0.76,
+            "return_1d": 2.17,
+            "return_5d": -32.3,
+            "normal_daily_abs_return": 13.21,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
+      }
+    },
+    "observations": {}
+  },
+  "NEWS:77f1060247f39c4cd47d40c2": {
+    "first_seen": "2026-12-14T06:30:32.465316+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Infant Bacterial Therapeutics",
+      "title": "FDA Grants Rolling Review for IBT’s Drug Candidate",
+      "description": "",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/fda-grants-rolling-review-for-ibts-drug-candidate",
+      "published": "2026-12-14 06:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:77f1060247f39c4cd47d40c2",
+      "detected_at": "2026-12-14T06:30:18.492729+00:00",
+      "variants": [
+        {
+          "id": "NEWS:77f1060247f39c4cd47d40c2",
+          "title": "FDA Grants Rolling Review for IBT’s Drug Candidate",
+          "url": "https://mfn.se/a/infant-bacterial-therapeutics/fda-grants-rolling-review-for-ibts-drug-candidate",
+          "published": "2026-12-14 06:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:a56eca34fc9523e02b3c42bc4fec49a0",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "FDA Grants Rolling Review for IBT’s Drug Candidate 2026-12-14 07:30:00 The U.S. Food and Drug Administration (FDA) has granted Infant Bacterial Therapeutics AB (IBT) a Rolling Review for the upcoming Biologics License Application (BLA) for its drug candidate IBP-9414. A Rolling Review means that IBT can submit the BLA to the FDA for continuous review. This enables a more efficient and faster review process of the BLA ahead of a potential marketing approval. The announcement is an important regulatory milestone in the company's efforts to make IBP-9414 available for premature infants on the U.S. market. IBT has previously received Breakthrough Therapy Designation from the FDA for IBP-9414. Staffan Strömberg, CEO of IBT, comments: “The FDA granting a Rolling Review signals that the FDA wants to accelerate the approval process as much as possible. Today, there is a large and completely unmet medical need, where tens of thousands of premature infants in the U.S. each year represent a clear target group for IBP-9414—while approved drugs are currently lacking. Together with our ongoing application in Europe, we are now laying the foundation to establish IBP-9414 as a new global standard of care, which could create significant value for patients, healthcare providers, and our shareholders alike.” Contacts Staffan Strömberg, CEO info@ibtherapeutics.com About IBT Infant Bacterial Therapeutics AB (“IBT”) is a public company domiciled in Stockholm. The company’s Class B shares are listed on Nasdaq Stockholm (IBTB) since September 10, 2018. IBT is a pharmaceutical company whose mission is to develop and commercialize drugs for diseases affecting premature babies. IBT's main focus is the drug candidate IBP-9414, a formulated bacterial strain naturally found in human breast milk. IBP-9414, is expected to be the first product in the new class of biologics called \"Live Biotherapeutic Products\" for premature infants. The development of IBP-9414 is currently in its final stages. In the recent Phase III Connection study in premature infants that was completed in July 2024, the group treated with IBP-9414 demonstrated a significant 27% reduction in all-cause mortality compared with the placebo group, meaning that widespread use of IBP-9414 could save more than 1000 patients annually in the US alone. The therapy has received both Breakthrough Therapy Designation (March 2025) for gastrointestinal related mortality and Rare Paediatric Disease Designation, reflecting its potential to address a significant unmet medical need. The portfolio also includes additional drug candidates, IBP-1016, IBP-1118 and IBP-1122. IBP-1016, for the treatment of gastroschisis, a life-threatening and rare disorder in which children are born with externalized gastrointestinal organs. IBP-1118 to prevent retinopathy of prematurity (ROP), one of the leading causes of blindness in premature babies, and IBP-1122 to eliminate vancomycin-resistant enterococci (VRE), which cause antibiotic-resistant hospital infections. Through the development of these drugs, IBT can address medical needs where no sufficient treatments are available. Attachments FDA Grants Rolling Review for IBT’s Drug Candidate Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "The company’s Class B shares are listed on Nasdaq Stockholm (IBTB) since September 10, 2018."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "FDA Grants Rolling Review for IBT’s Drug Candidate",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3211,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 942999424,
+        "operatingMargins": 0.0,
+        "totalCash": 82133000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Infant Bacterial Therapeutics AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
+        "symbol": "IBT-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-14",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "This enables a more efficient and faster review process of the BLA ahead of a potential marketing approval.",
+        "Staffan Strömberg, CEO of IBT, comments: “The FDA granting a Rolling Review signals that the FDA wants to accelerate the approval process as much as possible."
+      ],
+      "contract_evidence": [
+        "each year represent a clear target group for IBP-9414—while approved drugs are currently lacking."
+      ],
+      "analysis_version": "4.2",
+      "economic_evidence": [],
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [
+        "IBP-1118 to prevent retinopathy of prematurity (ROP), one of the leading causes of blindness in premature babies, and IBP-1122 to eliminate vancomycin-resistant enterococci (VRE), which cause antibiotic-resistant hospital infections.",
+        "The announcement is an important regulatory milestone in the company's efforts to make IBP-9414 available for premature infants on the U.S. market."
+      ],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "market_context": {
+        "version": "4.3-shadow",
+        "status": "experimentellt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 2.19,
+          "5": -0.71,
+          "20": 6.06
+        },
+        "prior_count_30d": 8,
+        "prior_count_90d": 8,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-01",
+        "price_asof": "2026-12-11",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.0,
+            "totalCash": 82133000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 5.29,
+            "median_turnover_sek": 521100,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-11",
+            "volume_1d_ratio": 1.3,
+            "volume_5d_ratio": 0.77,
+            "return_1d": 2.19,
+            "return_5d": -0.71,
+            "normal_daily_abs_return": 2.48,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
+      }
+    },
+    "observations": {}
+  },
+  "NEWS:0f08f2d6cbb354bb7b6f0f29": {
+    "first_seen": "2026-12-14T06:30:32.465316+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Cereno Scientific",
+      "title": "Cereno Scientific confirms CS1 remains the top priority in its financing and development plan for 2027",
+      "description": "",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-confirms-cs1-remains-the-top-priority-in-its-financing-and-development-plan-for-2027",
+      "published": "2026-12-14 06:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:0f08f2d6cbb354bb7b6f0f29",
+      "detected_at": "2026-12-14T06:30:18.503223+00:00",
+      "variants": [
+        {
+          "id": "NEWS:0f08f2d6cbb354bb7b6f0f29",
+          "title": "Cereno Scientific confirms CS1 remains the top priority in its financing and development plan for 2027",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-confirms-cs1-remains-the-top-priority-in-its-financing-and-development-plan-for-2027",
+          "published": "2026-12-14 06:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:fe9363d2400de418eb8818ef2ae968d9",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Cereno Scientific confirms CS1 remains the top priority in its financing and development plan for 2027 2026-12-14 07:30:00 Cereno Scientific (Nasdaq First North: CRNO B), an innovative biotech pioneering treatments to enhance and extend the lives of people with rare cardiovascular and pulmonary diseases, today clarifies its financing proposal and development plan for 2027. The Board of Directors and management have already limited development activities for CS014 and CS585 to concentrate resources on EPIMODE, the global Phase IIb trial of CS1 in pulmonary arterial hypertension (PAH). In its press release dated November 12, 2026 , the Company identified EPIMODE as its top priority and outlined how the proceeds from the intended rights issue would be used at different subscription levels. Only in the event of full subscription of the rights issue would funds be allocated to preparatory activities for new studies with CS014 and CS585. Development plan for 2027 The plan is to complete patient recruitment in the EPIMODE trial during 2027 without committing additional capital to preparations for new clinical trials of CS014 and CS585 in parallel. For CS014, the Company has paused all development activities except those required to complete the IND process with the US Food and Drug Administration (FDA). Activities for CS585 are limited to existing contractual commitments with the University of Michigan. These activities are intended to preserve the value of both drug candidates. The Company's assessment of their potential and its strategy of developing a broad portfolio remain unchanged. The pace of development is determined by available financing. A multi-stage financing plan for EPIMODE “We have a responsibility to deploy shareholders’ capital where we believe it can create the greatest value. We have therefore concentrated our resources on CS1 and limited expenditure on our other development programs. Our objective has always been to finance CS1 through to topline results. The financing was structured to meet this objective and has never relied on achieving the maximum combined proceeds from the rights issue and the warrants. We could have communicated this more clearly to our shareholders,” said Sten R. Sörensen, CEO, Cereno Scientific. The proposed rights issue and the TO6 and TO7 warrants form part of the same financing plan. Achieving the maximum total proceeds requires full subscription of the rights issue and full exercise of both warrant series at the maximum subscription price. The Company and its advisors structured the proposed rights issue to enable underwriting commitments at the level needed to support the continued execution of EPIMODE, even if the rights issue is not fully subscribed. Together with the proceeds from the rights issue, capital raised through the exercise of TO6 and TO7 during 2027 could contribute to financing EPIMODE through to topline results. The objective is to report topline results in the fourth quarter of 2028, provided that patient recruitment progresses as planned and the Company secures sufficient financing. For further information, please contact: Tove Bergenholt, Head of IR & Communications Email: tove.bergenholt@cerenoscientific.com Phone: +46 73- 236 62 46 About Cereno Scientific AB Cereno Scientific is pioneering treatments to enhance and extend life. The company’s innovative pipeline offers disease-modifying drug candidates to empower people suffering from rare cardiovascular and pulmonary diseases to live life to the fullest. Lead candidate CS1 is an HDAC inhibitor that works through epigenetic modulation and represents a novel therapeutic approach by targeting the underlying mechanisms of pulmonary arterial hypertension (PAH). CS1 is a well-tolerated oral therapy with a favorable safety profile that has shown encouraging efficacy signals in a Phase IIa trial in patients with PAH, including improvements in right heart function, functional class, risk score and patient quality of life, with early signs consistent with reverse vascular remodeling. An Expanded Access Program confirmed CS1 to be well-tolerated with a favorable safety profile over 12 months of treatment and showed that a majority of patients completing treatment maintained or improved clinical status. CS1 is currently being evaluated in EPIMODE, a global, placebo-controlled Phase IIb trial in PAH. CS014 is a new chemical entity and HDAC inhibitor with a multimodal mechanism of action as an epigenetic modulator having the potential to address the underlying pathophysiology of a range of cardiovascular and pulmonary diseases with high unmet needs. CS014 showed a favorable safety and tolerability profile in Phase I. The results support a streamlined, FDA-aligned development pathway toward Phase IIb in pulmonary hypertension associated with interstitial lung disease (PH-ILD). In Cereno Scientific’s pipeline is also the preclinical candidate CS585, an oral, highly potent and selective prostacyclin (IP) receptor agonist shown to prevent thrombosis without increased bleeding risk, currently being evaluated in antiphospholipid syndrome (APS). The Company is headquartered in GoCo Health Innovation City in Gothenburg, Sweden, and has a US subsidiary, Cereno Scientific Inc., located in Kendall Square, Boston. Cereno Scientific is listed on the Nasdaq First North (CRNO B). The Company’s Certified Adviser is DNB Carnegie Investment Bank AB, certifiedadviser@carnegie.se . More information can be found on www.cerenoscientific.com . Attachments PDF Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Cereno Scientific confirms CS1 remains the top priority in its financing and development plan for 2027",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 5550,
+      "company_profile": {
+        "totalRevenue": -324685,
+        "marketCap": 76299536,
+        "operatingMargins": 263.70178,
+        "totalCash": 40238568,
+        "totalDebt": 175000000,
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Cereno Scientific AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/CRNO-B.ST/",
+        "symbol": "CRNO-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-14",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "analysis_version": "4.2",
+      "economic_evidence": [
+        "Cereno Scientific confirms CS1 remains the top priority in its financing and development plan for 2027 2026-12-14 07:30:00 Cereno Scientific (Nasdaq First North: CRNO B), an innovative biotech pioneering treatments to enhance and extend the lives of people with rare cardiovascular and pulmonary diseases, today clarifies its financing proposal and development plan for 2027.",
+        "The pace of development is determined by available financing.",
+        "A multi-stage financing plan for EPIMODE “We have a responsibility to deploy shareholders’ capital where we believe it can create the greatest value.",
+        "The financing was structured to meet this objective and has never relied on achieving the maximum combined proceeds from the rights issue and the warrants.",
+        "The proposed rights issue and the TO6 and TO7 warrants form part of the same financing plan.",
+        "Together with the proceeds from the rights issue, capital raised through the exercise of TO6 and TO7 during 2027 could contribute to financing EPIMODE through to topline results.",
+        "The objective is to report topline results in the fourth quarter of 2028, provided that patient recruitment progresses as planned and the Company secures sufficient financing."
+      ],
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [
+        "The pace of development is determined by available financing."
+      ],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "market_context": {
+        "version": "4.3-shadow",
+        "status": "experimentellt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 2.17,
+          "5": -32.3,
+          "20": -12.61
+        },
+        "prior_count_30d": 4,
+        "prior_count_90d": 4,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-07",
+        "price_asof": "2026-12-11",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 263.70178,
+            "totalCash": 40238568,
+            "totalDebt": 175000000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 29.32,
+            "median_turnover_sek": 3233214,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-11",
+            "volume_1d_ratio": 0.38,
+            "volume_5d_ratio": 0.76,
+            "return_1d": 2.17,
+            "return_5d": -32.3,
+            "normal_daily_abs_return": 13.21,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        }
+      }
+    },
+    "observations": {}
+  },
+  "NEWS:5bdf24a73178cad8f6e9c443": {
+    "first_seen": "2026-12-14T06:30:32.465316+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Infant Bacterial Therapeutics",
+      "title": "FDA beviljar Rolling Review för IBT:s läkemedelskandidat",
+      "description": "",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/fda-beviljar-rolling-review-for-ibt-s-lakemedelskandidat",
+      "published": "2026-12-14 06:30:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:5bdf24a73178cad8f6e9c443",
+      "detected_at": "2026-12-14T06:30:18.508577+00:00",
+      "variants": [
+        {
+          "id": "NEWS:5bdf24a73178cad8f6e9c443",
+          "title": "FDA beviljar Rolling Review för IBT:s läkemedelskandidat",
+          "url": "https://mfn.se/a/infant-bacterial-therapeutics/fda-beviljar-rolling-review-for-ibt-s-lakemedelskandidat",
+          "published": "2026-12-14 06:30:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:b6926264e23f4824cb62273fe0cba129",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "FDA beviljar Rolling Review för IBT:s läkemedelskandidat 2026-12-14 07:30:00 Den amerikanska läkemedelsmyndigheten FDA (Food and Drug Administration) har beviljat Infant Bacterial Therapeutics AB (IBT) så kallad Rolling Review för den kommande ansökan om marknadsgodkännande (Biologics License Application, BLA) för läkemedelskandidaten IBP-9414. En Rolling Review innebär att IBT kan skicka BLA-ansökan till FDA för löpande granskning. Detta möjliggör en effektivare och snabbare granskningsprocess av BLA:n inför ett potentiellt marknadsgodkännande. Beskedet är en viktig regulatorisk milstolpe i bolagets arbete med att göra IBP-9414 tillgängligt för för tidigt födda barn på den amerikanska marknaden. IBT har sedan tidigare erhållit Breakthrough Therapy Designation från FDA för IBP-9414. Staffan Strömberg, VD på IBT, kommenterar: Att FDA beviljar Rolling Review signalerar att FDA vill påskynda godkännandeprocessen så mycket som möjligt. Det finns idag ett stort och helt otillfredsställt medicinskt behov, där tiotusentals för tidigt födda barn i USA varje år utgör en tydlig målgrupp för IBP-9414 – samtidigt som det saknas godkända läkemedel. Tillsammans med vår pågående ansökan i Europa lägger vi nu grunden för att etablera IBP-9414 som en ny global standardbehandling, vilket kan komma att skapa ett stort värde för både patienter, sjukvården och våra aktieägare.” Kontakter Staffan Strömberg, VD info@ibtherapeutics.com Om IBT Infant Bacterial Therapeutics AB (”IBT”) är ett publikt bolag med säte i Stockholm. Bolagets B-aktier är sedan den 10 september 2018 noterade på Nasdaq Stockholm (IBT B). IBT är ett läkemedelsföretag vars mission är att utveckla och marknadsföra läkemedel för sjukdomar som drabbar för tidigt födda barn. IBT:s huvudfokus är läkemedelskandidaten IBP-9414, en formulerad bakteriestam som finns naturligt i bröstmjölk. IBP-9414 förväntas bli den första produkten i den nya klassen av biologiska läkemedel som kallas ”Live Biotherapeutic Products” för för tidigt födda barn. Utvecklingen av IBP-9414 befinner sig för närvarande i slutfasen. I fas III-studien (“The Connection Study”) på för tidigt födda barn som avslutades i juli 2024,  uppvisade den grupp som behandlades med IBP-9414 en signifikant minskning av total dödlighet med 27 % jämfört med placebogruppen, vilket innebär att en utbredd användning av IBP-9414 skulle kunna rädda mer än 1 000 patienter årligen enbart i USA. Behandlingen har fått både beteckningen ”Breakthrough Therapy” (mars 2025) för gastrointestinal dödlighet och beteckningen ”Rare Paediatric Disease”, vilket återspeglar dess potential att tillgodose ett betydande icke tillfredsställt medicinskt behov. Portföljen innehåller även ytterligare läkemedelskandidater, IBP-1016, IBP-1118 och IBP-1122. IBP-1016 för behandling av gastroschisis, en livshotande och sällsynt sjukdom där barn föds med utanpåliggande gastrointestinala organ. IBP-1118 för att förebygga retinopati hos för tidigt födda barn (ROP), en av de vanligaste orsakerna till blindhet hos för tidigt födda barn, och IBP-1122 för att eliminera vancomycinresistenta enterokocker (VRE), som orsakar antibiotikaresistenta sjukhusinfektioner. Genom utvecklingen av dessa läkemedel kan IBT tillgodose medicinska behov där det inte finns tillräckliga behandlingar tillgängliga. Bifogade filer FDA beviljar Rolling Review för IBT:s läkemedelskandidat Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Bolagets B-aktier är sedan den 10 september 2018 noterade på Nasdaq Stockholm (IBT B)."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "FDA beviljar Rolling Review för IBT:s läkemedelskandidat",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3389,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 942999424,
+        "operatingMargins": 0.0,
+        "totalCash": 82133000,
+        "totalDebt": 0,
+        "industry": "Biotechnology",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Infant Bacterial Therapeutics AB (publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
+        "symbol": "IBT-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-14",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "FDA beviljar Rolling Review för IBT:s läkemedelskandidat 2026-12-14 07:30:00 Den amerikanska läkemedelsmyndigheten FDA (Food and Drug Administration) har beviljat Infant Bacterial Therapeutics AB (IBT) så kallad Rolling Review för den kommande ansökan om marknadsgodkännande (Biologics License Application, BLA) för läkemedelskandidaten IBP-9414.",
+        "En Rolling Review innebär att IBT kan skicka BLA-ansökan till FDA för löpande granskning.",
+        "Tillsammans med vår pågående ansökan i Europa lägger vi nu grunden för att etablera IBP-9414 som en ny global standardbehandling, vilket kan komma att skapa ett stort värde för både patienter, sjukvården och våra aktieägare.” Kontakter Staffan Strömberg, VD info@ibtherapeutics.com Om IBT Infant Bacterial Therapeutics AB (”IBT”) är ett publikt bolag med säte i Stockholm."
+      ],
+      "contract_evidence": [
+        "Det finns idag ett stort och helt otillfredsställt medicinskt behov, där tiotusentals för tidigt födda barn i USA varje år utgör en tydlig målgrupp för IBP-9414 – samtidigt som det saknas godkända läkemedel."
+      ],
+      "analysis_version": "4.2",
+      "economic_evidence": [],
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [
+        "Beskedet är en viktig regulatorisk milstolpe i bolagets arbete med att göra IBP-9414 tillgängligt för för tidigt födda barn på den amerikanska marknaden."
+      ],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "market_context": {
+        "version": "4.3-shadow",
+        "status": "experimentellt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 2.19,
+          "5": -0.71,
+          "20": 6.06
+        },
+        "prior_count_30d": 8,
+        "prior_count_90d": 8,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-01",
+        "price_asof": "2026-12-11",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.0,
+            "totalCash": 82133000,
+            "totalDebt": 0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 5.29,
+            "median_turnover_sek": 521100,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-11",
+            "volume_1d_ratio": 1.3,
+            "volume_5d_ratio": 0.77,
+            "return_1d": 2.19,
+            "return_5d": -0.71,
+            "normal_daily_abs_return": 2.48,
             "unusual_price": false,
             "unusual_volume": false,
             "baseline_sessions": 20,

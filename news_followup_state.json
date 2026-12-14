@@ -48134,7 +48134,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48142,7 +48142,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48150,7 +48150,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48377,7 +48377,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48385,7 +48385,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48393,7 +48393,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50221,7 +50221,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T09:21:48.569156+00:00",
+      "detected_at": "2026-12-14T09:26:36.263439+00:00",
       "variants": [
         {
           "id": "TED:90c1dbe33c829b224b00bbcd",
@@ -50249,7 +50249,7 @@
       "article_chars": 320,
       "company_profile": {
         "totalRevenue": 17322000384,
-        "marketCap": 17577811968,
+        "marketCap": 17594505216,
         "operatingMargins": 0.0885,
         "totalCash": 17000000,
         "totalDebt": 13838000128,
@@ -50296,7 +50296,7 @@
       "order_comparison": null,
       "analysis_evidence": [],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Offentlig upphandling",
       "news_score": 55,
       "confidence": "Medel",
@@ -50323,12 +50323,15 @@
       "base_news_score": 55,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 55,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 55,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "otillräckligt underlag",
+        "version": "4.3",
+        "status": "otillräckligt historiskt underlag",
         "adjustment": null,
-        "candidate_score": null,
+        "candidate_score": 55,
         "returns": {},
         "prior_count_30d": 0,
         "prior_count_90d": 0,
@@ -50336,8 +50339,10 @@
         "notes": [],
         "history_start": null,
         "price_asof": null,
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
-      }
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T00:01:46.070559+00:00"
     },
     "observations": {
       "20": {
@@ -50440,7 +50445,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T09:21:48.569139+00:00",
+      "detected_at": "2026-12-14T09:26:36.263461+00:00",
       "variants": [
         {
           "id": "TED:8874aca13e77aed8c4687591",
@@ -50468,7 +50473,7 @@
       "article_chars": 320,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 20403212288,
+        "marketCap": 20334049280,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -50515,7 +50520,7 @@
       "order_comparison": null,
       "analysis_evidence": [],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Offentlig upphandling",
       "news_score": 55,
       "confidence": "Medel",
@@ -50542,12 +50547,15 @@
       "base_news_score": 55,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 55,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 55,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "otillräckligt underlag",
+        "version": "4.3",
+        "status": "otillräckligt historiskt underlag",
         "adjustment": null,
-        "candidate_score": null,
+        "candidate_score": 55,
         "returns": {},
         "prior_count_30d": 0,
         "prior_count_90d": 0,
@@ -50555,8 +50563,10 @@
         "notes": [],
         "history_start": null,
         "price_asof": null,
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus."
-      }
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T00:01:46.070559+00:00"
     },
     "observations": {
       "20": {
@@ -52482,7 +52492,7 @@
       "published": "2026-12-14 06:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a3f5961de8e32826f1a2845f",
-      "detected_at": "2026-12-14T09:21:43.114039+00:00",
+      "detected_at": "2026-12-14T09:26:26.560916+00:00",
       "variants": [
         {
           "id": "NEWS:a3f5961de8e32826f1a2845f",
@@ -52514,7 +52524,7 @@
       "article_chars": 2514,
       "company_profile": {
         "totalRevenue": 2548999936,
-        "marketCap": 8450344448,
+        "marketCap": 8459947008,
         "operatingMargins": 0.45551,
         "totalCash": 105500000,
         "totalDebt": 2183200000,
@@ -52563,7 +52573,7 @@
         "Datum Aggregerad volym (antal aktier) Viktat genomsnittspris (SEK) Transaktionsvärde (SEK) 2026-12-07 1 000 87,5080 87 508 2026-12-08 1 000 88,2744 88 274 2026-12-09 1 000 88,8330 88 833 2026-12-10 1 000 88,5790 88 579 2026-12-11 1 000 86,3396 86 340 Samtliga förvärv har genomförts på Nasdaq Stockholm för Karnovs räkning av DNB Carnegie Investment Bank AB (publ) som fattar sina handelsbeslut avseende tidpunkt för förvärven av stamaktier av serie A oberoende av Karnov."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Förvärv",
       "news_score": 60,
@@ -52585,10 +52595,13 @@
       "base_news_score": 60,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 60,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 60,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": 60,
         "returns": {
@@ -52651,8 +52664,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T06:46:48.856842+00:00"
     },
     "observations": {
       "20": {
@@ -53757,7 +53772,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54011,7 +54026,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54030,7 +54045,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:86f7477de68ac05375f83642",
-      "detected_at": "2026-12-14T09:21:43.700167+00:00",
+      "detected_at": "2026-12-14T09:26:27.347397+00:00",
       "variants": [
         {
           "id": "NEWS:86f7477de68ac05375f83642",
@@ -54116,7 +54131,7 @@
       "contract_evidence": [
         "The warrants have a term of approximately 17 years and entitle the holder to subscribe for new ordinary shares in the company at a subscription price corresponding to the share’s quota value."
       ],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [
         "The reason for the deviation from the shareholders’ preferential rights is to enable delivery of warrants to the EIB in accordance with the terms of the Loan Agreement."
       ],
@@ -54140,10 +54155,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -54206,8 +54224,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -54299,7 +54319,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1b0876e85cbf7e63a78bd3f1",
-      "detected_at": "2026-12-14T09:21:43.705482+00:00",
+      "detected_at": "2026-12-14T09:26:27.352038+00:00",
       "variants": [
         {
           "id": "NEWS:1b0876e85cbf7e63a78bd3f1",
@@ -54380,7 +54400,7 @@
         "Teckningsoptionerna har en löptid om cirka 17 år och berättigar till teckning av nya stamaktier i bolaget till en teckningskurs motsvarande aktiens kvotvärde.",
         "Bolaget grundades år 2000, har ca 70 anställda och verksamhet i Sverige, Tyskland, Österrike, Italien och Spanien."
       ],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [
         "Skälet till avvikelsen från aktieägarnas företrädesrätt är att möjliggöra leverans av teckningsoptioner till EIB i enlighet med villkoren i Låneavtalet."
       ],
@@ -54405,10 +54425,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -54471,8 +54494,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -54564,7 +54589,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:610898b0d9278d074b9de697",
-      "detected_at": "2026-12-14T09:21:43.710963+00:00",
+      "detected_at": "2026-12-14T09:26:27.356754+00:00",
       "variants": [
         {
           "id": "NEWS:610898b0d9278d074b9de697",
@@ -54588,7 +54613,7 @@
       "article_chars": 0,
       "company_profile": {
         "totalRevenue": 65157000,
-        "marketCap": 1291271808,
+        "marketCap": 1282990080,
         "operatingMargins": -2.8547199,
         "totalCash": 433193984,
         "totalDebt": 0,
@@ -54634,7 +54659,7 @@
       },
       "order_comparison": null,
       "analysis_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -54654,10 +54679,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -54720,8 +54748,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -54813,7 +54843,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1eece71391a7335ded541bb1",
-      "detected_at": "2026-12-14T09:21:43.716433+00:00",
+      "detected_at": "2026-12-14T09:26:27.361425+00:00",
       "variants": [
         {
           "id": "NEWS:1eece71391a7335ded541bb1",
@@ -54845,7 +54875,7 @@
       "article_chars": 2546,
       "company_profile": {
         "totalRevenue": 65157000,
-        "marketCap": 1291271808,
+        "marketCap": 1282990080,
         "operatingMargins": -2.8547199,
         "totalCash": 433193984,
         "totalDebt": 0,
@@ -54896,7 +54926,7 @@
         "For more information, please contact Johnny Stilou, CFO, +45 21227227; johnny.stilou@saniona.com Attachments Saniona strengthens cash position with DKK 29.6 million mortgage loan on its headquarters Källa MFN"
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [
         "At the time, the company said it would evaluate alternative financing options to monetize the acquisition, including a potential sale and leaseback."
       ],
@@ -54918,10 +54948,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -54984,8 +55017,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -55069,16 +55104,23 @@
     "first_seen": "2026-12-14T07:01:54.871577+00:00",
     "item": {
       "kind": "NYHET-VAKTA",
-      "category": "ORDER/AVTAL – GRANSKA",
+      "category": "BOLAGSNYHET – GRANSKA",
       "company": "Flat Capital",
-      "title": "Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI",
+      "title": "Flat Capitals portföljbolag Defensor ingår strategiskt partnerskap med Nordan AI",
       "description": "",
-      "url": "https://mfn.se/a/flatcapital/flat-capitals-portfolio-company-defensor-enters-into-a-strategic-partnership-with-nordan-ai",
+      "url": "https://mfn.se/a/flatcapital/flat-capitals-portfoljbolag-defensor-ingar-strategiskt-partnerskap-med-nordan-ai",
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0fe478b673bb38d6e77366d7",
-      "detected_at": "2026-12-14T09:21:43.720745+00:00",
+      "detected_at": "2026-12-14T09:26:27.370054+00:00",
       "variants": [
+        {
+          "id": "NEWS:2cc14feeb73ee73daa5f16ea",
+          "title": "Flat Capitals portföljbolag Defensor ingår strategiskt partnerskap med Nordan AI",
+          "url": "https://mfn.se/a/flatcapital/flat-capitals-portfoljbolag-defensor-ingar-strategiskt-partnerskap-med-nordan-ai",
+          "published": "2026-12-14 07:00:00+00:00",
+          "publication_precision": "exact"
+        },
         {
           "id": "NEWS:0fe478b673bb38d6e77366d7",
           "title": "Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI",
@@ -55087,24 +55129,24 @@
           "publication_precision": "exact"
         }
       ],
-      "variant_count": 1,
-      "event_key": "event:917f89f753317e76bdf737f1347f2be9",
+      "variant_count": 2,
+      "event_key": "event:c60940a86c56d527569a53ea3d223d0a",
       "direction": "Positiv",
       "importance": "Medel",
-      "economic_case": "Samarbete kan stödja framtida affärer men är inte samma sak som en order.",
-      "risk": "Bindande intäkter och kommersiella villkor behöver verifieras.",
+      "economic_case": "Långsiktigt strategiskt samarbete med konkreta avtalade åtaganden. Möjlig indirekt affärsnytta, inte verifierad intäkt för det noterade bolaget.",
+      "risk": "Licens och ägarinvestering kan medföra kostnader. Intäkter, värdeeffekt och kommersiella villkor är inte verifierade.",
       "article_status": "ok",
-      "article_text": "Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI 2026-12-14 08:00:00 Defensor Group AB (“Defensor”) has entered into a long-term strategic partnership with Nordan AI AB (“Nordan AI”). As part of the partnership, Defensor has signed a five-year licensing agreement for Nordan AI’s AI platform, with an option to extend. Defensor has also agreed to acquire a minority stake in Nordan AI. The partnership combines Nordan AI’s advanced AI and software engineering capabilities with Defensor’s products, systems, platforms and defence expertise. The partnership brings Nordan AI’s platform and engineering expertise to Defensor’s development of integrated defence solutions. The collaboration will support development in areas including signals intelligence, electronic warfare and C-UAS, with a focus on integrating sensor data and other information to support operational decision-making. For further information, please refer to Defensor’s press release: https://www.defensorgroup.se/en/newsroom/defensor-enters-into-a-strategic-partnership-with-nordan-ai/ For further information, please contact: Rickard El Tarzi, CEO, ret@flatcapital.com , +46 (0) 73 622 38 71 About Flat Capital Flat Capital is a listed investment company with an unusually uncomplicated business idea: to invest in what creates the greatest value over time, as cost-effectively as possible. Flat has a broad investment mandate across sectors, geographies and asset classes. What the portfolio companies have in common is that they challenge established structures. Flat consists of a small team, complemented by Sebastian Siemiatkowski's experience and global network. This gives Flat access to unique opportunities and enables the company to act quickly and resource-efficiently. The result is the exceptionally successful investments Flat has made since its founding. Flat Capital is listed on Nasdaq Stockholm and has more than 25,000 shareholders. More information is available at: www.flatcapital.com Attachments Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI Källa MFN",
+      "article_text": "Flat Capitals portföljbolag Defensor ingår strategiskt partnerskap med Nordan AI 2026-12-14 08:00:00 Defensor Group AB (“Defensor”) har ingått ett långsiktigt strategiskt partnerskap med Nordan AI AB (“Nordan AI”). Inom ramen för partnerskapet har Defensor tecknat ett femårigt licensavtal för Nordan AI:s AI-plattform, med option på ytterligare förlängning. Defensor har även avtalat om att förvärva en minoritetspost i Nordan AI. Partnerskapet kombinerar Nordan AI:s avancerade AI- och mjukvaruförmåga med Defensors produkter, system, plattformar och domänkompetens inom försvarsområdet. Genom partnerskapet knyts Nordan AI:s plattform och tekniska kompetens till Defensors utveckling av integrerade försvarslösningar. Samarbetet ska stödja utvecklingen av lösningar inom bland annat signalspaning, telekrig och C-UAS, med fokus på sensor- och informationsintegration samt operativt beslutsstöd. För ytterligare information, se Defensors pressmeddelande: https://www.defensorgroup.se/sv/nyheter/defensor-ingar-strategiskt-partnerskap-med-nordan-ai/ För ytterligare information, vänligen kontakta: Rickard El Tarzi, vd, ret@flatcapital.com , +46 (0) 73 622 38 71 Om Flat Capital Flat Capital är ett noterat investeringsbolag med en ovanligt okomplicerad affärsidé: att investera i det som skapar störst värde över tid, så kostnadseffektivt som möjligt. Flat har ett brett investeringsmandat sett till branscher, geografier och tillgångsslag. Gemensamt för portföljbolagen är att de utmanar etablerade strukturer. Flat utgörs av ett litet team, kombinerat med Sebastian Siemiatkowskis erfarenhet och globala nätverk. Det innebär att Flat har tillgång till unika möjligheter och kan agera snabbt och resurseffektivt. Resultatet är de mycket framgångsrika investeringar som Flat gjort sedan bolagets grundande. Flat Capital är noterat på Nasdaq Stockholm och har över 25 000 aktieägare. Mer information finns på: www.flatcapital.com Bifogade filer Flat Capitals portföljbolag Defensor ingår strategiskt partnerskap med Nordan AI Källa MFN",
       "article_facts": {
         "excerpts": [],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI",
+      "summary_sv": "Tecknat femårigt licensavtal. Avtalat förvärv av minoritetspost.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2134,
+      "article_chars": 2036,
       "company_profile": {
         "totalRevenue": -5298217984,
-        "marketCap": 5468946432,
+        "marketCap": 5478908416,
         "operatingMargins": 1.00476,
         "totalCash": 226050000,
         "totalDebt": 497820000,
@@ -55150,35 +55192,42 @@
       },
       "order_comparison": null,
       "analysis_evidence": [],
-      "contract_evidence": [
-        "As part of the partnership, Defensor has signed a five-year licensing agreement for Nordan AI’s AI platform, with an option to extend."
-      ],
-      "analysis_version": "4.2",
+      "contract_evidence": [],
+      "analysis_version": "4.3",
       "economic_evidence": [],
-      "news_type": "Samarbete",
-      "news_score": 50,
+      "news_type": "Strategiskt partnerskap",
+      "news_score": 65,
       "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
       "decision_facts": [
-        "Flat Capital’s portfolio company Defensor enters into a strategic partnership with Nordan AI"
+        "Tecknat femårigt licensavtal.",
+        "Avtalat förvärv av minoritetspost."
       ],
-      "decision_missing": [],
+      "decision_missing": [
+        "Ekonomiska villkor, intäktseffekt och ägarandel behöver verifieras."
+      ],
       "decision_metrics": {},
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Intressant – följ kursreaktion",
-      "score_components": {},
-      "base_news_score": 50,
+      "potential_label": "Konkret strategiskt samarbete – förhandsbevakning",
+      "score_components": {
+        "Avtalat långsiktigt licenssamarbete": 50,
+        "Separat avtalad minoritetsinvestering": 15
+      },
+      "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 65,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": 50,
+        "candidate_score": 65,
         "returns": {
           "1": 0.78,
           "5": 4.85,
@@ -55239,8 +55288,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -55663,7 +55714,8 @@
         "baseline_type": "publication",
         "reconstructed": true
       }
-    }
+    },
+    "superseded_by": "NEWS:0fe478b673bb38d6e77366d7"
   },
   "NEWS:7fc061ba1e6966a1f8fbf428": {
     "first_seen": "2026-12-14T07:01:54.871577+00:00",
@@ -55677,7 +55729,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7fc061ba1e6966a1f8fbf428",
-      "detected_at": "2026-12-14T09:21:43.750974+00:00",
+      "detected_at": "2026-12-14T09:26:27.391335+00:00",
       "variants": [
         {
           "id": "NEWS:7fc061ba1e6966a1f8fbf428",
@@ -55754,7 +55806,7 @@
         "Attachments Fram Skandinavien AB (publ) publishes monthly NAV report, November 2026 - NAV at 4 SEK per share Fram Skandinavien AB Monthly NAV Report Nov 2026 Källa MFN"
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -55773,10 +55825,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -55839,27 +55894,29 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55867,7 +55924,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55875,7 +55932,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55894,7 +55951,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:649ee39091a993b1c7c421cf",
-      "detected_at": "2026-12-14T09:21:43.763458+00:00",
+      "detected_at": "2026-12-14T09:26:27.402258+00:00",
       "variants": [
         {
           "id": "NEWS:649ee39091a993b1c7c421cf",
@@ -55926,7 +55983,7 @@
       "article_chars": 1783,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10242916352,
+        "marketCap": 10231375872,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -55976,7 +56033,7 @@
         "Datum Handelsplats Aggregerad daglig volym (antal aktier) Vägt genomsnittspris per dag (SEK) Totalt dagligt transaktionsvärde (SEK) 7 december 2026 Nasdaq Stockholm 6 000 177,10 1 062 600,00 8 december 2026 Nasdaq Stockholm 5 642 177,28 1 000 212,63 9 december 2026 Nasdaq Stockholm 11 358 179,83 2 042 500,05 10 december 2026 Nasdaq Stockholm 29 000 177,35 5 143 263,10 11 december 2026 Nasdaq Stockholm 9 000 174,01 1 566 047,70 Totalt vecka 50 61 000 177,29 10 814 623,49 Totalt sedan 5 november 2026 319 206 171,16 54 636 008,64 Sedan programmet inleddes den 24 april 2026 har Boozt återköpt 1 988 514 aktier för totalt 275 MSEK, av programmets totala ram om högst 300 MSEK."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Ej klassificerad",
       "news_score": null,
@@ -55998,10 +56055,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -56064,8 +56124,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -56157,7 +56219,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:96ceb7bf09f78c19f380a8a0",
-      "detected_at": "2026-12-14T09:21:43.768379+00:00",
+      "detected_at": "2026-12-14T09:26:27.406611+00:00",
       "variants": [
         {
           "id": "NEWS:96ceb7bf09f78c19f380a8a0",
@@ -56189,7 +56251,7 @@
       "article_chars": 1860,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10242916352,
+        "marketCap": 10231375872,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -56239,7 +56301,7 @@
         "Date Trading venue Aggregated daily volume (number of shares) Weighted average price per day (SEK) Total daily transaction value (SEK) 7 December 2026 Nasdaq Stockholm 6,000 177.10 1,062,600.00 8 December 2026 Nasdaq Stockholm 5,642 177.28 1,000,212.63 9 December 2026 Nasdaq Stockholm 11,358 179.83 2,042,500.05 10 December 2026 Nasdaq Stockholm 29,000 177.35 5,143,263.10 11 December 2026 Nasdaq Stockholm 9,000 174.01 1,566,047.70 Total week 50 61,000 177.29 10,814,623.49 Total since 5 November 2026 319,206 171.16 54,636,008.64 Since the launch of the programme on 24 April 2026, Boozt has repurchased 1,988,514 shares for a total amount of SEK 275 million, out of the programme's total of up to SEK 300 million."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Ej klassificerad",
       "news_score": null,
@@ -56261,10 +56323,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -56327,8 +56392,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -56420,7 +56487,7 @@
       "published": "2026-12-14 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4462c70a2543bbd82857ec39",
-      "detected_at": "2026-12-14T09:21:43.780614+00:00",
+      "detected_at": "2026-12-14T09:26:27.417181+00:00",
       "variants": [
         {
           "id": "NEWS:4462c70a2543bbd82857ec39",
@@ -56494,7 +56561,7 @@
       "order_comparison": null,
       "analysis_evidence": [],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -56513,10 +56580,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -56579,8 +56649,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:01:54.871577+00:00"
     },
     "observations": {
       "20": {
@@ -56616,7 +56688,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56624,7 +56696,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56632,7 +56704,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56651,7 +56723,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:16f3a3b0d4325e08604774a6",
-      "detected_at": "2026-12-14T09:21:43.070657+00:00",
+      "detected_at": "2026-12-14T09:26:26.525642+00:00",
       "variants": [
         {
           "id": "NEWS:16f3a3b0d4325e08604774a6",
@@ -56733,7 +56805,7 @@
         "Under 2025 omsatte Eniro-koncernen 955 MSEK och hade cirka 900 anställda med huvudkontor i Stockholm."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Löpande återköp",
       "news_score": 15,
@@ -56755,10 +56827,13 @@
       "base_news_score": 15,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 15,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 15,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": 15,
         "returns": {
@@ -56821,8 +56896,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T07:32:06.406638+00:00"
     },
     "observations": {
       "20": {
@@ -56914,7 +56991,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:615d0dd5eab6b99d8e6fb217",
-      "detected_at": "2026-12-14T09:21:43.081896+00:00",
+      "detected_at": "2026-12-14T09:26:26.534377+00:00",
       "variants": [
         {
           "id": "NEWS:615d0dd5eab6b99d8e6fb217",
@@ -56992,7 +57069,7 @@
         "Investeringen uppgår till över 300 miljoner euro och anläggningen beräknas stå klar 2029."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -57011,10 +57088,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -57077,8 +57157,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:32:06.406638+00:00"
     },
     "observations": {
       "20": {
@@ -57114,7 +57196,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57163,7 +57245,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:88174ba0eec7d53a4c8bf54c",
-      "detected_at": "2026-12-14T09:21:43.318992+00:00",
+      "detected_at": "2026-12-14T09:26:26.604166+00:00",
       "variants": [
         {
           "id": "NEWS:88174ba0eec7d53a4c8bf54c",
@@ -57245,10 +57327,10 @@
         "In 2025, the Eniro Group had sales of SEK 955 million and approximately 900 employees with headquarters in Stockholm."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Löpande återköp",
-      "news_score": 15,
+      "news_score": 10,
       "confidence": "Hög",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
@@ -57267,10 +57349,13 @@
       "base_news_score": 15,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 15,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 15,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": -5,
         "candidate_score": 10,
         "returns": {
@@ -57335,8 +57420,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": -5
+      },
+      "first_detected_at": "2026-12-14T07:32:06.406638+00:00"
     },
     "observations": {
       "20": {
@@ -57428,7 +57515,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5f75598398439099e9e56c37",
-      "detected_at": "2026-12-14T09:21:43.333910+00:00",
+      "detected_at": "2026-12-14T09:26:26.616912+00:00",
       "variants": [
         {
           "id": "NEWS:5f75598398439099e9e56c37",
@@ -57508,7 +57595,7 @@
         "In 2025, Rejlers had a turnover of 4.7 billion SEK."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -57527,10 +57614,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -57593,8 +57683,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:32:06.406638+00:00"
     },
     "observations": {
       "20": {
@@ -57630,7 +57722,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57679,7 +57771,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d2fc16d4b16824518ce35276",
-      "detected_at": "2026-12-14T09:21:43.685891+00:00",
+      "detected_at": "2026-12-14T09:26:27.335070+00:00",
       "variants": [
         {
           "id": "NEWS:d2fc16d4b16824518ce35276",
@@ -57756,7 +57848,7 @@
         "Den globala marknaden för medicinsk kylning uppskattas redan idag uppgå till mellan 8 och 12 miljarder SEK."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -57777,10 +57869,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -57843,8 +57938,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:32:06.406638+00:00"
     },
     "observations": {
       "20": {
@@ -57936,7 +58033,7 @@
       "published": "2026-12-14 07:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d87d837df88c41bc2468687b",
-      "detected_at": "2026-12-14T09:21:43.671544+00:00",
+      "detected_at": "2026-12-14T09:26:27.322613+00:00",
       "variants": [
         {
           "id": "NEWS:d87d837df88c41bc2468687b",
@@ -58020,7 +58117,7 @@
         "Hela skulden på cirka 12 miljoner kronor förfaller därmed den 11 januari 2027."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -58039,10 +58136,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -58105,8 +58205,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:42:14.773546+00:00"
     },
     "observations": {
       "20": {
@@ -58198,7 +58300,7 @@
       "published": "2026-12-14 07:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7077bf19f28facfc10257d5b",
-      "detected_at": "2026-12-14T09:21:43.677241+00:00",
+      "detected_at": "2026-12-14T09:26:27.327579+00:00",
       "variants": [
         {
           "id": "NEWS:7077bf19f28facfc10257d5b",
@@ -58282,7 +58384,7 @@
         "The entire liability of approximately SEK 12 million is therefore due on 11 January 2027."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -58301,10 +58403,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": -5,
         "candidate_score": null,
         "returns": {
@@ -58369,8 +58474,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:42:14.773546+00:00"
     },
     "observations": {
       "20": {
@@ -58462,7 +58569,7 @@
       "published": "2026-12-14 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:daacf3d31f272194b5d82d6e",
-      "detected_at": "2026-12-14T09:21:43.647569+00:00",
+      "detected_at": "2026-12-14T09:26:27.302057+00:00",
       "variants": [
         {
           "id": "NEWS:daacf3d31f272194b5d82d6e",
@@ -58544,7 +58651,7 @@
         "More than 30 Norwegian municipalities have the option to join the framework agreements.",
         "The agreement contains no guaranteed minimum order or volume."
       ],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -58565,10 +58672,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -58631,27 +58741,29 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:47:08.124268+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58700,7 +58812,7 @@
       "published": "2026-12-14 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cfa2fc2a080f827b02d5a9f2",
-      "detected_at": "2026-12-14T09:21:43.653090+00:00",
+      "detected_at": "2026-12-14T09:26:27.306748+00:00",
       "variants": [
         {
           "id": "NEWS:cfa2fc2a080f827b02d5a9f2",
@@ -58776,7 +58888,7 @@
       "contract_evidence": [
         "Avtalet innehåller ingen garanterad minimiorder eller garanterad volym."
       ],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -58795,10 +58907,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -58861,27 +58976,29 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T07:47:08.124268+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T09:22:11.366610+00:00",
+        "checked_at": "2026-12-14T09:27:00.263178+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58930,7 +59047,7 @@
       "published": "2026-12-14 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4cc45386d787ca725ac8710e",
-      "detected_at": "2026-12-14T09:21:43.663954+00:00",
+      "detected_at": "2026-12-14T09:26:27.316063+00:00",
       "variants": [
         {
           "id": "NEWS:4cc45386d787ca725ac8710e",
@@ -59015,7 +59132,7 @@
         "Focused on regulated markets, Kambi harnesses the vast data its network generates to drive its proprietary AI-powered pricing, trading and technology capabilities, giving partners a proven competitive edge while empowering operators with the flexibility to create differentiated, compliant and revenue-driving sportsbook offerings."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [
         "Focused on regulated markets, Kambi harnesses the vast data its network generates to drive its proprietary AI-powered pricing, trading and technology capabilities, giving partners a proven competitive edge while empowering operators with the flexibility to create differentiated, compliant and revenue-driving sportsbook offerings."
       ],
@@ -59039,10 +59156,13 @@
       "base_news_score": 15,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 15,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 15,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": 15,
         "returns": {
@@ -59105,8 +59225,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T07:47:08.124268+00:00"
     },
     "observations": {
       "20": {
@@ -59198,7 +59320,7 @@
       "published": "2026-12-14 07:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4326da04a8671e5958cc12c4",
-      "detected_at": "2026-12-14T09:21:43.054107+00:00",
+      "detected_at": "2026-12-14T09:26:26.518270+00:00",
       "variants": [
         {
           "id": "NEWS:4326da04a8671e5958cc12c4",
@@ -59225,7 +59347,7 @@
       "article_chars": 7101,
       "company_profile": {
         "totalRevenue": -735000,
-        "marketCap": 115489560,
+        "marketCap": 112368216,
         "operatingMargins": 40.58231,
         "totalCash": 29937000,
         "totalDebt": 0,
@@ -59274,7 +59396,7 @@
       "contract_evidence": [
         "I scenariot med tidvattenkraft står denna för 50 procent av elproduktionen för att möta efterfrågan år 2040, samtidigt som kostnaden för elproduktion minskar med 35 procent jämfört med det mest kostnadseffektiva scenariot utan tidvattenkraft."
       ],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -59295,10 +59417,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -59361,8 +59486,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T08:02:09.149970+00:00"
     },
     "observations": {
       "20": {
@@ -59454,7 +59581,7 @@
       "published": "2026-12-14 07:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3ad3ebaa5dd4eeb5bd739c5a",
-      "detected_at": "2026-12-14T09:21:43.300600+00:00",
+      "detected_at": "2026-12-14T09:26:26.588368+00:00",
       "variants": [
         {
           "id": "NEWS:3ad3ebaa5dd4eeb5bd739c5a",
@@ -59483,7 +59610,7 @@
       "article_chars": 6297,
       "company_profile": {
         "totalRevenue": -735000,
-        "marketCap": 115489560,
+        "marketCap": 112368216,
         "operatingMargins": 40.58231,
         "totalCash": 29937000,
         "totalDebt": 0,
@@ -59532,7 +59659,7 @@
         "PyPSA modelling tool for optimisation of the energy mix In order to analyze the financial impact of these conceptual values of tidal, Minesto has expanded the PyPSA (Python for Power System Analysis) model to include tidal energy."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -59553,10 +59680,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -59619,8 +59749,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T08:02:09.149970+00:00"
     },
     "observations": {
       "20": {
@@ -59712,7 +59844,7 @@
       "published": "2026-12-14 08:20:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a3180fb68fab5a0030969f8f",
-      "detected_at": "2026-12-14T09:21:43.568561+00:00",
+      "detected_at": "2026-12-14T09:26:27.234743+00:00",
       "variants": [
         {
           "id": "NEWS:a3180fb68fab5a0030969f8f",
@@ -59788,7 +59920,7 @@
       "order_comparison": null,
       "analysis_evidence": [],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Ej klassificerad",
       "news_score": null,
@@ -59810,10 +59942,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -59876,8 +60011,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T08:22:07.623436+00:00"
     },
     "observations": {
       "20": {
@@ -59939,7 +60076,7 @@
       "published": "2026-12-14 08:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1331f4a503f4d5a79ed45113",
-      "detected_at": "2026-12-14T09:21:43.545953+00:00",
+      "detected_at": "2026-12-14T09:26:27.215507+00:00",
       "variants": [
         {
           "id": "NEWS:1331f4a503f4d5a79ed45113",
@@ -60017,7 +60154,7 @@
         "Today, over 500 million men suffer from these sexual dysfunctions and the market is valued at USD 8 billion."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -60036,10 +60173,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -60102,8 +60242,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T08:47:06.388527+00:00"
     },
     "observations": {
       "20": {
@@ -60150,7 +60292,7 @@
       "published": "2026-12-14 08:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:27e18c913b0ab1dd77c21702",
-      "detected_at": "2026-12-14T09:21:43.551665+00:00",
+      "detected_at": "2026-12-14T09:26:27.220385+00:00",
       "variants": [
         {
           "id": "NEWS:27e18c913b0ab1dd77c21702",
@@ -60228,7 +60370,7 @@
         "Idag lider över 500 miljoner män av dessa sexuella dysfunktioner och marknaden är värderad till cirka 80 miljarder kronor."
       ],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "news_type": "Ej klassificerad",
       "news_score": null,
       "confidence": "Låg",
@@ -60247,10 +60389,13 @@
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": null,
         "returns": {
@@ -60313,8 +60458,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-14T08:47:06.388527+00:00"
     },
     "observations": {
       "20": {
@@ -60361,7 +60508,7 @@
       "published": "2026-12-14 09:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e295fc3015a22ca88cffc270",
-      "detected_at": "2026-12-14T09:21:43.526282+00:00",
+      "detected_at": "2026-12-14T09:26:27.199186+00:00",
       "variants": [
         {
           "id": "NEWS:e295fc3015a22ca88cffc270",
@@ -60435,7 +60582,7 @@
       "order_comparison": null,
       "analysis_evidence": [],
       "contract_evidence": [],
-      "analysis_version": "4.2",
+      "analysis_version": "4.3",
       "economic_evidence": [],
       "news_type": "Extern analys",
       "news_score": 20,
@@ -60455,10 +60602,13 @@
       "base_news_score": 20,
       "catalyst_bonus": 0,
       "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI",
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 20,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 20,
       "market_context": {
-        "version": "4.3-shadow",
-        "status": "experimentellt underlag",
+        "version": "4.3",
+        "status": "aktivt underlag",
         "adjustment": 0,
         "candidate_score": 20,
         "returns": {
@@ -60521,8 +60671,10 @@
             "n": 0,
             "label": "Otillräcklig historik"
           }
-        }
-      }
+        },
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T09:01:56.491732+00:00"
     },
     "observations": {
       "20": {
@@ -60541,5 +60693,189 @@
         "reconstructed": true
       }
     }
+  },
+  "NEWS:0b176fc8f509465d1611da1c": {
+    "first_seen": "2026-12-14T09:27:00.190810+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Tingsvalvet",
+      "title": "Tingsvalvet Fastighets AB (publ) förvärvar liten fastighet i Eskilstuna",
+      "description": "Tingsvalvet Fastighets AB har tecknat avtal gällande förvärv av bolaget Adax Fastigheter i Eskilstuna AB. Köpeskillingen av aktierna uppgår till 10,1 mkr. Bolaget äger fastigheten Eskilstuna Vakten 12 och överenskommet fastighetsvärde uppgår till 11 425 000 kr. Den uthyrningsbara arean uppgår till 1 229 kvm och fastigheten är fullt uthyrd. Förvärvet görs till en direktavkastning på 8,6% och tillträdet är planerat till 1 februari 2027. För ytterligare information, kontakta: Tingsvalvet Fastighets AB (publ) Håkan Karlsson, VD Magnus Fält, vice VD/fastighetschef Tel:",
+      "url": "https://news.cision.com/se/tingsvalvet/r/tingsvalvet-fastighets-ab--publ--forvarvar-liten-fastighet-i-eskilstuna,c4436481",
+      "published": "2026-12-14 09:25:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:0b176fc8f509465d1611da1c",
+      "detected_at": "2026-12-14T09:26:26.456317+00:00",
+      "variants": [
+        {
+          "id": "NEWS:0b176fc8f509465d1611da1c",
+          "title": "Tingsvalvet Fastighets AB (publ) förvärvar liten fastighet i Eskilstuna",
+          "url": "https://news.cision.com/se/tingsvalvet/r/tingsvalvet-fastighets-ab--publ--forvarvar-liten-fastighet-i-eskilstuna,c4436481",
+          "published": "2026-12-14 09:25:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:7f77c0c22dd3dcfcb7a427ec8e43a6c7",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Strategiskt förvärv kan ändra bolagets intäkter och risk.",
+      "risk": "Kontrollera pris, finansiering och lönsamhet.",
+      "article_status": "ok",
+      "article_text": "Tingsvalvet Fastighets AB (publ) förvärvar liten fastighet i Eskilstuna mån, dec 14, 2026 10:25 CET Report this content Tingsvalvet Fastighets AB har tecknat avtal gällande förvärv av bolaget Adax Fastigheter i Eskilstuna AB. Köpeskillingen av aktierna uppgår till 10,1 mkr. Bolaget äger fastigheten Eskilstuna Vakten 12 och överenskommet fastighetsvärde uppgår till 11 425 000 kr. Den uthyrningsbara arean uppgår till 1 229 kvm och fastigheten är fullt uthyrd. Förvärvet görs till en direktavkastning på 8,6% och tillträdet är planerat till 1 februari 2027. För ytterligare information, kontakta: Tingsvalvet Fastighets AB (publ) Håkan Karlsson, VD Magnus Fält, vice VD/fastighetschef Tel: +46 70 618 24 61 Tel: +46 70 618 24 60 Email: hakan.karlsson@tingsvalvet.se Email: magnus.falt@tingsvalvet.se Om Tingsvalvet Tingsvalvet är ett kassaflödesdrivet fastighetsbolag med fokus på kommersiella fastigheter med hög direktavkastning. Fastighetsbeståndet är fokuserat till starka lokala lägen, framför allt i Mellansverige. Den 30 september 2026 uppgick fastighetsvärdet till 3,2 miljarder kronor. Bolagets Certified Adviser på Nasdaq First North Growth Market Stockholm är Partner Fondkommission AB. För mer information om Tingsvalvet Fastighets AB (publ), vänligen se; www.tingsvalvet.se.",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Tingsvalvet Fastighets AB (publ) förvärvar liten fastighet i Eskilstuna",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1288,
+      "company_profile": {
+        "totalRevenue": 250539008,
+        "marketCap": 666852672,
+        "operatingMargins": 0.71392995,
+        "totalCash": 87965000,
+        "totalDebt": 2069590016,
+        "industry": "Real Estate Services",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Tingsvalvet Fastighets AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/TINGS-B.ST/",
+        "symbol": "TINGS-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-14",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.492569923400879,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.292200088500977,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.540120124816895,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0544099807739258,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5104999542236328,
+            "date": "2026-12-11",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "analysis_version": "4.3",
+      "economic_evidence": [],
+      "news_type": "Förvärv",
+      "news_score": 60,
+      "confidence": "Medel",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [
+        "Tingsvalvet Fastighets AB (publ) förvärvar liten fastighet i Eskilstuna"
+      ],
+      "decision_missing": [],
+      "decision_metrics": {},
+      "decision_evidence": [
+        "Köpeskillingen av aktierna uppgår till 10,1 mkr."
+      ],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Intressant – följ kursreaktion",
+      "score_components": {},
+      "base_news_score": 60,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 60,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 60,
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": 60,
+        "returns": {
+          "1": 0.79,
+          "5": 3.8,
+          "20": 2.69
+        },
+        "prior_count_30d": 2,
+        "prior_count_90d": 2,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-10",
+        "price_asof": "2026-12-11",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.71392995,
+            "totalCash": 87965000,
+            "totalDebt": 2069590016,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 2.66,
+            "median_turnover_sek": 76871,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-11",
+            "volume_1d_ratio": 0.12,
+            "volume_5d_ratio": 1.27,
+            "return_1d": 0.79,
+            "return_5d": 3.8,
+            "normal_daily_abs_return": 1.09,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": 0
+      },
+      "first_detected_at": "2026-12-14T09:26:26.456317+00:00"
+    },
+    "observations": {}
   }
 }

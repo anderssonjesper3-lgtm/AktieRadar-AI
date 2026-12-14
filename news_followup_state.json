@@ -1,231 +1,4 @@
 {
-  "NEWS:0ce90ea0a8f015aad3e123c6": {
-    "first_seen": "2026-12-07T15:27:17.195755+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "ORDER/AVTAL – GRANSKA",
-      "company": "Klimator",
-      "title": "Klimator AB (publ) appoints Rebecca Nordin as new CFO",
-      "description": "",
-      "url": "https://mfn.se/a/klimator/klimator-ab-publ-appoints-rebecca-nordin-as-new-cfo",
-      "published": "2026-12-07 15:25:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:0ce90ea0a8f015aad3e123c6",
-      "detected_at": "2026-12-08T07:56:32.152724+00:00",
-      "variants": [
-        {
-          "id": "NEWS:0ce90ea0a8f015aad3e123c6",
-          "title": "Klimator AB (publ) appoints Rebecca Nordin as new CFO",
-          "url": "https://mfn.se/a/klimator/klimator-ab-publ-appoints-rebecca-nordin-as-new-cfo",
-          "published": "2026-12-07 15:25:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:5ff3a0adf2f0ed64cd8caa2bbdcb87b1",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Ny ledningsperson; direkt ekonomisk effekt har inte fastställts.",
-      "risk": "Kontrollera skälet till förändringen.",
-      "article_status": "ok",
-      "article_text": "Klimator AB (publ) appoints Rebecca Nordin as new CFO 2026-12-07 16:25:00 Klimator AB (publ) has appointed Rebecca Nordin as its new Chief Financial Officer (CFO). Rebecca Nordin will take up the position on 1 March 2027 and will then join the company's management team. Current CFO Lars Brodal will remain for a transition period to ensure a structured handover. Rebecca Nordin most recently comes from Heliospectra, where she was CFO and a member of the management team, with overall responsibility for finance and Investor Relations. Rebecca holds a master's degree from the School of Business, Economics and Law at the University of Gothenburg. She has extensive experience of working in a listed-company environment and a broad background in international business and commercial development. – I am very pleased to welcome Rebecca to Klimator. We are in a growth phase, continuing to commercialize and sell our products under the Saltera brand. Rebecca's combination of financial and commercial experience strengthens our ability to grow and to keep developing the company in both existing and new markets. I would also like to sincerely thank Lars for his important contributions, and for staying on to make the transition as smooth as possible, says Emil Danielsson, CEO of Klimator AB. – Klimator has an exciting journey ahead, and I look forward to working with the management team and the Board to contribute to the company's continued development and to build a strong foundation for profitable growth. I also appreciate that Lars is staying on for a transition period. That puts us in a good position for a structured and secure handover, says Rebecca Nordin, incoming CFO. For further information Emil Danielsson, CEO of Klimator AB E-mail : emil.danielsson@klimator.se Phone : +46 (0) 70 421 04 00 Partner Fondkommission AB (phone 0046 31 761 22 30, www.partnerfk.se ) is the company’s Certified Adviser on Nasdaq First North Growth Market. About Klimator Klimator AB is a publicly listed software company with over 30 years of research in applied road climatology. Klimator has two innovations – the data platform Road Condition Data (RCD), providing predictive high precision road weather information, and the sensor fusion solution AHEAD providing real- time detective road weather information. With these innovations, Klimator provides precise and reliable road weather information to the winter maintenance and the automotive industries creating safer roads and enabling scalable autonomous driving (AD) and intelligent driver support systems (ADAS). In 2020, Klimator acquired HedeDanmark's business operations within connected sensors to broaden and strengthen Klimator's product portfolio. Attachments Klimator AB (publ) appoints Rebecca Nordin as new CFO Källa MFN",
-      "article_facts": {
-        "excerpts": [
-          "In 2020, Klimator acquired HedeDanmark's business operations within connected sensors to broaden and strengthen Klimator's product portfolio."
-        ],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Klimator AB (publ) appoints Rebecca Nordin as new CFO",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2788,
-      "company_profile": {
-        "totalRevenue": 33871192,
-        "marketCap": 127972096,
-        "operatingMargins": -0.0956,
-        "totalCash": 4438000,
-        "totalDebt": 3679000,
-        "industry": "Software - Application",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Klimator AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/KLIMAT.ST/",
-        "symbol": "KLIMAT.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [
-        "About Klimator Klimator AB is a publicly listed software company with over 30 years of research in applied road climatology."
-      ],
-      "analysis_version": "4.1",
-      "news_type": "Ledningsförändring",
-      "news_score": 30,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Klimator AB (publ) appoints Rebecca Nordin as new CFO"
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T15:47:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:02:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:17:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:32:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:47:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:c41337ad4f77a4793305fc5f": {
-    "first_seen": "2026-12-07T15:27:17.195755+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "ORDER/AVTAL – GRANSKA",
-      "company": "Klimator",
-      "title": "Klimator AB (publ) utser Rebecca Nordin till ny CFO",
-      "description": "",
-      "url": "https://mfn.se/a/klimator/klimator-ab-publ-utser-rebecca-nordin-till-ny-cfo",
-      "published": "2026-12-07 15:25:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:c41337ad4f77a4793305fc5f",
-      "detected_at": "2026-12-08T07:46:32.944830+00:00",
-      "variants": [
-        {
-          "id": "NEWS:c41337ad4f77a4793305fc5f",
-          "title": "Klimator AB (publ) utser Rebecca Nordin till ny CFO",
-          "url": "https://mfn.se/a/klimator/klimator-ab-publ-utser-rebecca-nordin-till-ny-cfo",
-          "published": "2026-12-07 15:25:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:d81dbb9282a8164cefb6c4b48822ebf6",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Ny ledningsperson; direkt ekonomisk effekt har inte fastställts.",
-      "risk": "Kontrollera skälet till förändringen.",
-      "article_status": "ok",
-      "article_text": "Klimator AB (publ) utser Rebecca Nordin till ny CFO 2026-12-07 16:25:00 Klimator AB (publ) har utsett Rebecca Nordin till ny Chief Financial Officer (CFO). Rebecca Nordin tillträder tjänsten den 1 mars 2027 och ingår då i bolagets ledningsgrupp. Nuvarande CFO Lars Brodal kommer att finnas kvar under en övergångsperiod för att säkerställa en strukturerad överlämning. Rebecca Nordin kommer närmast från Heliospectra, där hon var CFO och medlem i bolagets ledningsgrupp med ett helhetsansvar för ekonomi och Investor Relations. Rebecca har en masterexamen från Handelshögskolan vid Göteborgs universitet samt gedigen erfarenhet av att arbeta i noterad miljö och en bred bakgrund inom internationella affärer och kommersiell utveckling. – Jag är mycket glad att välkomna Rebecca till Klimator. Vi befinner oss i en tillväxtfas med fortsatt kommersialisering och försäljning av våra produkter under varumärket Saltera. Med Rebeccas kombination av finansiell och kommersiell erfarenhet stärker vi vår förmåga att växa och fortsätta utveckla bolaget på såväl befintliga som nya marknader. Samtidigt vill jag rikta ett stort tack till Lars för hans viktiga insatser och för att han stannar kvar och gör övergången så smidig som möjligt, säger Emil Danielsson, VD för Klimator AB. – Klimator har en spännande resa framför sig och jag ser fram emot att, tillsammans med ledningen och styrelsen, bidra till bolagets fortsatta utveckling och skapa goda förutsättningar för lönsam tillväxt. Jag uppskattar också att Lars finns kvar under en övergångsperiod, vilket ger oss goda förutsättningar för en strukturerad och trygg överlämning, säger Rebecca Nordin, tillträdande CFO. För ytterligare information Emil Danielsson, VD Klimator AB E-post : emil.danielsson@klimator.se Telefon : +46 (0) 70 421 04 00 Partner Fondkommission AB (telefon 031-761 22 30, www.partnerfk.se ) är Bolagets Certified Adviser på Nasdaq First North Growth Market. Om Klimator Klimator AB är ett börsnoterat mjukvarubolag med över 30 års forskningsbakgrund från tillämpad vägklimatologi. Bolaget har två innovationer - Dataplattformen Road Condition Data (RCD) som med hög precision kan göra prognoser över vägväder i realtid och upp till 18 timmar fram i tiden, samt sensorteknologin AHEAD som i realtid kan avgöra framförvarande vägs förhållanden. Med dessa innovationer tillhandahåller Klimator precis och säker vägväderdata till vintervägsunderhåll och till fordonsindustrin med syftet att bidra till säkrare vägar och ökad tillgänglighet av självkörande funktioner. Under 2020 förvärvades HedeDanmarks affärsverksamhet inom uppkopplade sensorer (IoT) för att bredda och förstärka Klimators produktportfölj. Bifogade filer Klimator AB (publ) utser Rebecca Nordin till ny CFO Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Klimator AB (publ) utser Rebecca Nordin till ny CFO",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2754,
-      "company_profile": {
-        "totalRevenue": 33871192,
-        "marketCap": 127972096,
-        "operatingMargins": -0.0956,
-        "totalCash": 4438000,
-        "totalDebt": 3679000,
-        "industry": "Software - Application",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Klimator AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/KLIMAT.ST/",
-        "symbol": "KLIMAT.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "economic_evidence": [],
-      "news_type": "Ledningsförändring",
-      "news_score": 30,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Klimator AB (publ) utser Rebecca Nordin till ny CFO"
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [
-        "Med dessa innovationer tillhandahåller Klimator precis och säker vägväderdata till vintervägsunderhåll och till fordonsindustrin med syftet att bidra till säkrare vägar och ökad tillgänglighet av självkörande funktioner."
-      ],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T15:47:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:02:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:17:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:32:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-08T15:22:22.723290+00:00",
-        "target_at": "2026-12-07T16:47:17.195755+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:31727794d98fbc7882fbc6ff": {
     "first_seen": "2026-12-07T15:32:11.233442+00:00",
     "item": {
@@ -43777,7 +43550,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -43785,7 +43558,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -43793,7 +43566,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -44020,7 +43793,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -44028,7 +43801,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -44036,7 +43809,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -45864,7 +45637,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T15:26:47.408381+00:00",
+      "detected_at": "2026-12-14T15:31:41.969677+00:00",
       "variants": [
         {
           "id": "TED:90c1dbe33c829b224b00bbcd",
@@ -45892,7 +45665,7 @@
       "article_chars": 320,
       "company_profile": {
         "totalRevenue": 17322000384,
-        "marketCap": 17444265984,
+        "marketCap": 17410881536,
         "operatingMargins": 0.0885,
         "totalCash": 17000000,
         "totalDebt": 13838000128,
@@ -46088,7 +45861,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-14T15:26:47.408364+00:00",
+      "detected_at": "2026-12-14T15:31:41.969694+00:00",
       "variants": [
         {
           "id": "TED:8874aca13e77aed8c4687591",
@@ -46116,7 +45889,7 @@
       "article_chars": 320,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 20140392448,
+        "marketCap": 20112726016,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -48135,7 +47908,7 @@
       "published": "2026-12-14 06:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a3f5961de8e32826f1a2845f",
-      "detected_at": "2026-12-14T15:26:41.361861+00:00",
+      "detected_at": "2026-12-14T15:31:34.364067+00:00",
       "variants": [
         {
           "id": "NEWS:a3f5961de8e32826f1a2845f",
@@ -48167,7 +47940,7 @@
       "article_chars": 2514,
       "company_profile": {
         "totalRevenue": 2548999936,
-        "marketCap": 8363920384,
+        "marketCap": 8373522944,
         "operatingMargins": 0.45551,
         "totalCash": 105500000,
         "totalDebt": 2183200000,
@@ -49415,7 +49188,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49669,7 +49442,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51547,21 +51320,21 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51569,7 +51342,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51577,7 +51350,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52333,7 +52106,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52341,7 +52114,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52349,7 +52122,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52368,7 +52141,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:16f3a3b0d4325e08604774a6",
-      "detected_at": "2026-12-14T15:26:41.319500+00:00",
+      "detected_at": "2026-12-14T15:31:34.321067+00:00",
       "variants": [
         {
           "id": "NEWS:16f3a3b0d4325e08604774a6",
@@ -52636,7 +52409,7 @@
       "published": "2026-12-14 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:615d0dd5eab6b99d8e6fb217",
-      "detected_at": "2026-12-14T15:26:41.330044+00:00",
+      "detected_at": "2026-12-14T15:31:34.331868+00:00",
       "variants": [
         {
           "id": "NEWS:615d0dd5eab6b99d8e6fb217",
@@ -52665,7 +52438,7 @@
       "article_chars": 4145,
       "company_profile": {
         "totalRevenue": 4930899968,
-        "marketCap": 3315724288,
+        "marketCap": 3311157248,
         "operatingMargins": 0.07106,
         "totalCash": 65200000,
         "totalDebt": 1206599936,
@@ -52841,7 +52614,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53367,7 +53140,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54394,21 +54167,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54629,21 +54402,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54965,7 +54738,7 @@
       "published": "2026-12-14 07:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4326da04a8671e5958cc12c4",
-      "detected_at": "2026-12-14T15:26:41.310702+00:00",
+      "detected_at": "2026-12-14T15:31:34.312212+00:00",
       "variants": [
         {
           "id": "NEWS:4326da04a8671e5958cc12c4",
@@ -55226,7 +54999,7 @@
       "published": "2026-12-14 07:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3ad3ebaa5dd4eeb5bd739c5a",
-      "detected_at": "2026-12-14T15:26:41.227245+00:00",
+      "detected_at": "2026-12-14T15:31:34.191522+00:00",
       "variants": [
         {
           "id": "NEWS:3ad3ebaa5dd4eeb5bd739c5a",
@@ -56273,7 +56046,7 @@
       "published": "2026-12-14 09:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e295fc3015a22ca88cffc270",
-      "detected_at": "2026-12-14T15:26:42.171912+00:00",
+      "detected_at": "2026-12-14T15:31:34.779764+00:00",
       "variants": [
         {
           "id": "NEWS:e295fc3015a22ca88cffc270",
@@ -56460,7 +56233,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 21.9,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:36:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56468,7 +56241,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 36.9,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:51:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56476,7 +56249,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 51.9,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:06:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56484,7 +56257,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 66.9,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:21:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56503,7 +56276,7 @@
       "published": "2026-12-14 09:25:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0b176fc8f509465d1611da1c",
-      "detected_at": "2026-12-14T15:26:41.243974+00:00",
+      "detected_at": "2026-12-14T15:31:34.237452+00:00",
       "variants": [
         {
           "id": "NEWS:0b176fc8f509465d1611da1c",
@@ -56676,35 +56449,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T09:47:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:02:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:17:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:32:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:47:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56723,7 +56496,7 @@
       "published": "2026-12-14 09:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fb364e28d08f2f411a1b7099",
-      "detected_at": "2026-12-14T15:26:42.168884+00:00",
+      "detected_at": "2026-12-14T15:31:34.776284+00:00",
       "variants": [
         {
           "id": "NEWS:fb364e28d08f2f411a1b7099",
@@ -56923,14 +56696,14 @@
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:22:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:37:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56938,7 +56711,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.3,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T10:52:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56957,7 +56730,7 @@
       "published": "2026-12-14 10:38:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a1ee8bf2ec785c6edbaf079d",
-      "detected_at": "2026-12-14T15:26:42.135113+00:00",
+      "detected_at": "2026-12-14T15:31:34.742424+00:00",
       "variants": [
         {
           "id": "NEWS:a1ee8bf2ec785c6edbaf079d",
@@ -56984,7 +56757,7 @@
       "article_chars": 902,
       "company_profile": {
         "totalRevenue": 9484999680,
-        "marketCap": 10640933888,
+        "marketCap": 10615836672,
         "operatingMargins": 0.05904,
         "totalCash": 710000000,
         "totalDebt": 2679000064,
@@ -57214,7 +56987,7 @@
       "published": "2026-12-14 11:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:98751e57fca78528e8c491ff",
-      "detected_at": "2026-12-14T15:26:42.129754+00:00",
+      "detected_at": "2026-12-14T15:31:34.736959+00:00",
       "variants": [
         {
           "id": "NEWS:06b732696042ecb3bdca0e2b",
@@ -58012,7 +57785,7 @@
       "published": "2026-12-14 12:32:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f59e69266cc20253151a4699",
-      "detected_at": "2026-12-14T15:26:42.066711+00:00",
+      "detected_at": "2026-12-14T15:31:34.670639+00:00",
       "variants": [
         {
           "id": "NEWS:f59e69266cc20253151a4699",
@@ -58184,14 +57957,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T12:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:07:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58229,7 +58002,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.7,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58248,7 +58021,7 @@
       "published": "2026-12-14 12:32:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:553a7bd3d8efcd64ee08e672",
-      "detected_at": "2026-12-14T15:26:42.072397+00:00",
+      "detected_at": "2026-12-14T15:31:34.676490+00:00",
       "variants": [
         {
           "id": "NEWS:553a7bd3d8efcd64ee08e672",
@@ -58421,14 +58194,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T12:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:07:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58466,7 +58239,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.7,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58485,7 +58258,7 @@
       "published": "2026-12-14 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ad982d2ee099f7bc10714025",
-      "detected_at": "2026-12-14T15:26:42.051925+00:00",
+      "detected_at": "2026-12-14T15:31:34.655555+00:00",
       "variants": [
         {
           "id": "NEWS:ad982d2ee099f7bc10714025",
@@ -58679,35 +58452,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:37:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:52:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:07:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58726,7 +58499,7 @@
       "published": "2026-12-14 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d9a892ac42a04bab56b1e004",
-      "detected_at": "2026-12-14T15:26:42.058294+00:00",
+      "detected_at": "2026-12-14T15:31:34.662096+00:00",
       "variants": [
         {
           "id": "NEWS:d9a892ac42a04bab56b1e004",
@@ -58919,35 +58692,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:37:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T13:52:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:07:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58966,7 +58739,7 @@
       "published": "2026-12-14 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:558d9350eabd1e96593e558d",
-      "detected_at": "2026-12-14T15:26:42.003457+00:00",
+      "detected_at": "2026-12-14T15:31:34.606152+00:00",
       "variants": [
         {
           "id": "NEWS:558d9350eabd1e96593e558d",
@@ -59234,7 +59007,7 @@
       "published": "2026-12-14 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:15a0b2de4386dc9ee5765b58",
-      "detected_at": "2026-12-14T15:26:42.009518+00:00",
+      "detected_at": "2026-12-14T15:31:34.612213+00:00",
       "variants": [
         {
           "id": "NEWS:15a0b2de4386dc9ee5765b58",
@@ -59501,7 +59274,7 @@
       "published": "2026-12-14 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:4a3d951db200a7cc7c1dc606",
-      "detected_at": "2026-12-14T15:26:42.015786+00:00",
+      "detected_at": "2026-12-14T15:31:34.618545+00:00",
       "variants": [
         {
           "id": "NEWS:4a3d951db200a7cc7c1dc606",
@@ -59682,14 +59455,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:22:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:37:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -59712,7 +59485,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T15:07:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -59746,7 +59519,7 @@
       "published": "2026-12-14 14:31:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:69d5d617275c635fb49b4c02",
-      "detected_at": "2026-12-14T15:26:41.952688+00:00",
+      "detected_at": "2026-12-14T15:31:34.556245+00:00",
       "variants": [
         {
           "id": "NEWS:69d5d617275c635fb49b4c02",
@@ -59773,7 +59546,7 @@
       "article_chars": 708,
       "company_profile": {
         "totalRevenue": 65157000,
-        "marketCap": 1278158976,
+        "marketCap": 1271257472,
         "operatingMargins": -2.8547199,
         "totalCash": 433193984,
         "totalDebt": 0,
@@ -59973,7 +59746,7 @@
       "published": "2026-12-14 14:28:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ca4820dfc084fac9cc1894c1",
-      "detected_at": "2026-12-14T15:26:41.965737+00:00",
+      "detected_at": "2026-12-14T15:31:34.569328+00:00",
       "variants": [
         {
           "id": "NEWS:ca4820dfc084fac9cc1894c1",
@@ -60000,7 +59773,7 @@
       "article_chars": 696,
       "company_profile": {
         "totalRevenue": 8615000,
-        "marketCap": 308278432,
+        "marketCap": 347074272,
         "operatingMargins": -16.733139,
         "totalCash": 308427008,
         "totalDebt": 45314000,
@@ -60200,7 +59973,7 @@
       "published": "2026-12-14 14:32:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:97e6f2eca3d31ee31d8fe29f",
-      "detected_at": "2026-12-14T15:26:41.950129+00:00",
+      "detected_at": "2026-12-14T15:31:34.553717+00:00",
       "variants": [
         {
           "id": "NEWS:97e6f2eca3d31ee31d8fe29f",
@@ -60380,7 +60153,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T14:53:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -60429,7 +60202,7 @@
       "published": "2026-12-14 14:41:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c2b10b2c32e982353af0ceb8",
-      "detected_at": "2026-12-14T15:26:41.934054+00:00",
+      "detected_at": "2026-12-14T15:31:34.537751+00:00",
       "variants": [
         {
           "id": "NEWS:c2b10b2c32e982353af0ceb8",
@@ -60456,7 +60229,7 @@
       "article_chars": 906,
       "company_profile": {
         "totalRevenue": 2161448960,
-        "marketCap": 528601792,
+        "marketCap": 520972480,
         "operatingMargins": 0.04533,
         "totalCash": 172300000,
         "totalDebt": 384028992,
@@ -60641,7 +60414,7 @@
       "published": "2026-12-14 14:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cbcef5ffd3af17c53881c4b9",
-      "detected_at": "2026-12-14T15:26:40.836639+00:00",
+      "detected_at": "2026-12-14T15:31:34.384561+00:00",
       "variants": [
         {
           "id": "NEWS:cbcef5ffd3af17c53881c4b9",
@@ -60814,14 +60587,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T15:07:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-14T15:27:09.376046+00:00",
+        "checked_at": "2026-12-14T15:32:01.728158+00:00",
         "target_at": "2026-12-14T15:22:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -60840,7 +60613,7 @@
       "published": "2026-12-14 15:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3274a04bc0604da440bd894f",
-      "detected_at": "2026-12-14T15:26:41.914783+00:00",
+      "detected_at": "2026-12-14T15:31:34.518573+00:00",
       "variants": [
         {
           "id": "NEWS:3274a04bc0604da440bd894f",
@@ -60872,7 +60645,7 @@
       "article_chars": 2399,
       "company_profile": {
         "totalRevenue": 2265894912,
-        "marketCap": 412123200,
+        "marketCap": 419249216,
         "operatingMargins": 0.00275,
         "totalCash": 63175000,
         "totalDebt": 65892000,
@@ -61047,7 +60820,7 @@
       "published": "2026-12-14 15:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5acf74c2677aae0cac304ff8",
-      "detected_at": "2026-12-14T15:26:41.919895+00:00",
+      "detected_at": "2026-12-14T15:31:34.523590+00:00",
       "variants": [
         {
           "id": "NEWS:5acf74c2677aae0cac304ff8",
@@ -61079,7 +60852,7 @@
       "article_chars": 2834,
       "company_profile": {
         "totalRevenue": 2265894912,
-        "marketCap": 412123200,
+        "marketCap": 419249216,
         "operatingMargins": 0.00275,
         "totalCash": 63175000,
         "totalDebt": 65892000,
@@ -61255,7 +61028,7 @@
       "published": "2026-12-14 15:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:76d376b8cbbec6c9569197ab",
-      "detected_at": "2026-12-14T15:26:41.908504+00:00",
+      "detected_at": "2026-12-14T15:31:34.512394+00:00",
       "variants": [
         {
           "id": "NEWS:76d376b8cbbec6c9569197ab",
@@ -61287,7 +61060,7 @@
       "article_chars": 2650,
       "company_profile": {
         "totalRevenue": 71858000,
-        "marketCap": 4328889856,
+        "marketCap": 4334615552,
         "operatingMargins": 0.86853,
         "totalCash": 65589000,
         "totalDebt": 0,

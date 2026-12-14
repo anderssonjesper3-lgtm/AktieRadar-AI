@@ -1,6 +1,7 @@
 import argparse
 import json
 import os
+import re
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -21,14 +22,46 @@ def fresh_for_alert(item, now, max_minutes):
     except (ValueError, KeyError, TypeError):
         return False
 
+def concrete_trigger(item):
+    """50–59: require a specific event, not momentum or a generic headline."""
+    from context_v43 import event_text
+    title=item.get('title','').casefold()
+    body=event_text(item)
+    kind=item.get('news_type','')
+    # Negative risks are not automatically positive commercial catalysts.
+    if item.get('direction')=='Positiv' and re.search(r'vinstvarning|profit warning|akut likviditetsbrist|severe liquidity constraints|going concern',title):
+        return False
+    if re.search(r'non.binding|icke.bindande|avsiktsförklaring|letter of intent|no guaranteed (?:volume|orders)|utan garanterad volym|subject to (?:contract signing|final agreement)|villkorat av avtalstecknande',title+' '+body[:1500]):
+        return False
+    if kind=='Order':
+        if re.search(r'\b(?:lån|låneavtal|loan|refinancing|refinansiering|avyttra|avyttring|divest|divestment|hyresavtal|lease agreements?)\b',title):
+            return False
+        return bool(re.search(r'\b(?:orders?|följdorder|beställning(?:ar)?)\b',title)
+                    or re.search(r'(?:has signed|has entered into|tecknat|skrivit|ingått).{0,110}(?:contract|agreement|avtal).{0,130}(?:customer|provider|distribution|kund|leverantör|distributör|aktör|operatör)',body[:2500])
+                    or (item.get('decision_metrics') or {}).get('amount'))
+    if kind in ('Produktlansering','Kommersiell produktlansering','Kommersiell milstolpe'):
+        if re.search(r'planerad lansering|planned launch|launch planned|prototype|prototyp|pilotprojekt|pre.order|förhandsbokning',title):
+            return False
+        return bool(re.search(r'lanserar i dag|lanserar idag|today announces the release|launches today|now available|available (?:today|now)|finns tillgänglig|har lanserat|announces a major update|announces the launch',body[:2500]))
+    if kind=='Patent / immaterialrätt':
+        return bool(re.search(r'notice of allowance|beviljat patent|patent granted|patent has been granted|förhandsbesked om godkännande',body[:2500]))
+    if kind=='Strategiskt partnerskap':
+        return bool(item.get('v43_news_only_score',0) and item['v43_news_only_score']>=65)
+    if item.get('direction')=='Negativ':
+        return bool(re.search(r'vinstvarning|profit warning|sänker prognosen|lowers? (?:its )?guidance|withdraws guidance|kapitalbrist|going concern|konkurs|bankruptcy|förlorar.{0,60}(?:order|avtal)|loses.{0,60}(?:order|contract)',title))
+    return False
+
+
 def yellow_candidate(item, entry, now, seen):
     """Early directional alert, distinct from the existing confirmed alert."""
     if not entry or entry.get('superseded_by') or entry.get('pre_alert_sent') or entry.get('directional_alert_sent'):
         return False
     score = item.get('news_score')
-    if not number(score) or not 65 <= score < 70 or item.get('direction') not in ('Positiv', 'Negativ'):
+    if not number(score) or not 50 <= score < 70 or item.get('direction') not in ('Positiv', 'Negativ'):
         return False
     if item.get('article_status') != 'ok' or not item.get('article_text') or item.get('confidence') not in ('Medel', 'Hög'):
+        return False
+    if score < 60 and not concrete_trigger(item):
         return False
     if item.get('publication_precision') != 'exact' or not fresh_for_alert(item, now, 45):
         return False
@@ -40,6 +73,29 @@ def yellow_candidate(item, entry, now, seen):
         return False
     event = news_event_key(item)
     return 'yellow:' + event not in seen and 'direction:' + event not in seen
+
+
+def momentum_update_candidate(item, entry, now, seen):
+    """Never use momentum as the first notification; at most one follow-up."""
+    if entry.get('superseded_by') or entry.get('momentum_update_sent'):
+        return None
+    snapshots=[s for s in (entry.get('pre_alert_snapshot'),entry.get('alert_snapshot'))
+               if s and s.get('policy')=='news-first-v43' and s.get('sent_at')]
+    if not snapshots or 'momentum-update:'+news_event_key(item) in seen:
+        return None
+    first=min(datetime.fromisoformat(s['sent_at']) for s in snapshots)
+    if not timedelta(0)<=now-first<=timedelta(hours=3):
+        return None
+    # Compare only bars ending after an actual news notification.
+    observations={}
+    for k,o in entry.get('observations',{}).items():
+        try:
+            end=datetime.fromisoformat(str(o.get('bar_end')).replace('Z','+00:00'))
+            if end.tzinfo and end>first:
+                observations[k]=o
+        except (ValueError,TypeError):
+            continue
+    return momentum_candidate(item,observations,now,allow_strong=True)
 
 
 def interval_minutes(now):
@@ -88,6 +144,8 @@ def main():
                 seen.add('direction:' + news_event_key(previous))
             if old.get('pre_alert_sent'):
                 seen.add('yellow:' + news_event_key(previous))
+            if old.get('momentum_update_sent'):
+                seen.add('momentum-update:' + news_event_key(previous))
         def persist_seen():
             temp = state.with_suffix('.tmp')
             temp.write_text(json.dumps(sorted(seen)))
@@ -154,7 +212,7 @@ def main():
             seen.add(direction_key)
             persist_seen()
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
-            entry['alert_snapshot'] = dict(sent_at=entry['directional_alert_sent'], mode='VAKTA',
+            entry['alert_snapshot'] = dict(sent_at=entry['directional_alert_sent'], mode='VAKTA', policy='news-first-v43',
                                            view=decision_view(item), text=message)
             record(dict(event='directional_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'], detected_at=item.get('detected_at'), published=str(item['published']) if item.get('publication_precision') == 'exact' else None))
             save_state(followup)
@@ -174,7 +232,7 @@ def main():
                 continue
             confirmed = datetime.now(timezone.utc).isoformat()
             entry['pre_alert_sent'] = confirmed
-            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='FÖRHANDSVAKTA',
+            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='FÖRHANDSVAKTA', policy='news-first-v43',
                                               view=decision_view(item), text=message)
             seen.add('yellow:' + news_event_key(item))
             persist_seen()
@@ -189,32 +247,22 @@ def main():
             if entry.get('superseded_by'):
                 continue
             item = entry['item']
-            score = item.get('news_score') or 0
-            if not 50 <= score < 70 or item.get('direction') not in ('Positiv','Negativ'):
-                continue
-            if not fresh_for_alert(item, now, 120):
-                continue
-            if now - stamp(entry['first_seen']) > timedelta(minutes=120):
-                continue
-            direction_key = 'direction:' + news_event_key(item)
-            if direction_key in seen or entry.get('directional_alert_sent'):
-                continue
-            obs = momentum_candidate(item, entry.get('observations', {}), now)
+            obs = momentum_update_candidate(item, entry, now, seen)
             if obs is None:
                 continue
-            message = format_alert(item, obs)
+            message = format_alert(item, obs, followup=True)
             try:
                 telegram_send(message)
             except Exception as exc:
-                print('Momentum alert failed:', type(exc).__name__, flush=True)
+                print('Momentum update failed:', type(exc).__name__, flush=True)
                 continue
-            seen.add(direction_key)
+            seen.add('momentum-update:' + news_event_key(item))
             persist_seen()
-            entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
-            entry['alert_snapshot'] = dict(sent_at=entry['directional_alert_sent'], mode='MOMENTUM VAKTA',
+            entry['momentum_update_sent'] = datetime.now(timezone.utc).isoformat()
+            entry['momentum_update_snapshot'] = dict(sent_at=entry['momentum_update_sent'], mode='MOMENTUM UPPFÖLJNING',
                                            view=decision_view(item), text=message)
-            record(dict(event='momentum_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'],
-                        direction=item.get('direction'), score=score, bar_end=obs.get('bar_end')))
+            record(dict(event='momentum_update_telegram_confirmed', id=item['id'], confirmed=entry['momentum_update_sent'],
+                        direction=item.get('direction'), score=item.get('news_score'), bar_end=obs.get('bar_end')))
             save_state(followup)
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),

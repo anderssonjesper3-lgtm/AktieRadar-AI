@@ -157,10 +157,13 @@ active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now
 strong = [i for i in active if (i.get('news_score') or 0) >= 70 and
           ((i.get('direction') == 'Positiv' and i.get('analysis_signal') == 'VAKTA') or
            (i.get('direction') == 'Negativ' and i.get('analysis_signal') == 'BEAR – VAKTA'))]
-hidden_count = len(active) - len(strong)
+# News-first notifications are prioritized too; keep other low scores hidden.
+prioritized = [i for i in active if i in strong or
+               stored.get(i['id'],{}).get('pre_alert_snapshot',{}).get('policy')=='news-first-v43']
+hidden_count = len(active) - len(prioritized)
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
 if not show_all:
-    active = strong
+    active = prioritized
     st.caption(f'{hidden_count} övriga nyheter dolda.')
 result = dict(result,items=active)
 config = load_config()

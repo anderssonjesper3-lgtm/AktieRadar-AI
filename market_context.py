@@ -187,7 +187,7 @@ def prepare_v43(item):
     # requires capital. Only a provisional watch, never a green signal.
     title = item.get('title','')
     body = item.get('article_text') or ''
-    event = re.split(r'\\b(?:För ytterligare information|For further information|About the company|Om bolaget)\\b',body,maxsplit=1,flags=re.I)[0][:3500]
+    event = re.split(r'\b(?:För ytterligare information|For further information|About the company|Om bolaget)\b',body,maxsplit=1,flags=re.I)[0][:3500]
     partnership = r'strategiskt partnerskap|strategic partnership'
     license_deal = r'(?:tecknat|ingått|signed|entered into).{0,90}(?:femårigt|five[- ]year|[5][- ]year).{0,60}(?:licensavtal|licen[cs]ing agreement|licen[cs]e agreement)'
     equity = r'(?:avtalat om att förvärva|agreed to acquire).{0,65}(?:minoritetspost|minority stake)'
@@ -223,11 +223,10 @@ def apply_v43(item, context):
         if isinstance(adj,(int,float)) and not isinstance(adj,bool):
             score=max(0,min(100,old+max(-20,min(0,adj))))
         item['news_score']=score
-        if score<70:
+        if score<70 and score!=old:
             item['analysis_signal']='AVVAKTA'
             item['importance']='Medel' if score>=50 else 'Låg'
-            if score!=old:
-                item['potential_label']='Historiskt justerad – följ kursreaktion' if score>=50 else 'Begränsad identifierad betydelse'
+            item['potential_label']='Historiskt justerad – följ kursreaktion' if score>=50 else 'Begränsad identifierad betydelse'
     context=dict(context,version='4.3',status='aktivt underlag' if context.get('adjustment') is not None else 'otillräckligt historiskt underlag',
                  candidate_score=score, applied_adjustment=score-old if isinstance(score,(int,float)) and isinstance(old,(int,float)) else None)
     item.update(analysis_version='4.3',market_context=context,

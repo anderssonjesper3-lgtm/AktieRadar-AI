@@ -76,8 +76,11 @@ def evaluate(data,market,now):
         offhours=t.hour>17 or (t.hour==17 and t.minute>=30) or t.weekday()>=5
         eligible=[d for d in sessions if d>day or (d==day and not offhours)]
         # For a completed weekday without quotes for the ticker, never silently move the anchor.
-        if eligible and (day<cutoff):
-            anchor=eligible[0]
+        if eligible and (day<cutoff) and (row.get('anchor_date') or (now.astimezone(TZ).date()-t.date()).days<=21):
+            anchor=row.get('anchor_date') or eligible[0]
+            row['anchor_date']=anchor
+            eligible=[d for d in eligible if d>=anchor]
+            if not eligible or eligible[0]!=anchor: continue
             prev=[d for d in sessions if d<anchor]
             if prev:
                 for offset,label in ((0,'D0'),(1,'D1'),(3,'D3'),(5,'D5')):
@@ -96,7 +99,7 @@ def evaluate(data,market,now):
         s=row['first'].get('news_score')
         row['review']=None
         if number(ret) and not row.get('superseded_by'):
-            if not row.get('alert') and (s is None or s<65) and abs(ret)>=2:
+            if not row.get('alert') and (s is None or (number(s) and s<65)) and abs(ret)>=2:
                 row['review']='Möjlig missad uppgång' if ret>=2 else 'Möjlig missad nedgång'
             elif number(s) and s>=70 and row['first'].get('direction') in ('Positiv','Negativ'):
                 aligned=ret if row['first']['direction']=='Positiv' else -ret
@@ -123,5 +126,5 @@ def summarize(data,days=14,now=None):
             side=a.get('side')
             if side=='BULL' and ret(g)>=2 or side=='BEAR' and ret(g)<=-2:return True
         return False
-    missed=[g for g in groups.values() if all(not r.get('alert') and (r['first'].get('news_score') is None or r['first']['news_score']<65) for r in g) and abs(ret(g))>=2]
+    missed=[g for g in groups.values() if all(not r.get('alert') and (r['first'].get('news_score') is None or (number(r['first'].get('news_score')) and r['first']['news_score']<65)) for r in g) and abs(ret(g))>=2]
     return dict(rows=rows,groups=len(groups),alerts=len(alerts),hits=sum(directional_hit(g) for g in alerts),missed=len(missed),scored=sum(number(r['first'].get('news_score')) for r in rows))

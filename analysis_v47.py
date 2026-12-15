@@ -65,6 +65,45 @@ def assess_v47(item):
             return set_result('Negativ resultat- och rättelseuppdatering','Negativ',80,[title,'Bolaget beskriver lägre resultat än jämförelseperioden och rättar tidigare rapporterade siffror.'],'Svagare lönsamhetsutsikter och ökad osäkerhet kring rapporterade siffror.','Preliminära siffror; rättelsens effekt på kassa, kapital och förväntningar måste bedömas separat.')
         if neg:
             return set_result('Negativ finansiell uppdatering','Negativ',65,[title],'Bolaget beskriver försämrat resultat.','Jämför med konsensus och verifiera period samt engångsposter.')
+    # Property acquisitions: purchase consideration is capital invested, NOT revenue.
+    if has(r'fastighet|property|real estate',title) and has(r'förvärvar|förvärvat|acquires|acquired|acquisition',title) and has(r'real estate|fastighet',str(profile.get('industry',''))):
+        noi=amount_near(body,r'(?:(?:årliga|initiala|initial|annual)\s+){0,3}(?:driftnettot?|net operating income)(?:\s+\d{4})?(?:\s+(?:bedöms|beräknas|is expected|expected|estimated|uppgå|to amount|to be|of|till|cirka|approximately|about))*')
+        cap_ratio=amount_ratio(noi,profile,'marketCap','currency')
+        facts=[title,'Förvärvsbeloppet är en investering, inte orderingång.']
+        if noi: facts.append('Angivet driftnetto: '+fmt_amount(noi)+'.')
+        if cap_ratio is not None: facts.append(f'Driftnetto motsvarar cirka {cap_ratio:.2f} % av börsvärdet före ränta och skatt.')
+        return set_result('Fastighetsförvärv','Positiv',62 if cap_ratio is not None and cap_ratio>=1 else 52 if noi else 45,facts,'Hyresintäkter och driftnetto kan ge långsiktigt bidrag.','Finansiering, avkastningskrav, tillträde, ränta och nettobidrag måste bedömas; köpeskillingen är inte vinst.',trigger=False)
+    # Quantified quarterly reports: first comparable pair for each distinct metric.
+    # Require explicit period context and multiple independent improvements, not adjectives.
+    if has(r'delårsrapport|interim report|kvartalsrapport|quarterly report|bokslutskommuniké|year.end report',title):
+        amount=r'[-−]?\d+(?:[ ,\u00a0]\d{3})*(?:[.,]\d+)?'
+        def parse(v):
+            v=v.replace('−','-').replace(' ','').replace('\u00a0','')
+            if ',' in v and '.' in v: v=v.replace(',','')
+            elif re.fullmatch(r'-?\d{1,3}(?:,\d{3})+',v):v=v.replace(',','')
+            else:v=v.replace(',','.')
+            return float(v)
+        def pair(label):
+            pat=label+r'\s+(?:(?:increased|decreased|ökade|minskade).{0,55}?)?(?:amounted to|uppgick till|was|were|improved to|förbättrades till)?\s*(?:SEK|MSEK|KSEK|TSEK|MEUR|Mkr|Tkr)?\s*('+amount+r')\s*(?:million|miljoner|MSEK|Mkr|KSEK|TSEK|Tkr|SEK)?\s*\(\s*('+amount+r')\s*\)'
+            q=match(pat,body[:4200])
+            return (parse(q[1]),parse(q[2])) if q else None
+        sales=pair(r'(?:net sales|nettoomsättningen|nettoomsättning)')
+        profit=pair(r'(?:adjusted EBITA|justerad EBITA|EBITDA|EBITA|rörelseresultat(?:et)?|operating profit(?:/loss)?)')
+        cash=pair(r'(?:operating cash flow|cash flow from operating activities|kassaflöde(?:t)? från den löpande verksamheten)')
+        same=has(r'corresponding quarter|same quarter last year|figures in brackets refer|föregående års|motsvarande kvartal|jämförelseperiod|jämfört med samma',body)
+        if same and sales and profit and cash and sales[1]>0:
+            growth=pair_pct(*sales)
+            turn=profit[0]>0>profit[1]
+            better=profit[0]>0 and profit[1]>0 and pair_pct(*profit)>=15
+            cash_better=cash[0]>0 and cash[0]>cash[1]
+            if growth>=10 and (turn or better) and cash_better:
+                return set_result('Rapport – flera finansiella förbättringar','Positiv',72 if turn else 70,[title,f'Rapporterad omsättning mot jämförelseperiod: {growth:+.1f} %.','Positivt förbättrat resultatmått och förbättrat positivt operativt kassaflöde.'],'Samtidig förbättring av intäkter, resultat och kassaflöde.','Konsensus, engångsposter och resultatmått måste verifieras; historisk tillväxt är inte en resultatöverraskning i sig.')
+    if has(targets,title) and has(r'nya finansiella mål|new financial targets|raises financial targets|höjer finansiella mål',title) and has(r'beslutat|fastställt|adopted|approved|decided',body) and has(r'EBIT|rörelseresultat|operating profit',body):
+        return set_result('Nya finansiella mål','Positiv',55,[title,'Nya långsiktiga finansiella mål har antagits.'],'Kan förändra långsiktiga tillväxt- och lönsamhetsförväntningar.','Mål är inte prognos eller uppnådda resultat; jämför tidigare mål, tidshorisont, förvärvsbehov och skuldsättning.',trigger=False)
+    if unknown and has(r'första patienten.{0,30}doserad|first patient.{0,30}dosed',title) and has(r'fas\s*(?:II|2)|phase\s*(?:II|2)',body) and has(r'har doserats|has been dosed|was dosed|first patient dosed|första patienten doserad',body):
+        return set_result('Klinisk milstolpe – första patient','Positiv',55,[title,'Första patienten har doserats i ett kliniskt utvecklingssteg.'],'Visar att studien gått in i nästa fas.','Inte effektdata eller regulatoriskt godkännande; resultat, finansiering och tidsplan återstår.',trigger=False)
+    if unknown and has(r'uppnått|uppnår|achieves|achieved',title) and has(r'prestandamål|performance targets|teknisk milstolpe|technical milestone',title) and has(r'fysisk.{0,30}test|physical testing|validated|verifierat',body):
+        return set_result('Teknisk milstolpe','Positiv',55,[title,'Bolaget beskriver verifierad teknisk prestanda.'],'Utvecklingsrisk kan minska.','Teknisk verifiering är inte kommersiell försäljning; kvarstående utveckling, finansiering och industrialisering kan vara väsentliga.',trigger=False)
     # A designation is not drug approval or guaranteed sales.
     if has(r'särläkemedelsstatus|orphan (?:drug|medicinal product) designation',title):
         granted=has(r'(?:beviljat|beviljas|granted|has granted|receives|erhåller)',body)

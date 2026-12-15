@@ -107,7 +107,10 @@ def refresh():
         except (OSError,ValueError,subprocess.SubprocessError) as exc:
             print('Evaluation bootstrap incomplete:',type(exc).__name__,flush=True)
     ingest(evaluation,load_state(),load_config())
-    save_evaluation(evaluate(evaluation,data,now))
+    try:
+        save_evaluation(evaluate(evaluation,data,now))
+    except Exception as exc:
+        print('Evaluation save unavailable:',type(exc).__name__,flush=True)
     temp=CACHE.with_suffix('.tmp')
     temp.write_text(json.dumps(data,ensure_ascii=False,allow_nan=False,separators=(',',':')),encoding='utf-8')
     temp.replace(CACHE)

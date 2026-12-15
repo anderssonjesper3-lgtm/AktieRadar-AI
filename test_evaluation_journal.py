@@ -35,6 +35,11 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual(summarize(self.data,14,self.now)['missed'],1)
         self.assertEqual(summarize(self.data,14,self.now)['groups'],1)
         self.assertEqual(summarize(self.data,14,self.now)['scored'],0)
+    def test_old_anchor_not_reassigned(self):
+        ingest(self.data,self.state(55),self.config);evaluate(self.data,self.market,self.now)
+        old=self.data['records']['x']['outcome']['D0'].copy()
+        evaluate(self.data,{'daily_ohlcv':{'T.ST':[['2027-03-01',99,99,99,10]]}},datetime(2027,3,2,tzinfo=timezone.utc))
+        self.assertEqual(self.data['records']['x']['outcome']['D0'],old)
     def test_no_alert_no_proxy(self):
         ingest(self.data,self.state(55),self.config);evaluate(self.data,self.market,self.now)
         self.assertNotIn('post_alert_proxy',self.data['records']['x']['outcome'])

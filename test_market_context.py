@@ -119,3 +119,5 @@ class ActiveV43Tests(unittest.TestCase):
         self.assertTrue(same_news_event(a,b))
         self.assertFalse(same_news_event(a,dict(b,title=b['title'].replace('132','133'))))
         self.assertFalse(same_news_event(a,dict(b,title=b['title'].replace('Ellevio','Other'))))
+
+from test_trend_radar import TestTrendRadar

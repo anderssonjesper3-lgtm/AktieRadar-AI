@@ -87,6 +87,14 @@ def refresh():
     data=dict(generated_at=now.isoformat(),prices=prices,fx=fx,events=events,daily_ohlcv=daily,
               archive_progress=progress,archive_coverage=archive_coverage,
               coverage=dict(requested=len(symbols),downloaded=good,fx_downloaded=good_fx,ohlcv_symbols=len(daily),restored_snapshots=restored))
+    # Trend evaluation is isolated: never prevent the historical cache refresh.
+    try:
+        from trend_radar import update_journal
+        data=update_journal(data,old,load_config(),load_state(),now)
+    except Exception as exc:
+        print('Trend journal unavailable:',type(exc).__name__,flush=True)
+        for key in ('trend_journal','trend_active','trend_scan'):
+            if key in old:data[key]=old[key]
     temp=CACHE.with_suffix('.tmp')
     temp.write_text(json.dumps(data,ensure_ascii=False,allow_nan=False,separators=(',',':')),encoding='utf-8')
     temp.replace(CACHE)

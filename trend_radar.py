@@ -110,6 +110,7 @@ def ranking(config, cache, state, now):
     for c,m in universe.values():
         key=(m["date"],m["date5"],m["date20"])
         peers.setdefault(key,[]).append((m["ret5"],m["ret20"]))
+    latest_date=max((m['date'] for _,m in universe.values()),default='')
     result=[]
     for s,(c,m) in universe.items():
         news=histories.get(c["name"],[])
@@ -136,7 +137,7 @@ def ranking(config, cache, state, now):
         age=(now.astimezone(TZ).date()-datetime.fromisoformat(m["date"]).date()).days
         risks=[]
         if m["turnover"]<250000: risks.append("Låg medianomsättning (<250 000 kr/dag, approximativ)")
-        if age>4: risks.append("För gammal dagsdata")
+        if age>4 or m["date"]<latest_date: risks.append("För gammal dagsdata jämfört med senaste tillgängliga session")
         if m["overheated"]: risks.append("Överhettning / långt från EMA21")
         if neg: risks.append("Negativa nyheter eller finansieringsrisk")
         if rel5 is None: risks.append("Otillräcklig jämförelsegrupp")

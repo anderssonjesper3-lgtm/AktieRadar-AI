@@ -103,11 +103,11 @@ def assessment(entry,trend,q,negative,now,latest_daily=None):
     if q["ema9"]<q["ema21"]:reasons.append("Kortsiktigt momentum har försvagats.")
     broken=close<q["support"] and close<q["ema21"] and q["ema9"]<q["ema21"]
     if broken:reasons.append("Kurs under närliggande stöd och EMA21.")
-    if hot:reasons.append("Överhettning / förhöjd reky risk.".replace("reky risk","rekylrisk"))
+    if hot:reasons.append("Överhettning / förhöjd rekylrisk.")
     if not liquid:reasons.append("Låg medianomsättning; spread och avslut kan avvika.")
     if vr is None:reasons.append("Volymunderlag saknas.")
     if negative or broken:status="EXIT – OMPRÖVA"
-    elif score>=75 and liquid and not hot and vr is not None and trend_score>=60:status="BEHÅLL"
+    elif score>=75 and liquid and not hot and vr is not None and trend_score>=60 and trend.get("relative5") is not None and trend.get("relative20") is not None:status="BEHÅLL"
     elif score<50 or hot:status="SÄKRA / OMPRÖVA"
     else:status="BEVAKA"
     factor=2.5 if status=="BEHÅLL" else 2.0 if status=="BEVAKA" else 1.5
@@ -150,7 +150,8 @@ def run(config,cache,state,old,now,fetch):
     for s,e in tracked.items():
         try:
             q=quote_metrics(frames.get(s),stamp(e["started"]),now)
-            a=assessment(e,by.get(s),q,negative_news(e,state,now),now,latest)
+            e["negative_seen"]=bool(e.get("negative_seen") or negative_news(e,state,now))
+            a=assessment(e,by.get(s),q,e["negative_seen"],now,latest)
         except Exception as exc:
             a=dict(version=VERSION,status="DATA SAKNAS / FÖRDRÖJD",checked_at=now.isoformat(),
                 reasons=["Analysfel: "+type(exc).__name__],overnight="Ej bedömt",last_valid=(e.get("assessment") or {}).get("last_valid"))

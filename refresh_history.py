@@ -50,13 +50,17 @@ def refresh():
     recovered=old.get('events',[])
     snapshots=('42afe6f3398caa729ce7eca840a4bcf553a6b6ae','3ca865486e4726345ac603caf88e2d4b7992e48f')
     from evaluation_journal import load as load_evaluation, ingest, evaluate, save as save_evaluation
-    evaluation=load_evaluation()
+    try:
+        evaluation=load_evaluation()
+    except (OSError,ValueError) as exc:
+        print('Evaluation journal unavailable; preserving existing file:',type(exc).__name__,flush=True)
+        evaluation=None
     restored=0
     for sha in snapshots:
         try:
             raw=subprocess.check_output(['git','show',sha+':news_followup_state.json'],text=True,timeout=20)
             entries=json.loads(raw)
-            if not evaluation.get('generated_at'):
+            if evaluation is not None and not evaluation.get('generated_at'):
                 ingest(evaluation,entries,load_config())
             for e in entries.values():
                 i=e.get('item',{})
@@ -100,15 +104,16 @@ def refresh():
         for key in ('trend_journal','trend_active','trend_scan'):
             if key in old:data[key]=old[key]
     # Preserve the actual archived assessments before any later replay.
-    if not evaluation.get('generated_at'):
+    if evaluation is not None and not evaluation.get('generated_at'):
         try:
             raw=subprocess.check_output(['git','show','da1334b39cd9e342c64b71eb346a864d26109624:news_followup_state.json'],text=True,timeout=20)
             ingest(evaluation,json.loads(raw),load_config())
         except (OSError,ValueError,subprocess.SubprocessError) as exc:
             print('Evaluation bootstrap incomplete:',type(exc).__name__,flush=True)
-    ingest(evaluation,load_state(),load_config())
     try:
-        save_evaluation(evaluate(evaluation,data,now))
+        if evaluation is not None:
+            ingest(evaluation,load_state(),load_config())
+            save_evaluation(evaluate(evaluation,data,now))
     except Exception as exc:
         print('Evaluation save unavailable:',type(exc).__name__,flush=True)
     temp=CACHE.with_suffix('.tmp')

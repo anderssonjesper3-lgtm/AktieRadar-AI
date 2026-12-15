@@ -243,6 +243,9 @@ def attach_context(items, state, config, cache=None):
         prepare_v43(item)
         from analysis_v47 import assess_v47
         assess_v47(item)
+        if item.get('news_score') is None and item.get('source')!='TED' and item.get('news_type')!='Extern analys' and item.get('decision_basis')=='Hämtad artikeltext' and not any('kapats' in str(x) for x in item.get('decision_missing',[])):
+            from catalyst_v47 import apply_v47 as fallback_v47
+            fallback_v47([item])
         item['v43_news_only_score']=item.get('news_score')
         context=evaluate_context(item,tickers.get(item['company'],''),history,cache)
         apply_v43(item,context)

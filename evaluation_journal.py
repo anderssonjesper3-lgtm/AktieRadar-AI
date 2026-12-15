@@ -76,7 +76,7 @@ def evaluate(data,market,now):
         offhours=t.hour>17 or (t.hour==17 and t.minute>=30) or t.weekday()>=5
         eligible=[d for d in sessions if d>day or (d==day and not offhours)]
         # For a completed weekday without quotes for the ticker, never silently move the anchor.
-        if eligible and (day<cutoff) and (row.get('anchor_date') or (now.astimezone(TZ).date()-t.date()).days<=21):
+        if eligible and (day<cutoff) and (row.get('anchor_date') or (sessions and sessions[0]<=day and (now.astimezone(TZ).date()-t.date()).days<=21)):
             anchor=row.get('anchor_date') or eligible[0]
             row['anchor_date']=anchor
             eligible=[d for d in eligible if d>=anchor]

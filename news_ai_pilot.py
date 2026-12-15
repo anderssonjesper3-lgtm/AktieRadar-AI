@@ -180,7 +180,11 @@ def _event_tokens(item, title_override=None):
     company=item.get('company','').casefold()
     if company:
         title=re.sub(r'^'+re.escape(company)+r"(?:[’']s|s)?(?=\s)",company,title)
+    # Normalize possessive forms of the named issuer, not arbitrary subjects.
+    if company:
+        title=re.sub(r'\b'+re.escape(company)+r"(?:[’']s|s)\b",company,title)
     rules = [
+        (r'\b(?:vid|at)\b', ' '),
         (r'\b(?:särläkemedelsstatus|orphan drug designation)\b', ' orphandesignation '),
         (r'\b(?:chd2-relaterad neurologisk utvecklingsstörning|chd2-related neurodevelopmental disorder)\b', ' chd2disorder '),
         (r'\b(?:avslutar översynen av finansiella mål|completes review of financial targets)\b', ' financialtargetreview '),

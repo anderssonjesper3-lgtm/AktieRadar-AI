@@ -45,4 +45,8 @@ class Test47(unittest.TestCase):
             i=assess_v47(self.cases(name)[0])
             self.assertTrue(concrete_trigger(i))
         self.assertFalse(concrete_trigger(assess_v47(self.cases('Vivesto')[0])))
+    def test_month_comparison(self):
+        i=assess_v47(self.cases('ChargePanel')[0])
+        self.assertTrue(any('100.3' in f for f in i['decision_facts']))
+        self.assertFalse(any('19.1' in f for f in i['decision_facts']))
 if __name__=='__main__': unittest.main()

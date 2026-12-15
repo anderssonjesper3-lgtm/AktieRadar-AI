@@ -28,6 +28,7 @@ def assess_v47(item):
         if old is None: item['review_v47']='Originaltext saknas eller är ofullständig'
         return item
     if numeric(old) and old>=70 and kind!='Order': return item
+    if kind in ('Löpande återköp','Återköpsprogram','Kalender / bolagsstämma','Investerarevent','Insynsaffär'): return item
     unknown=old is None or kind=='Ej klassificerad'
     def set_result(kind,side,score,facts,impact,risk,metrics=None,trigger=True,confidence='Medel'):
         # Replace obsolete classification and keep prior score for audit, not for averaging.
@@ -83,6 +84,10 @@ def assess_v47(item):
         change=None
         if yoy:
             change=float(yoy[1].replace(',','.'))*(-1 if has(r'minskning|decrease|decline',yoy[0]) else 1)
+        if change is None:
+            coordinated=match(r'(ökning|increase|minskning|decrease|decline).{0,95}?(?:och med|and by|and of)\s*(\d+(?:[.,]\d+)?)\s*(?:%|procent|percent)\s*(?:jämfört med|compared (?:with|to))\s*(?:[a-zåäö]+\s+)?(?:föregående år|previous year|last year|prior year)',body)
+            if coordinated:
+                change=float(coordinated[2].replace(',','.'))*(-1 if has(r'minskning|decrease|decline',coordinated[1]) else 1)
         # Match explicitly comparable period with sign, not unrelated table rows.
         cumulative=match(r'(?:januari[-–]november|january[-–]november|januari[-–][a-zåäö]+|january[-–][a-z]+).{0,160}?(?:minskning|decrease|decline|ökning|increase)(?: om| med| of| by)?\s*(\d+(?:[.,]\d+)?)\s*(?:%|procent|percent)',body)
         cum=None
@@ -112,7 +117,7 @@ def assess_v47(item):
             if rev is not None: facts.append(f'Motsvarar {rev:.1f} % av rapporterad årsomsättning.')
             if profit_ratio is not None: facts.append(f'Motsvarar cirka {profit_ratio*100:.0f} % av absolut uppskattat rörelseresultat (omsättning × marginal).')
             return set_result('Kostnadsbesparing','Positiv',score,facts,'Återkommande kostnadsminskning kan förbättra rörelseresultatet; full effekt är inte verifierad.','Besparingar kan vara tidigare aviserade, framtida eller motverkas av omställningskostnader.',dict(amount=a['amount'],currency=a['currency'],amount_label='Årlig besparing'))
-    if has(r'studie|study|clinical trial|klinisk',title) and has(r'positiva? (?:slutresultat|resultat)|positive (?:final |topline )?results',title):
+    if has(r'studie|study|clinical trial|klinisk',body) and has(r'positiva? (?:slutresultat|resultat)|positive (?:final |topline )?results',title):
         if has(r'primary endpoint.{0,60}(?:not met|failed)|primära effektmåttet.{0,60}(?:uppnåddes inte|nåddes inte)',body):
             return set_result('Klinisk studie – blandat utfall','Blandad',65,[title],'Positiva formuleringar men primärt effektmått anges inte uppnått.','Fullständig klinisk granskning krävs.',trigger=False)
         prior=has(r'bekräftar.{0,70}tidigare|confirms? the previously reported|consistent with the topline results',body)

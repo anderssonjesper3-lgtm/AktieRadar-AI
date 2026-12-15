@@ -121,3 +121,5 @@ class ActiveV43Tests(unittest.TestCase):
         self.assertFalse(same_news_event(a,dict(b,title=b['title'].replace('Ellevio','Other'))))
 
 from test_trend_radar import TestTrendRadar
+
+from test_smart_exit_v45 import TestSmartExit

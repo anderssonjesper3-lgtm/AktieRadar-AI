@@ -181,3 +181,27 @@ def intraday(ticker, now, fetch=None):
         age_minutes=round((now-last).total_seconds()/60,1),
         ema9=float(c.ewm(span=9,adjust=False).mean().iloc[-1]),
         ema21=float(c.ewm(span=21,adjust=False).mean().iloc[-1]))
+
+
+def update_journal(cache, old, config, state, now):
+    """Daily shadow observations; never send Telegram or execute trades."""
+    ranked=ranking(config,cache,state,now)
+    day=now.astimezone(TZ).date().isoformat()
+    journal=[dict(j) for j in old.get("trend_journal",[]) if j.get("version")==VERSION]
+    active=set(old.get("trend_active",[]))
+    current={r["ticker"] for r in ranked if r["confirmed"]}
+    for r in ranked:
+        if r["ticker"] not in current or r["ticker"] in active: continue
+        if any(j["ticker"]==r["ticker"] and j["signal_day"]==day for j in journal): continue
+        journal.append(dict(version=VERSION,ticker=r["ticker"],company=r["company"],signal_day=day,
+            recorded_at=now.isoformat(),score=r["score"],price_asof=r["metrics"]["date"],parts=r["parts"],outcomes={}))
+    for j in journal:
+        bars=rows_until(cache.get("daily_ohlcv",{}).get(j["ticker"],[]),now)
+        # Keep matured observations when the rolling price history drops old bars.
+        j["outcomes"]=dict(j.get("outcomes",{}),**outcome(bars,j["signal_day"])) if (
+            bars and bars[0][0]<=j["signal_day"]) else j.get("outcomes",{})
+    cache["trend_journal"]=journal
+    cache["trend_active"]=sorted(current)
+    cache["trend_scan"]=dict(version=VERSION,recorded_at=now.isoformat(),symbols=len(ranked),
+        confirmed=len(current),candidates=sum(r["score"]>=70 for r in ranked))
+    return cache

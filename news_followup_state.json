@@ -52371,28 +52371,28 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52400,7 +52400,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54372,7 +54372,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54637,7 +54637,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54919,7 +54919,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54927,7 +54927,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54935,7 +54935,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55170,7 +55170,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55178,7 +55178,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55186,7 +55186,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55801,7 +55801,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T16:31:53.254558+00:00",
+      "detected_at": "2026-12-15T16:36:49.568241+00:00",
       "variants": [
         {
           "id": "TED:1bf74d2cc72f3409df0c2c32",
@@ -55916,40 +55916,41 @@
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T00:01:46.099074+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -55979,7 +55980,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T16:31:53.254556+00:00",
+      "detected_at": "2026-12-15T16:36:49.568244+00:00",
       "variants": [
         {
           "id": "TED:d009c25cc795968531595a84",
@@ -56094,40 +56095,41 @@
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T00:01:46.099076+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -56157,7 +56159,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T16:31:53.254557+00:00",
+      "detected_at": "2026-12-15T16:36:49.568243+00:00",
       "variants": [
         {
           "id": "TED:01f2a9ddc41012d910a37898",
@@ -56272,6 +56274,7 @@
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T00:01:46.099078+00:00"
     },
     "observations": {
@@ -56375,7 +56378,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T16:31:53.254555+00:00",
+      "detected_at": "2026-12-15T16:36:49.568246+00:00",
       "variants": [
         {
           "id": "TED:4f4cbc0bd4a1961037276fe7",
@@ -56490,6 +56493,7 @@
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T00:01:46.099080+00:00"
     },
     "observations": {
@@ -56556,7 +56560,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -56758,7 +56762,7 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56766,7 +56770,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56774,7 +56778,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56782,7 +56786,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56790,7 +56794,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 65.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -60432,7 +60436,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -60440,7 +60444,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -60448,7 +60452,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -60744,7 +60748,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -61138,7 +61142,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -61465,7 +61469,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -61473,7 +61477,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -61481,7 +61485,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -62249,7 +62253,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -62287,7 +62291,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -62503,7 +62507,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -62541,7 +62545,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -62781,7 +62785,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -63024,28 +63028,28 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -63053,7 +63057,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -63608,7 +63612,7 @@
       "published": "2026-12-15 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:00f7159ec377cc4e3fbd409e",
-      "detected_at": "2026-12-15T16:31:46.960986+00:00",
+      "detected_at": "2026-12-15T16:36:41.591384+00:00",
       "variants": [
         {
           "id": "NEWS:00f7159ec377cc4e3fbd409e",
@@ -63792,6 +63796,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T07:31:26.924761+00:00"
     },
     "observations": {
@@ -63884,7 +63889,7 @@
       "published": "2026-12-15 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cef181912bb7790612529d27",
-      "detected_at": "2026-12-15T16:31:46.948866+00:00",
+      "detected_at": "2026-12-15T16:36:41.578936+00:00",
       "variants": [
         {
           "id": "NEWS:cef181912bb7790612529d27",
@@ -64062,6 +64067,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T07:31:26.914440+00:00"
     },
     "observations": {
@@ -64684,7 +64690,7 @@
       "published": "2026-12-15 07:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b7ef6373a8f0ac37fc96a787",
-      "detected_at": "2026-12-15T16:31:46.966771+00:00",
+      "detected_at": "2026-12-15T16:36:41.597323+00:00",
       "variants": [
         {
           "id": "NEWS:b7ef6373a8f0ac37fc96a787",
@@ -64852,6 +64858,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T07:31:26.929686+00:00"
     },
     "observations": {
@@ -65151,7 +65158,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65215,7 +65222,7 @@
       "published": "2026-12-15 08:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6482ef80340d76e9211e027c",
-      "detected_at": "2026-12-15T16:31:46.904311+00:00",
+      "detected_at": "2026-12-15T16:36:41.532926+00:00",
       "variants": [
         {
           "id": "NEWS:6482ef80340d76e9211e027c",
@@ -65381,6 +65388,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T08:01:36.986314+00:00"
     },
     "observations": {
@@ -65432,7 +65440,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:07:25.199463+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65440,7 +65448,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.4,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:22:25.199463+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65680,7 +65688,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:07:25.199463+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65688,7 +65696,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.4,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:22:25.199463+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66432,35 +66440,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:42:30.659988+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T08:57:30.659988+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:12:30.659988+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:27:30.659988+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:42:30.659988+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66649,7 +66657,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:17:13.665861+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66672,7 +66680,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 17.2,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T09:47:13.665861+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67521,7 +67529,7 @@
       "published": "2026-12-15 09:53:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f06cef1b33ebe28a57794d09",
-      "detected_at": "2026-12-15T16:31:46.617532+00:00",
+      "detected_at": "2026-12-15T16:36:41.104219+00:00",
       "variants": [
         {
           "id": "NEWS:f06cef1b33ebe28a57794d09",
@@ -67699,6 +67707,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T09:56:32.574135+00:00"
     },
     "observations": {
@@ -67720,7 +67729,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 17.3,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T10:32:15.711826+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67743,7 +67752,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 17.3,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T11:02:15.711826+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67751,7 +67760,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 32.3,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T11:17:15.711826+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68217,7 +68226,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T10:22:26.914763+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68270,7 +68279,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T11:22:26.914763+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68289,7 +68298,7 @@
       "published": "2026-12-15 11:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:042687ad21d92716caca35d5",
-      "detected_at": "2026-12-15T16:31:46.802879+00:00",
+      "detected_at": "2026-12-15T16:36:41.428303+00:00",
       "variants": [
         {
           "id": "NEWS:042687ad21d92716caca35d5",
@@ -68301,10 +68310,10 @@
       ],
       "variant_count": 1,
       "event_key": "event:809d70b5b5ed94fe981891de3cb99d6f",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Administrativt steg i tidigare finansiering; ingen ny resultatprognos.",
+      "risk": "Utspädning och likviditet kan påverka handeln.",
       "article_status": "ok",
       "article_text": "Sista dag för handel med BTA i InCoax Networks AB – omvandling av BTA till aktier tis, dec 15, 2026 12:00 CET Report this content EJ FÖR OFFENTLIGGÖRANDE, PUBLICERING ELLER DISTRIBUTION, HELT ELLER DELVIS, DIREKT ELLER INDIREKT, I ELLER TILL USA, AUSTRALIEN, BELARUS, HONGKONG, JAPAN, KANADA, NYA ZEELAND, RYSSLAND, SCHWEIZ, SINGAPORE, SYDAFRIKA, SYDKOREA ELLER NÅGON ANNAN JURISDIKTION DÄR DISTRIBUTION ELLER OFFENTLIGGÖRANDE AV DETTA PRESSMEDDELANDE SKULLE VARA OLAGLIG ELLER KRÄVA YTTERLIGARE ÅTGÄRDER ÄN SÅDANA ÅTGÄRDER SOM FÖLJER AV SVENSK RÄTT. VÄNLIGEN SE \"VIKTIG INFORMATION\" I SLUTET AV DETTA PRESSMEDDELANDE. Den nyemission av aktier med företrädesrätt för befintliga aktieägare i InCoax Networks AB (publ) (”InCoax” eller ”Bolaget”) som beslutades av styrelsen den 13 oktober 2026 och godkändes av den extra bolagsstämman den 13 november 2026 (”Företrädesemissionen”) har registrerats hos Bolagsverket. Sista dag för handel med betalda tecknade aktier (BTA) är den 18 december 2026 och avstämningsdag för omvandling av BTA till aktier är den 22 december 2026. Sista dag för handel med BTA och omvandling till aktier Sista dag för handel med BTA (ISIN: SE0030936860) på Nasdaq First North Growth Market är den 18 december 2026, och har därmed tidigarelagts från den tidigare kommunicerade 22 december 2026. Avstämningsdag hos Euroclear Sweden AB för omvandling av BTA till aktier är den 22 december 2026. De nya aktierna beräknas finnas tillgängliga på respektive innehavares VP-konto eller depå omkring den 28 december 2026. Omvandlingen sker automatiskt och kräver ingen åtgärd från innehavare av BTA. De nya aktierna handlas under samma kortnamn och ISIN-kod som Bolagets befintliga aktier. Företrädesemissionen var fulltecknad och InCoax har genom Företrädesemissionen tillförts en emissionslikvid om cirka 44,9 MSEK, varav cirka 29,9 MSEK kontant och cirka 15,0 MSEK genom kvittning av Saugatuck Invest AB:s fordran på Bolaget, före avdrag för kostnader hänförliga till Företrädesemissionen. Utfallet av Företrädesemissionen offentliggjordes genom pressmeddelande den 4 december 2026. Förändring av antal aktier och aktiekapital samt utspädning Genom Företrädesemissionen har antalet aktier i InCoax ökat med 4 494 250 020 aktier, från 149 808 334 aktier till 4 644 058 354 aktier, och aktiekapitalet med 44 942 500,20 SEK, från 1 498 083,34 SEK (efter den minskning av aktiekapitalet som beslutades av den extra bolagsstämman den 13 november 2026) till 46 440 583,54 SEK. För befintliga aktieägare som inte deltagit i Företrädesemissionen innebär detta en utspädningseffekt om cirka 96,8 procent av röster och aktier i Bolaget. Rådgivare Västra Hamnen Corporate Finance AB är finansiell rådgivare och Ascente Law AB är legal rådgivare till InCoax i samband med Företrädesemissionen. Nordic Issuing AB agerar emissionsinstitut. För ytterligare information, kontakta: InCoax Networks AB Jakob Tobieson, vd jakob.tobieson@incoax.com +46 (0) 764 955 260 Denna information lämnades, genom ovanstående kontaktpersons försorg, för offentliggörande den 15 december 2026 kl. 12.00 CET. Om InCoax Networks AB InCoax Networks AB (publ) ger ny användning till fastigheters befintliga koaxialkabelnät för förlängning av fiber och fast trådlös access (FWA) till världens ledande bredbandsoperatörer. Tekniken är ett högpresterande, framtidssäkert, pålitligt och kostnadseffektivt komplement, som minskar installationstiden och förbättrar anslutningsgraden, för ökad digital integration och bred tillgång till internet. www.incoax.com För mera information om företaget, besök incoax.com. Tapper Partners AB, tel. +46 (0)70 44 010 98, ca@tapperpartners.se, är Bolagets Certified Adviser. VIKTIG INFORMATION Publicering, offentliggörande eller distribution av detta pressmeddelande kan i vissa jurisdiktioner vara föremål för restriktioner. Mottagare av detta pressmeddelande i de jurisdiktioner där detta pressmeddelande har publicerats, offentliggjorts eller distribuerats bör informera sig om och följa sådana restriktioner. Mottagaren av detta pressmeddelande ansvarar för att använda detta pressmeddelande och informationen häri i enlighet med tillämpliga regler i respektive jurisdiktion. Detta pressmeddelande utgör inte ett erbjudande om, eller inbjudan att, förvärva eller teckna några värdepapper i Bolaget i någon jurisdiktion, varken från Bolaget eller från någon annan. Detta pressmeddelande är inte ett prospekt enligt Europaparlamentets och rådets förordning (EU) 2017/1129 av den 14 juni 2017 om prospekt som ska offentliggöras när värdepapper erbjuds till allmänheten eller tas upp på handel på en reglerad marknad, och om upphävande av direktiv 2003/71/EG (\"Prospektförordningen\") och det kommer inte upprättas något prospekt med anledning av Företrädesemissionen. Detta pressmeddelande är inte heller ett informationsdokument enligt Bilaga IX i Prospektförordningen och det kommer inte att upprättas något informationsdokument med anledning av Företrädesemissionen. Varje investerare uppmanas att göra sin egen bedömning av huruvida det är lämpligt att investera i Bolaget. De värdepapper som beskrivs häri har inte och kommer inte att registreras i enlighet med den vid var tid gällande United States Securities Act från 1933 (\"Securities Act\") eller annan värdepapperstillsynsmyndighet i någon stat eller annan jurisdiktion i USA, och får inte erbjudas eller säljas i USA (såsom definierat i Regulation S enligt Securities Act) med undantag för tillämpligt undantag från, eller i en transaktion som inte omfattas av, registreringskraven enligt Securities Act och i enlighet med tillämplig värdepapperslagstiftning. Varken detta dokument eller information här i utgör eller ingår i ett erbjudande om att sälja eller uppmanar att förvärva värdepapper i USA. Det kommer inte att erbjudas några värdepapper till allmänheten i USA. Informationen i detta pressmeddelande får inte offentliggöras, publiceras, kopieras, reproduceras eller distribueras, direkt eller indirekt, helt eller delvis, i eller till USA, Australien, Belarus, Hongkong, Japan, Kanada, Nya Zeeland, Ryssland, Schweiz, Singapore, Sydafrika, Sydkorea eller någon annan jurisdiktion där sådant offentliggörande, publicering eller distribution av denna information skulle stå i strid med gällande regler eller där en sådan åtgärd är föremål för legala restriktioner eller skulle kräva ytterligare registrering eller andra åtgärder än vad som följer av svensk rätt. I Storbritannien riktas detta pressmeddelande enbart till personer som utgör 'kvalificerad investerare' i enlighet med definitionen av UK Prospectus Regulation och som (i) har professionell erfarenhet i ärenden relaterade till investeringar under artikel 19(5) i som vid var tid gällande Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (\"Ordern\"), eller (ii) är personer som omfattas av Artikel 49(2)(A) till (D) i Ordern, eller (iii) till vilka det på annat sätt lagligen kan kommuniceras. För dessa ändamål, avser benämningen 'UK Prospectus Regulation' förordning EU 2017/1129 som utgör en del av nationell rätt i Storbritannien i enlighet med inhemsk lagstiftning, European (Withdrawal) Act 2018. Inom det europeiska ekonomiska samarbetsområdet (\"EES\") lämnas inget erbjudande av aktier eller andra värdepapper till allmänheten i något annat land än Sverige. I andra medlemsländer i den Europeiska Unionen (\"EU\") kan ett sådant erbjudande endast lämnas i enlighet med undantag i Prospektförordningen. Detta pressmeddelande kan innehålla viss framåtriktad information som återspeglar Bolagets aktuella syn på framtida händelser samt finansiell och operativ utveckling. Ord som \"avses\", \"bedöms\", \"förväntas\", \"kan\", \"planerar\", \"uppskattar\" och andra uttryck som innebär indikationer eller förutsägelser avseende framtida utveckling eller trender, och som inte är grundade på historiska fakta, utgör framåtriktad information. Framåtriktad information är till sin natur förenad med såväl kända som okända risker och osäkerhetsfaktorer eftersom den är avhängig framtida händelser och omständigheter. Framåtriktad information utgör inte någon garanti avseende framtida resultat eller utveckling och verkligt utfall kan komma att väsentligen skilja sig från vad som uttalas i framåtriktad information. Då InCoax anses bedriva skyddsvärd verksamhet enligt lag (2023:560) om granskning av utländska direktinvesteringar kan vissa investeringar i Företrädesemissionen förutsätta prövning av ISP. Mer information finns på Bolagets hemsida, www.incoax.com.",
       "article_facts": {
@@ -68374,36 +68383,44 @@
       "contract_evidence": [],
       "analysis_version": "4.3",
       "economic_evidence": [],
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Administrativ värdepappershändelse",
+      "news_score": 20,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "decision_facts": [
+        "Sista dag för handel med BTA i InCoax Networks AB – omvandling av BTA till aktier"
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
-      "decision_evidence": [
-        "Företrädesemissionen var fulltecknad och InCoax har genom Företrädesemissionen tillförts en emissionslikvid om cirka 44,9 MSEK, varav cirka 29,9 MSEK kontant och cirka 15,0 MSEK genom kvittning av Saugatuck Invest AB:s fordran på Bolaget, före avdrag för kostnader hänförliga till Företrädesemissionen.",
-        "Sista dag för handel med BTA i InCoax Networks AB – omvandling av BTA till aktier tis, dec 15, 2026 12:00 CET Report this content EJ FÖR OFFENTLIGGÖRANDE, PUBLICERING ELLER DISTRIBUTION, HELT ELLER DELVIS, DIREKT ELLER INDIREKT, I ELLER TILL USA, AUSTRALIEN, BELARUS, HONGKONG, JAPAN, KANADA, NYA ZEELAND, RYSSLAND, SCHWEIZ, SINGAPORE, SYDAFRIKA, SYDKOREA ELLER NÅGON ANNAN JURISDIKTION DÄR DISTRIBUTION ELLER OFFENTLIGGÖRANDE AV DETTA PRESSMEDDELANDE SKULLE VARA OLAGLIG ELLER KRÄVA YTTERLIGARE ÅTGÄRDER ÄN SÅDANA ÅTGÄRDER SOM FÖLJER AV SVENSK RÄTT."
-      ],
+      "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {
+        "4.7: Administrativ värdepappershändelse": 20
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 20,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Administrativ värdepappershändelse",
+        "concrete": false
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 20,
         "returns": {
           "1": 0.0,
           "5": -17.72,
@@ -68465,8 +68482,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T11:01:26.409087+00:00"
     },
     "observations": {
@@ -68503,7 +68521,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.3,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T11:52:15.317764+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68552,7 +68570,7 @@
       "published": "2026-12-15 11:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:69ab6011a33e401474847219",
-      "detected_at": "2026-12-15T16:31:46.588419+00:00",
+      "detected_at": "2026-12-15T16:36:41.074516+00:00",
       "variants": [
         {
           "id": "NEWS:69ab6011a33e401474847219",
@@ -68564,10 +68582,10 @@
       ],
       "variant_count": 1,
       "event_key": "event:52eab406fd5626676470b3e1a604eaef",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Administrativt steg i tidigare finansiering; ingen ny resultatprognos.",
+      "risk": "Utspädning och likviditet kan påverka handeln.",
       "article_status": "ok",
       "article_text": "Last day of trading in BTA in InCoax Networks AB – conversion of BTA into shares Tue, Dec 15, 2026 12:00 CET Report this content NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, IN OR INTO THE UNITED STATES, AUSTRALIA, BELARUS, HONG KONG, JAPAN, CANADA, NEW ZEALAND, RUSSIA, SWITZERLAND, SINGAPORE, SOUTH AFRICA, SOUTH KOREA OR ANY OTHER JURISDICTION IN WHICH THE DISTRIBUTION OR PUBLICATION OF THIS PRESS RELEASE WOULD BE UNLAWFUL OR REQUIRE ADDITIONAL MEASURES BEYOND THOSE REQUIRED UNDER SWEDISH LAW. PLEASE SEE \"IMPORTANT INFORMATION\" AT THE END OF THIS PRESS RELEASE. The new issue of shares with preferential rights for existing shareholders in InCoax Networks AB (publ) (“InCoax” or the “Company”), which was resolved by the Board of Directors on 13 October 2026 and approved by the Extraordinary General Meeting on 13 November 2026 (the “Rights Issue”), has been registered with the Swedish Companies Registration Office (Sw. Bolagsverket). The last day of trading in paid subscribed shares (BTA) is 18 December 2026 and the record date for conversion of BTA into shares is 22 December 2026. Last day of trading in BTA and conversion into shares The last day of trading in BTA (ISIN: SE0030936860) on Nasdaq First North Growth Market is 18 December 2026, which is earlier than the previously communicated date of 22 December 2026. The record date at Euroclear Sweden AB for conversion of BTA into shares is 22 December 2026. The new shares are expected to be available in each holder’s securities account or custody account on or around 28 December 2026. The conversion takes place automatically and requires no action from holders of BTA. The new shares will be traded under the same ticker and ISIN code as the Company’s existing shares. The Rights Issue was fully subscribed and InCoax has, through the Rights Issue, received issue proceeds of approximately SEK 44.9 million, of which approximately SEK 29.9 million in cash and approximately SEK 15.0 million through set-off of Saugatuck Invest AB’s claim on the Company, before deduction of issue costs. The outcome of the Rights Issue was announced by press release on 4 December 2026. Change in number of shares and share capital and dilution Through the Rights Issue, the number of shares in InCoax has increased by 4,494,250,020 shares, from 149,808,334 shares to 4,644,058,354 shares, and the share capital has increased by SEK 44,942,500.20, from SEK 1,498,083.34 (following the reduction of the share capital resolved by the Extraordinary General Meeting on 13 November 2026) to SEK 46,440,583.54. For existing shareholders who have not participated in the Rights Issue, this entails a dilution effect of approximately 96.8 percent of the votes and shares in the Company. Advisors Västra Hamnen Corporate Finance AB is acting as financial advisor and Ascente Law AB is acting as legal advisor to InCoax in connection with the Rights Issue. Nordic Issuing AB acts as issuing agent. For more information, please contact: InCoax Networks AB Jakob Tobieson, CEO jakob.tobieson@incoax.com +46 (0) 764 955 260 This information was submitted for publication, through the agency of the contact person set out above, at 12.00 CET on 15 December 2026. About InCoax Networks AB InCoax Networks AB (publ) re-purposes existing property coaxial networks in fiber and fixed wireless access (FWA) extension deployments for Communication Service Providers (CSP) globally. The technology is a high-performance, future-proof, reliable and cost-effective complement, that reduces installation time and improves take-up rate, to boost digital inclusion and Internet access for all. www.incoax.com To keep updated on corporate information, visit incoax.com. Tapper Partners AB, tel. +46 (0)70 44 010 98, ca@tapperpartners.se, is acting as the Company's Certified Adviser. IMPORTANT INFORMATION The publication, release or distribution of this press release may, in certain jurisdictions, be subject to restrictions. The recipients of this press release in jurisdictions where this press release has been published, released or distributed should inform themselves of and comply with such restrictions. The recipient of this press release is responsible for using this press release and the information herein in accordance with applicable rules in each jurisdiction. This press release does not constitute an offer, or a solicitation of any offer, to buy or subscribe for any securities in the Company in any jurisdiction, neither from the Company nor from anyone else. This press release is not a prospectus for the purposes of the Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (the \"Prospectus Regulation\") and no prospectus will be prepared in connection with the Rights Issue. Nor is this press release an information document in accordance with Annex IX of the Prospectus Regulation and no information document will be prepared in connection with the Rights Issue. Each investor is encouraged to make their own assessment of whether it is appropriate to invest in the Company. The securities described herein have not been, and will not be, registered under the United States Securities Act of 1933, as amended (the \"Securities Act\"), or with any securities regulatory authority of any state or other jurisdiction of the United States and may not be offered or sold within the United States (as defined in Regulation S under the Securities Act), except pursuant to an applicable exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and in accordance with applicable securities laws. Neither this document nor any information herein constitutes or forms part of an offer to sell, or a solicitation of an offer to buy, securities in the United States. No securities will be offered to the general public in the United States. The information in this press release may not be announced, published, copied, reproduced or distributed, directly or indirectly, in whole or in part, in or into the United States, Australia, Belarus, Hong Kong, Japan, Canada, New Zealand, Russia, Switzerland, Singapore, South Africa, South Korea or any other jurisdiction where such announcement, publication or distribution of this information would not comply with applicable laws or where such actions are subject to legal restrictions or would require additional registration or other measures beyond those required under Swedish law. In the United Kingdom, this press release is directed only at persons who are \"qualified investors\" within the meaning of the UK Prospectus Regulation and who (i) have professional experience in matters relating to investments falling within Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005, as amended (the \"Order\"), or (ii) are persons falling within Article 49(2)(A) to (D) of the Order, or (iii) to whom it may otherwise lawfully be communicated. For these purposes, \"UK Prospectus Regulation\" means Regulation EU 2017/1129 as it forms part of domestic law in the United Kingdom by virtue of the European Union (Withdrawal) Act 2018. Within the European Economic Area (\"EEA\"), no public offering of shares or other securities is being made in any country other than Sweden. In other member states of the European Union (\"EU\"), such an offer may only be made in accordance with exemptions under the Prospectus Regulation. This press release may contain certain forward-looking statements that reflect the Company's present view of future events as well as financial and operational development. Words such as \"intend\", \"assess\", \"expect\", \"may\", \"plan\", \"estimate\" and other expressions involving indications or predictions regarding future development or trends, not based on historical facts, constitute forward-looking statements. Forward-looking statements inherently involve both known and unknown risks and uncertainties as they depend on future events and circumstances. Forward-looking statements do not constitute a guarantee of future results or development and actual outcomes may differ materially from those expressed in forward-looking statements. Since InCoax is considered to conduct essential services according to the Swedish Screening of Foreign Direct Investments Act (Sw. lag (2023:560) om granskning av utländska direktinvesteringar), certain investments in the Rights Issue may require review by the ISP. Mor information is available on the Company's website, www.incoax.com.",
       "article_facts": {
@@ -68637,36 +68655,44 @@
       "contract_evidence": [],
       "analysis_version": "4.3",
       "economic_evidence": [],
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Administrativ värdepappershändelse",
+      "news_score": 20,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "decision_facts": [
+        "Last day of trading in BTA in InCoax Networks AB – conversion of BTA into shares"
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
-      "decision_evidence": [
-        "The Rights Issue was fully subscribed and InCoax has, through the Rights Issue, received issue proceeds of approximately SEK 44.9 million, of which approximately SEK 29.9 million in cash and approximately SEK 15.0 million through set-off of Saugatuck Invest AB’s claim on the Company, before deduction of issue costs.",
-        "Last day of trading in BTA in InCoax Networks AB – conversion of BTA into shares Tue, Dec 15, 2026 12:00 CET Report this content NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, IN OR INTO THE UNITED STATES, AUSTRALIA, BELARUS, HONG KONG, JAPAN, CANADA, NEW ZEALAND, RUSSIA, SWITZERLAND, SINGAPORE, SOUTH AFRICA, SOUTH KOREA OR ANY OTHER JURISDICTION IN WHICH THE DISTRIBUTION OR PUBLICATION OF THIS PRESS RELEASE WOULD BE UNLAWFUL OR REQUIRE ADDITIONAL MEASURES BEYOND THOSE REQUIRED UNDER SWEDISH LAW."
-      ],
+      "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {
+        "4.7: Administrativ värdepappershändelse": 20
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 20,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Administrativ värdepappershändelse",
+        "concrete": false
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 20,
         "returns": {
           "1": 0.0,
           "5": -17.72,
@@ -68728,8 +68754,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T11:01:26.900950+00:00"
     },
     "observations": {
@@ -68766,7 +68793,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.3,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T11:52:15.317764+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -69363,7 +69390,7 @@
       "published": "2026-12-15 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:543d1b359926243f40279d1e",
-      "detected_at": "2026-12-15T16:31:46.781024+00:00",
+      "detected_at": "2026-12-15T16:36:41.406113+00:00",
       "variants": [
         {
           "id": "NEWS:543d1b359926243f40279d1e",
@@ -69460,6 +69487,8 @@
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
       "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
@@ -69528,6 +69557,7 @@
         },
         "applied_adjustment": null
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T12:01:36.353378+00:00"
     },
     "observations": {
@@ -69579,7 +69609,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.1,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T13:07:07.805251+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -69587,7 +69617,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.1,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T13:22:07.805251+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -69606,7 +69636,7 @@
       "published": "2026-12-15 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:782b8f590f4ac7d2845721b0",
-      "detected_at": "2026-12-15T16:31:47.202194+00:00",
+      "detected_at": "2026-12-15T16:36:42.054956+00:00",
       "variants": [
         {
           "id": "NEWS:782b8f590f4ac7d2845721b0",
@@ -69779,6 +69809,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T12:01:36.636914+00:00"
     },
     "observations": {
@@ -69871,7 +69902,7 @@
       "published": "2026-12-15 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:50cbfd8edacba7a428c377e4",
-      "detected_at": "2026-12-15T16:31:47.208099+00:00",
+      "detected_at": "2026-12-15T16:36:42.060794+00:00",
       "variants": [
         {
           "id": "NEWS:50cbfd8edacba7a428c377e4",
@@ -70044,6 +70075,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T12:01:36.642841+00:00"
     },
     "observations": {
@@ -70136,7 +70168,7 @@
       "published": "2026-12-15 12:11:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:8381a7110dc7efdc6741e597",
-      "detected_at": "2026-12-15T16:31:47.185020+00:00",
+      "detected_at": "2026-12-15T16:36:42.037931+00:00",
       "variants": [
         {
           "id": "NEWS:8381a7110dc7efdc6741e597",
@@ -70307,6 +70339,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T12:11:38.314925+00:00"
     },
     "observations": {
@@ -70399,7 +70432,7 @@
       "published": "2026-12-15 12:11:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9226658bef07caeb2693a875",
-      "detected_at": "2026-12-15T16:31:47.190898+00:00",
+      "detected_at": "2026-12-15T16:36:42.043750+00:00",
       "variants": [
         {
           "id": "NEWS:9226658bef07caeb2693a875",
@@ -70574,6 +70607,7 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T12:11:38.324142+00:00"
     },
     "observations": {
@@ -70666,7 +70700,7 @@
       "published": "2026-12-15 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:364dfcaef8e87ac6ee2c7117",
-      "detected_at": "2026-12-15T16:31:47.172125+00:00",
+      "detected_at": "2026-12-15T16:36:42.025038+00:00",
       "variants": [
         {
           "id": "NEWS:364dfcaef8e87ac6ee2c7117",
@@ -70678,10 +70712,10 @@
       ],
       "variant_count": 1,
       "event_key": "event:4a5e7579fb553eb185e301c3b42ef4a8",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Ingen tydlig ny ekonomisk effekt i beskedet.",
+      "risk": "Kontrollera om andra materiella uppgifter finns.",
       "article_status": "ok",
       "article_text": "MEKO improves its sustainability rating with EcoVadis 2026-12-15 14:00:00 MEKO has improved its score in the international EcoVadis sustainability assessment and has now been awarded a silver medal, up from last year’s bronze medal. With 76 out of a possible 100 points, MEKO ranks among the top 15 percent of companies in its size category. MEKO is working to advance sustainability efforts throughout the entire value chain. This includes reducing the company’s climate impact, strengthening responsible procurement practices, and contributing to more resource-efficient solutions in the automotive aftermarket. In this year’s assessment, MEKO improved its results compared with the previous year. Among other things, EcoVadis highlights MEKO’s efforts to set sustainability requirements for suppliers, conduct supplier audits, and integrate environmental and social considerations into its procurement processes. The Group’s efforts in the areas of workplace safety, professional development, and equal opportunities also contribute to the positive assessment. “We are pleased that our long-term sustainability efforts are being recognized in this way. Sustainability is a key part of how we develop our business and create value for our customers and partners. The Silver medal is a testament to this work, while the assessment provides us with new insights that help us take the next step in our sustainability efforts and reinforce our ambition to contribute to a more sustainable automotive aftermarket,” says Louise Wohrne, Head of Sustainability at MEKO. EcoVadis is an internationally recognized provider of sustainability assessments used by companies to evaluate their suppliers’ sustainability efforts. The assessment covers four areas: environment, labor and human rights, business ethics, and sustainable procurement. View MEKO’s sustainability rating on EcoVadis: https://recognition.ecovadis.com/Ms88AGBS40aVnpmFFYa46Q For further information, please contact: Louise Wohrne, Head of Sustainability Phone: +46 (0)8-464 00 20 E-mail: louise.wohrne@meko.com Anders Oxelström, Director of Communications and HR Phone: + 46 73 522 52 42 Email: anders.oxelstrom@meko.com About MEKO MEKO’s vision is to enable mobility – today, tomorrow, and in the future. Our aim is to be the most comprehensive partner for everyone who drives, repairs, and maintains vehicles in Northern Europe. We are the market leader with a presence in eight countries, 670 branches, and 20,000 workshop customers, including 4,500 workshops operating under our own brands. Our wholesale and workshop brands include Mekonomen, MECA, BilXtra, FTZ, Fixus, Inter-Team, and Sørensen og Balchen – among many others. Image Attachments EcoVadis Silver Attachments PRM Sustainability 261215 EN Källa MFN",
       "article_facts": {
@@ -70744,33 +70778,44 @@
         "In this year’s assessment, MEKO improved its results compared with the previous year."
       ],
       "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Informationsbesked",
+      "news_score": 20,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "decision_facts": [
+        "MEKO improves its sustainability rating with EcoVadis"
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {
+        "4.7: Informationsbesked": 20
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 20,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Informationsbesked",
+        "concrete": false
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 20,
         "returns": {
           "1": -0.19,
           "5": -1.15,
@@ -70778,19 +70823,8 @@
         },
         "prior_count_30d": 2,
         "prior_count_90d": 2,
-        "similar_events": [
-          {
-            "title": "MEKO CEO Pehr Oscarson intends to retire at the end of 2027",
-            "published": "2026-11-30T07:01:00+00:00",
-            "url": "https://mfn.se/a/meko/meko-ceo-pehr-oscarson-intends-to-retire-at-the-end-of-2027",
-            "amount": null,
-            "currency": null,
-            "observed_reaction_pct": -1.93
-          }
-        ],
-        "notes": [
-          "Liknande tidigare besked i radarns arkiv – kan påverka förväntningarna."
-        ],
+        "similar_events": [],
+        "notes": [],
         "history_start": "2026-11-30",
         "price_asof": "2026-12-14",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
@@ -70843,8 +70877,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T13:01:35.853210+00:00"
     },
     "observations": {
@@ -70937,7 +70972,7 @@
       "published": "2026-12-15 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:435336289961d800185327a9",
-      "detected_at": "2026-12-15T16:31:47.177222+00:00",
+      "detected_at": "2026-12-15T16:36:42.030147+00:00",
       "variants": [
         {
           "id": "NEWS:435336289961d800185327a9",
@@ -70949,10 +70984,10 @@
       ],
       "variant_count": 1,
       "event_key": "event:f1b50ab400afe12cb3bafd26c5b3694b",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Ingen tydlig ny ekonomisk effekt i beskedet.",
+      "risk": "Kontrollera om andra materiella uppgifter finns.",
       "article_status": "ok",
       "article_text": "MEKO stärker sitt hållbarhetsbetyg hos EcoVadis 2026-12-15 14:00:00 MEKO har förbättrat sitt resultat i den internationella hållbarhetsbedömningen EcoVadis och tilldelas nu silvermedalj, jämfört med föregående års bronsmedalj. Med 76 av 100 möjliga poäng placerar sig MEKO bland de 15 procent högst rankade företagen i sin storlekskategori. MEKO arbetar med att utveckla hållbarhetsarbetet i hela värdekedjan. Det omfattar bland annat att minska verksamhetens klimatpåverkan, stärka arbetet med ansvarsfulla inköp och bidra till mer resurseffektiva lösningar på fordonseftermarknaden. I årets bedömning stärker MEKO sitt resultat jämfört med föregående år. EcoVadis lyfter bland annat fram MEKO:s arbete med att ställa hållbarhetskrav på leverantörer, genomföra leverantörsgranskningar och integrera miljömässiga och sociala hänsyn i inköpsprocesserna. Även koncernens arbete med arbetsmiljö, kompetensutveckling och lika möjligheter bidrar till den positiva bedömningen. – Det är glädjande att vårt långsiktiga hållbarhetsarbete uppmärksammas på detta sätt. Hållbarhet är en viktig del av hur vi utvecklar vår verksamhet och skapar värde för våra kunder och samarbetspartners. Silvermedaljen är ett kvitto på detta arbete, samtidigt som bedömningen ger oss nya insikter som hjälper oss att ta nästa steg i hållbarhetsarbetet och stärker vår ambition att bidra till en mer hållbar fordonseftermarknad, säger Louise Wohrne, hållbarhetschef på MEKO. EcoVadis är en internationellt etablerad aktör inom hållbarhetsbedömningar som används av företag för att utvärdera sina leverantörers hållbarhetsarbete. Bedömningen omfattar fyra områden: miljö, arbetsvillkor och mänskliga rättigheter, affärsetik samt hållbara inköp. Se MEKO:s hållbarhetsbetyg hos EcoVadis: https://recognition.ecovadis.com/Ms88AGBS40aVnpmFFYa46Q För ytterligare information, vänligen kontakta: Louise Wohrne, Hållbarhetschef Telefon: +46 (0)8-464 00 20 E-post: louise.wohrne@meko.com Anders Oxelström, Kommunikations- och HR-direktör Telefon: +46 73 522 52 42 Epost: anders.oxelstrom@meko.com Om MEKO MEKO:s vision är att möjliggöra mobilitet – idag, imorgon och i framtiden. Vårt mål är att vara den mest heltäckande partnern för alla som kör, reparerar och underhåller fordon i norra Europa. Vi är marknadsledande med närvaro i åtta länder, 670 butikslager och 20 000 verkstadskunder, där 4 500 verkstäder bedriver verksamhet under våra egna varumärken. Våra grossist- och verkstadsvarumärken innefattar bland annat Mekonomen, MECA, BilXtra, FTZ, Fixus, Inter-Team och Sørensen og Balchen – bland många andra. Bifogade bilder EcoVadis Silver Bifogade filer PRM Sustainability261215 SWE Källa MFN",
       "article_facts": {
@@ -71014,33 +71049,44 @@
         "I årets bedömning stärker MEKO sitt resultat jämfört med föregående år."
       ],
       "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Informationsbesked",
+      "news_score": 20,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "decision_facts": [
+        "MEKO stärker sitt hållbarhetsbetyg hos EcoVadis"
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {
+        "4.7: Informationsbesked": 20
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 20,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Informationsbesked",
+        "concrete": false
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 20,
         "returns": {
           "1": -0.19,
           "5": -1.15,
@@ -71102,8 +71148,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T13:01:35.862940+00:00"
     },
     "observations": {
@@ -71196,7 +71243,7 @@
       "published": "2026-12-15 13:38:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cced5ebb92a05610c43dd914",
-      "detected_at": "2026-12-15T16:31:47.139203+00:00",
+      "detected_at": "2026-12-15T16:36:41.992006+00:00",
       "variants": [
         {
           "id": "NEWS:cced5ebb92a05610c43dd914",
@@ -71303,8 +71350,8 @@
           "5": 0.42,
           "20": -0.56
         },
-        "prior_count_30d": 2,
-        "prior_count_90d": 2,
+        "prior_count_30d": 1,
+        "prior_count_90d": 1,
         "similar_events": [],
         "notes": [],
         "history_start": "2026-12-15",
@@ -71361,26 +71408,27 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T13:41:33.009156+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T14:02:13.266118+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T14:17:13.266118+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T14:32:13.266118+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -71423,14 +71471,21 @@
       "kind": "NYHET-VAKTA",
       "category": "BOLAGSNYHET – GRANSKA",
       "company": "Garo",
-      "title": "Successful production relocation strengthens GARO’s competitiveness",
+      "title": "Framgångsrik produktionsflytt stärker GAROs konkurrenskraft",
       "description": "",
-      "url": "https://mfn.se/a/garo/successful-production-relocation-strengthens-garos-competitiveness",
+      "url": "https://mfn.se/a/garo/framgangsrik-produktionsflytt-starker-garos-konkurrenskraft",
       "published": "2026-12-15 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:450665426cf6c530457d419c",
-      "detected_at": "2026-12-15T16:31:47.127994+00:00",
+      "detected_at": "2026-12-15T16:36:41.985732+00:00",
       "variants": [
+        {
+          "id": "NEWS:20312a9fa20cade154ed5d3f",
+          "title": "Framgångsrik produktionsflytt stärker GAROs konkurrenskraft",
+          "url": "https://mfn.se/a/garo/framgangsrik-produktionsflytt-starker-garos-konkurrenskraft",
+          "published": "2026-12-15 14:00:00+00:00",
+          "publication_precision": "exact"
+        },
         {
           "id": "NEWS:450665426cf6c530457d419c",
           "title": "Successful production relocation strengthens GARO’s competitiveness",
@@ -71439,23 +71494,23 @@
           "publication_precision": "exact"
         }
       ],
-      "variant_count": 1,
-      "event_key": "event:7f09d251c1ce2a00231e8641e68dc083",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "variant_count": 2,
+      "event_key": "event:cb0f36ba8b7f65d7f01e7a44522b9f0f",
+      "direction": "Positiv",
+      "importance": "Medel",
+      "economic_case": "Återkommande kostnadsminskning kan förbättra rörelseresultatet; full effekt är inte verifierad.",
+      "risk": "Besparingar kan vara tidigare aviserade, framtida eller motverkas av omställningskostnader.",
       "article_status": "ok",
-      "article_text": "Successful production relocation strengthens GARO’s competitiveness 2026-12-15 15:00:00 GARO has successfully completed the relocation of its production operations from Poland to Sweden. The relocation was carried out according to the established schedule and represents an important step in the company’s long-term strategy to increase efficiency, competitiveness and profitable growth. Thanks to strong commitment and close collaboration between employees in Sweden and Poland, the transition has been successfully completed. An important step towards GARO’s future competitiveness By consolidating production in Gnosjö and Hillerstorp, GARO is creating more efficient and flexible production operations, providing better conditions for future growth. The consolidation enables improved capacity utilisation, shorter lead times and closer coordination between production, product development and other functions. The consolidated production operations are expected to generate significant economies of scale and annual net savings of at least SEK 25 million, strengthening GARO’s long-term competitiveness and profitability. Strong commitment behind a successful relocation The production relocation has been an extensive project, requiring careful planning, coordination and collaboration. Thanks to the strong commitment of employees in both Poland and Sweden, the relocation has been completed within the planned timeframe. “Successfully completing such an extensive production relocation according to plan is a fantastic achievement and a reflection of the strong commitment throughout our organisation. Our employees in both Poland and Sweden have made an impressive contribution and demonstrated what we can achieve together. We are now better positioned for the future, with more consolidated, efficient and competitive production operations,” says Tobias Byfeldt, CEO of GARO. Another positive outcome is that the affected employees in Poland have moved on to new employment opportunities. Final phase to be completed in 2027 With the production relocation now completed, only parts of the warehouse operations remain in Poland. These are scheduled to be transferred to Sweden in early 2027. In parallel, the process of divesting GARO’s production property in Poland is progressing according to plan. For more information, please contact: Tobias Byfeldt, CEO: +46 (0) 70 161 17 00 About GARO GARO AB (publ) Corp. Reg. No. 556071-7772 is a company that develops, manufactures and markets innovative products and systems for the electrical installations market under its own brand. GARO's customer offering is to provide complete solutions in the product areas of Electrical distribution products, E-mobility, Project business & Temporary Power with a focus on electrical safety, user-friendliness and sustainability. GARO was founded in 1939, has its head office in Gnosjö and is today an international company with operations in several countries. GARO is listed on Nasdaq Stockholm under the ticker name GARO. For more information, see www.garo.se . Attachments Successful production relocation strengthens GARO’s competitiveness Källa MFN",
+      "article_text": "Framgångsrik produktionsflytt stärker GAROs konkurrenskraft 2026-12-15 15:00:00 GARO har framgångsrikt slutfört flytten av sin produktion från Polen till Sverige. Flytten har genomförts enligt fastställd tidsplan och är ett viktigt steg i bolagets långsiktiga strategi för ökad effektivitet, konkurrenskraft och lönsam tillväxt. Genom ett stort engagemang och nära samarbete mellan medarbetare i Sverige och Polen har omställningen kunnat genomföras på ett framgångsrikt sätt. Ett viktigt steg för GAROs framtida konkurrenskraft Genom att samla produktionen i Gnosjö och Hillerstorp skapar GARO en mer effektiv och flexibel produktionsverksamhet med bättre förutsättningar för framtida tillväxt. Konsolideringen möjliggör bättre kapacitetsutnyttjande, kortare ledtider och ökad samordning mellan produktion, produktutveckling och övriga funktioner. Den samlade produktionen förväntas bidra till betydande skalfördelar och en årlig nettobesparing på minst 25 MSEK, vilket stärker GAROs långsiktiga konkurrenskraft och lönsamhet. Stort engagemang bakom en framgångsrik flytt Produktionsflytten har varit ett omfattande projekt som ställt höga krav på planering, samordning och samarbete. Tack vare ett starkt engagemang från medarbetare i både Polen och Sverige har flytten kunnat genomföras inom utsatta tidsramar. ”Att vi har lyckats genomföra en så omfattande produktionsflytt enligt plan är ett fantastiskt resultat och ett kvitto på det stora engagemang som finns i vår organisation. Medarbetarna i både Polen och Sverige har gjort en imponerande insats och visat vad vi kan åstadkomma tillsammans. Vi står nu bättre rustade för framtiden med en mer samlad, effektiv och konkurrenskraftig produktion”, säger Tobias Byfeldt, CEO på GARO. Positivt är även att de berörda medarbetarna i Polen har gått vidare till nya anställningar. Sista etappen genomförs under 2027 I och med att produktionsflytten nu är slutförd återstår endast delar av lagerverksamheten i Polen. Denna planeras att flyttas till Sverige under början av 2027. Parallellt fortgår processen med att avyttra GAROs produktionsfastighet i Polen enligt plan. För mer information, vänligen kontakta: Tobias Byfeldt, CEO: +46 (0) 70 161 17 00 Om GARO GARO AB (publ) org. nr 556071-7772 är ett företag som under eget varumärke utvecklar, tillverkar och marknadsför innovativa produkter och system för elinstallationsmarknaden. GAROs kunderbjudande är att tillhandahålla helhetslösningar inom produktområdena Installation, E-mobility, Projekt och Tillfällig el med fokus på elsäkerhet, användarvänlighet och hållbarhet. GARO grundades 1939, har sitt huvudkontor i Gnosjö och är idag ett internationellt bolag med verksamhet i flera länder. GARO är noterat på Nasdaq Stockholm under kortnamnet \"GARO\". För mer information, se www.garo.se . Bifogade filer Framgångsrik produktionsflytt stärker GAROs konkurrenskraft Källa MFN",
       "article_facts": {
         "excerpts": [
-          "The consolidated production operations are expected to generate significant economies of scale and annual net savings of at least SEK 25 million, strengthening GARO’s long-term competitiveness and profitability."
+          "Den samlade produktionen förväntas bidra till betydande skalfördelar och en årlig nettobesparing på minst 25 MSEK, vilket stärker GAROs långsiktiga konkurrenskraft och lönsamhet."
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Successful production relocation strengthens GARO’s competitiveness",
+      "summary_sv": "Framgångsrik produktionsflytt stärker GAROs konkurrenskraft Angiven årlig besparing: 25 miljoner SEK. Motsvarar 2.4 % av rapporterad årsomsättning. Motsvarar cirka 67 % av absolut uppskattat rörelseresultat (omsättning × marginal).",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 3150,
+      "article_chars": 2883,
       "company_profile": {
         "totalRevenue": 1045400000,
         "marketCap": 699000000,
@@ -71504,37 +71559,55 @@
       },
       "order_comparison": null,
       "analysis_evidence": [
-        "The consolidated production operations are expected to generate significant economies of scale and annual net savings of at least SEK 25 million, strengthening GARO’s long-term competitiveness and profitability."
+        "Den samlade produktionen förväntas bidra till betydande skalfördelar och en årlig nettobesparing på minst 25 MSEK, vilket stärker GAROs långsiktiga konkurrenskraft och lönsamhet."
       ],
       "contract_evidence": [],
       "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Kostnadsbesparing",
+      "news_score": 64,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
-      "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+      "decision_facts": [
+        "Framgångsrik produktionsflytt stärker GAROs konkurrenskraft",
+        "Angiven årlig besparing: 25 miljoner SEK.",
+        "Motsvarar 2.4 % av rapporterad årsomsättning.",
+        "Motsvarar cirka 67 % av absolut uppskattat rörelseresultat (omsättning × marginal)."
       ],
-      "decision_metrics": {},
+      "decision_missing": [
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
+      ],
+      "decision_metrics": {
+        "amount": 25000000.0,
+        "currency": "SEK",
+        "amount_label": "Årlig besparing"
+      },
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Förhandsbevakning",
+      "score_components": {
+        "4.7: Kostnadsbesparing": 64
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 64,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Kostnadsbesparing",
+        "concrete": true
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 64,
         "returns": {
           "1": -2.46,
           "5": -9.62,
@@ -71596,8 +71669,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T14:01:31.010641+00:00"
     },
     "observations": {
@@ -71634,7 +71708,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T14:52:12.442315+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -71923,7 +71997,8 @@
         "baseline_type": "publication",
         "reconstructed": true
       }
-    }
+    },
+    "superseded_by": "NEWS:450665426cf6c530457d419c"
   },
   "NEWS:1a8352d77f26cad68252a13e": {
     "first_seen": "2026-12-15T14:12:09.421541+00:00",
@@ -71931,14 +72006,21 @@
       "kind": "NYHET-VAKTA",
       "category": "BOLAGSNYHET – GRANSKA",
       "company": "Enzymatica",
-      "title": "Enzymatica completes review of financial targets",
+      "title": "Enzymatica avslutar översynen av finansiella mål",
       "description": "",
-      "url": "https://mfn.se/a/enzymatica/enzymatica-completes-review-of-financial-targets",
+      "url": "https://mfn.se/a/enzymatica/enzymatica-avslutar-oversynen-av-finansiella-mal",
       "published": "2026-12-15 14:11:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1a8352d77f26cad68252a13e",
-      "detected_at": "2026-12-15T16:31:47.119554+00:00",
+      "detected_at": "2026-12-15T16:36:41.977478+00:00",
       "variants": [
+        {
+          "id": "NEWS:966630afcb9a5538807bad8e",
+          "title": "Enzymatica avslutar översynen av finansiella mål",
+          "url": "https://mfn.se/a/enzymatica/enzymatica-avslutar-oversynen-av-finansiella-mal",
+          "published": "2026-12-15 14:11:00+00:00",
+          "publication_precision": "exact"
+        },
         {
           "id": "NEWS:1a8352d77f26cad68252a13e",
           "title": "Enzymatica completes review of financial targets",
@@ -71947,24 +72029,23 @@
           "publication_precision": "exact"
         }
       ],
-      "variant_count": 1,
-      "event_key": "event:91298eddf16d67b06286a58324a9693a",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "variant_count": 2,
+      "event_key": "event:aaff3a63ab8d03518e23ac590a803186",
+      "direction": "Negativ",
+      "importance": "Hög",
+      "economic_case": "Lägre visibilitet kring framtida resultat; ett borttaget mål är inte en kvantifierad vinstvarning för innevarande kvartal.",
+      "risk": "Målet kan redan ha varit ifrågasatt eller långsiktigt; faktisk resultateffekt och förväntningar okända.",
       "article_status": "ok",
-      "article_text": "Enzymatica completes review of financial targets 2026-12-15 15:11:00 Enzymatica AB (publ) today announces that its Board of Directors has completed the review of the company's financial targets initiated in early 2026. The Board has decided to discontinue the previously communicated target of achieving EBIT of at least approximately SEK 170 million by the end of 2027 and not to establish any new financial targets at this time. Enzymatica primarily pursues its international expansion through partners. This expansion involves a gradual entry into new markets and a progressive build-up of sales. The selection of partners is a key element of the company's long-term strategy and means that, in certain cases, the company may prioritize a partnership offering greater long-term benefits over a faster market entry. Against this background, the Board believes that the company's progress is currently better reflected by a focus on the execution of its strategy and that it is difficult to reliably forecast when specific financial performance metrics will be achieved. During 2026, the company has signed several partnership agreements covering the launch and distribution of ColdZyme in a number of new markets, with several launches planned for 2027. Alongside its international expansion, the company continues to focus on increasing sales of ColdZyme in existing markets. As previously reported, sales performance in the Swedish home market has remained positive throughout 2026. For more information, please contact: Sana Alajmovic, CEO, Enzymatica AB E-mail: sana.alajmovic@enzymatica.com About Enzymatica AB Enzymatica AB (publ) is a Swedish life science company that develops and commercialises products for the treatment and relief of infections and symptoms affecting the upper respiratory tract. The company’s proprietary barrier technology is based on a marine enzyme and forms the basis of its lead product, ColdZyme®. Enzymatica is headquartered in Lund, Sweden, and its shares are listed on Nasdaq First North Growth Market. The company’s Certified Adviser is DNB Carnegie Investment Bank AB (publ). This information is information that Enzymatica is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, at 2026-12-15 15:11 CET. Attachments Enzymatica completes review of financial targets Källa MFN",
+      "article_text": "Enzymatica avslutar översynen av finansiella mål 2026-12-15 15:11:00 Enzymatica AB (publ) meddelar idag att styrelsen har slutfört den översyn av bolagets finansiella mål som inleddes i början av 2026. Styrelsen har beslutat att inte längre tillämpa det tidigare kommunicerade målet om ett EBIT på minst cirka 170 MSEK vid utgången av 2027 och att inte fastställa några nya finansiella mål i nuläget. Enzymatica driver huvudsakligen sin internationella expansion genom partners. Expansionen innebär stegvis etablering på nya marknader och en successiv försäljningsuppbyggnad. Valet av samarbetspartners är en central del av bolagets långsiktiga strategi och innebär att bolaget i vissa fall kan prioritera ett mer långsiktigt fördelaktigt partnersamarbete framför en snabbare marknadsetablering. Mot denna bakgrund bedömer styrelsen att bolagets utveckling i nuläget bättre speglas av fokus på genomförandet av strategin och att det är svårt att tidsmässigt prognosticera finansiella nyckeltal. Under 2026 har bolaget tecknat flera partneravtal som omfattar lansering och distribution av ColdZyme på ett flertal nya marknader, med flera lanseringar planerade till 2027. Parallellt med den internationella expansionen fokuserar bolaget fortsatt på att öka försäljningen av ColdZyme på befintliga marknader. Som tidigare rapporterat så har försäljningsutvecklingen på den svenska hemmamarknaden varit fortsatt positiv under 2026. För mer information, kontakta: Sana Alajmovic, VD, Enzymatica AB E-post: sana.alajmovic@enzymatica.com Om Enzymatica AB Enzymatica AB (publ) är ett svenskt life science-bolag som utvecklar och kommersialiserar produkter för behandling och lindring av infektioner och symtom i de övre luftvägarna. Bolagets proprietära barriärteknologi bygger på ett marint enzym och är grunden för bolagets ledande produkt ColdZyme®. Enzymatica har sitt huvudkontor i Lund, och aktien är noterad på Nasdaq First North Growth Market. Bolagets Certified Adviser är DNB Carnegie Investment Bank AB (publ). Denna information är sådan information som Enzymatica är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-12-15 15:11 CET. Bifogade filer Enzymatica avslutar översynen av finansiella mål Källa MFN",
       "article_facts": {
         "excerpts": [
-          "The Board has decided to discontinue the previously communicated target of achieving EBIT of at least approximately SEK 170 million by the end of 2027 and not to establish any new financial targets at this time.",
-          "Enzymatica is headquartered in Lund, Sweden, and its shares are listed on Nasdaq First North Growth Market."
+          "Styrelsen har beslutat att inte längre tillämpa det tidigare kommunicerade målet om ett EBIT på minst cirka 170 MSEK vid utgången av 2027 och att inte fastställa några nya finansiella mål i nuläget."
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Enzymatica completes review of financial targets",
+      "summary_sv": "Bolaget har beslutat att inte längre tillämpa tidigare finansiellt mål. Tidigare angivet EBIT-mål: 170 miljoner SEK. Inga nya finansiella mål fastställs nu.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2435,
+      "article_chars": 2327,
       "company_profile": {
         "totalRevenue": 51487000,
         "marketCap": 560718080,
@@ -72013,37 +72094,50 @@
       },
       "order_comparison": null,
       "analysis_evidence": [
-        "The Board has decided to discontinue the previously communicated target of achieving EBIT of at least approximately SEK 170 million by the end of 2027 and not to establish any new financial targets at this time."
+        "Styrelsen har beslutat att inte längre tillämpa det tidigare kommunicerade målet om ett EBIT på minst cirka 170 MSEK vid utgången av 2027 och att inte fastställa några nya finansiella mål i nuläget."
       ],
       "contract_evidence": [],
       "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Slopat finansiellt mål",
+      "news_score": 80,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "analysis_signal": "BEAR – VAKTA",
+      "decision_facts": [
+        "Bolaget har beslutat att inte längre tillämpa tidigare finansiellt mål.",
+        "Tidigare angivet EBIT-mål: 170 miljoner SEK.",
+        "Inga nya finansiella mål fastställs nu."
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Riktad nyhetsbevakning",
+      "score_components": {
+        "4.7: Slopat finansiellt mål": 80
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 80,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Slopat finansiellt mål",
+        "concrete": true
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 80,
         "returns": {
           "1": -5.35,
           "5": -8.0,
@@ -72105,8 +72199,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T14:11:27.120642+00:00"
     },
     "observations": {
@@ -72446,7 +72541,8 @@
         "baseline_type": "publication",
         "reconstructed": true
       }
-    }
+    },
+    "superseded_by": "NEWS:1a8352d77f26cad68252a13e"
   },
   "NEWS:3e07cbf3f98e20129d985755": {
     "first_seen": "2026-12-15T14:57:13.510242+00:00",
@@ -72460,7 +72556,7 @@
       "published": "2026-12-15 14:54:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3e07cbf3f98e20129d985755",
-      "detected_at": "2026-12-15T16:31:47.095425+00:00",
+      "detected_at": "2026-12-15T16:36:41.947802+00:00",
       "variants": [
         {
           "id": "NEWS:3e07cbf3f98e20129d985755",
@@ -72472,10 +72568,10 @@
       ],
       "variant_count": 1,
       "event_key": "event:d3953c6d7c5ea277ab64a1359d31dfe7",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Ingen tydlig ny ekonomisk effekt i beskedet.",
+      "risk": "Kontrollera om andra materiella uppgifter finns.",
       "article_status": "ok",
       "article_text": "ExpreS2ion's company presentation and Q&A now available on the website 2026-12-15 15:54:00 Hørsholm, Denmark, 15 December 2026 – ExpreS2ion Biotech Holding AB (publ) (“ExpreS2ion” or the “Company”) today held a digital company presentation for shareholders, investors, analysts and media. A recording of the presentation is now available on the Company's website. CEO Bent U. Frandsen, CSO Max Søgaard and CFO Keith Alexander presented the Company and gave an update on ES2B-C001, ExpreS2ion's active immunotherapy targeting HER2-expressing cancers. The presentation covered recent Phase I data and the Company's upcoming milestones. These include the full Phase I readout expected in Q1 2027 and the plan for initiating the clinical Phase II trial in 2H 2027, pending partnering and financing. The presentation was followed by a Q&A session. The recording is available at: https://investor.expres2ionbio.com/presentations/ Certified Adviser Redeye Nordic Growth AB The information was sent for publication, through the agency of the contact persons set out above, at the time stated by the Company’s news distributor, MFN, at the publication of this press release. For further information about ExpreS2ion, please contact: Bent U. Frandsen, CEO Keith Alexander, CFO Email: investor@expres2ionbio.com About ExpreS2ion ExpreS2ion is a clinical-stage biotechnology company focused on developing ES2B-C001, its lead active immunotherapy targeting HER2-expressing cancers, currently in Phase I clinical development. ES2B-C001 is built on the Company’s proprietary ExpreS2™ protein expression platform, which also supports partnered vaccine programmes in infectious diseases. Proteins produced using ExpreS2 have progressed through clinical development, including Phase III. The Company pursues development, licensing and strategic partnering opportunities across its lead asset, platform and partnered programmes. ExpreS2ion Biotech Holding AB is listed on Nasdaq First North Growth Market. For additional information, please visit www.expres2ionbio.com . Attachments ExpreS2ion's company presentation and Q&A now available on the website Källa MFN",
       "article_facts": {
@@ -72535,35 +72631,44 @@
       "analysis_evidence": [],
       "contract_evidence": [],
       "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Informationsbesked",
+      "news_score": 20,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "decision_facts": [
+        "ExpreS2ion's company presentation and Q&A now available on the website"
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
-      "decision_evidence": [
-        "ExpreS2ion's company presentation and Q&A now available on the website 2026-12-15 15:54:00 Hørsholm, Denmark, 15 December 2026 – ExpreS2ion Biotech Holding AB (publ) (“ExpreS2ion” or the “Company”) today held a digital company presentation for shareholders, investors, analysts and media."
-      ],
+      "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {
+        "4.7: Informationsbesked": 20
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 20,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Informationsbesked",
+        "concrete": false
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 20,
         "returns": {
           "1": 5.71,
           "5": 9.41,
@@ -72571,35 +72676,8 @@
         },
         "prior_count_30d": 5,
         "prior_count_90d": 5,
-        "similar_events": [
-          {
-            "title": "ES2B-C001 Phase I study shows anti-HER2 immune responses in 18 of 18 evaluable patients and functional antibody activity in samples from all four patients analysed",
-            "published": "2026-12-11T07:30:00+00:00",
-            "url": "https://mfn.se/a/expres2ion-biotech-holding/es2b-c001-phase-i-study-shows-anti-her2-immune-responses-in-18-of-18-evaluable-patients-and-functional-antibody-activity-in-samples-from-all-four-patients-analysed",
-            "amount": null,
-            "currency": null,
-            "observed_reaction_pct": 4.89
-          },
-          {
-            "title": "ExpreS2ion's ES2B-C001 Phase I data featured at the San Antonio Breast Cancer Symposium 2026",
-            "published": "2026-12-09T13:00:00+00:00",
-            "url": "https://mfn.se/a/expres2ion-biotech-holding/expres2ions-es2b-c001-phase-i-data-featured-at-the-san-antonio-breast-cancer-symposium-2026",
-            "amount": null,
-            "currency": null,
-            "observed_reaction_pct": -3.09
-          },
-          {
-            "title": "ExpreS2ion outlines upcoming ES2B-C001 data milestones, a key step in its partnering strategy, and intended financing beyond the Phase I primary readout",
-            "published": "2026-12-09T07:30:00+00:00",
-            "url": "https://mfn.se/a/expres2ion-biotech-holding/expres2ion-outlines-upcoming-es2b-c001-data-milestones-a-key-step-in-its-partnering-strategy-and-intended-financing-beyond-the-phase-i-primary-readout",
-            "amount": null,
-            "currency": null,
-            "observed_reaction_pct": 5.26
-          }
-        ],
-        "notes": [
-          "Liknande tidigare besked i radarns arkiv – kan påverka förväntningarna."
-        ],
+        "similar_events": [],
+        "notes": [],
         "history_start": "2026-12-09",
         "price_asof": "2026-12-14",
         "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
@@ -72652,21 +72730,22 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T14:56:35.891783+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T15:17:13.510242+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T15:32:13.510242+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72704,7 +72783,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.2,
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T16:17:13.510242+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72723,7 +72802,7 @@
       "published": "2026-12-15 15:24:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2dbad162488a170121bdc583",
-      "detected_at": "2026-12-15T16:31:47.074954+00:00",
+      "detected_at": "2026-12-15T16:36:41.927167+00:00",
       "variants": [
         {
           "id": "NEWS:2dbad162488a170121bdc583",
@@ -72735,10 +72814,10 @@
       ],
       "variant_count": 1,
       "event_key": "event:dbdca50ed44072090d38e89016bde619",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Negativ",
+      "importance": "Hög",
+      "economic_case": "Svagare lönsamhetsutsikter och ökad osäkerhet kring rapporterade siffror.",
+      "risk": "Preliminära siffror; rättelsens effekt på kassa, kapital och förväntningar måste bedömas separat.",
       "article_status": "ok",
       "article_text": "Guldbrev Holding lämnar finansiell uppdatering och rättar tidigare rapporterat resultat 2026-12-15 16:24:00 Guldbrev Holding AB (publ), org.nr 559179-2840 (”Bolaget”), lämnar en uppdatering om utvecklingen under fjärde kvartalet 2026. Bolaget bedömer att nettoomsättning och EBITDA för kvartalet blir lägre än motsvarande kvartal föregående år. Bolaget rättar också tidigare rapporterad nettoomsättning och EBITDA för januari till september 2026. Bolaget bedömer preliminärt att nettoomsättningen för fjärde kvartalet 2026 kommer att ligga mellan 90 och 100 MSEK (121,4), vilket är drygt 20 procent lägre än motsvarande kvartal föregående år. EBITDA bedöms ligga mellan 6 och 9 MSEK (23,1), vilket är cirka två tredjedelar lägre än motsvarande kvartal föregående år. Utvecklingen speglar ett förändrat marknadsläge under hösten. Guldpriset har sjunkit från de höga nivåer som noterades tidigare under året, och det generella intresset bland konsumenter för att sälja guld har avtagit. Kostnaden per ny kund har ökat, och volymen guld per kund är lägre än tidigare under året. ”Marknaden har under hösten varit svagare än tidigare under året, och det syns i kvartalets siffror. Vi arbetar med att anpassa marknadsföringen efter det läget”, säger Robert Nyberg, VD för Guldbrev Holding. Rättelse av tidigare rapporterat resultat I samband med novemberbokslutet har Bolaget identifierat ett fel i omräkningen av de utländska dotterbolagens resultat till svenska kronor. Bolaget bedömer preliminärt att tidigare rapporterad ackumulerad nettoomsättning för januari till september 2026 om 387,4 MSEK var cirka 8 MSEK för hög och att tidigare rapporterad ackumulerad EBITDA för samma period om 84,2 MSEK var cirka 2 MSEK för hög. Beloppen avser den sammanlagda effekten för årets tre första kvartal. Bedömningen för fjärde kvartalet ovan är beräknad efter rättelsen. Rättelsen påverkar varken Bolagets kassaflöde eller eget kapital. Slutliga belopp fastställs i samband med årsbokslutet och redovisas i bokslutskommunikén. Uppgifterna är preliminära och har inte granskats av Bolagets revisor. Fullständigt utfall för fjärde kvartalet och helåret 2026 redovisas i bokslutskommunikén. För mer information, vänligen kontakta: Robert Nyberg, VD Tel: +46 (0) 73 036 13 19 E-mail: r.n@guldbrev.se Om Guldbrev Holding AB Guldbrev Holding AB är en ledande nordisk aktör inom inköp av guld och smycken från privatpersoner. Genom sina huvudmarknader Sverige, Norge, Tyskland och Finland erbjuder bolaget en enkel, trygg och digitaliserad process för konsumenter att sälja guld via post. Kunden beställer ett kostnadsfritt guldbrev online, skickar in sina föremål med försäkrad frakt och får en snabb värdering och utbetalning. Bolaget har en unik och skalbar affärsmodell och har byggt upp en stark marknadsposition genom effektiva digitala marknadsföringskanaler, hög varumärkeskännedom och ett konsekvent fokus på kundnöjdhet. Guldbrevs skalbara modell möjliggör snabb expansion till nya marknader med begränsade initiala investeringar, samtidigt som lönsamheten kan upprätthållas genom optimerade processer och konkurrenskraftiga inköpspriser. Guldbrev Holding AB (publ) är noterat på Nasdaq First North Growth Market. Certified Adviser för Guldbrev Holding AB (publ) är Redeye Nordic Growth AB Denna information är sådan information som Guldbrev Holding är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande den 2026-12-15 16:24 CET. Bifogade filer Guldbrev Holding AB (publ) Finansiell Uppdatering 2026 Källa MFN",
       "article_facts": {
@@ -72749,7 +72828,7 @@
         ],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Guldbrev Holding lämnar finansiell uppdatering och rättar tidigare rapporterat resultat",
+      "summary_sv": "Guldbrev Holding lämnar finansiell uppdatering och rättar tidigare rapporterat resultat Bolaget beskriver lägre resultat än jämförelseperioden och rättar tidigare rapporterade siffror.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3607,
       "company_profile": {
@@ -72816,33 +72895,45 @@
         "Bolaget bedömer preliminärt att tidigare rapporterad ackumulerad nettoomsättning för januari till september 2026 om 387,4 MSEK var cirka 8 MSEK för hög och att tidigare rapporterad ackumulerad EBITDA för samma period om 84,2 MSEK var cirka 2 MSEK för hög.",
         "Rättelsen påverkar varken Bolagets kassaflöde eller eget kapital."
       ],
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Negativ resultat- och rättelseuppdatering",
+      "news_score": 80,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "analysis_signal": "BEAR – VAKTA",
+      "decision_facts": [
+        "Guldbrev Holding lämnar finansiell uppdatering och rättar tidigare rapporterat resultat",
+        "Bolaget beskriver lägre resultat än jämförelseperioden och rättar tidigare rapporterade siffror."
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Riktad nyhetsbevakning",
+      "score_components": {
+        "4.7: Negativ resultat- och rättelseuppdatering": 80
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 80,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Negativ resultat- och rättelseuppdatering",
+        "concrete": true
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 80,
         "returns": {
           "1": 0.35,
           "5": -2.05,
@@ -72904,8 +72995,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T15:26:48.958496+00:00"
     },
     "observations": {
@@ -72953,6 +73045,21 @@
         "target_at": "2026-12-15T16:17:32.337123+00:00",
         "baseline_type": "publication",
         "reconstructed": true
+      },
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-12-15T17:30:00+01:00",
+        "age_minutes": 2.5,
+        "close": 11.699999809265137,
+        "interval_minutes": 15,
+        "change_pct": -18.75,
+        "relative_volume": 56.84,
+        "momentum": "Negativt",
+        "reaction": "Negativ reaktion",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
+        "target_at": "2026-12-15T16:32:32.337123+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
       }
     }
   },
@@ -72968,7 +73075,7 @@
       "published": "2026-12-15 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b8bc0a297583b798ebc4c841",
-      "detected_at": "2026-12-15T16:31:47.037542+00:00",
+      "detected_at": "2026-12-15T16:36:41.890110+00:00",
       "variants": [
         {
           "id": "NEWS:b8bc0a297583b798ebc4c841",
@@ -73133,19 +73240,20 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T15:31:38.211668+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T15:52:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T16:07:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -73179,7 +73287,7 @@
       "published": "2026-12-15 15:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:133fc620805927eae1db6d75",
-      "detected_at": "2026-12-15T16:31:47.046876+00:00",
+      "detected_at": "2026-12-15T16:36:41.899426+00:00",
       "variants": [
         {
           "id": "NEWS:133fc620805927eae1db6d75",
@@ -73370,19 +73478,20 @@
         },
         "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T15:31:38.223244+00:00"
     },
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T15:52:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T16:32:16.624255+00:00",
+        "checked_at": "2026-12-15T16:37:11.944205+00:00",
         "target_at": "2026-12-15T16:07:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -73416,7 +73525,7 @@
       "published": "2026-12-15 15:32:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:97f6e51d5335193cdc54bd0c",
-      "detected_at": "2026-12-15T16:31:46.729880+00:00",
+      "detected_at": "2026-12-15T16:36:41.355577+00:00",
       "variants": [
         {
           "id": "NEWS:97f6e51d5335193cdc54bd0c",
@@ -73428,17 +73537,17 @@
       ],
       "variant_count": 1,
       "event_key": "event:c8cc7f54f65a1da0476434a8297fb0a6",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "direction": "Negativ",
+      "importance": "Medel",
+      "economic_case": "Engångskostnad kan försämra periodens resultat.",
+      "risk": "Överklagande, avsättningar, kostnader och påverkan relativt normal vinst behöver verifieras.",
       "article_status": "ok",
       "article_text": "Elon kommenterar hovrättsdom i tvist från 2022 tis, dec 15, 2026 16:32 CET Report this content Göta hovrätt har idag meddelat dom i tvisten mellan Elon-koncernens dotterbolag Elon Logistics AB, tidigare Electra Sweden AB, och sju tidigare EM Home-handlare. Hovrätten bedömer, till skillnad från tingsrätten, att bolaget brustit i sin avtalsenliga lojalitetsplikt gentemot handlarna genom hur avyttringen av EM Home genomfördes och kommunicerades 2022. Hovrätten ändrar Kalmar tingsrätts tidigare dom, som var till Elons fördel, och förpliktar bolaget att betala avtalsvite om sammanlagt cirka 8,5 Mkr samt rättegångskostnader och ränta. Domen kommer att påverka Elon-koncernens resultat för fjärde kvartalet 2026 negativt med motsvarande belopp. Elon kommer nu att analysera domen och ta ställning till eventuella vidare åtgärder. För mer information kontakta: Henrik Aronsson, VD Elon AB Mail: henrik.aronsson@elongroup.se Tel: +46 72 744 26 07 Camilla Waldmark, Group Communications & Sustainability Manager Elon Group AB Mail: camilla.waldmark@elongroup.se Tel: +46 70 570 11 94 Elon är ett ledande företag för den frivilliga fackhandeln inom hemprodukter med butiker i Sverige och Norge samt partnerskap med butikskedjor i Danmark, Finland och Island. I Sverige finns idag ca 335 Elon-butiker under varumärket Elon och Elon Ljud & Bild. Elon-butikernas fokus ligger på vitvaror och hemelektronik som gör kundens vardag lite enklare. Lokala, drivna entreprenörer med ett starkt varumärke och centrala funktioner som logistik, IT och marknadsföring gör Elon till en stark spelare.",
       "article_facts": {
         "excerpts": [],
         "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
       },
-      "summary_sv": "Elon kommenterar hovrättsdom i tvist från 2022",
+      "summary_sv": "Elon kommenterar hovrättsdom i tvist från 2022 Bolaget beskriver negativ resultatpåverkan eller betalningsskyldighet.",
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1582,
       "company_profile": {
@@ -73491,35 +73600,45 @@
       "analysis_evidence": [],
       "contract_evidence": [],
       "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
+      "news_type": "Rättstvist – negativ resultateffekt",
+      "news_score": 52,
+      "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
+      "decision_facts": [
+        "Elon kommenterar hovrättsdom i tvist från 2022",
+        "Bolaget beskriver negativ resultatpåverkan eller betalningsskyldighet."
+      ],
       "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
+        "Marknadens förväntningar och faktisk kurspåverkan är inte verifierade."
       ],
       "decision_metrics": {},
-      "decision_evidence": [
-        "Hovrätten ändrar Kalmar tingsrätts tidigare dom, som var till Elons fördel, och förpliktar bolaget att betala avtalsvite om sammanlagt cirka 8,5 Mkr samt rättegångskostnader och ränta."
-      ],
+      "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
+      "potential_label": "Förhandsbevakning",
+      "score_components": {
+        "4.7: Rättstvist – negativ resultateffekt": 52
+      },
       "base_news_score": null,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
+      "v43_news_only_score": 52,
+      "classifier_v47": {
+        "version": "4.7",
+        "previous_score": null,
+        "previous_kind": "Ej klassificerad",
+        "rule": "Rättstvist – negativ resultateffekt",
+        "concrete": false
+      },
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": null,
+        "candidate_score": 52,
         "returns": {
           "1": 2.39,
           "5": -2.91,
@@ -73581,8 +73700,9 @@
             "label": "Otillräcklig historik"
           }
         },
-        "applied_adjustment": null
+        "applied_adjustment": 0
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T15:36:44.285428+00:00"
     },
     "observations": {
@@ -73645,7 +73765,7 @@
       "published": "2026-12-15 16:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d040cf726704351cc6a89d3f",
-      "detected_at": "2026-12-15T16:31:47.014925+00:00",
+      "detected_at": "2026-12-15T16:36:41.868013+00:00",
       "variants": [
         {
           "id": "NEWS:d040cf726704351cc6a89d3f",
@@ -73747,6 +73867,8 @@
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
       "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
@@ -73815,6 +73937,7 @@
         },
         "applied_adjustment": null
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T16:01:31.717857+00:00"
     },
     "observations": {
@@ -73847,7 +73970,7 @@
       "published": "2026-12-15 16:25:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:21acdee69b351a7222fbecd5",
-      "detected_at": "2026-12-15T16:31:46.996177+00:00",
+      "detected_at": "2026-12-15T16:36:41.849294+00:00",
       "variants": [
         {
           "id": "NEWS:21acdee69b351a7222fbecd5",
@@ -73959,6 +74082,8 @@
       "v42_news_score": null,
       "v42_analysis_signal": "AVVAKTA",
       "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
@@ -74027,6 +74152,7 @@
         },
         "applied_adjustment": null
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T16:26:37.881906+00:00"
     },
     "observations": {}
@@ -74043,7 +74169,7 @@
       "published": "2026-12-15 16:25:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dcfef52992c0e57c459eb4a5",
-      "detected_at": "2026-12-15T16:31:47.001663+00:00",
+      "detected_at": "2026-12-15T16:36:41.854838+00:00",
       "variants": [
         {
           "id": "NEWS:dcfef52992c0e57c459eb4a5",
@@ -74227,6 +74353,7 @@
         },
         "applied_adjustment": -5
       },
+      "engine_version": "4.7",
       "first_detected_at": "2026-12-15T16:26:37.888485+00:00"
     },
     "observations": {}

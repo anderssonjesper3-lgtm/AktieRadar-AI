@@ -126,7 +126,8 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
         key = item['id']
         if key not in state:
             item['first_detected_at'] = item.get('detected_at') or now.isoformat()
-            state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}}
+            from evaluation_journal import snapshot
+            state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}, 'evaluation_first':snapshot(item,now.isoformat())}
         elif not state[key].get('superseded_by') and item.get('news_score') is not None:
             state[key]['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))
     if not collect:

@@ -180,7 +180,20 @@ def _event_tokens(item, title_override=None):
     company=item.get('company','').casefold()
     if company:
         title=re.sub(r'^'+re.escape(company)+r"(?:[’']s|s)?(?=\s)",company,title)
+    # Normalize possessive forms of the named issuer, not arbitrary subjects.
+    if company:
+        title=re.sub(r'\b'+re.escape(company)+r"(?:[’']s|s)\b",company,title)
     rules = [
+        (r'\b(?:särläkemedelsstatus|orphan drug designation)\b', ' orphandesignation '),
+        (r'\b(?:chd2-relaterad neurologisk utvecklingsstörning|chd2-related neurodevelopmental disorder)\b', ' chd2disorder '),
+        (r'\b(?:avslutar översynen av finansiella mål|completes review of financial targets)\b', ' financialtargetreview '),
+        (r'\b(?:framgångsrik produktionsflytt stärker|successful production relocation strengthens)\b', ' relocationcomplete '),
+        (r'\b(?:konkurrenskraft|competitiveness)\b', ' competitiveness '),
+        (r'\b(?:ordrar|orders|order)\b', ' order '),
+        (r'\b(?:usa|united states)\b', ' usa '),
+        (r'\b(?:positiva slutresultat|positive final results)\b', ' positivefinalresults '),
+        (r'\b(?:rapporterar|reports)\b', ' report '),
+        (r'\b(?:hundar med hemangiosarkom i mjälten|dogs with splenic hemangiosarcoma)\b', ' caninehemangiosarcoma '),
         (r'\b(?:portföljbolag|portfolio company)\b', ' portfoliocompany '),
         (r'\b(?:över ett och ett halvt år|over one and a half years)\b', ' 1.5 year '),
         (r'\b(?:ingår|enters into)\b', ' enter '),
@@ -243,7 +256,7 @@ def _event_tokens(item, title_override=None):
         (r'\b(?:determined subscription price for shares subscribed for through the exercise of|fastställd teckningskurs för teckning av aktier med stöd av)\b', ' subscriptionprice exercise '),
         (r'\b(?:second meeting for liquidation purposes|andra kontrollstämma)\b', ' secondliquidationmeeting '),
         (r'\b(?:bulletin|kommuniké)\b', ' bulletin '),
-        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|värd|till|to|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika)\b', ' '),
+        (r'\b(?:med|with|från|from|av|of|för|for|the|en|ett|a|an|om|worth|värt|värd|till|to|på|on|i|in|och|and|publ|ab|har|has|avseende|samt|by|its|tillika|vid|at)\b', ' '),
     ]
     for pattern, replacement in rules:
         title = re.sub(pattern, replacement, title)
@@ -313,7 +326,7 @@ def _cross_currency_event(a,b):
     ta,tb=a.get('title',''),b.get('title','')
     av,bv=monetary_values(ta),monetary_values(tb)
     if len(av)!=1 or len(bv)!=1 or av[0]['currency']==bv[0]['currency']:return False
-    if not re.search(r'\border\b',ta,re.I) or not re.search(r'\border\b',tb,re.I):return False
+    if not re.search(r'\b(?:orders?|ordrar)\b',ta,re.I) or not re.search(r'\b(?:orders?|ordrar)\b',tb,re.I):return False
     def skeleton(item,title,v):
         return _event_tokens(item,title[:v['start']]+' AMOUNT '+title[v['end']:])
     sa,sb=skeleton(a,ta,av[0]),skeleton(b,tb,bv[0])
@@ -343,7 +356,7 @@ def same_news_event(a,b):
     # Explicit same-minute same-amount order translations may omit "existing".
     # Never discard amounts, counterparties or exact timestamps.
     if _event_minute(a) and _event_minute(a)==_event_minute(b) and _swedish(a)!=_swedish(b):
-        if re.search(r'\border\b',a.get('title',''),re.I) and re.search(r'\border\b',b.get('title',''),re.I):
+        if re.search(r'\b(?:orders?|ordrar)\b',a.get('title',''),re.I) and re.search(r'\b(?:orders?|ordrar)\b',b.get('title',''),re.I):
             def order_tokens(x):
                 return _event_tokens(x,re.sub(r'\b(?:befintlig|existing)\b',' ',x.get('title',''),flags=re.I))
             if order_tokens(a)==order_tokens(b) and len(order_tokens(a).split())>=5:

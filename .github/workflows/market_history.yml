@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['refresh_history.py', 'market_context.py', 'context_v43.py', 'backfill_history.py', '.github/workflows/market_history.yml']
+    paths: ['refresh_history.py', 'market_context.py', 'context_v43.py', 'backfill_history.py', 'evaluation_journal.py', '.github/workflows/market_history.yml']
 permissions:
   contents: write
 concurrency:
@@ -26,13 +26,14 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Fetch known historical snapshots
         run: |
-          git fetch --no-tags --depth=1 origin 42afe6f3398caa729ce7eca840a4bcf553a6b6ae 3ca865486e4726345ac603caf88e2d4b7992e48f
+          git fetch --no-tags --depth=1 origin 42afe6f3398caa729ce7eca840a4bcf553a6b6ae 3ca865486e4726345ac603caf88e2d4b7992e48f da1334b39cd9e342c64b71eb346a864d26109624
       - run: python refresh_history.py
       - name: Save daily cache only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add market_history.json
+          if [ -f evaluation_journal.json ]; then git add evaluation_journal.json; fi
           git commit -m "Refresh daily market history" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || { git rebase --abort; exit 1; }

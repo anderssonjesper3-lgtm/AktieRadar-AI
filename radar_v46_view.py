@@ -14,7 +14,7 @@ def clear_overview():
     exit_snapshot.clear()
 
 def render_overview(config, stored, active):
-    st.header('AktieRadar 4.6 · Samlad radar')
+    st.header('AktieRadar 4.7 · Samlad radar')
     st.caption('Intradag · Trend 2–20 börsdagar · Smart Exit. Separata poäng, inte sannolikheter.')
     now=datetime.now(timezone.utc)
     trends=[]
@@ -67,6 +67,8 @@ def render_overview(config, stored, active):
                     st.caption(str(i.get('direction','Oklar'))+' · '+str(i.get('news_score','–'))+'/100 · '+str(i.get('analysis_signal','AVVAKTA')))
                     st.write(v.get('impact') or i.get('economic_case',''))
                     if i.get('sector_v46'): st.caption(i['sector_v46']['reason'])
+                    if i.get('classifier_v47'): st.caption('Nyhetsklassificering 4.7 · '+i['classifier_v47']['rule'])
+                    if i.get('review_v47'): st.warning(i['review_v47'])
                     if v.get('risk'): st.write('Risk: '+v['risk'])
                     entry=stored.get(i.get('id'),{})
                     obs=entry.get('observations') or {}

@@ -107,7 +107,7 @@ except Exception:
             stored,events={},[]
         snapshot_source='Lokal reservkopia'
     st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.6','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit'])
+mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.7','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit'])
 if mode=='📈 Trendradar':
     from trend_view import render_trend
     render_trend(load_config(),stored)
@@ -173,11 +173,13 @@ prioritized = [i for i in active if i in strong or
                stored.get(i['id'],{}).get('pre_alert_snapshot',{}).get('policy')=='news-first-v43']
 hidden_count = len(active) - len(prioritized)
 show_all = st.checkbox('Visa även bortfiltrerade nyheter', value=False)
+review_items=[i for i in active if i.get('news_score') is None]
+show_review=st.checkbox(f'Visa även oklassificerade ({len(review_items)})',value=False)
 if not show_all:
-    active = prioritized
-    st.caption(f'{hidden_count} övriga nyheter dolda.')
+    active = prioritized + [i for i in review_items if show_review and i not in prioritized]
+    st.caption(f'{hidden_count} övriga nyheter före granskningsfilter.')
 result = dict(result,items=active)
-if mode=='Samlad radar 4.6':
+if mode=='Samlad radar 4.7':
     from radar_v46_view import render_overview
     render_overview(config,stored,active)
     st.stop()

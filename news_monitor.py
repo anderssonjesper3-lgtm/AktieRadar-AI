@@ -33,6 +33,8 @@ def concrete_trigger(item):
         return False
     if re.search(r'non.binding|icke.bindande|avsiktsförklaring|letter of intent|no guaranteed (?:volume|orders)|utan garanterad volym|subject to (?:contract signing|final agreement)|villkorat av avtalstecknande',title+' '+body[:1500]):
         return False
+    if (item.get('classifier_v47') or {}).get('concrete'):
+        return True
     if kind=='Order':
         if re.search(r'\b(?:lån|låneavtal|loan|refinancing|refinansiering|avyttra|avyttring|divest|divestment|hyresavtal|lease agreements?)\b',title):
             return False
@@ -269,6 +271,8 @@ def main():
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
+                classified_v47=sum(bool(i.get('classifier_v47')) for i in result['items']),
+                unclassified=sum(i.get('news_score') is None for i in result['items']),
                 diagnostics=[{k:d[k] for k in ('feed','status','raw_items','matched','warnings','error','recent_items') if k in d} for d in result['diagnostics']]))
     print(json.dumps(result, default=str, ensure_ascii=False))
     if args.live_check:

@@ -1,232 +1,4 @@
 {
-  "NEWS:5ed87c71ab3e7b1a2d0d12ee": {
-    "first_seen": "2026-12-08T07:17:04.968278+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Calviks",
-      "title": "Calviks to host Business Update on December 14",
-      "description": "",
-      "url": "https://mfn.se/a/calviks/calviks-to-host-business-update-on-december-14",
-      "published": "2026-12-08 07:15:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:5ed87c71ab3e7b1a2d0d12ee",
-      "detected_at": "2026-12-08T10:56:32.506990+00:00",
-      "variants": [
-        {
-          "id": "NEWS:5ed87c71ab3e7b1a2d0d12ee",
-          "title": "Calviks to host Business Update on December 14",
-          "url": "https://mfn.se/a/calviks/calviks-to-host-business-update-on-december-14",
-          "published": "2026-12-08 07:15:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:2e97f4c092f2aaa620e41d4a77e11538",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
-      "article_status": "ok",
-      "article_text": "Calviks to host Business Update on December 14 2026-12-08 08:15:00 Calviks AB (publ) (\"Calviks\" or the \"Company\"), listed on Nasdaq First North Growth Market, invites investors, analysts and media to a Business Update on Monday, December 14, 2026, 10:00–11:00 CET. The Company will present the Group's development during an eventful 2026, including the acquisition of Subshore – the largest in Calviks's history – the build-out of the Norwegian investment platform Norvika, and the October refinancing on improved terms, which lowered the Group's financing costs and significantly increased its capacity for further acquisitions. Chairman Carl Renman, CEO Viktor Rönn and COO Andreas Wassenius will present Calviks's strategy, acquisition agenda and operational priorities, joined by Anette Larsen, CEO of subsidiary Search People and COO in Norvika Capital. When: Monday, December 14, 2026, 10:00–11:00 CET Webcast: The Business Update can be followed live via https://www.youtube.com/live/o5L0y2GDpv0 The presentations will be followed by a Q&A session where questions can be submitted in advance via andreas@calviks.se no later than December 11. The presentations will be held in Swedish and will also be available afterwards on Calviks's website. No registration is required. Contacts Viktor Rönn, CEO Phone: +46 733 69 77 37 E-mail: viktor@calviks.se About Us Calviks AB conducts, develops, and manages businesses within the workforce solutions industry segment. The Group’s first company was founded in 2015, and today the Group comprises a number of specialist companies active in the recruitment, interim, and consulting segments in Sweden, Norway, and Denmark. Through a combination of entrepreneur-driven leadership, organic growth, and strategic acquisitions, Calviks is building a leading Nordic group in workforce solutions. Calviks is listed on Nasdaq First North Growth Market in Stockholm under the ticker CALVIK. The Company’s Certified Adviser is DNB Carnegie Investment Bank AB. Phone: +46 (0)8-588 68 570 E-mail: certifiedadviser@carnegie.se For more information, please visit Calviks’s website www.calviks.se Contact Information Calviks AB (publ) Tel: 08 – 20 40 004 E-mail: info@calviks.se Website: calviks.se Attachments Calviks to host Business Update on December 14 Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Calviks to host Business Update on December 14",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2300,
-      "company_profile": {
-        "totalRevenue": 2161448960,
-        "marketCap": 463207744,
-        "operatingMargins": 0.04533,
-        "totalCash": 172300000,
-        "totalDebt": 384028992,
-        "industry": "Staffing & Employment Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Calviks AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/CALVIK.ST/",
-        "symbol": "CALVIK.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "economic_evidence": [
-        "The Company will present the Group's development during an eventful 2026, including the acquisition of Subshore – the largest in Calviks's history – the build-out of the Norwegian investment platform Norvika, and the October refinancing on improved terms, which lowered the Group's financing costs and significantly increased its capacity for further acquisitions."
-      ],
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
-      "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [
-        "The presentations will be held in Swedish and will also be available afterwards on Calviks's website."
-      ],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T07:37:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T07:52:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T08:07:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T08:22:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T08:37:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:4158c9018b1adc24bf634cc0": {
-    "first_seen": "2026-12-08T07:17:04.968278+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Calviks",
-      "title": "Calviks bjuder in till Business Update den 14 december",
-      "description": "",
-      "url": "https://mfn.se/a/calviks/calviks-bjuder-in-till-business-update-den-14-december",
-      "published": "2026-12-08 07:15:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:4158c9018b1adc24bf634cc0",
-      "detected_at": "2026-12-08T10:56:32.513340+00:00",
-      "variants": [
-        {
-          "id": "NEWS:4158c9018b1adc24bf634cc0",
-          "title": "Calviks bjuder in till Business Update den 14 december",
-          "url": "https://mfn.se/a/calviks/calviks-bjuder-in-till-business-update-den-14-december",
-          "published": "2026-12-08 07:15:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:8f0391b6faccac0533c0e7205c78b99d",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Presentation eller möte; ingen ny ekonomisk effekt fastställd.",
-      "risk": "Eventuella nya prognoser bedöms när de publiceras.",
-      "article_status": "ok",
-      "article_text": "Calviks bjuder in till Business Update den 14 december 2026-12-08 08:15:00 Calviks AB (publ) (”Calviks” eller ”Bolaget”), noterat på Nasdaq First North Growth Market, bjuder in investerare, analytiker och media till en Business Update måndagen den 14 december 2026 kl. 10.00–11.00. Bolaget kommer att presentera koncernens utveckling under ett händelserikt 2026, inklusive förvärvet av Subshore, det största i Calviks historia, uppbyggnaden av den norska investeringsplattformen Norvika och refinansieringen i oktober. Refinansieringen gjordes på förbättrade villkor, sänkte koncernens finansieringskostnader och ökade väsentligt utrymmet för fler förvärv. Styrelseordförande Carl Renman, vd Viktor Rönn och COO Andreas Wassenius kommer att presentera Calviks strategi, förvärvsagenda och operativa prioriteringar. Därutöver medverkar Anette Larsen, vd för dotterbolaget Search People och COO i Norvika Capital. Tid: Måndagen den 14 december 2026 kl. 10.00–11.00. Webbsändning: Calviks Business Update kan följas live via https://www.youtube.com/live/o5L0y2GDpv0 Presentationerna följs av en frågestund där frågor kan skickas in i förväg till andreas@calviks.se senast den 11 december. Presentationerna hålls på svenska och kommer även att finnas tillgängliga i efterhand på Calviks webbplats. Ingen föranmälan krävs. För mer information, vänligen kontakta Viktor Rönn, Verkställande Direktör Telefon: +46 733 69 77 37 E-mail: viktor@calviks.se Om Calviks Calviks AB bedriver, utvecklar och förvaltar verksamheter som befinner sig inom branschsegmentet kompetensförsörjning. Koncernens första bolag startade 2015 och idag finns ett flertal specialistbolag inom koncernen verksamma inom rekryterings-, interims- och konsultsegmenten i Sverige, Norge och Danmark. Genom en kombination av entreprenörsdrivet ledarskap, organisk tillväxt och strategiska förvärv bygger Calviks en ledande nordisk koncern inom kompetensförsörjning. Calviks är noterat på Nasdaq First North Growth Market i Stockholm med kortnamnet CALVIK. Bolagets Certified Adviser är DNB Carnegie Investment Bank AB. Phone: +46 (0)8-588 68 570 E-mail: certifiedadviser@carnegie.se För mer information, vänligen besök Calviks hemsida www.calviks.se Kontaktinformation till Bolaget Calviks AB (publ) Tel: 08 – 20 40 004 E-post: info@calviks.se Hemsida: calviks.se Bifogade filer Calviks bjuder in till Business Update den 14 december Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Calviks bjuder in till Business Update den 14 december",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 2404,
-      "company_profile": {
-        "totalRevenue": 2161448960,
-        "marketCap": 463207744,
-        "operatingMargins": 0.04533,
-        "totalCash": 172300000,
-        "totalDebt": 384028992,
-        "industry": "Staffing & Employment Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Calviks AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/CALVIK.ST/",
-        "symbol": "CALVIK.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "economic_evidence": [],
-      "news_type": "Investerarevent",
-      "news_score": 15,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Calviks bjuder in till Business Update den 14 december"
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [
-        "Presentationerna hålls på svenska och kommer även att finnas tillgängliga i efterhand på Calviks webbplats."
-      ],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T07:37:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T07:52:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T08:07:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T08:22:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-09T07:12:14.607415+00:00",
-        "target_at": "2026-12-08T08:37:04.968278+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:80fd043e812804cf7a1c8c94": {
     "first_seen": "2026-12-08T07:32:21.347678+00:00",
     "item": {
@@ -39954,7 +39726,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -39962,7 +39734,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -39970,7 +39742,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40197,7 +39969,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40205,7 +39977,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -40213,7 +39985,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -45592,7 +45364,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -45846,7 +45618,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -47724,21 +47496,21 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -47746,7 +47518,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -47754,7 +47526,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48510,7 +48282,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48518,7 +48290,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -48526,7 +48298,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49018,7 +48790,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -49544,7 +49316,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50571,21 +50343,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -50806,21 +50578,21 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52637,7 +52409,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 21.9,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:36:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52645,7 +52417,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 36.9,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:51:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52653,7 +52425,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 51.9,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:06:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52661,7 +52433,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 66.9,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:21:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52853,35 +52625,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T09:47:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:02:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:17:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:32:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:47:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53100,14 +52872,14 @@
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:22:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:37:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53115,7 +52887,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.3,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T10:52:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54361,14 +54133,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T12:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:07:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54406,7 +54178,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.7,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54598,14 +54370,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T12:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:07:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54643,7 +54415,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.7,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54856,35 +54628,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:37:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:52:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:07:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55096,35 +54868,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:37:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T13:52:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:07:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55859,14 +55631,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:22:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:37:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55889,7 +55661,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:07:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56617,7 +56389,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T14:53:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56655,7 +56427,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 23.6,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:38:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56663,7 +56435,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 38.6,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:53:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56913,7 +56685,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:02:14.877417+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56932,7 +56704,7 @@
       "published": "2026-12-14 14:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cbcef5ffd3af17c53881c4b9",
-      "detected_at": "2026-12-15T07:11:34.431416+00:00",
+      "detected_at": "2026-12-15T07:16:36.250432+00:00",
       "variants": [
         {
           "id": "NEWS:cbcef5ffd3af17c53881c4b9",
@@ -57105,35 +56877,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:07:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:22:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:37:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T15:52:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:07:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57378,7 +57150,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:06:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57386,7 +57158,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:21:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57632,7 +57404,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:06:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57640,7 +57412,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:21:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58130,7 +57902,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:57:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58138,7 +57910,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T17:12:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58146,7 +57918,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T17:27:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58374,7 +58146,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T16:57:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58382,7 +58154,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T17:12:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58390,7 +58162,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.2,
-        "checked_at": "2026-12-15T07:12:23.240989+00:00",
+        "checked_at": "2026-12-15T07:17:19.871137+00:00",
         "target_at": "2026-12-14T17:27:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -58409,7 +58181,7 @@
       "published": "2026-12-14 16:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1291c458a71164efc7d44194",
-      "detected_at": "2026-12-15T07:11:35.754431+00:00",
+      "detected_at": "2026-12-15T07:16:37.357444+00:00",
       "variants": [
         {
           "id": "NEWS:1291c458a71164efc7d44194",
@@ -58771,7 +58543,7 @@
       "published": "2026-12-14 16:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d253264bfb439d4e4b4a063c",
-      "detected_at": "2026-12-15T07:11:35.736990+00:00",
+      "detected_at": "2026-12-15T07:16:37.339161+00:00",
       "variants": [
         {
           "id": "NEWS:d253264bfb439d4e4b4a063c",
@@ -58963,7 +58735,7 @@
       "published": "2026-12-14 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e5133ab07005d7709226b7b2",
-      "detected_at": "2026-12-15T07:11:35.698821+00:00",
+      "detected_at": "2026-12-15T07:16:37.299339+00:00",
       "variants": [
         {
           "id": "NEWS:e5133ab07005d7709226b7b2",
@@ -59162,7 +58934,7 @@
       "published": "2026-12-14 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e20d97eab9bbd0877b855a70",
-      "detected_at": "2026-12-15T07:11:35.704511+00:00",
+      "detected_at": "2026-12-15T07:16:37.305419+00:00",
       "variants": [
         {
           "id": "NEWS:e20d97eab9bbd0877b855a70",
@@ -59357,7 +59129,7 @@
       "published": "2026-12-14 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d4715892292b1ecdd11d8b32",
-      "detected_at": "2026-12-15T07:11:35.712550+00:00",
+      "detected_at": "2026-12-15T07:16:37.313673+00:00",
       "variants": [
         {
           "id": "NEWS:d4715892292b1ecdd11d8b32",
@@ -59549,7 +59321,7 @@
       "published": "2026-12-14 17:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:7b6767c8fe760f98d068d123",
-      "detected_at": "2026-12-15T07:11:35.724815+00:00",
+      "detected_at": "2026-12-15T07:16:37.326379+00:00",
       "variants": [
         {
           "id": "NEWS:7b6767c8fe760f98d068d123",
@@ -59755,7 +59527,7 @@
       "published": "2026-12-14 17:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:79cff8092eb6ded09b530b8f",
-      "detected_at": "2026-12-15T07:11:35.678369+00:00",
+      "detected_at": "2026-12-15T07:16:37.277907+00:00",
       "variants": [
         {
           "id": "NEWS:79cff8092eb6ded09b530b8f",
@@ -60068,7 +59840,7 @@
       "published": "2026-12-14 17:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9b5d65ca2a49ef9d05cc46c1",
-      "detected_at": "2026-12-15T07:11:35.688640+00:00",
+      "detected_at": "2026-12-15T07:16:37.288778+00:00",
       "variants": [
         {
           "id": "NEWS:9b5d65ca2a49ef9d05cc46c1",
@@ -60265,7 +60037,7 @@
       "published": "2026-12-14 17:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e3f5132c7a1e7173e7d16ff6",
-      "detected_at": "2026-12-15T07:11:34.837409+00:00",
+      "detected_at": "2026-12-15T07:16:36.196754+00:00",
       "variants": [
         {
           "id": "NEWS:e3f5132c7a1e7173e7d16ff6",
@@ -60455,7 +60227,7 @@
       "published": "2026-12-14 17:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a78c375f24311e2d33f76017",
-      "detected_at": "2026-12-15T07:11:34.872490+00:00",
+      "detected_at": "2026-12-15T07:16:36.015882+00:00",
       "variants": [
         {
           "id": "NEWS:a78c375f24311e2d33f76017",
@@ -60651,7 +60423,7 @@
       "published": "2026-12-14 17:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ce0b29ad80eab14bfde8c4da",
-      "detected_at": "2026-12-15T07:11:35.658032+00:00",
+      "detected_at": "2026-12-15T07:16:37.256778+00:00",
       "variants": [
         {
           "id": "NEWS:ce0b29ad80eab14bfde8c4da",
@@ -60849,7 +60621,7 @@
       "published": "2026-12-14 17:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2f4f8c37f603a5886cf245ff",
-      "detected_at": "2026-12-15T07:11:35.667129+00:00",
+      "detected_at": "2026-12-15T07:16:37.266112+00:00",
       "variants": [
         {
           "id": "NEWS:2f4f8c37f603a5886cf245ff",
@@ -61045,7 +60817,7 @@
       "published": "2026-12-14 21:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6dd704675349077120fd1d97",
-      "detected_at": "2026-12-15T07:11:35.588183+00:00",
+      "detected_at": "2026-12-15T07:16:37.185699+00:00",
       "variants": [
         {
           "id": "NEWS:6dd704675349077120fd1d97",
@@ -61262,7 +61034,7 @@
       "published": "2026-12-14 21:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fa098485f6e5efdd09c172b4",
-      "detected_at": "2026-12-15T07:11:35.597550+00:00",
+      "detected_at": "2026-12-15T07:16:37.195278+00:00",
       "variants": [
         {
           "id": "NEWS:fa098485f6e5efdd09c172b4",
@@ -61489,7 +61261,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T07:11:53.349740+00:00",
+      "detected_at": "2026-12-15T07:16:52.081867+00:00",
       "variants": [
         {
           "id": "TED:1bf74d2cc72f3409df0c2c32",
@@ -61631,7 +61403,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T07:11:53.349743+00:00",
+      "detected_at": "2026-12-15T07:16:52.081869+00:00",
       "variants": [
         {
           "id": "TED:d009c25cc795968531595a84",
@@ -61773,7 +61545,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T07:11:53.349737+00:00",
+      "detected_at": "2026-12-15T07:16:52.081863+00:00",
       "variants": [
         {
           "id": "TED:01f2a9ddc41012d910a37898",
@@ -61915,7 +61687,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T07:11:53.349742+00:00",
+      "detected_at": "2026-12-15T07:16:52.081865+00:00",
       "variants": [
         {
           "id": "TED:4f4cbc0bd4a1961037276fe7",
@@ -62046,7 +61818,7 @@
       "published": "2026-12-15 04:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fe341b245045fb50664c347d",
-      "detected_at": "2026-12-15T07:11:34.806174+00:00",
+      "detected_at": "2026-12-15T07:16:36.629746+00:00",
       "variants": [
         {
           "id": "NEWS:fe341b245045fb50664c347d",
@@ -62240,7 +62012,7 @@
       "published": "2026-12-15 06:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6b1b48db407c4a6ca5d925a1",
-      "detected_at": "2026-12-15T07:11:34.773378+00:00",
+      "detected_at": "2026-12-15T07:16:36.594432+00:00",
       "variants": [
         {
           "id": "NEWS:6b1b48db407c4a6ca5d925a1",
@@ -62428,7 +62200,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2c30da34d8a1146422a7c66d",
-      "detected_at": "2026-12-15T07:11:35.227472+00:00",
+      "detected_at": "2026-12-15T07:16:36.870746+00:00",
       "variants": [
         {
           "id": "NEWS:2c30da34d8a1146422a7c66d",
@@ -62746,7 +62518,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:063e51f99ac6dd29b76a5306",
-      "detected_at": "2026-12-15T07:11:34.721607+00:00",
+      "detected_at": "2026-12-15T07:16:36.540562+00:00",
       "variants": [
         {
           "id": "NEWS:063e51f99ac6dd29b76a5306",
@@ -62930,7 +62702,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:31749d2f708020f7e34c3d90",
-      "detected_at": "2026-12-15T07:11:34.742572+00:00",
+      "detected_at": "2026-12-15T07:16:36.562477+00:00",
       "variants": [
         {
           "id": "NEWS:31749d2f708020f7e34c3d90",
@@ -63128,7 +62900,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:95bb080ba694f508dc65d5e0",
-      "detected_at": "2026-12-15T07:11:35.536424+00:00",
+      "detected_at": "2026-12-15T07:16:37.133274+00:00",
       "variants": [
         {
           "id": "NEWS:95bb080ba694f508dc65d5e0",
@@ -63317,7 +63089,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:20e75a9bc3ed37f46bf7a936",
-      "detected_at": "2026-12-15T07:11:35.544635+00:00",
+      "detected_at": "2026-12-15T07:16:37.141650+00:00",
       "variants": [
         {
           "id": "NEWS:20e75a9bc3ed37f46bf7a936",
@@ -63607,7 +63379,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c195aa26c8a85d5ab691d055",
-      "detected_at": "2026-12-15T07:11:34.644622+00:00",
+      "detected_at": "2026-12-15T07:16:36.460626+00:00",
       "variants": [
         {
           "id": "NEWS:c195aa26c8a85d5ab691d055",
@@ -63798,7 +63570,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fcb294597aab5b1ce95b0949",
-      "detected_at": "2026-12-15T07:11:34.688098+00:00",
+      "detected_at": "2026-12-15T07:16:36.505793+00:00",
       "variants": [
         {
           "id": "NEWS:fcb294597aab5b1ce95b0949",
@@ -63993,7 +63765,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:69b8725a542bcf325380c320",
-      "detected_at": "2026-12-15T07:11:35.049425+00:00",
+      "detected_at": "2026-12-15T07:16:36.725227+00:00",
       "variants": [
         {
           "id": "NEWS:69b8725a542bcf325380c320",
@@ -64182,7 +63954,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0f266c7971bb24b3b7cbb1a6",
-      "detected_at": "2026-12-15T07:11:35.104820+00:00",
+      "detected_at": "2026-12-15T07:16:36.776595+00:00",
       "variants": [
         {
           "id": "NEWS:0f266c7971bb24b3b7cbb1a6",
@@ -64376,7 +64148,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2ae4eb0cf8b40ccd87b078e0",
-      "detected_at": "2026-12-15T07:11:35.328181+00:00",
+      "detected_at": "2026-12-15T07:16:36.925664+00:00",
       "variants": [
         {
           "id": "NEWS:2ae4eb0cf8b40ccd87b078e0",
@@ -64564,7 +64336,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:db6065361089a212abaa0165",
-      "detected_at": "2026-12-15T07:11:35.337150+00:00",
+      "detected_at": "2026-12-15T07:16:36.934885+00:00",
       "variants": [
         {
           "id": "NEWS:db6065361089a212abaa0165",
@@ -64755,7 +64527,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5a8ec1366643e65c1cc34478",
-      "detected_at": "2026-12-15T07:11:35.348989+00:00",
+      "detected_at": "2026-12-15T07:16:36.962232+00:00",
       "variants": [
         {
           "id": "NEWS:5a8ec1366643e65c1cc34478",
@@ -64946,7 +64718,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:056e81b993cf820a5c27594e",
-      "detected_at": "2026-12-15T07:11:35.363922+00:00",
+      "detected_at": "2026-12-15T07:16:36.988749+00:00",
       "variants": [
         {
           "id": "NEWS:056e81b993cf820a5c27594e",
@@ -65274,7 +65046,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dd79ecb51ee44eb33593d2fe",
-      "detected_at": "2026-12-15T07:11:35.372905+00:00",
+      "detected_at": "2026-12-15T07:16:36.997841+00:00",
       "variants": [
         {
           "id": "NEWS:dd79ecb51ee44eb33593d2fe",
@@ -65598,7 +65370,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6f813e78a226baf8d38fb514",
-      "detected_at": "2026-12-15T07:11:35.404111+00:00",
+      "detected_at": "2026-12-15T07:16:37.018521+00:00",
       "variants": [
         {
           "id": "NEWS:6f813e78a226baf8d38fb514",
@@ -65786,7 +65558,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6c1ff060a72b98dcce4f7a43",
-      "detected_at": "2026-12-15T07:11:35.428863+00:00",
+      "detected_at": "2026-12-15T07:16:37.033187+00:00",
       "variants": [
         {
           "id": "NEWS:6c1ff060a72b98dcce4f7a43",
@@ -65978,7 +65750,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:bf17460fe35259f0e6df1905",
-      "detected_at": "2026-12-15T07:11:35.443323+00:00",
+      "detected_at": "2026-12-15T07:16:37.041528+00:00",
       "variants": [
         {
           "id": "NEWS:bf17460fe35259f0e6df1905",
@@ -66170,7 +65942,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1cb41647b79b2b01511984d5",
-      "detected_at": "2026-12-15T07:11:35.480482+00:00",
+      "detected_at": "2026-12-15T07:16:37.078136+00:00",
       "variants": [
         {
           "id": "NEWS:1cb41647b79b2b01511984d5",
@@ -66363,7 +66135,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:35e02e1d12f3d5c7c99130e9",
-      "detected_at": "2026-12-15T07:11:35.496993+00:00",
+      "detected_at": "2026-12-15T07:16:37.095334+00:00",
       "variants": [
         {
           "id": "NEWS:35e02e1d12f3d5c7c99130e9",
@@ -66555,7 +66327,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9054f4f5c6eef3fc4846be2c",
-      "detected_at": "2026-12-15T07:11:35.507975+00:00",
+      "detected_at": "2026-12-15T07:16:37.106284+00:00",
       "variants": [
         {
           "id": "NEWS:9054f4f5c6eef3fc4846be2c",
@@ -66756,7 +66528,7 @@
       "published": "2026-12-15 06:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5e8157201ff17ec66c656587",
-      "detected_at": "2026-12-15T07:11:35.529901+00:00",
+      "detected_at": "2026-12-15T07:16:37.126611+00:00",
       "variants": [
         {
           "id": "NEWS:5e8157201ff17ec66c656587",
@@ -66961,7 +66733,7 @@
       "published": "2026-12-15 07:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5d2a197ad49b72f6cd386448",
-      "detected_at": "2026-12-15T07:11:35.320049+00:00",
+      "detected_at": "2026-12-15T07:16:36.917450+00:00",
       "variants": [
         {
           "id": "NEWS:5d2a197ad49b72f6cd386448",

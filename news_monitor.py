@@ -189,6 +189,8 @@ def main():
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
     from sector_v46 import apply_sector_v46
+    from catalyst_v47 import apply_v47
+    apply_v47(result['items'])
     apply_sector_v46(result['items'])
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)

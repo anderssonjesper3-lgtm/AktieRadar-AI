@@ -188,6 +188,8 @@ def main():
     previous_state = load_state()
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
+    from sector_v46 import apply_sector_v46
+    apply_sector_v46(result['items'])
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:

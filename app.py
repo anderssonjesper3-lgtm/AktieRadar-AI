@@ -87,6 +87,8 @@ def production_snapshot():
 
 if st.button('Uppdatera nyhetsradar'):
     production_snapshot.clear()
+    from radar_v46_view import clear_overview
+    clear_overview()
     st.rerun()
 try:
     with st.spinner('Hämtar radarns sparade analys'):
@@ -105,7 +107,7 @@ except Exception:
             stored,events={},[]
         snapshot_source='Lokal reservkopia'
     st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.radio('Radar', ['⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit'], horizontal=True)
+mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.6','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit'])
 if mode=='📈 Trendradar':
     from trend_view import render_trend
     render_trend(load_config(),stored)
@@ -175,6 +177,10 @@ if not show_all:
     active = prioritized
     st.caption(f'{hidden_count} övriga nyheter dolda.')
 result = dict(result,items=active)
+if mode=='Samlad radar 4.6':
+    from radar_v46_view import render_overview
+    render_overview(config,stored,active)
+    st.stop()
 config = load_config()
 covered = sum(bool(c.get('feeds')) for c in config['companies'] if c.get('segment_verified') and c.get('segment') in ('Mid Cap', 'Small Cap', 'First North'))
 a,b,c = st.columns(3)

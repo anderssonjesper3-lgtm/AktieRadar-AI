@@ -15,7 +15,7 @@ def classify(i):
     def result(kind,side,score,evidence,impact,risk):
         return kind,side,score,evidence,impact,risk
     if match(r'finansiella mål|financial targets|financial guidance|resultatprognos',title):
-        m=match(r'(?:discontinue|withdraw|avskaffa|slopa|upphöra med|inte längre ha|tar bort|frångå|återkalla).{0,180}(?:target|mål|prognos|guidance)',b)
+        m=match(r'(?:discontinue|withdraw|avskaffa|slopa|upphöra med|inte längre ha|inte längre tillämpa|tar bort|frångå|återkalla).{0,180}(?:target|mål|prognos|guidance)',b)
         if m and match(r'EBIT|rörelseresultat|operating profit',b):
             return result('Slopat resultatmål','Negativ',78,m.group(),'Tidigare resultatambition tas bort; tidpunkten för lönsamhet blir osäkrare.','Ett mål är inte en garanti eller en faktisk resultatförlust.')
     if match(r'finansiell uppdatering|financial update|trading update|rättar tidigare|corrects previously',title):
@@ -28,13 +28,18 @@ def classify(i):
             return result('Regulatorisk milstolpe','Positiv',65,m.group(),'Beviljad särläkemedelsstatus kan ge regulatoriska förmåner och villkorad exklusivitet.','Inte marknadsgodkännande; tidigare positiva besked kan vara inprisade.')
     if match(r'nettoomsättning|net sales|monthly revenue',title) and match(r'november|januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|december|january|february|march|may|june|july|august|october',title):
         m=match(r'(?:ökning med|increase of|increased by)\s*(\d+(?:[.,]\d+)?)\s*(?:procent|percent|%)\s*(?:jämfört med|compared (?:with|to))\s*[^.;]{0,65}(?:föregående år|previous year|last year)',b)
+        # A coordinated comparison may report MoM first and YoY second.
+        coordinated=match(r'(?:ökning|increase).{0,95}?(?:och med|and by|and of)\s*(\d+(?:[.,]\d+)?)\s*(?:procent|percent|%)\s*(?:jämfört med|compared (?:with|to))\s*(?:[a-zåäö]+\s+)?(?:föregående år|previous year|last year)',b)
+        if coordinated: m=coordinated
         if m and num(m[1])>=25:
             return result('Månadsomsättning','Positiv',72 if num(m[1])>=50 else 63,m.group(),'Kraftig rapporterad omsättningstillväxt mot föregående år.','Omsättning är inte vinst; jämförelsebas och förväntningar behöver kontrolleras.')
         m=match(r'(?:minskning om|minskning med|decrease of|decline of)\s*(\d+(?:[.,]\d+)?)\s*(?:procent|percent|%)\s*(?:jämfört med|compared (?:with|to))\s*[^.;]{0,65}(?:föregående år|previous year|last year)',b)
+        adjusted=match(r'(?:arbetsdag|working day).{0,100}?(?:minskning|decrease|decline)(?: med| of| by)?\s*(\d+(?:[.,]\d+)?)\s*(?:procent|percent|%)',b)
+        if not m and adjusted: m=adjusted
         if m and num(m[1])>=5:
             return result('Månadsomsättning','Negativ',60 if num(m[1])<15 else 72,m.group(),'Rapporterad omsättningsnedgång i jämförelseperioden.','Engångseffekter och arbetsdagar kan påverka jämförelsen.')
     if match(r'produktionsflytt|production relocation|kostnadsbesparing|cost savings',title):
-        m=match(r'(?:annual net savings of|årliga nettobesparingar (?:på|om))\s*(?:at least|minst)?\s*(?:SEK\s*)?(\d+(?:[.,]\d+)?)\s*(?:million|miljoner kronor|MSEK|Mkr)',b)
+        m=match(r'(?:annual net savings of|årlig(?:a)? nettobesparing(?:ar)? (?:på|om))\s*(?:at least|minst)?\s*(?:SEK\s*)?(\d+(?:[.,]\d+)?)\s*(?:million|miljoner kronor|MSEK|Mkr)',b)
         p=i.get('company_profile') or {}
         cap=p.get('marketCap')
         if m and isinstance(cap,(float,int)) and math.isfinite(cap) and cap>0 and p.get('currency')=='SEK':
@@ -42,7 +47,7 @@ def classify(i):
             if ratio>=1:
                 return result('Kostnadsbesparing','Positiv',65 if ratio>=3 else 60,m.group(),f'Årlig nettobesparing motsvarar {ratio:.1f} % av börsvärdet; inte en värderingsprognos.','Tidigare aviserad flytt kan vara inprisad; besparing är ett estimat.')
     if match(r'positiva slutresultat|positive final results|positive topline results|positiva topline',title):
-        m=match(r'(?:median overall survival|medianöverlevnad|median total överlevnad|median progression.free survival).{0,100}?\d+\s*(?:days|dagar|months|månader)',b)
+        m=match(r'(?:median overall survival|medianöverlevnad|median total överlevnad|median totalöverlevnad|median progressionsfri överlevnad|median progression.free survival).{0,100}?\d+\s*(?:days|dagar|months|månader)',b)
         if m and not match(r'failed to meet|uppnådde inte|misslyckades',b):
             prior=match(r'previously reported|tidigare rapporterade|tidigare kommunicerade',b)
             return result('Kliniska studieresultat','Positiv',60 if prior else 65,m.group(),'Positiva kliniska data stödjer fortsatt utveckling.','Tidigare resultat kan vara kända; studiedesign och regulatorisk risk kvarstår.')

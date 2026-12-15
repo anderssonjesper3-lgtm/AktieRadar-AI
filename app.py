@@ -105,10 +105,14 @@ except Exception:
             stored,events={},[]
         snapshot_source='Lokal reservkopia'
     st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.radio('Radar', ['⚡ Snabbradar','📈 Trendradar'], horizontal=True)
+mode=st.radio('Radar', ['⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit'], horizontal=True)
 if mode=='📈 Trendradar':
     from trend_view import render_trend
     render_trend(load_config(),stored)
+    st.stop()
+if mode=='🛡 Smart Exit':
+    from smart_exit_view import render_exit
+    render_exit()
     st.stop()
 now=datetime.now(timezone.utc)
 finished=[e for e in events if e.get('event')=='scan_finished']

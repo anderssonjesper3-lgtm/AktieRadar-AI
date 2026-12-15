@@ -1,0 +1,40 @@
+name: Smart Exit shadow
+on:
+  schedule:
+    - cron: '7,22,37,52 7-17 * * 1-5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['smart_exit_v45.py', '.github/workflows/smart_exit.yml']
+permissions:
+  contents: write
+concurrency:
+  group: smart-exit-shadow
+  cancel-in-progress: false
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Evaluate advisory shadow signals
+        run: python smart_exit_v45.py
+      - name: Persist only public shadow analysis
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exit_shadow_state.json
+          git commit -m "Update Smart Exit shadow" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            git push origin HEAD:main && exit 0
+            sleep 2
+          done
+          exit 1

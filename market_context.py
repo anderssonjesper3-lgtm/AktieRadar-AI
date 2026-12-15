@@ -246,3 +246,4 @@ def attach_context(items, state, config, cache=None):
         item['v43_news_only_score']=item.get('news_score')
         context=evaluate_context(item,tickers.get(item['company'],''),history,cache)
         apply_v43(item,context)
+        item['engine_version']='4.7'

@@ -9,6 +9,9 @@ class TwoWeekCases(unittest.TestCase):
         for i in cases:
             with self.subTest(company=i['company'],title=i['title']):
                 kind,minimum=expected[i['company']]
+                # Legacy archive lacks the decision-basis field; the live full-text pipeline sets it.
+                if i.get('decision_basis') is None and i.get('article_status')=='ok' and i.get('article_text'):
+                    i['decision_basis']='Hämtad artikeltext'
                 o=assess_v47(i)
                 self.assertEqual(o['news_type'],kind)
                 self.assertGreaterEqual(o['news_score'],minimum)

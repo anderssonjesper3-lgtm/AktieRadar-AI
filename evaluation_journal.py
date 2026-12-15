@@ -15,7 +15,7 @@ def stamp(v):
 def number(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
 def snapshot(item,at,source='first_scan'):
-    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47')},'at':at,'source':source}
+    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
 def load(path=PATH):
     if not path.exists(): return {'schema':1,'records':{}}
     data=json.loads(path.read_text(encoding='utf-8'))

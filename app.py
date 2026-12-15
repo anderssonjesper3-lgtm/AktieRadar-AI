@@ -107,7 +107,11 @@ except Exception:
             stored,events={},[]
         snapshot_source='Lokal reservkopia'
     st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.7','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit'])
+mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.7','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
+if mode=='📊 Motorutvärdering':
+    from evaluation_view import render_evaluation
+    render_evaluation()
+    st.stop()
 if mode=='📈 Trendradar':
     from trend_view import render_trend
     render_trend(load_config(),stored)

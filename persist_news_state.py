@@ -20,6 +20,10 @@ def merge_entry(local, remote):
     result = dict(remote, **local)
     first = min((local, remote), key=lambda e: timestamp(e['first_seen']))
     result['first_seen'] = first['first_seen']
+    if first.get('evaluation_first'):
+        result['evaluation_first'] = first['evaluation_first']
+    else:
+        result.pop('evaluation_first',None)
     observations = {}
     for entry in (remote, local):
         if entry['first_seen'] != result['first_seen']:

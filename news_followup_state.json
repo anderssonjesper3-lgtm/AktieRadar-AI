@@ -1,285 +1,4 @@
 {
-  "NEWS:b6d63cb915e6225b827e4f3c": {
-    "first_seen": "2026-12-08T08:17:24.621123+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Idun Industrier",
-      "title": "Idun changes Certified Adviser to Redeye",
-      "description": "",
-      "url": "https://mfn.se/a/idun-industrier/idun-changes-certified-adviser-to-redeye",
-      "published": "2026-12-08 08:15:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:b6d63cb915e6225b827e4f3c",
-      "detected_at": "2026-12-08T13:56:30.155125+00:00",
-      "variants": [
-        {
-          "id": "NEWS:b6d63cb915e6225b827e4f3c",
-          "title": "Idun changes Certified Adviser to Redeye",
-          "url": "https://mfn.se/a/idun-industrier/idun-changes-certified-adviser-to-redeye",
-          "published": "2026-12-08 08:15:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:b4e545a820209493023f77cab7075fc5",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
-      "article_status": "ok",
-      "article_text": "Idun changes Certified Adviser to Redeye 2026-12-08 09:15:00 Idun Industrier AB (publ) (\"Idun\") has entered into an agreement with Redeye Nordic Growth AB (\"Redeye\") for Certified Adviser services. Redeye will take over as Idun's Certified Adviser on January 1, 2027. Until then, Avanza Bank AB will remain the company's Certified Adviser. For further information, please contact: Henrik Mella, CEO, henrik.mella@idun.com, +46 (0)70 660 63 40 Oskar Samuelsson, CFO, oskar.samuelsson@idun.com, +46 (0)70 966 13 25 Idun’s Certified Adviser is Avanza Bank AB, ca@avanza.se, +46 (0)8 562 250 00 About Us Idun Industrier AB (publ) is a group of companies that, together with the management of each group company, develops industrial and service businesses primarily based in Sweden with a long-term perspective. Idun invests in small and medium-sized high-quality companies in Sweden and nearby markets, typically niche-focused with strong market positions and stable business models, where Idun can be a relevant and permanent owner. Idun comprises 22 independent group companies employing around 1,000 people, with annual revenues of approximately SEK 2.7 billion. Further information is available at www.idun.com . Idun’s shares are listed on Nasdaq Stockholm, First North Growth Market, under the ticker IDUN B. Attachments Idun changes Certified Adviser to Redeye Källa MFN",
-      "article_facts": {
-        "excerpts": [
-          "Idun’s shares are listed on Nasdaq Stockholm, First North Growth Market, under the ticker IDUN B."
-        ],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Idun changes Certified Adviser to Redeye",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 1373,
-      "company_profile": {
-        "totalRevenue": 2598000128,
-        "marketCap": 3799083008,
-        "operatingMargins": 0.08045,
-        "totalCash": 71000000,
-        "totalDebt": 1083000064,
-        "industry": "Asset Management",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Idun Industrier AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/IDUN-B.ST/",
-        "symbol": "IDUN-B.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [
-        "Idun comprises 22 independent group companies employing around 1,000 people, with annual revenues of approximately SEK 2.7 billion."
-      ],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
-      "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-08T09:35:00+01:00",
-        "age_minutes": 2.4,
-        "close": 325.0,
-        "interval_minutes": 5,
-        "change_pct": -0.91,
-        "relative_volume": 0.04,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-08T08:42:10.067631+00:00",
-        "target_at": "2026-12-08T08:37:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-08T09:45:00+01:00",
-        "age_minutes": 7.4,
-        "close": 325.0,
-        "interval_minutes": 15,
-        "change_pct": -0.91,
-        "relative_volume": 0.29,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-08T08:57:38.265617+00:00",
-        "target_at": "2026-12-08T08:52:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 22.4,
-        "checked_at": "2026-12-09T08:17:10.393000+00:00",
-        "target_at": "2026-12-08T09:07:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 37.4,
-        "checked_at": "2026-12-09T08:17:10.393000+00:00",
-        "target_at": "2026-12-08T09:22:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-08T10:30:00+01:00",
-        "age_minutes": 7.4,
-        "close": 323.0,
-        "interval_minutes": 15,
-        "change_pct": -1.52,
-        "relative_volume": 12.48,
-        "momentum": "Negativt",
-        "reaction": "Negativ reaktion",
-        "checked_at": "2026-12-08T09:42:22.624362+00:00",
-        "target_at": "2026-12-08T09:37:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:21d4f94bd83f224f3795f90e": {
-    "first_seen": "2026-12-08T08:17:24.621123+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Idun Industrier",
-      "title": "Idun byter Certified Adviser till Redeye",
-      "description": "",
-      "url": "https://mfn.se/a/idun-industrier/idun-byter-certified-adviser-till-redeye",
-      "published": "2026-12-08 08:15:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:21d4f94bd83f224f3795f90e",
-      "detected_at": "2026-12-08T13:41:27.550563+00:00",
-      "variants": [
-        {
-          "id": "NEWS:21d4f94bd83f224f3795f90e",
-          "title": "Idun byter Certified Adviser till Redeye",
-          "url": "https://mfn.se/a/idun-industrier/idun-byter-certified-adviser-till-redeye",
-          "published": "2026-12-08 08:15:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:208efbd1d96e04aa25cad5efa18e3fe8",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
-      "article_status": "ok",
-      "article_text": "Idun byter Certified Adviser till Redeye 2026-12-08 09:15:00 Idun Industrier AB (publ) (“Idun”) har ingått avtal med Redeye Nordic Growth AB (“Redeye”) om tjänsten som Certified Adviser. Redeye tillträder som Iduns Certified Adviser den 1 januari 2027. Fram till dess är Avanza Bank AB fortsatt bolagets Certified Adviser. För mer information, vänligen kontakta: Henrik Mella, VD, henrik.mella@idun.com , +46 (0)70 660 63 40 Oskar Samuelsson, Finanschef, oskar.samuelsson@idun.com , +46 (0)70 966 13 25 Iduns Certified Adviser är Avanza Bank AB, ca@avanza.se , +46 (0)8 562 250 00 Om oss Idun Industrier AB (publ) är en bolagsgrupp som tillsammans med ledningen i respektive gruppbolag långsiktigt utvecklar industri- och tjänsteföretag, huvudsakligen med bas i Sverige. Idun investerar i små och medelstora kvalitetsbolag i Sverige och närliggande marknader, som i allmänhet är fokuserade inom en nisch, ofta med höga marknadsandelar och stabila affärsmodeller, där Idun kan vara en relevant och permanent ägare. Idun har 22 självständiga gruppbolag som sysselsätter cirka 1 000 personer med en årlig omsättning om cirka 2,7 Mdkr på helårsbasis. Mer information finns på www.idun.com . Idun är noterat på Nasdaq Stockholm, First North Growth Market, under kortnamnet IDUN B. Bifogade filer Idun byter Certified Adviser till Redeye Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Idun byter Certified Adviser till Redeye",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 1341,
-      "company_profile": {
-        "totalRevenue": 2598000128,
-        "marketCap": 3799083008,
-        "operatingMargins": 0.08045,
-        "totalCash": 71000000,
-        "totalDebt": 1083000064,
-        "industry": "Asset Management",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Idun Industrier AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/IDUN-B.ST/",
-        "symbol": "IDUN-B.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [
-        "Idun har 22 självständiga gruppbolag som sysselsätter cirka 1 000 personer med en årlig omsättning om cirka 2,7 Mdkr på helårsbasis."
-      ],
-      "contract_evidence": [],
-      "analysis_version": "4.1",
-      "economic_evidence": [
-        "Idun har 22 självständiga gruppbolag som sysselsätter cirka 1 000 personer med en årlig omsättning om cirka 2,7 Mdkr på helårsbasis."
-      ],
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
-      "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
-      "ai_status": "Regelbaserad analys 4.1 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-08T09:35:00+01:00",
-        "age_minutes": 2.4,
-        "close": 325.0,
-        "interval_minutes": 5,
-        "change_pct": -0.91,
-        "relative_volume": 0.04,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-08T08:42:10.067631+00:00",
-        "target_at": "2026-12-08T08:37:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-08T09:45:00+01:00",
-        "age_minutes": 7.4,
-        "close": 325.0,
-        "interval_minutes": 15,
-        "change_pct": -0.91,
-        "relative_volume": 0.29,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-08T08:57:38.265617+00:00",
-        "target_at": "2026-12-08T08:52:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "För gammal kursdata",
-        "age_minutes": 22.4,
-        "checked_at": "2026-12-09T08:17:10.393000+00:00",
-        "target_at": "2026-12-08T09:07:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "För gammal kursdata",
-        "age_minutes": 37.4,
-        "checked_at": "2026-12-09T08:17:10.393000+00:00",
-        "target_at": "2026-12-08T09:22:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-08T10:30:00+01:00",
-        "age_minutes": 7.4,
-        "close": 323.0,
-        "interval_minutes": 15,
-        "change_pct": -1.52,
-        "relative_volume": 12.48,
-        "momentum": "Negativt",
-        "reaction": "Negativ reaktion",
-        "checked_at": "2026-12-08T09:42:22.624362+00:00",
-        "target_at": "2026-12-08T09:37:24.621123+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:5c511de8e5e098e7674e76d4": {
     "first_seen": "2026-12-08T09:02:31.318521+00:00",
     "item": {
@@ -51112,7 +50831,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 21.9,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T09:36:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51120,7 +50839,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 36.9,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T09:51:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51128,7 +50847,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 51.9,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:06:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51136,7 +50855,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 66.9,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:21:56.491732+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51328,35 +51047,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T09:47:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:02:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:17:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:32:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:47:00.190810+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51575,14 +51294,14 @@
       },
       "50": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:22:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:37:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -51590,7 +51309,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.3,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T10:52:20.159401+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52836,14 +52555,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T12:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:07:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -52881,7 +52600,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.7,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53073,14 +52792,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T12:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:07:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53118,7 +52837,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.7,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:52:42.154445+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53331,35 +53050,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:37:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:52:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:07:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -53571,35 +53290,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:37:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T13:52:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:07:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:22:01.981829+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54334,14 +54053,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:22:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:37:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -54364,7 +54083,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:07:00.962373+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55092,7 +54811,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T14:53:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55130,7 +54849,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 23.6,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:38:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55138,7 +54857,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 38.6,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:53:34.444374+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55388,7 +55107,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:02:14.877417+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55407,7 +55126,7 @@
       "published": "2026-12-14 14:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cbcef5ffd3af17c53881c4b9",
-      "detected_at": "2026-12-15T08:16:36.384703+00:00",
+      "detected_at": "2026-12-15T08:21:39.528789+00:00",
       "variants": [
         {
           "id": "NEWS:cbcef5ffd3af17c53881c4b9",
@@ -55580,35 +55299,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:07:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:22:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:37:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T15:52:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:07:11.537647+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55853,7 +55572,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:06:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -55861,7 +55580,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:21:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56107,7 +55826,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:06:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56115,7 +55834,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:21:59.865286+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56605,7 +56324,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:57:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56613,7 +56332,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T17:12:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56621,7 +56340,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T17:27:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56849,7 +56568,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T16:57:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56857,7 +56576,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 42.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T17:12:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -56865,7 +56584,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 57.2,
-        "checked_at": "2026-12-15T08:17:11.081487+00:00",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
         "target_at": "2026-12-14T17:27:14.586725+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -57051,7 +56770,23 @@
       },
       "first_detected_at": "2026-12-14T16:31:35.914898+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 26.420000076293945,
+        "interval_minutes": 5,
+        "change_pct": -0.3,
+        "relative_volume": 0.33,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:afdc914624085446ca16cbe0": {
     "first_seen": "2026-12-14T16:32:00.987257+00:00",
@@ -57232,7 +56967,23 @@
       },
       "first_detected_at": "2026-12-14T16:31:35.920832+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 26.420000076293945,
+        "interval_minutes": 5,
+        "change_pct": -0.3,
+        "relative_volume": 0.33,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:d253264bfb439d4e4b4a063c": {
     "first_seen": "2026-12-14T16:57:05.041092+00:00",
@@ -57424,7 +57175,15 @@
       },
       "first_detected_at": "2026-12-14T16:56:34.057618+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "Otillräcklig historik",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:e5133ab07005d7709226b7b2": {
     "first_seen": "2026-12-14T17:02:12.620917+00:00",
@@ -57623,7 +57382,23 @@
       },
       "first_detected_at": "2026-12-14T17:01:34.235317+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 75.5,
+        "interval_minutes": 5,
+        "change_pct": 3.99,
+        "relative_volume": 36.08,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:e20d97eab9bbd0877b855a70": {
     "first_seen": "2026-12-14T17:02:12.620917+00:00",
@@ -57818,7 +57593,23 @@
       },
       "first_detected_at": "2026-12-14T17:01:34.239084+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 58.900001525878906,
+        "interval_minutes": 5,
+        "change_pct": 1.55,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:d4715892292b1ecdd11d8b32": {
     "first_seen": "2026-12-14T17:02:12.620917+00:00",
@@ -58010,7 +57801,23 @@
       },
       "first_detected_at": "2026-12-14T17:01:34.244147+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 58.900001525878906,
+        "interval_minutes": 5,
+        "change_pct": 1.55,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:7b6767c8fe760f98d068d123": {
     "first_seen": "2026-12-14T17:02:12.620917+00:00",
@@ -58216,7 +58023,23 @@
       },
       "first_detected_at": "2026-12-14T17:01:34.251761+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 75.5,
+        "interval_minutes": 5,
+        "change_pct": 3.99,
+        "relative_volume": 36.08,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:79cff8092eb6ded09b530b8f": {
     "first_seen": "2026-12-14T17:07:07.374003+00:00",
@@ -58424,7 +58247,23 @@
       },
       "first_detected_at": "2026-12-14T17:06:33.228048+00:00"
     },
-    "observations": {},
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 75.5,
+        "interval_minutes": 5,
+        "change_pct": 3.99,
+        "relative_volume": 36.08,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    },
     "pre_alert_sent": "2026-12-14T17:07:07.867271+00:00",
     "pre_alert_snapshot": {
       "sent_at": "2026-12-14T17:07:07.867271+00:00",
@@ -58726,7 +58565,23 @@
       },
       "first_detected_at": "2026-12-14T17:06:33.234567+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 75.5,
+        "interval_minutes": 5,
+        "change_pct": 3.99,
+        "relative_volume": 36.08,
+        "momentum": "Positivt",
+        "reaction": "Positiv reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:e3f5132c7a1e7173e7d16ff6": {
     "first_seen": "2026-12-14T17:12:22.284599+00:00",
@@ -58740,7 +58595,7 @@
       "published": "2026-12-14 17:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e3f5132c7a1e7173e7d16ff6",
-      "detected_at": "2026-12-15T08:16:36.349501+00:00",
+      "detected_at": "2026-12-15T08:21:39.478431+00:00",
       "variants": [
         {
           "id": "NEWS:e3f5132c7a1e7173e7d16ff6",
@@ -58916,7 +58771,23 @@
       },
       "first_detected_at": "2026-12-14T17:11:40.612599+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 63.400001525878906,
+        "interval_minutes": 15,
+        "change_pct": 0.0,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:a78c375f24311e2d33f76017": {
     "first_seen": "2026-12-14T17:12:22.284599+00:00",
@@ -58930,7 +58801,7 @@
       "published": "2026-12-14 17:10:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a78c375f24311e2d33f76017",
-      "detected_at": "2026-12-15T08:16:36.679274+00:00",
+      "detected_at": "2026-12-15T08:21:39.726651+00:00",
       "variants": [
         {
           "id": "NEWS:a78c375f24311e2d33f76017",
@@ -59112,7 +58983,23 @@
       },
       "first_detected_at": "2026-12-14T17:11:40.818902+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 63.400001525878906,
+        "interval_minutes": 15,
+        "change_pct": 0.0,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:ce0b29ad80eab14bfde8c4da": {
     "first_seen": "2026-12-14T17:32:14.432649+00:00",
@@ -59310,7 +59197,23 @@
       },
       "first_detected_at": "2026-12-14T17:31:41.876015+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 7.170000076293945,
+        "interval_minutes": 5,
+        "change_pct": -2.45,
+        "relative_volume": 0.06,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:2f4f8c37f603a5886cf245ff": {
     "first_seen": "2026-12-14T17:32:14.432649+00:00",
@@ -59506,7 +59409,23 @@
       },
       "first_detected_at": "2026-12-14T17:31:41.885612+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 7.170000076293945,
+        "interval_minutes": 5,
+        "change_pct": -2.45,
+        "relative_volume": 0.06,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:6dd704675349077120fd1d97": {
     "first_seen": "2026-12-14T21:17:14.695665+00:00",
@@ -59520,7 +59439,7 @@
       "published": "2026-12-14 21:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6dd704675349077120fd1d97",
-      "detected_at": "2026-12-15T08:16:37.422674+00:00",
+      "detected_at": "2026-12-15T08:21:40.032914+00:00",
       "variants": [
         {
           "id": "NEWS:6dd704675349077120fd1d97",
@@ -59552,7 +59471,7 @@
       "article_chars": 25162,
       "company_profile": {
         "totalRevenue": -324685,
-        "marketCap": 55054848,
+        "marketCap": 58293368,
         "operatingMargins": 263.70178,
         "totalCash": 40238568,
         "totalDebt": 175000000,
@@ -59723,7 +59642,23 @@
       },
       "first_detected_at": "2026-12-14T21:16:38.172305+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 0.16910000145435333,
+        "interval_minutes": 5,
+        "change_pct": -20.24,
+        "relative_volume": 7.3,
+        "momentum": "Negativt",
+        "reaction": "Negativ reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:fa098485f6e5efdd09c172b4": {
     "first_seen": "2026-12-14T21:17:14.695665+00:00",
@@ -59737,7 +59672,7 @@
       "published": "2026-12-14 21:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fa098485f6e5efdd09c172b4",
-      "detected_at": "2026-12-15T08:16:37.429780+00:00",
+      "detected_at": "2026-12-15T08:21:40.040763+00:00",
       "variants": [
         {
           "id": "NEWS:fa098485f6e5efdd09c172b4",
@@ -59769,7 +59704,7 @@
       "article_chars": 24266,
       "company_profile": {
         "totalRevenue": -324685,
-        "marketCap": 55054848,
+        "marketCap": 58293368,
         "operatingMargins": 263.70178,
         "totalCash": 40238568,
         "totalDebt": 175000000,
@@ -59939,7 +59874,23 @@
       },
       "first_detected_at": "2026-12-14T21:16:38.182358+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 0.16910000145435333,
+        "interval_minutes": 5,
+        "change_pct": -20.24,
+        "relative_volume": 7.3,
+        "momentum": "Negativt",
+        "reaction": "Negativ reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "TED:1bf74d2cc72f3409df0c2c32": {
     "first_seen": "2026-12-15T00:02:12.775503+00:00",
@@ -59964,7 +59915,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T08:11:52.356992+00:00",
+      "detected_at": "2026-12-15T08:21:54.083072+00:00",
       "variants": [
         {
           "id": "TED:1bf74d2cc72f3409df0c2c32",
@@ -60081,7 +60032,15 @@
       },
       "first_detected_at": "2026-12-15T00:01:46.099074+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "Väntar på stapel efter nyheten",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "detection",
+        "reconstructed": true
+      }
+    }
   },
   "TED:d009c25cc795968531595a84": {
     "first_seen": "2026-12-15T00:02:12.775503+00:00",
@@ -60106,7 +60065,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T08:11:52.356990+00:00",
+      "detected_at": "2026-12-15T08:21:54.083070+00:00",
       "variants": [
         {
           "id": "TED:d009c25cc795968531595a84",
@@ -60223,7 +60182,15 @@
       },
       "first_detected_at": "2026-12-15T00:01:46.099076+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "Väntar på stapel efter nyheten",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "detection",
+        "reconstructed": true
+      }
+    }
   },
   "TED:01f2a9ddc41012d910a37898": {
     "first_seen": "2026-12-15T00:02:12.775503+00:00",
@@ -60248,7 +60215,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T08:11:52.356993+00:00",
+      "detected_at": "2026-12-15T08:21:54.083074+00:00",
       "variants": [
         {
           "id": "TED:01f2a9ddc41012d910a37898",
@@ -60365,7 +60332,23 @@
       },
       "first_detected_at": "2026-12-15T00:01:46.099078+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 131.1999969482422,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "detection",
+        "reconstructed": true
+      }
+    }
   },
   "TED:4f4cbc0bd4a1961037276fe7": {
     "first_seen": "2026-12-15T00:02:12.775503+00:00",
@@ -60390,7 +60373,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-15T08:11:52.356995+00:00",
+      "detected_at": "2026-12-15T08:21:54.083075+00:00",
       "variants": [
         {
           "id": "TED:4f4cbc0bd4a1961037276fe7",
@@ -60507,7 +60490,23 @@
       },
       "first_detected_at": "2026-12-15T00:01:46.099080+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 49.29999923706055,
+        "interval_minutes": 15,
+        "change_pct": -0.8,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "detection",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:fe341b245045fb50664c347d": {
     "first_seen": "2026-12-15T04:02:11.675835+00:00",
@@ -60521,7 +60520,7 @@
       "published": "2026-12-15 04:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fe341b245045fb50664c347d",
-      "detected_at": "2026-12-15T08:16:36.326120+00:00",
+      "detected_at": "2026-12-15T08:21:39.450957+00:00",
       "variants": [
         {
           "id": "NEWS:fe341b245045fb50664c347d",
@@ -60701,7 +60700,15 @@
       },
       "first_detected_at": "2026-12-15T04:01:31.773239+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "Otillräcklig historik",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:6b1b48db407c4a6ca5d925a1": {
     "first_seen": "2026-12-15T06:02:19.229474+00:00",
@@ -60715,7 +60722,7 @@
       "published": "2026-12-15 06:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6b1b48db407c4a6ca5d925a1",
-      "detected_at": "2026-12-15T08:16:36.301709+00:00",
+      "detected_at": "2026-12-15T08:21:39.423920+00:00",
       "variants": [
         {
           "id": "NEWS:6b1b48db407c4a6ca5d925a1",
@@ -60889,7 +60896,23 @@
       },
       "first_detected_at": "2026-12-15T06:01:40.791503+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 27.200000762939453,
+        "interval_minutes": 5,
+        "change_pct": 0.74,
+        "relative_volume": 0.14,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:2c30da34d8a1146422a7c66d": {
     "first_seen": "2026-12-15T06:32:23.406257+00:00",
@@ -60903,7 +60926,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2c30da34d8a1146422a7c66d",
-      "detected_at": "2026-12-15T08:16:36.610116+00:00",
+      "detected_at": "2026-12-15T08:21:39.649036+00:00",
       "variants": [
         {
           "id": "NEWS:2c30da34d8a1146422a7c66d",
@@ -60934,7 +60957,7 @@
       "article_chars": 2908,
       "company_profile": {
         "totalRevenue": 1186000000,
-        "marketCap": 5699479552,
+        "marketCap": 5692950528,
         "operatingMargins": 0.71501,
         "totalCash": 242000000,
         "totalDebt": 10616000512,
@@ -61098,7 +61121,23 @@
       },
       "first_detected_at": "2026-12-15T06:31:34.167688+00:00"
     },
-    "observations": {},
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 174.60000610351562,
+        "interval_minutes": 5,
+        "change_pct": 0.23,
+        "relative_volume": 0.01,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    },
     "directional_alert_sent": "2026-12-15T06:32:24.126185+00:00",
     "alert_snapshot": {
       "sent_at": "2026-12-15T06:32:24.126185+00:00",
@@ -61221,7 +61260,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:063e51f99ac6dd29b76a5306",
-      "detected_at": "2026-12-15T08:16:36.262831+00:00",
+      "detected_at": "2026-12-15T08:21:39.380535+00:00",
       "variants": [
         {
           "id": "NEWS:063e51f99ac6dd29b76a5306",
@@ -61391,7 +61430,23 @@
       },
       "first_detected_at": "2026-12-15T06:31:34.773584+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 27.200000762939453,
+        "interval_minutes": 5,
+        "change_pct": 0.74,
+        "relative_volume": 0.14,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:31749d2f708020f7e34c3d90": {
     "first_seen": "2026-12-15T06:32:23.406257+00:00",
@@ -61405,7 +61460,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:31749d2f708020f7e34c3d90",
-      "detected_at": "2026-12-15T08:16:36.278645+00:00",
+      "detected_at": "2026-12-15T08:21:39.398182+00:00",
       "variants": [
         {
           "id": "NEWS:31749d2f708020f7e34c3d90",
@@ -61436,7 +61491,7 @@
       "article_chars": 2903,
       "company_profile": {
         "totalRevenue": 1186000000,
-        "marketCap": 5699479552,
+        "marketCap": 5692950528,
         "operatingMargins": 0.71501,
         "totalCash": 242000000,
         "totalDebt": 10616000512,
@@ -61589,7 +61644,23 @@
       },
       "first_detected_at": "2026-12-15T06:31:34.791626+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 174.60000610351562,
+        "interval_minutes": 5,
+        "change_pct": 0.23,
+        "relative_volume": 0.01,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:95bb080ba694f508dc65d5e0": {
     "first_seen": "2026-12-15T06:32:23.406257+00:00",
@@ -61603,7 +61674,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:95bb080ba694f508dc65d5e0",
-      "detected_at": "2026-12-15T08:16:37.383514+00:00",
+      "detected_at": "2026-12-15T08:21:39.989445+00:00",
       "variants": [
         {
           "id": "NEWS:95bb080ba694f508dc65d5e0",
@@ -61634,7 +61705,7 @@
       "article_chars": 1975,
       "company_profile": {
         "totalRevenue": 352452992,
-        "marketCap": 545885440,
+        "marketCap": 544163392,
         "operatingMargins": 0.101339996,
         "totalCash": 47064000,
         "totalDebt": 44663000,
@@ -61778,7 +61849,23 @@
       },
       "first_detected_at": "2026-12-15T06:31:34.991822+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 31.700000762939453,
+        "interval_minutes": 5,
+        "change_pct": 1.6,
+        "relative_volume": 0.36,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:20e75a9bc3ed37f46bf7a936": {
     "first_seen": "2026-12-15T06:32:23.406257+00:00",
@@ -61792,7 +61879,7 @@
       "published": "2026-12-15 06:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:20e75a9bc3ed37f46bf7a936",
-      "detected_at": "2026-12-15T08:16:37.389657+00:00",
+      "detected_at": "2026-12-15T08:21:39.996467+00:00",
       "variants": [
         {
           "id": "NEWS:20e75a9bc3ed37f46bf7a936",
@@ -61821,7 +61908,7 @@
       "article_chars": 2046,
       "company_profile": {
         "totalRevenue": 352452992,
-        "marketCap": 545885440,
+        "marketCap": 544163392,
         "operatingMargins": 0.101339996,
         "totalCash": 47064000,
         "totalDebt": 44663000,
@@ -61969,7 +62056,23 @@
       },
       "first_detected_at": "2026-12-15T06:31:34.999009+00:00"
     },
-    "observations": {},
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 31.700000762939453,
+        "interval_minutes": 5,
+        "change_pct": 1.6,
+        "relative_volume": 0.36,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    },
     "pre_alert_sent": "2026-12-15T06:32:24.622668+00:00",
     "pre_alert_snapshot": {
       "sent_at": "2026-12-15T06:32:24.622668+00:00",
@@ -62082,7 +62185,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c195aa26c8a85d5ab691d055",
-      "detected_at": "2026-12-15T08:16:36.514744+00:00",
+      "detected_at": "2026-12-15T08:21:39.305389+00:00",
       "variants": [
         {
           "id": "NEWS:c195aa26c8a85d5ab691d055",
@@ -62259,7 +62362,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:32.632195+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 7.53000020980835,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.06,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:fcb294597aab5b1ce95b0949": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -62273,7 +62392,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:fcb294597aab5b1ce95b0949",
-      "detected_at": "2026-12-15T08:16:36.232587+00:00",
+      "detected_at": "2026-12-15T08:21:39.352945+00:00",
       "variants": [
         {
           "id": "NEWS:fcb294597aab5b1ce95b0949",
@@ -62303,7 +62422,7 @@
       "article_chars": 4184,
       "company_profile": {
         "totalRevenue": 1760999936,
-        "marketCap": 7767117312,
+        "marketCap": 7801999360,
         "operatingMargins": 0.74446,
         "totalCash": 292000000,
         "totalDebt": 15511000064,
@@ -62454,7 +62573,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:32.723733+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 67.0999984741211,
+        "interval_minutes": 5,
+        "change_pct": -0.45,
+        "relative_volume": 0.02,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:69b8725a542bcf325380c320": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -62468,7 +62603,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:69b8725a542bcf325380c320",
-      "detected_at": "2026-12-15T08:16:36.169328+00:00",
+      "detected_at": "2026-12-15T08:21:39.126471+00:00",
       "variants": [
         {
           "id": "NEWS:69b8725a542bcf325380c320",
@@ -62643,7 +62778,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:32.966369+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 7.53000020980835,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.06,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:0f266c7971bb24b3b7cbb1a6": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -62657,7 +62808,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:0f266c7971bb24b3b7cbb1a6",
-      "detected_at": "2026-12-15T08:16:36.206548+00:00",
+      "detected_at": "2026-12-15T08:21:39.552587+00:00",
       "variants": [
         {
           "id": "NEWS:0f266c7971bb24b3b7cbb1a6",
@@ -62837,7 +62988,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.004117+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 1.6799999475479126,
+        "interval_minutes": 15,
+        "change_pct": 0.12,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:2ae4eb0cf8b40ccd87b078e0": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -62851,7 +63018,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:2ae4eb0cf8b40ccd87b078e0",
-      "detected_at": "2026-12-15T08:16:37.249536+00:00",
+      "detected_at": "2026-12-15T08:21:39.841810+00:00",
       "variants": [
         {
           "id": "NEWS:2ae4eb0cf8b40ccd87b078e0",
@@ -62880,7 +63047,7 @@
       "article_chars": 1446,
       "company_profile": {
         "totalRevenue": 1273100032,
-        "marketCap": 888761792,
+        "marketCap": 885246528,
         "operatingMargins": 0.102510005,
         "totalCash": 221400000,
         "totalDebt": 285700000,
@@ -63025,7 +63192,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.238066+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 30.34000015258789,
+        "interval_minutes": 5,
+        "change_pct": 0.4,
+        "relative_volume": 0.05,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:db6065361089a212abaa0165": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -63039,7 +63222,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:db6065361089a212abaa0165",
-      "detected_at": "2026-12-15T08:16:37.256364+00:00",
+      "detected_at": "2026-12-15T08:21:39.849422+00:00",
       "variants": [
         {
           "id": "NEWS:db6065361089a212abaa0165",
@@ -63068,7 +63251,7 @@
       "article_chars": 1496,
       "company_profile": {
         "totalRevenue": 1273100032,
-        "marketCap": 888761792,
+        "marketCap": 885246528,
         "operatingMargins": 0.102510005,
         "totalCash": 221400000,
         "totalDebt": 285700000,
@@ -63216,7 +63399,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.244690+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 30.34000015258789,
+        "interval_minutes": 5,
+        "change_pct": 0.4,
+        "relative_volume": 0.05,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:5a8ec1366643e65c1cc34478": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -63230,7 +63429,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5a8ec1366643e65c1cc34478",
-      "detected_at": "2026-12-15T08:16:37.265222+00:00",
+      "detected_at": "2026-12-15T08:21:39.859394+00:00",
       "variants": [
         {
           "id": "NEWS:5a8ec1366643e65c1cc34478",
@@ -63407,7 +63606,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.251857+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 7.199999809265137,
+        "interval_minutes": 15,
+        "change_pct": 1.12,
+        "relative_volume": 0.27,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:056e81b993cf820a5c27594e": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -63421,7 +63636,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:056e81b993cf820a5c27594e",
-      "detected_at": "2026-12-15T08:16:37.276189+00:00",
+      "detected_at": "2026-12-15T08:21:39.871467+00:00",
       "variants": [
         {
           "id": "NEWS:056e81b993cf820a5c27594e",
@@ -63619,7 +63834,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.260767+00:00"
     },
-    "observations": {},
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 12.100000381469727,
+        "interval_minutes": 5,
+        "change_pct": 2.54,
+        "relative_volume": 0.33,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    },
     "pre_alert_sent": "2026-12-15T07:02:28.885124+00:00",
     "pre_alert_snapshot": {
       "sent_at": "2026-12-15T07:02:28.885124+00:00",
@@ -63749,7 +63980,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dd79ecb51ee44eb33593d2fe",
-      "detected_at": "2026-12-15T08:16:37.282762+00:00",
+      "detected_at": "2026-12-15T08:21:39.878745+00:00",
       "variants": [
         {
           "id": "NEWS:dd79ecb51ee44eb33593d2fe",
@@ -63944,7 +64175,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.266083+00:00"
     },
-    "observations": {},
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 12.100000381469727,
+        "interval_minutes": 5,
+        "change_pct": 2.54,
+        "relative_volume": 0.33,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    },
     "pre_alert_sent": "2026-12-15T07:02:29.392990+00:00",
     "pre_alert_snapshot": {
       "sent_at": "2026-12-15T07:02:29.392990+00:00",
@@ -64073,7 +64320,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6f813e78a226baf8d38fb514",
-      "detected_at": "2026-12-15T08:16:37.298244+00:00",
+      "detected_at": "2026-12-15T08:21:39.895966+00:00",
       "variants": [
         {
           "id": "NEWS:6f813e78a226baf8d38fb514",
@@ -64247,7 +64494,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.278540+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 7.199999809265137,
+        "interval_minutes": 15,
+        "change_pct": 1.12,
+        "relative_volume": 0.27,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:6c1ff060a72b98dcce4f7a43": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -64261,7 +64524,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6c1ff060a72b98dcce4f7a43",
-      "detected_at": "2026-12-15T08:16:37.309227+00:00",
+      "detected_at": "2026-12-15T08:21:39.907919+00:00",
       "variants": [
         {
           "id": "NEWS:6c1ff060a72b98dcce4f7a43",
@@ -64293,7 +64556,7 @@
       "article_chars": 2467,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 20223387648,
+        "marketCap": 20209555456,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -64439,7 +64702,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.287309+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 146.3000030517578,
+        "interval_minutes": 5,
+        "change_pct": 1.11,
+        "relative_volume": 0.11,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:bf17460fe35259f0e6df1905": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -64453,7 +64732,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:bf17460fe35259f0e6df1905",
-      "detected_at": "2026-12-15T08:16:37.315455+00:00",
+      "detected_at": "2026-12-15T08:21:39.914878+00:00",
       "variants": [
         {
           "id": "NEWS:bf17460fe35259f0e6df1905",
@@ -64485,7 +64764,7 @@
       "article_chars": 2317,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 20223387648,
+        "marketCap": 20209555456,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -64631,7 +64910,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.292388+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 146.3000030517578,
+        "interval_minutes": 5,
+        "change_pct": 1.11,
+        "relative_volume": 0.11,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:1cb41647b79b2b01511984d5": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -64645,7 +64940,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1cb41647b79b2b01511984d5",
-      "detected_at": "2026-12-15T08:16:37.342601+00:00",
+      "detected_at": "2026-12-15T08:21:39.944366+00:00",
       "variants": [
         {
           "id": "NEWS:1cb41647b79b2b01511984d5",
@@ -64824,7 +65119,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.314510+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 15.5,
+        "interval_minutes": 15,
+        "change_pct": -1.9,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:35e02e1d12f3d5c7c99130e9": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -64838,7 +65149,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:35e02e1d12f3d5c7c99130e9",
-      "detected_at": "2026-12-15T08:16:37.355160+00:00",
+      "detected_at": "2026-12-15T08:21:39.958349+00:00",
       "variants": [
         {
           "id": "NEWS:35e02e1d12f3d5c7c99130e9",
@@ -65016,7 +65327,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.324657+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 15.5,
+        "interval_minutes": 15,
+        "change_pct": -1.9,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:9054f4f5c6eef3fc4846be2c": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -65030,7 +65357,7 @@
       "published": "2026-12-15 07:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:9054f4f5c6eef3fc4846be2c",
-      "detected_at": "2026-12-15T08:16:37.363216+00:00",
+      "detected_at": "2026-12-15T08:21:39.967404+00:00",
       "variants": [
         {
           "id": "NEWS:9054f4f5c6eef3fc4846be2c",
@@ -65217,7 +65544,23 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.331851+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 5.900000095367432,
+        "interval_minutes": 5,
+        "change_pct": -6.35,
+        "relative_volume": 9.97,
+        "momentum": "Negativt",
+        "reaction": "Negativ reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:5e8157201ff17ec66c656587": {
     "first_seen": "2026-12-15T07:02:28.338132+00:00",
@@ -65231,7 +65574,7 @@
       "published": "2026-12-15 06:59:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5e8157201ff17ec66c656587",
-      "detected_at": "2026-12-15T08:16:37.378552+00:00",
+      "detected_at": "2026-12-15T08:21:39.983920+00:00",
       "variants": [
         {
           "id": "NEWS:5e8157201ff17ec66c656587",
@@ -65422,7 +65765,15 @@
       },
       "first_detected_at": "2026-12-15T07:01:33.344223+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "Otillräcklig historik",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:5d2a197ad49b72f6cd386448": {
     "first_seen": "2026-12-15T07:07:16.101819+00:00",
@@ -65436,7 +65787,7 @@
       "published": "2026-12-15 07:05:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5d2a197ad49b72f6cd386448",
-      "detected_at": "2026-12-15T08:16:37.243441+00:00",
+      "detected_at": "2026-12-15T08:21:39.834930+00:00",
       "variants": [
         {
           "id": "NEWS:5d2a197ad49b72f6cd386448",
@@ -65470,7 +65821,7 @@
       "article_chars": 1738,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 20223387648,
+        "marketCap": 20209555456,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -65610,7 +65961,23 @@
       },
       "first_detected_at": "2026-12-15T07:06:38.453855+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 146.3000030517578,
+        "interval_minutes": 5,
+        "change_pct": 1.11,
+        "relative_volume": 0.11,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:5276d167caee273a9f5143cc": {
     "first_seen": "2026-12-15T07:32:24.176752+00:00",
@@ -65624,7 +65991,7 @@
       "published": "2026-12-15 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5276d167caee273a9f5143cc",
-      "detected_at": "2026-12-15T08:16:36.123627+00:00",
+      "detected_at": "2026-12-15T08:21:39.063966+00:00",
       "variants": [
         {
           "id": "NEWS:5276d167caee273a9f5143cc",
@@ -65806,7 +66173,23 @@
       },
       "first_detected_at": "2026-12-15T07:31:26.804851+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 67.9000015258789,
+        "interval_minutes": 5,
+        "change_pct": 0.15,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:00f7159ec377cc4e3fbd409e": {
     "first_seen": "2026-12-15T07:32:24.176752+00:00",
@@ -65820,7 +66203,7 @@
       "published": "2026-12-15 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:00f7159ec377cc4e3fbd409e",
-      "detected_at": "2026-12-15T08:16:36.489465+00:00",
+      "detected_at": "2026-12-15T08:21:39.278415+00:00",
       "variants": [
         {
           "id": "NEWS:00f7159ec377cc4e3fbd409e",
@@ -66006,7 +66389,23 @@
       },
       "first_detected_at": "2026-12-15T07:31:26.924761+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 8.880000114440918,
+        "interval_minutes": 5,
+        "change_pct": -0.22,
+        "relative_volume": 0.0,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:cef181912bb7790612529d27": {
     "first_seen": "2026-12-15T07:32:24.176752+00:00",
@@ -66020,7 +66419,7 @@
       "published": "2026-12-15 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:cef181912bb7790612529d27",
-      "detected_at": "2026-12-15T08:16:36.474815+00:00",
+      "detected_at": "2026-12-15T08:21:39.261876+00:00",
       "variants": [
         {
           "id": "NEWS:cef181912bb7790612529d27",
@@ -66200,7 +66599,23 @@
       },
       "first_detected_at": "2026-12-15T07:31:26.914440+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:20:00+01:00",
+        "age_minutes": 0.0,
+        "close": 67.9000015258789,
+        "interval_minutes": 5,
+        "change_pct": 0.15,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:40f9607339ee369727376426": {
     "first_seen": "2026-12-15T07:32:24.176752+00:00",
@@ -66214,7 +66629,7 @@
       "published": "2026-12-15 07:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:40f9607339ee369727376426",
-      "detected_at": "2026-12-15T08:16:37.227812+00:00",
+      "detected_at": "2026-12-15T08:21:39.817473+00:00",
       "variants": [
         {
           "id": "NEWS:40f9607339ee369727376426",
@@ -66385,7 +66800,23 @@
       },
       "first_detected_at": "2026-12-15T07:31:27.738423+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 2.680000066757202,
+        "interval_minutes": 5,
+        "change_pct": 5.93,
+        "relative_volume": 0.08,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:dbaf43da621fbc1bbdda2fef": {
     "first_seen": "2026-12-15T07:32:24.176752+00:00",
@@ -66399,7 +66830,7 @@
       "published": "2026-12-15 07:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dbaf43da621fbc1bbdda2fef",
-      "detected_at": "2026-12-15T08:16:36.139089+00:00",
+      "detected_at": "2026-12-15T08:21:39.092168+00:00",
       "variants": [
         {
           "id": "NEWS:dbaf43da621fbc1bbdda2fef",
@@ -66578,7 +67009,23 @@
       },
       "first_detected_at": "2026-12-15T07:31:26.816504+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 8.880000114440918,
+        "interval_minutes": 5,
+        "change_pct": -0.22,
+        "relative_volume": 0.0,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:b7ef6373a8f0ac37fc96a787": {
     "first_seen": "2026-12-15T07:32:24.176752+00:00",
@@ -66592,7 +67039,7 @@
       "published": "2026-12-15 07:29:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b7ef6373a8f0ac37fc96a787",
-      "detected_at": "2026-12-15T08:16:36.497736+00:00",
+      "detected_at": "2026-12-15T08:21:39.286275+00:00",
       "variants": [
         {
           "id": "NEWS:b7ef6373a8f0ac37fc96a787",
@@ -66762,7 +67209,23 @@
       },
       "first_detected_at": "2026-12-15T07:31:26.929686+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 8.880000114440918,
+        "interval_minutes": 5,
+        "change_pct": -0.22,
+        "relative_volume": 0.0,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:f0fd78c99deab815d20a91d2": {
     "first_seen": "2026-12-15T07:47:24.796765+00:00",
@@ -66776,7 +67239,7 @@
       "published": "2026-12-15 07:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f0fd78c99deab815d20a91d2",
-      "detected_at": "2026-12-15T08:16:37.222020+00:00",
+      "detected_at": "2026-12-15T08:21:39.810933+00:00",
       "variants": [
         {
           "id": "NEWS:f0fd78c99deab815d20a91d2",
@@ -66964,7 +67427,23 @@
       },
       "first_detected_at": "2026-12-15T07:46:34.484449+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 5.0,
+        "close": 0.014999999664723873,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.0,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:20:00+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:6482ef80340d76e9211e027c": {
     "first_seen": "2026-12-15T08:02:25.199463+00:00",
@@ -66978,7 +67457,7 @@
       "published": "2026-12-15 08:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:6482ef80340d76e9211e027c",
-      "detected_at": "2026-12-15T08:16:36.419387+00:00",
+      "detected_at": "2026-12-15T08:21:39.200282+00:00",
       "variants": [
         {
           "id": "NEWS:6482ef80340d76e9211e027c",
@@ -67146,7 +67625,23 @@
       },
       "first_detected_at": "2026-12-15T08:01:36.986314+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 7.4,
+        "close": 71.5,
+        "interval_minutes": 15,
+        "change_pct": -0.28,
+        "relative_volume": 1.81,
+        "momentum": "Negativt",
+        "reaction": "Negativ reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:22:25.199463+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:dcdc41b0036dec6a20d7d816": {
     "first_seen": "2026-12-15T08:02:25.199463+00:00",
@@ -67160,7 +67655,7 @@
       "published": "2026-12-15 08:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dcdc41b0036dec6a20d7d816",
-      "detected_at": "2026-12-15T08:16:36.105807+00:00",
+      "detected_at": "2026-12-15T08:21:39.044110+00:00",
       "variants": [
         {
           "id": "NEWS:dcdc41b0036dec6a20d7d816",
@@ -67332,7 +67827,23 @@
       },
       "first_detected_at": "2026-12-15T08:01:37.238026+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 7.4,
+        "close": 71.5,
+        "interval_minutes": 15,
+        "change_pct": -0.28,
+        "relative_volume": 1.81,
+        "momentum": "Negativt",
+        "reaction": "Negativ reaktion",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:22:25.199463+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:73a5165ab4f9a4140ada5d6c": {
     "first_seen": "2026-12-15T08:02:25.199463+00:00",
@@ -67346,7 +67857,7 @@
       "published": "2026-12-15 08:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:73a5165ab4f9a4140ada5d6c",
-      "detected_at": "2026-12-15T08:16:37.190408+00:00",
+      "detected_at": "2026-12-15T08:21:39.775086+00:00",
       "variants": [
         {
           "id": "NEWS:73a5165ab4f9a4140ada5d6c",
@@ -67528,7 +68039,23 @@
       },
       "first_detected_at": "2026-12-15T08:01:37.920208+00:00"
     },
-    "observations": {}
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 7.4,
+        "close": 0.10300000011920929,
+        "interval_minutes": 15,
+        "change_pct": 0.98,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:22:25.199463+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
   },
   "NEWS:1afea61ba45ec789b176b4c4": {
     "first_seen": "2026-12-15T08:02:25.199463+00:00",
@@ -67542,7 +68069,7 @@
       "published": "2026-12-15 08:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1afea61ba45ec789b176b4c4",
-      "detected_at": "2026-12-15T08:16:37.197530+00:00",
+      "detected_at": "2026-12-15T08:21:39.783095+00:00",
       "variants": [
         {
           "id": "NEWS:1afea61ba45ec789b176b4c4",
@@ -67724,6 +68251,213 @@
         "applied_adjustment": null
       },
       "first_detected_at": "2026-12-15T08:01:37.929984+00:00"
+    },
+    "observations": {
+      "20": {
+        "status": "OK",
+        "bar_end": "2026-12-15T09:15:00+01:00",
+        "age_minutes": 7.4,
+        "close": 0.10300000011920929,
+        "interval_minutes": 15,
+        "change_pct": 0.98,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-15T08:22:30.796129+00:00",
+        "target_at": "2026-12-15T08:22:25.199463+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    }
+  },
+  "NEWS:c83bc3471702ec35645b6d43": {
+    "first_seen": "2026-12-15T08:22:30.659988+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "High Coast Distillery",
+      "title": "High Coast Distillery växer – bygger stugor vid Ångermanälvens strand",
+      "description": "",
+      "url": "https://mfn.se/a/high-coast-distillery/high-coast-distillery-vaxer-bygger-stugor-vid-angermanalvens-strand",
+      "published": "2026-12-15 08:20:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:c83bc3471702ec35645b6d43",
+      "detected_at": "2026-12-15T08:21:39.743970+00:00",
+      "variants": [
+        {
+          "id": "NEWS:c83bc3471702ec35645b6d43",
+          "title": "High Coast Distillery växer – bygger stugor vid Ångermanälvens strand",
+          "url": "https://mfn.se/a/high-coast-distillery/high-coast-distillery-vaxer-bygger-stugor-vid-angermanalvens-strand",
+          "published": "2026-12-15 08:20:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:689b7397a449e4f5fb2e8fa30fab10ec",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "High Coast Distillery växer – bygger stugor vid Ångermanälvens strand 2026-12-15 09:20:00 High Coast Distillery fortsätter att utveckla besöksupplevelsen vid Ångermanälvens strand. Genom en investering på 12,8 miljoner kronor ska destilleriet utvecklas med stugor, bastu, bad- och båtbrygga samt förbättrade faciliteter för husbilsbesökare. Ambitionen är att skapa en ännu starkare whiskydestination med målsättning att välkomna de första övernattande gästerna i under sommaren 2027. Sedan starten har platsen varit en central del av High Coast Whiskys identitet. Genom att nu skapa bättre möjligheter för besökare att stanna längre vill High Coast Distillery föra människor närmare såväl platsen som hantverket bakom whiskyn. – Vi vill ge fler människor möjligheten att uppleva det som gör High Coast unikt. Att vakna vid Ångermanälvens strand, möta människorna bakom whiskyn och uppleva den plats där den skapas ger en helt annan förståelse för vilka vi är. För oss handlar investeringen om betydligt mer än att erbjuda ett boende. Det handlar om att bygga starkare och mer långsiktiga relationer till vårt varumärke, säger Linus Håkansson, vd för High Coast Distillery. Från besöksmål till destination Investeringen omfattar fem stugor med vardera två lägenheter med hotellstandard i direkt anslutning till älvstranden. Dessutom planeras en brygga för småbåtar och bad, en bastu vid älven samt ett servicehus för ställplatser med möjlighet till gråvattentömning för husbilar. Befintliga möjligheter till glamping och tältplatser kommer att finnas kvar. Tillsammans med destilleriets befintliga verksamhet med restaurang, visningar, whiskyprovningar och utbildningar skapas förutsättningar för en mer komplett besöksupplevelse. Ambitionen är att High Coast Distillery i ännu större utsträckning ska bli en destination värd en egen resa, för såväl svenska som internationella besökare. En investering i den långsiktiga whiskyaffären Utvecklingen av besöksverksamheten är en del av High Coast Distillerys långsiktiga arbete med att stärka upplevelsen och varumärket på den svenska och internationella whiskymarknaden. Genom att låta fler uppleva whiskyns ursprung, fördjupa sin kunskap om hantverket och skapa egna minnen från platsen vill bolaget bygga en starkare relation till sina kunder och därigenom stärka den långsiktiga efterfrågan på High Coast Whisky. – I en internationell whiskyvärld finns vi på en plats som särskiljer oss. Nu får vi bättre möjligheter för att skapa en plats och upplevelse att minnas och älska, säger Linus Håkansson. Den totala investeringen uppgår till cirka 12,8 miljoner kronor, varav 35 procent, 4,5 miljoner kronor utgörs av regionalt företagsstöd från Region Västernorrland och resterande finansieras via banklån. Målsättningen är att anläggningen ska stå klar inför sommaren 2027. Genomförandet förutsätter att erforderliga tillstånd erhålls, däribland strandskyddsdispens och bygglov. Investeringen i korthet Total investering: cirka 12,8 miljoner kronor. Regionalt företagsstöd från Region Västernorrland: 4,5 miljoner kronor. Bankfinansiering som uppgår till 8,4 miljoner kronor. Fem stugor med totalt tio boenden med hotellstandard. Brygga för småbåtar och bad. Bastu vid Ångermanälven. Servicehus för ställplatser samt gråvattentömning för husbilar. Fortsatta möjligheter till glamping och tältboende. Planerat färdigställande inför sommaren 2027. För ytterligare information Linus Håkansson VD Tel: +46 (0)70-284 71 54 linus.hakansson@highcoastwhisky.se Om oss Whiskyn från High Coast Distillery under varumärket High Coast Whisky har funnits på Systembolaget sedan 2014. Serien Origins med Berg, Älv, Timmer och Hav är redan storsäljare bland premiumvarumärkena. Vid produktions- och besöksanläggningen i ångermanländska Bjärtrå produceras whisky fem dagar i veckan och i lagerhusen mognar fler än 20 000 fat. High Coast Whisky säljs i dag i ett tiotal länder. Bolagets aktie handlas på Nasdaq First North Growth Market. Omsättningen uppgick 2025 till 57,6 MSEK exklusive alkoholskatt och verksamheten sysselsätter cirka 28 personer. Mangold Fondkommission AB är bolagets Certified Adviser Bifogade filer High Coast Distillery växer – bygger stugor vid Ångermanälvens strand Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Genom en investering på 12,8 miljoner kronor ska destilleriet utvecklas med stugor, bastu, bad- och båtbrygga samt förbättrade faciliteter för husbilsbesökare.",
+          "Den totala investeringen uppgår till cirka 12,8 miljoner kronor, varav 35 procent, 4,5 miljoner kronor utgörs av regionalt företagsstöd från Region Västernorrland och resterande finansieras via banklån.",
+          "Investeringen i korthet Total investering: cirka 12,8 miljoner kronor.",
+          "Regionalt företagsstöd från Region Västernorrland: 4,5 miljoner kronor."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "High Coast Distillery växer – bygger stugor vid Ångermanälvens strand",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 4231,
+      "company_profile": {
+        "totalRevenue": null,
+        "marketCap": 140122464,
+        "operatingMargins": 0.0,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": "Beverages - Wineries & Distilleries",
+        "financialCurrency": null,
+        "currency": "SEK",
+        "longName": "High Coast Distillery AB (Publ)",
+        "status": "incomplete",
+        "source": "https://finance.yahoo.com/quote/HIGHCO-B.ST/",
+        "symbol": "HIGHCO-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-15",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.447380065917969,
+            "date": "2026-12-14",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.266969680786133,
+            "date": "2026-12-14",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.49429988861084,
+            "date": "2026-12-14",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0476800203323364,
+            "date": "2026-12-14",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5072100162506104,
+            "date": "2026-12-14",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Genom en investering på 12,8 miljoner kronor ska destilleriet utvecklas med stugor, bastu, bad- och båtbrygga samt förbättrade faciliteter för husbilsbesökare.",
+        "Den totala investeringen uppgår till cirka 12,8 miljoner kronor, varav 35 procent, 4,5 miljoner kronor utgörs av regionalt företagsstöd från Region Västernorrland och resterande finansieras via banklån.",
+        "Investeringen i korthet Total investering: cirka 12,8 miljoner kronor.",
+        "Regionalt företagsstöd från Region Västernorrland: 4,5 miljoner kronor.",
+        "Bankfinansiering som uppgår till 8,4 miljoner kronor.",
+        "Omsättningen uppgick 2025 till 57,6 MSEK exklusive alkoholskatt och verksamheten sysselsätter cirka 28 personer."
+      ],
+      "contract_evidence": [],
+      "analysis_version": "4.3",
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": -4.76,
+          "5": -4.0,
+          "20": -4.0
+        },
+        "prior_count_30d": 0,
+        "prior_count_90d": 0,
+        "similar_events": [],
+        "notes": [],
+        "history_start": null,
+        "price_asof": "2026-12-11",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.0,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-11",
+            "sessions": 20,
+            "atr14_pct": 6.19,
+            "median_turnover_sek": 9128,
+            "zero_volume_days": 1
+          },
+          "expectation": {
+            "label": "Ovanligt hög handelsvolym",
+            "asof": "2026-12-11",
+            "volume_1d_ratio": 1.37,
+            "volume_5d_ratio": 2.79,
+            "return_1d": -4.76,
+            "return_5d": -4.0,
+            "normal_daily_abs_return": 3.85,
+            "unusual_price": false,
+            "unusual_volume": true,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": null
+      },
+      "first_detected_at": "2026-12-15T08:21:39.743970+00:00"
     },
     "observations": {}
   }

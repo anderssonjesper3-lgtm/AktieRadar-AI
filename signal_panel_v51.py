@@ -85,38 +85,16 @@ def card_html(row,now,trend=None):
         header+=f'<div class="radar-small">Vid första Telegram: {esc(sent_side)} · {esc(v["sent_score"])} poäng. Aktuell riktning: {esc(side)}.</div>'
     if len(row['sends'])>1:
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
-    if v['forecast_prediction']:
-        p=v['forecast_rows']
-        hero=f'<div class="radar-hero">{tile(p[2][0]+" efter möjlig entré",p[2][1],tone(p[2][1]))}<div class="radar-small">{esc(p[3][0])}: {esc(p[3][1])}</div></div>'
-        hero+='<div class="radar-grid">'+tile(*p[0],GREEN if side=='BULL' else RED)+tile(*p[1],RED if side=='BULL' else GREEN)+'</div>'
-        hero+=f'<div class="radar-small">{esc(p[4][0])}: {esc(p[4][1])} · {esc(p[5][1])}<br>Hypotetisk entréproxy, inte livekurs.</div>'
-    else:
-        hero=f'<div class="radar-hero"><strong>{esc(v["forecast_status"])}</strong>'
-        for k,value in v['forecast_rows']:hero+=f'<div class="radar-small">{esc(k)}: {esc(value)}</div>'
-        hero+='</div>'
-    body=header+section('KURSPROGNOS · 60 MIN',hero)
-    if not v['forecast_prediction']:
-        f=item.get('forecast_v50') or {}
-        from news_presentation import compact_view
-        from forecast_v50 import stamp
-        from datetime import timedelta
-        candidates=[f]+[(snap.get('view') or {}).get('forecast_v50') or {} for _,snap in row['sends']]
-        for old in sorted(candidates,key=lambda x:str(x.get('at','')),reverse=True):
-            at=stamp(old.get('at'))
-            if not at or at>now:continue
-            original=compact_view(dict(item,forecast_v50=old),now=at)
-            if original['forecast_prediction']:
-                body+=section('SENAST GILTIGA PROGNOS · HISTORISK', ''.join(line(k,value) for k,value in original['forecast_rows'])+'<div class="radar-small">Inte aktuell eller kvarvarande potential.</div>')
-                break
-    if item.get('forecast_v54'):
-        body=header
-        forecast=''
-        for h in v['multi_horizon']:
-            if 'potential' in h:
-                forecast+=line(h['label'],h['potential']+' · '+h['chance'])
-                forecast+=f'<div class="radar-small">{esc(h["status"])} · {esc(h["source"])} · {esc(h["at"])} · {esc(h["basis"])}<br>Motgång {esc(h["adverse"])} · slut {esc(h["close"])} · intervall {esc(h["interval"])} · n={esc(h["n"])} · validering {esc(h["validation_n"])}</div>'
-            else:forecast+=line(h['label'],h['status'])+f'<div class="radar-small">Underlag: {esc(h["cases"])} fall</div>'
-        body+=section('KURSPROGNOS 5.4 · POTENTIAL / CHANS 2 % I SIGNALRIKTNINGEN',forecast+'<div class="radar-small">Median maximal rörelse, inte förväntad avkastning. Simulerad entré, ej livekurs.</div>')
+    body=header
+    forecast='<div class="radar-line" style="font-size:12px"><span>Period</span><strong>Potential / chans 2 %</strong></div>'
+    for h in v['multi_horizon']:
+        if 'potential' in h:
+            forecast+=line(h['label'],h['potential']+' · '+h['chance'])
+            forecast+=f'<div class="radar-small">{esc(h["status"])} · {esc(h["source"])} · {esc(h["at"])} · {esc(h["basis"])}<br>Motgång {esc(h["adverse"])} · slut {esc(h["close"])} · intervall {esc(h["interval"])} · n={esc(h["n"])}</div>'
+        else:
+            forecast+=line(h['label'],'– / –')
+            forecast+=f'<div class="radar-small">{esc(h["status"])} · Underlag: {esc(h["cases"])} fall</div>'
+    body+=section('KURSPOTENTIAL 5.4',forecast+'<div class="radar-small">Potential = median maximal rörelse efter simulerad entré. Siffror visas endast för validerade modeller. Inte livekurs.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
     body+=section('SMART EXIT · KONTEXT',f'<div class="radar-small">{esc(v["exit_context"])}</div>')
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]

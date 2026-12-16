@@ -40,6 +40,30 @@ def reference(item,now,h,data=None):
         if key in seen:continue
         seen.add(key);matches.append((up,down,close))
     n=len(matches)
-    if n<12:return None
+    if n<5:return None
     ups=sorted(x[0] for x in matches)
-    return dict(mid=median(ups),low=ups[int((n-1)*.1)],high=ups[int((n-1)*.9)],p_up2=sum(x[0]>=2 for x in matches)/n,p_down2=sum(x[1]<=-2 for x in matches)/n,median_adverse=median(x[1] for x in matches),expected_close=sum(x[2] for x in matches)/n,n=n,effective_n=n)
+    return dict(mid=median(ups),low=ups[int((n-1)*.1)],high=ups[int((n-1)*.9)],p_up2=sum(x[0]>=2 for x in matches)/n,p_down2=sum(x[1]<=-2 for x in matches)/n,median_adverse=median(x[1] for x in matches),expected_close=sum(x[2] for x in matches)/n,n=n,effective_n=n,reference_kind='Liknande nyheter',small_sample=n<12)
+
+def price_reference(item,now,h,prices=None):
+    """Company-specific historical movement envelope, NOT causal news prediction."""
+    if h=='60m':return None
+    pub=stamp(item.get('published'))
+    if not pub or pub>now:return None
+    from news_scanner import load_config
+    company=item.get('company')
+    ticker=(item.get('company_profile') or {}).get('symbol')
+    if not ticker:
+        ticker=next((str(c['ticker']).replace(' ','-')+'.ST' for c in load_config()['companies'] if c.get('name')==company and c.get('ticker')),None)
+    if prices is None:prices=read('knowledge_prices_v52.json',{}).get('prices',{})
+    day=pub.astimezone(TZ).date().isoformat()
+    bars=sorted((b for b in prices.get(ticker,[]) if b[0]<day and len(b)==6 and all(number(x) for x in b[1:]) and 0<b[3]<=min(b[1],b[4])<=max(b[1],b[4])<=b[2] and b[5]>0),key=lambda b:b[0])[-250:]
+    n=int(h[:-1]); matches=[]
+    for i in range(0,len(bars)-n+1,n):
+        path=bars[i:i+n];entry=path[0][1]
+        up=max(0.,max(100*(b[2]/entry-1) for b in path));down=min(0.,min(100*(b[3]/entry-1) for b in path));close=100*(path[-1][4]/entry-1)
+        if item.get('direction')=='Negativ':up,down,close=-down,-up,-close
+        matches.append((up,down,close))
+    count=len(matches)
+    if count<12:return None
+    ups=sorted(x[0] for x in matches)
+    return dict(mid=median(ups),low=ups[int((count-1)*.1)],high=ups[int((count-1)*.9)],p_up2=sum(x[0]>=2 for x in matches)/count,p_down2=sum(x[1]<=-2 for x in matches)/count,median_adverse=median(x[1] for x in matches),expected_close=sum(x[2] for x in matches)/count,n=count,effective_n=count,reference_kind='Normal kursrörelse (ej nyhetseffekt)')

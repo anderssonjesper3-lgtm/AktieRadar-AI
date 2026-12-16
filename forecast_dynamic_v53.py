@@ -77,7 +77,9 @@ def append_forecast(journal,event,h,phase,bundle,now):
     # Forecast creation time is actual execution time; never backdate a prediction.
     anchor=stamp(event.get('at'))
     if not anchor or anchor>now or now-anchor>timedelta(minutes=30):return
+    if phase=='update' and (not stamp(event.get('quote_asof')) or now-stamp(event['quote_asof'])>timedelta(minutes=30)):return
     if not bundle or stamp(bundle['trained_at'])>now:return
+    if now-stamp(bundle['trained_at'])>timedelta(days=30):return
     key=f"{event['id']}:{phase}:{h}:{anchor.isoformat()}"
     if key in journal['predictions']:return
     p=predict(bundle,event.get('features') or {})
@@ -94,6 +96,29 @@ def settle(journal,datasets,now):
             if stamp(c['at']).astimezone(TZ).date()!=stamp(p['at']).astimezone(TZ).date():continue
             journal['outcomes'][key]=dict(evaluated_at=now.isoformat(),outcome=c['outcome'])
             break
+
+def capture_live(now=None):
+    from news_followup import load_state
+    now=now or datetime.now(timezone.utc)
+    registry=read('forecast_registry_v53.json',{'slots':{}})
+    journal=read('forecast_journal_v53.json',{'version':'5.3','predictions':{},'outcomes':{}})
+    for key,e in load_state().items():
+        if e.get('superseded_by'):continue
+        item=e.get('item') or {}; first=e.get('evaluation_first') or {}
+        if first.get('source')!='first_scan' or item.get('publication_precision')!='exact' or (item.get('risk_v49') or {}).get('forecast_hold'):continue
+        pub=stamp(item.get('published')); at=stamp(first.get('at'))
+        if not pub or not at or not pub<=at<=now:continue
+        f=first.get('features_v50') or {}
+        if not number(f.get('score')) or f.get('direction') not in ('Positiv','Negativ'):continue
+        event=dict(id=key,at=at.isoformat(),features=at_features(f,item['published'],at.isoformat()))
+        o=observation(dict(first=first,published=item['published'],samples={k:v for k,v in e.get('observations',{}).items() if v.get('status')=='OK'}),now)
+        for h in HORIZONS:
+            for phase in ('initial','update'):
+                if phase=='update' and not o:continue
+                rr=event if phase=='initial' else dict(event,at=o['checked_at'],quote_asof=o['bar_end'],features=at_features(f,item['published'],o['checked_at'],o))
+                slot=registry['slots'].get(phase+':'+h,{})
+                append_forecast(journal,rr,h,phase,slot.get('incumbent'),now)
+    write('forecast_journal_v53.json',journal)
 
 def run():
     from news_followup import load_state
@@ -134,4 +159,6 @@ def run():
     write('forecast_registry_v53.json',registry)
     write('forecast_dynamic_v53.json',dict(version='5.3',generated_at=now.isoformat(),mode='shadow',live_forecast_authorized=False,results=results,journal_count=len(journal['predictions']),settled_count=len(journal['outcomes']),prospective_metrics=stats(pairs,'shadow')))
     print(results)
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import sys
+    capture_live() if '--capture' in sys.argv else run()

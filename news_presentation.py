@@ -150,7 +150,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
                 lines.append(f"{h['label']}: {h['potential']} / {h['chance']} · {h['status']} ({h['source']})")
                 lines.append(f"  Motgång {h['adverse']} · slut {h['close']} · n={h['n']}")
             else:lines.append(f"{h['label']}: {h['status']} (n={h['cases']})")
-        lines+=['Entréproxy: nästa stapel / nästa handelsdags öppning.', 'Exit: '+v['exit_context']]
+        lines+=['Entréproxy: nästa stapel / nästa handelsdags öppning.']
     else:
         lines += [k+': '+value for k,value in v['forecast_rows']]
     lines += ['','MARKNAD']+[k+': '+value for k,value in v['market_rows']]

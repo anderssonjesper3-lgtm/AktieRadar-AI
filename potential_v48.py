@@ -5,7 +5,7 @@ import math
 import statistics
 
 TZ = ZoneInfo('Europe/Stockholm')
-VERSION = '4.8'
+VERSION = '4.9'
 MIN_EVENTS = 8
 
 def stamp(v):
@@ -69,15 +69,12 @@ def forecast(item,ticker,history,cache):
         out.update(status='Historiska scenarier – ej validerad prognos',
                    method='empirical',cohort='Samma bolag och nyhetstyp' if pool is own else 'Alla bolag, samma nyhetstyp och riktning',
                    scenarios={k:round(quantile(peaks,q),2) for k,q in [('low',.25),('mid',.5),('high',.75)]},
-                   median_adverse_pct=round(statistics.median(x[1] for x in pool),2))
-    else:
-        risk=((item.get('market_context') or {}).get('research') or {}).get('daily_risk') or {}
-        atr=risk.get('atr14_pct')
-        if positive(atr):
-            # Explicit volatility sensitivity, NOT a return forecast or probability.
-            out.update(status='Volatilitetsscenarier – inte en prognos',method='atr_sensitivity',
-                       cohort='ATR14; 0,5 / 1 / 2 gånger normal dagsrörelse',
-                       scenarios={k:round(atr*m,2) for k,m in [('low',.5),('mid',1),('high',2)]})
+                   median_adverse_pct=round(statistics.median(x[1] for x in pool),2),
+                   historical_hit_2pct_count=sum(v>=2 for v in peaks))
+    if (item.get('risk_v49') or {}).get('forecast_hold'):
+        out.update(status='Prognos avstår – hög identifierad risk',method='risk_hold',scenarios={})
+        out.pop('historical_hit_2pct_count',None)
+        out.pop('median_adverse_pct',None)
     if sign<0:
         out['scenarios']={k:min(v,99.0) for k,v in out['scenarios'].items()}
     # A raw previous close is a provisional reference only for same-day pre-open news.
@@ -94,6 +91,10 @@ def view(item,observation=None,manual_price=None,manual_reference=None):
     f=item.get('potential_v48') or {}
     sign={'Positiv':1,'Negativ':-1}.get(f.get('side'))
     out=dict(f)
+    # Old saved ATR scenarios are not directional return forecasts.
+    if f.get('method')=='atr_sensitivity':
+        out.update(scenarios={},status='Otillräcklig prognoshistorik',method='insufficient')
+        return out
     if not sign or not f.get('scenarios'):
         return out
     obs=observation or {}

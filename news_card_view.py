@@ -32,6 +32,10 @@ def render_news_card(item,entry,trend=None,exit_label=None):
         if str(v.get('url','')).startswith('https://'):st.link_button('Originalnyhet',v['url'])
         with st.expander('Analysunderlag / tidigare notiser'):
             st.caption('Motor '+str(item.get('engine_version') or item.get('analysis_version') or '–'))
+            financing=(item.get('risk_v49') or {}).get('financing') or {}
+            if financing:
+                st.write(financing.get('title',''))
+                if str(financing.get('url','')).startswith('https://'):st.link_button('Tidigare emissionsbesked',financing['url'])
             for k,value in (item.get('score_components') or {}).items():st.write(str(k)+': '+str(value))
             for gap in v['missing']:st.write(gap)
             for t in ([item] if item.get('source')=='TED' else [])+item.get('related_procurements',[]):

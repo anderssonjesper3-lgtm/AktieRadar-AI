@@ -15,7 +15,7 @@ def stamp(v):
 def number(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
 def snapshot(item,at,source='first_scan'):
-    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
+    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48','risk_v49')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
 def load(path=PATH):
     if not path.exists(): return {'schema':1,'records':{}}
     data=json.loads(path.read_text(encoding='utf-8'))
@@ -49,7 +49,7 @@ def ingest(data,state,config,source='archive_snapshot'):
             first_alert=min([a['sent_at'] for a in candidates]+times,key=stamp)
             matched=next((a for a in candidates if stamp(a['sent_at'])==stamp(first_alert)),{})
             view=matched.get('view') or {}
-            alert=dict(at=first_alert,score=view.get('score'),side=view.get('side'),mode=matched.get('mode'),potential_v48=deepcopy(view.get('potential_v48')))
+            alert=dict(at=first_alert,score=view.get('score'),side=view.get('side'),mode=matched.get('mode'),potential_v48=deepcopy(view.get('potential_v48')),risk_v49=deepcopy(view.get('risk_v49')))
             if not row.get('alert') or stamp(first_alert)<stamp(row['alert']['at']) or (stamp(first_alert)==stamp(row['alert']['at']) and row['alert'].get('score') is None):
                 row['alert']=alert
         samples=row.setdefault('samples',{})
@@ -94,6 +94,16 @@ def evaluate(data,market,now):
             if post:
                 p=post[0]['close']
                 out['post_alert_proxy']={'reference_time':post[0]['bar_end'],'reference_close':p,'sample_count':len(post),'max_pct':round(100*(max(o['close'] for o in post)/p-1),4),'min_pct':round(100*(min(o['close'] for o in post)/p-1),4)}
+        # Separate tradable proxy from total reaction: require multiple distinct bars in same session.
+        if at and alert.get('side') in ('BULL','BEAR'):
+            sign=1 if alert['side']=='BULL' else -1
+            post=sorted({stamp(o['bar_end']):o for o in samples if stamp(o['bar_end'])>=at+timedelta(minutes=o.get('interval_minutes') or 5)}.items())
+            if post:
+                first_t,first_o=post[0]
+                post=[(t,o) for t,o in post if t.astimezone(TZ).date()==first_t.astimezone(TZ).date() and t-first_t<=timedelta(minutes=80)]
+                if len(post)>=3 and post[-1][0]-first_t>=timedelta(minutes=25) and now-first_t>timedelta(days=1):
+                    returns=[sign*100*(o['close']/first_o['close']-1) for _,o in post]
+                    out['trade_proxy_v49']={'reference_time':first_t.isoformat(),'n':len(post),'favorable_pct':round(max(returns),4),'adverse_pct':round(min(returns),4),'hit_2pct':max(returns)>=2}
         # Compare frozen empirical forecast with the same sampled excursion, never a hindsight forecast.
         f=alert.get('potential_v48') or {}
         if f.get('method')=='empirical' and row.get('publication_precision')=='exact' and at and stamp(row.get('published')) and now-at>timedelta(days=1):

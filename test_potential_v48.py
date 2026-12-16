@@ -10,8 +10,8 @@ class PotentialTests(unittest.TestCase):
         self.assertFalse(forecast(self.item,'T.ST',[],{})['scenarios'])
         self.item['market_context']={'research':{'daily_risk':{'atr14_pct':4}}}
         f=forecast(self.item,'T.ST',[],{})
-        self.assertEqual(f['method'],'atr_sensitivity')
-        self.assertEqual(f['scenarios']['mid'],4)
+        self.assertFalse(f['scenarios'])
+        self.assertEqual(f['status'],'Otillräckligt underlag')
     def test_remaining(self):
         item={'potential_v48':{'side':'Positiv','scenarios':{'low':20,'mid':30,'high':40},'reference':.462}}
         v=view(item,manual_price=.55)

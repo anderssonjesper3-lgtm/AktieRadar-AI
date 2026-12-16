@@ -65,7 +65,7 @@ def decision_view(item):
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        potential_v48=item.get('potential_v48'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
+        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def pct(value):
     return f'{value:+.1f} %'.replace('.',',') if number(value) else '–'
@@ -80,6 +80,12 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None):
     rows=[]
     def add(label,value):
         rows.append((label,value))
+    overlay=item.get('risk_v49') or {}
+    if overlay:
+        add('Risknivå',overlay.get('level','Ej bedömd'))
+        flags=overlay.get('flags') or []
+        if flags:add('Riskflaggor',' · '.join(x['label'] for x in flags[:4]))
+        if (overlay.get('financing') or {}).get('unresolved'):add('Emissionsrisk',overlay['financing']['status'])
     keys=('low','mid','high')
     sc=p.get('scenarios') or {}
     if all(number(sc.get(k)) for k in keys):
@@ -95,7 +101,9 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None):
         if number(p.get('threshold_2pct')):
             add('2 % kvar, mittscenario',('≤ ' if p.get('side')=='Positiv' else '≥ ')+price(p['threshold_2pct']))
     else:
-        add('Kurspotential','Otillräckligt underlag')
+        add('Kurspotential',p.get('status') or 'Otillräckligt underlag')
+    if p.get('method')=='empirical' and number(p.get('historical_hit_2pct_count')):
+        add('Historiska ≥2 % från referens',f"{p['historical_hit_2pct_count']}/{p['n']} (ej efter entré)")
     if number(p.get('opening_gap_pct')):add('Öppningsgap',pct(p['opening_gap_pct']))
     if number(p.get('price')):
         add('Kursunderlag',price(p['price'])+' · '+str(p.get('price_source',''))+(' '+local_time(p['price_time']) if p.get('price_time') else ''))
@@ -107,7 +115,7 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None):
     if number(risk.get('median_turnover_sek')):add('Normal dagsomsättning',sv_number(risk['median_turnover_sek']/1e6)+' Mkr')
     method=p.get('method')
     quality=('Historiska scenarier · n='+str(p.get('n',0))+' · cirka 20–80 handelsmin' if method=='empirical' else
-             'Volatilitetsscenarier (ATR), inte prognos' if method=='atr_sensitivity' else
+             'Prognos avstår – riskregel, ej validerad' if method=='risk_hold' else
              'Otillräcklig prognoshistorik')
     return dict(v, key_figures=rows, potential_quality=quality, potential=p,
                 impact_short=short(v['impact'],220),risk_short=short(v['risk'],180))

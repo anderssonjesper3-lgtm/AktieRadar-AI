@@ -4,6 +4,10 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from collections import Counter
 from evaluation_journal import stamp, TZ
+
+def minute_key(company,published):
+    t=stamp(published)
+    return (company,t.replace(second=0,microsecond=0).isoformat() if t else str(published))
 from forecast_v50 import side
 HORIZONS=(1,3,5,10)
 ROOT=Path(__file__).parent
@@ -39,9 +43,9 @@ def build(journal,archive,prices,intraday,config,now):
         if not pub or pub>now or now-pub>timedelta(days=730):continue
         verified=bool(r.get('publication_precision')=='exact' and first.get('source')=='first_scan' and at and pub<=at<=now)
         rows[str(r['id'])]=dict(id=str(r['id']),event_key=r.get('event_key'),company=r.get('company'),ticker=r.get('ticker') or names.get(r.get('company')),title=r.get('title'),url=r.get('url'),published=r['published'],first_seen=r.get('first_seen'),alert_at=(r.get('alert') or {}).get('at'),at=at.isoformat() if verified else r['published'],features=first.get('features_v50') if verified else None,feature_status='observed_first_scan' if verified else 'unverified',publication_precision=r.get('publication_precision'),source='journal',outcomes={})
-    known={(r['company'],str(r['published'])[:16]) for r in rows.values()}
+    known={minute_key(r['company'],r['published']) for r in rows.values()}
     for e in archive:
-        pub=stamp(e.get('published')); key=(e.get('company'),str(e.get('published'))[:16])
+        pub=stamp(e.get('published')); key=minute_key(e.get('company'),e.get('published'))
         if not pub or not timedelta(0)<=now-pub<=timedelta(days=730) or key in known:continue
         k=str(e.get('id') or '')
         if not k:continue
@@ -78,7 +82,7 @@ def run():
     now=datetime.now(timezone.utc); config=load_config()
     old=read('knowledge_prices_v52.json',{}); prices=old.get('prices',{})
     symbols=sorted({str(c['ticker']).replace(' ','-')+'.ST' for c in config['companies'] if c.get('segment_verified') and c.get('ticker')})
-    offset=int(old.get('offset',0))%max(1,len(symbols)); selected=(symbols[offset:]+symbols[:offset])[:80]
+    offset=int(old.get('offset',0))%max(1,len(symbols)); selected=(symbols[offset:]+symbols[:offset])[:160]
     for i in range(0,len(selected)+1,20):
         batch=(['^OMX']+selected)[i:i+20]
         if not batch:continue

@@ -94,9 +94,8 @@ def card_html(row,now,trend=None):
         else:
             forecast+=line(h['label'],'– / –')
             forecast+=f'<div class="radar-small">{esc(h["status"])} · Underlag: {esc(h["cases"])} fall</div>'
-    body+=section('KURSPOTENTIAL 5.4',forecast+'<div class="radar-small">Potential = median maximal rörelse efter simulerad entré. Siffror visas endast för validerade modeller. Inte livekurs.</div>')
+    body+=section('KURSPOTENTIAL 5.4',forecast+'<div class="radar-small">Potential = median maximal rörelse efter simulerad entré. Preliminära riktmärken är historiska jämförelser, inte validerade prognoser. Inte livekurs.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
-    body+=section('SMART EXIT · KONTEXT',f'<div class="radar-small">{esc(v["exit_context"])}</div>')
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))
     else:body+=section('EKONOMISK PÅVERKAN','<div class="radar-small">Inga kvantifierade ekonomiska nyckeltal i underlaget.</div>')

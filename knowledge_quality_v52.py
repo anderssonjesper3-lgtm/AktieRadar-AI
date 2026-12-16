@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 from collections import Counter
 from knowledge_bank_v52 import read,write
 from evaluation_journal import stamp,number
-HORIZONS=('60m','1d','3d','5d','10d')
+HORIZONS=('60m','1d','3d','5d','10d','20d')
 def audit(bank):
     rows=[r for r in bank['records'].values() if not r.get('duplicate')]
     errors=[]; horizons={}
@@ -37,3 +37,4 @@ def main():
     print(json.dumps(report,ensure_ascii=False))
     if not report['integrity_pass']:raise SystemExit('Knowledge bank integrity check failed')
 if __name__=='__main__':main()
+

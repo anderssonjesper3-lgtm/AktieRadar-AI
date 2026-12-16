@@ -44,6 +44,15 @@ def outcome(bars,anchor,sign,now,benchmark=(),publication=None):
     out=dict(entry=entry,entry_at=start.isoformat(),end=end.isoformat(),favorable_pct=round(best,4),adverse_pct=round(worst,4),
         hit_up2=best>=2,hit_down2=worst<=-2,first_touch=touch or 'neither',touch_by_minutes=touch_min,
         net_sensitivity_05pct=round(best-.5,4),close_returns={str(m):round(100*sign*(path[m//5-1][4]/entry-1),4) for m in (5,15,30,60)})
+    # Extra terminal-return horizon; do not extend the 60-minute excursion
+    # or replace any existing model labels. Require 24 consecutive liquid bars
+    # within the same trading session and no future/incomplete bars.
+    extended={b[0]:b for b in eligible if start<=b[0]<start+timedelta(minutes=120)}
+    times=[start+timedelta(minutes=5*i) for i in range(24)]
+    if (local.hour,local.minute)<=(15,30) and all(t in extended and extended[t][5]>0 for t in times):
+        final=extended[times[-1]]
+        out['close_returns']['120']=round(100*sign*(final[4]/entry-1),4)
+        out['end_120']=(start+timedelta(minutes=120)).isoformat()
     before=[b for b in bars if publication and b[0]+timedelta(minutes=5)<=publication and b[5]>0]
     if before:
         reference=before[-1][4];out['pre_news_reference']=reference
@@ -86,3 +95,4 @@ def cases_for(row,bars,now,benchmark=()):
             add('update',checked,features,obs,anchor_kind='observed_update')
             break
     return out
+

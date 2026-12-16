@@ -9,7 +9,7 @@ def minute_key(company,published):
     t=stamp(published)
     return (company,t.replace(second=0,microsecond=0).isoformat() if t else str(published))
 from forecast_v50 import side
-HORIZONS=(1,3,5,10)
+HORIZONS=(1,3,5,10,20)
 ROOT=Path(__file__).parent
 def read(name,default):
     p=ROOT/name
@@ -71,7 +71,7 @@ def build(journal,archive,prices,intraday,config,now):
         if r and not r.get('duplicate') and r['feature_status']=='observed_first_scan' and stamp(case.get('available_at')) and stamp(case['available_at'])<=now:
             r['outcomes']['60m']=case['outcome']
     usable=[r for r in rows.values() if not r.get('duplicate')]
-    counts={h:sum(h in r['outcomes'] for r in usable) for h in ('60m','1d','3d','5d','10d')}
+    counts={h:sum(h in r['outcomes'] for r in usable) for h in ('60m','1d','3d','5d','10d','20d')}
     return dict(version='5.2',generated_at=now.isoformat(),records=rows,coverage=dict(universe=len(set(names.values())),price_symbols=len(set(names.values())&set(prices)),daily_bars=sum(len(v) for v in prices.values()),news=len(usable),duplicates=len(rows)-len(usable),verified_features=sum(r['feature_status']=='observed_first_scan' for r in usable),outcomes=counts,missing={h:len(usable)-n for h,n in counts.items()},training_candidates={h:sum(h in r['outcomes'] and r['feature_status']=='observed_first_scan' for r in usable) for h in counts},benchmark_sessions=len(sessions)))
 def run():
     import yfinance as yf
@@ -109,6 +109,9 @@ def run():
     journal=ingest(read('evaluation_journal.json',{'schema':1,'records':{}}),load_state(),config)
     cases=read('forecast_v50_cache.json',{}).get('cases',[])
     bank=build(journal,events,prices,cases,config,now)
+    from forecast_v55 import audit as audit55
+    bank['forecast_audit_v55']=audit55(bank,journal)
     write('knowledge_bank_v52.json',bank)
     print(json.dumps(bank['coverage'],ensure_ascii=False))
 if __name__=='__main__':run()
+

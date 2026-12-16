@@ -45,7 +45,13 @@ def run():
                 if found:usable_rows+=1
                 for case in found:
                     phase_counts[case['phase']]+=1
-                    saved.setdefault(case['id'],case)
+                    existing=saved.setdefault(case['id'],case)
+                    # Add 2h outcome to existing frozen 60m case only if
+                    # the original entry is identical; preserve all old labels.
+                    old_out=existing['outcome']; new_out=case['outcome']
+                    if old_out.get('entry_at')==new_out.get('entry_at') and old_out.get('entry')==new_out.get('entry') and new_out.get('end_120') and not old_out.get('end_120'):
+                        old_out.setdefault('close_returns',{})['120']=new_out['close_returns']['120']
+                        old_out['end_120']=new_out['end_120']
     # Discard cases whose source was subsequently identified as a duplicate.
     superseded={str(r['id']) for r in journal['records'].values() if r.get('superseded_by')}
     cases=[r for r in saved.values() if r['id'].rsplit(':',2)[0] not in superseded]
@@ -63,3 +69,4 @@ def run():
     tmp=PATH.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,allow_nan=False,separators=(',',':')),encoding='utf-8');tmp.replace(PATH)
     print(json.dumps({k:{'cases':v['cases'],'ready':v['ready'],'chosen':v['chosen'],'validated':v['validated']} for k,v in reports.items()},ensure_ascii=False),flush=True)
 if __name__=='__main__':run()
+

@@ -70,6 +70,8 @@ def preserve_forecast(item,entry):
     """Rediscovering a news event is not a new initial forecast opportunity."""
     if item.get('engine_version')!='5.0':return
     from forecast_v50 import stamp as parse_stamp
+    saved55=entry.get('item',{}).get('forecast_v55')
+    if saved55:item['forecast_v55']=saved55
     saved54=entry.get('item',{}).get('forecast_v54')
     if saved54:item['forecast_v54']=saved54
     old=entry.get('item',{}).get('forecast_v50') or {}
@@ -193,3 +195,4 @@ def save_state(state,path=STATE):
     temp = path.with_suffix('.tmp')
     temp.write_text(json.dumps(state,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
     temp.replace(path)
+

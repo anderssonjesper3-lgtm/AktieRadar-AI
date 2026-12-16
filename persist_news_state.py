@@ -24,6 +24,10 @@ def merge_entry(local, remote):
         result['evaluation_first'] = first['evaluation_first']
     else:
         result.pop('evaluation_first',None)
+    frozen=[(e.get('item') or {}).get('forecast_v55') for e in (local,remote) if e.get('first_seen')==result['first_seen']]
+    frozen=[f for f in frozen if f and f.get('at')]
+    if frozen:
+        result['item']=dict(result.get('item') or {},forecast_v55=min(frozen,key=lambda f:timestamp(f.get('at'))))
     observations = {}
     for entry in (remote, local):
         if entry['first_seen'] != result['first_seen']:
@@ -139,3 +143,4 @@ def main():
 
 if __name__=='__main__':
     main()
+

@@ -86,15 +86,20 @@ def card_html(row,now,trend=None):
     if len(row['sends'])>1:
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
     body=header
-    forecast='<div class="radar-line" style="font-size:12px"><span>Period</span><strong>Potential i signalriktningen</strong></div>'
+    history=v['history_v55'];best=history['best']
+    forecast=''
+    if best:
+        forecast='<div class="radar-hero">'+tile('Historisk median vid periodslut',best['close_text'],tone(best['close_text']))+f'<div class="radar-small">{esc(best["label"])} · {esc(best["n"])} jämförelser · ej validerad</div></div>'
+    else:forecast='<div class="radar-small">'+esc(history['status'] if not history['rows'] else 'Ingen tydligt stödd huvudhorisont')+'</div>'
+    for h in history['rows']:
+        forecast+=line(h['label'],h['close_text'])
+        forecast+=f'<div class="radar-small">{esc(h["status"])} · n={esc(h["n"])} · {esc(h["direction_text"])} slutade i signalriktning · ≥2 %: {esc(h["hit2_text"])} · intervall {esc(h["interval"])}<br>{esc(h["method"])} · {esc(h["basis"])}</div>'
+        if h['market_median'] is not None:
+            forecast+=f'<div class="radar-small">Indexjusterat {esc(h["market_text"])} · max {esc(h["max_text"])} · motrörelse {esc(h["adverse_text"])}</div>'
     for h in v['multi_horizon']:
-        if 'potential' in h:
-            forecast+=line(h['label'],h['potential'])
-            forecast+=f'<div class="radar-small">{esc(h["status"])} · {esc(h["source"])} · {esc(h["at"])} · {esc(h["basis"])}<br>Risk för motrörelse {esc(h["adverse"])} · slut {esc(h["close"])} · intervall {esc(h["interval"])} · n={esc(h["n"])}</div>'
-        else:
-            forecast+=line(h['label'],'–')
-            forecast+=f'<div class="radar-small">{esc(h["status"])} · Underlag: {esc(h["cases"])} fall</div>'
-    body+=section('KURSPOTENTIAL 5.4',forecast+'<div class="radar-small">Potential = typisk maximal rörelse i bedömd signalriktning från simulerad entré. Normal kursrörelse är inte en uppskattad nyhetseffekt. Historiska nyhetsjämförelser är preliminära. Inte livekurs.</div>')
+        if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
+            forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
+    body+=section('KURSPROGNOS 5.5',forecast+'<div class="radar-small">Median vid periodslut, inte maximal rörelse eller garanterad kurs. Endast jämförbar historik före nyheten. Kursobservationer nedan är separat utfall.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))
@@ -148,3 +153,4 @@ def render_panel(state,events,source,now=None):
                     st.caption('Bekräftat Telegram '+local_time(t))
                     st.text(snap['text'])
         st.write('')
+

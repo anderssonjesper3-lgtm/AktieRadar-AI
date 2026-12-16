@@ -20,6 +20,14 @@ def render_evaluation():
     st.caption('Separat, automatisk uppföljning. Dagsutfall är inte avkastning från Telegram. Historiskt rekonstruerade poäng är inte första poäng.')
     from forecast_view_v50 import render_lab
     render_lab()
+    from knowledge_bank_v52 import read
+    from forecast_v55 import HORIZONS
+    audit=read('knowledge_bank_v52.json',{}).get('forecast_audit_v55',{})
+    st.markdown('**5.5 · frysta prognoser mot senare utfall**')
+    st.caption('Följer framtida utfall från samma entréproxy; inte avkastning från faktisk Telegram-affär.')
+    if any(v.get('n') for v in audit.values()):
+        st.dataframe(pd.DataFrame([{'Period':label,'Avslutade fall':audit.get(h,{}).get('n',0),'Medelabsolutfel (pp)':audit.get(h,{}).get('mae'),'Riktningsträff (%)':100*audit[h]['direction_accuracy'] if audit.get(h,{}).get('n') else None} for h,label in HORIZONS]),hide_index=True,use_container_width=True)
+    else:st.caption('Inväntar avslutade 5.5-prognoser.')
     days=st.selectbox('Period (kalenderdagar)',[14,7,30,90],index=0)
     data,source=fetch_journal()
     result=summarize(data,days)
@@ -60,3 +68,4 @@ def render_evaluation():
     st.dataframe(df,use_container_width=True,hide_index=True)
     st.download_button('Exportera vald tabell (CSV)',df.to_csv(index=False,sep=';').encode('utf-8-sig'),file_name='aktieradar-utvardering.csv',mime='text/csv')
     st.caption('D0 är första möjliga handelsdag efter upptäckt. D1/D3/D5 är kumulativa mot stängning före D0. Dagskurser är justerade. Efter Telegram är en stapelbaserad proxy från första hela observerade stapel, inte en exekverad affär.')
+

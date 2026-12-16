@@ -186,7 +186,14 @@ def main():
                 'publication_to_telegram_seconds':round((confirmed-published).total_seconds(),1) if exact else None})
     from forecast_v50 import forecast as forecast50
     from forecast_v54 import forecast as forecast54
+    from forecast_v55 import forecast as forecast55
+    def add_history(item):
+        if item.get('forecast_v55'):return
+        try:item['forecast_v55']=forecast55(item,datetime.now(timezone.utc))
+        except Exception as exc:
+            print('Forecast 5.5 unavailable:',type(exc).__name__,flush=True)
     def add_forecast(item,obs=None,phase=None):
+        add_history(item)
         try:item['forecast_v54']=forecast54(item,datetime.now(timezone.utc),obs)
         except Exception as exc:
             item['forecast_v54']={'version':'5.4','horizons':{}}
@@ -201,6 +208,8 @@ def main():
     previous_state = load_state()
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
+    for item in result['items']:
+        if item.get('id') not in previous_state:add_history(item)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
@@ -219,6 +228,7 @@ def main():
             add_forecast(item,phase='alert')
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
+            if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -243,6 +253,7 @@ def main():
             add_forecast(item,phase='alert')
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
+            if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -318,3 +329,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

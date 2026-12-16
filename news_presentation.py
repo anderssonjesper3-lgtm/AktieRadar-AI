@@ -66,7 +66,7 @@ def decision_view(item):
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),forecast_v54=item.get('forecast_v54'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
+        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),forecast_v54=item.get('forecast_v54'),forecast_v55=item.get('forecast_v55'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def pct(value):
     return f'{value:+.1f} %'.replace('.',',') if number(value) else '–'
@@ -124,7 +124,8 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None,n
     elif number(f.get('n')):forecast_rows=[('Historiskt underlag',str(f['n'])+' fall')]
     from forecast_v54 import rows as horizon_rows, exit_context
     multi=horizon_rows(item,now,pred)
-    return dict(v,multi_horizon=multi,exit_context=exit_context(item,observation,now),forecast_status=status,forecast_rows=forecast_rows,risk_rows=risk_rows,market_rows=market_rows,
+    from forecast_v55 import view as history_view
+    return dict(v,history_v55=history_view(item,now),multi_horizon=multi,exit_context=exit_context(item,observation,now),forecast_status=status,forecast_rows=forecast_rows,risk_rows=risk_rows,market_rows=market_rows,
                 forecast_prediction=pred,forecast_phase=f.get('phase'),
                 key_figures=risk_rows+[('Prognos 5.0',status)]+forecast_rows+market_rows,
                 potential_quality='60 handelsminuter · hypotetisk entréproxy, ej livekurs',
@@ -143,16 +144,22 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
            f"{v['kind']} · {v['confidence']} underlag · {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
            short(v['title'],180),'',
            'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
-    if item.get('forecast_v54'):
-        lines=lines[:-2]+['PROGNOS 5.4 · POTENTIAL I SIGNALRIKTNINGEN']
-        for h in v['multi_horizon']:
-            if 'potential' in h:
-                lines.append(f"{h['label']}: {h['potential']} · {h['status']} ({h['source']})")
-                lines.append(f"  Motrörelse {h['adverse']} · slut {h['close']} · n={h['n']}")
-            else:lines.append(f"{h['label']}: {h['status']} (n={h['cases']})")
-        lines+=['Entréproxy: nästa stapel / nästa handelsdags öppning.']
-    else:
-        lines += [k+': '+value for k,value in v['forecast_rows']]
+    history=v['history_v55']
+    lines=lines[:-2]+['KURSPROGNOS 5.5 · historisk median vid periodslut']
+    best=history['best']
+    if best:lines.append(f"Trolig historisk nivå: {best['close_text']} · {best['label']} (n={best['n']}, ej validerad)")
+    else:lines.append(history['status'] if not history['rows'] else 'Ingen tydligt stödd huvudhorisont')
+    for h in history['rows']:
+        lines.append(f"{h['label']}: {h['close_text']} · {h['direction_text']} i signalriktning · n={h['n']}")
+        if h['market_median'] is not None:lines.append(f"  Indexjusterat {h['market_text']} · max {h['max_text']} · motrörelse {h['adverse_text']}")
+        lines.append(f"  Intervall {h['interval']} · slut ≥2 % i signalriktning {h['hit2_text']}")
+    if history['rows']:
+        if any('ej poängkalibrerad' in h['method'] for h in history['rows']):lines.append('Underlag: samma nyhetstyp/riktning; ej poängkalibrerat där poänghistorik saknas.')
+        lines+=['Historisk jämförelse, ej validerad. Dagar: nästa handelsdags öppning; minuter: nästa 5-minutersstapel efter upptäckt.']
+    if not history['rows'] and not item.get('forecast_v54'):lines += [v['forecast_status']]+[k+': '+value for k,value in v['forecast_rows']]
+    for h in v['multi_horizon']:
+        if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
+            lines.append(f"{h['label']} separat modell: {h['potential']} max · slut {h['close']} · {h['status']}")
     lines += ['','MARKNAD']+[k+': '+value for k,value in v['market_rows']]
     financial=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if financial:lines+=['','EKONOMI']+[k+': '+value for k,value in financial]
@@ -186,3 +193,4 @@ def select_visible_news(items,priority,mode):
     if mode=='Alla nyheter':return list(items)
     if mode=='Telegram / starka':return list(priority)
     return [i for i in items if i in priority or i.get('news_score') is None or (number(i.get('news_score')) and i['news_score']>=50)]
+

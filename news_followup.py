@@ -66,6 +66,17 @@ def observe(frame, published, now, minutes, target=None):
             'reaction':'Positiv reaktion' if change>0 and relative>=1.5 and ema9.iloc[-1]>ema21.iloc[-1] else
                        'Negativ reaktion' if change<0 and relative>=1.5 and ema9.iloc[-1]<ema21.iloc[-1] else 'Ingen tydlig bekräftelse'}
 
+def preserve_forecast(item,entry):
+    """Rediscovering a news event is not a new initial forecast opportunity."""
+    if item.get('engine_version')!='5.0':return
+    from forecast_v50 import stamp as parse_stamp
+    old=entry.get('item',{}).get('forecast_v50') or {}
+    candidates=[f for f in (old,entry.get('forecast_update_v50') or {}) if f.get('version')=='5.0' and parse_stamp(f.get('at'))]
+    if candidates:
+        item['forecast_v50']=max(candidates,key=lambda f:parse_stamp(f['at']))
+    else:
+        item['forecast_v50']={'version':'5.0','status':'Tidigare upptäckt – inväntar ny kursobservation'}
+
 def advance(state, items, config, now, fetch=quotes, collect=True):
     state = {k:v for k,v in state.items() if now-stamp(v['first_seen']) < timedelta(days=7)}
     companies = {c['name']:c for c in config['companies']}
@@ -108,6 +119,7 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
                 group['first_detected_at'] = entry['item'].get('first_detected_at') or entry['first_seen']
                 group['event_key'] = news_event_key(group)
                 item.update(group)
+                preserve_forecast(item,entry)
                 alerts = [e['directional_alert_sent'] for _,e in compatible if e.get('directional_alert_sent')]
                 if alerts:
                     entry['directional_alert_sent'] = min(alerts,key=stamp)
@@ -137,6 +149,7 @@ def advance(state, items, config, now, fetch=quotes, collect=True):
             from evaluation_journal import snapshot
             state[key] = {'first_seen':now.isoformat(),'item':json.loads(json.dumps(item,default=str,ensure_ascii=False)), 'observations':{}, 'evaluation_first':snapshot(item,now.isoformat())}
         elif not state[key].get('superseded_by') and item.get('news_score') is not None:
+            preserve_forecast(item,state[key])
             state[key]['item'] = json.loads(json.dumps(item,default=str,ensure_ascii=False))
     if not collect:
         return state

@@ -38,3 +38,14 @@ class PresentationV50Tests(unittest.TestCase):
         a={'first_seen':'2026-12-16T08:00:00+00:00','observations':{},'forecast_update_v50':{'at':'2026-12-16T09:00:00+00:00'}}
         b=dict(a,forecast_update_v50={'at':'2026-12-16T09:05:00+00:00'})
         self.assertEqual(merge_entry(a,b)['forecast_update_v50'],b['forecast_update_v50'])
+
+    def test_rediscovery_does_not_refresh_old_forecast(self):
+        from news_followup import preserve_forecast
+        initial={'version':'5.0','at':'2026-12-16T08:00:00+00:00','phase':'initial'}
+        update={'version':'5.0','at':'2026-12-16T08:30:00+00:00','phase':'update'}
+        item={'engine_version':'5.0','forecast_v50':{'version':'5.0','at':'2026-12-16T10:00:00+00:00','phase':'initial'}}
+        preserve_forecast(item,{'item':{'forecast_v50':initial},'forecast_update_v50':update})
+        self.assertEqual(item['forecast_v50'],update)
+        preserve_forecast(item,{'item':{}})
+        self.assertNotIn('prediction',item['forecast_v50'])
+        self.assertIn('Tidigare upptäckt',item['forecast_v50']['status'])

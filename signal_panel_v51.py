@@ -15,7 +15,7 @@ def trend_snapshot(state,now):
 def trend_html(trend):
     if not trend:return '<div class="radar-small">Trendunderlag saknas. Ingen flerdagarsprognos kan anges.</div>'
     m=trend['metrics']
-    return '<div class="radar-grid">'+tile('Trendstyrka',str(trend['score'])+'/100')+tile('Trendstatus',trend['stage'])+'</div>'+line('Senaste 5 handelsdagar (utfall)',pct(m['ret5']))+line('Senaste 20 handelsdagar (utfall)',pct(m['ret20']))+line('Potential 1–3 dagar','Ej validerad')+line('Potential 5–10 dagar','Ej validerad')+f'<div class="radar-small">Dagsdata: {esc(m["date"])} · Experimentell trendbedömning, inte kursprognos.</div>'+''.join(f'<div class="radar-small">{esc(risk)}</div>' for risk in trend['risks'])
+    return '<div class="radar-grid">'+tile('Trendstyrka',str(trend['score'])+'/100')+tile('Trendstatus',trend['stage'])+'</div>'+line('Senaste 5 handelsdagar (utfall)',pct(m['ret5']))+line('Senaste 20 handelsdagar (utfall)',pct(m['ret20']))+f'<div class="radar-small">Dagsdata: {esc(m["date"])} · Experimentell trendbedömning, inte kursprognos.</div>'+''.join(f'<div class="radar-small">{esc(risk)}</div>' for risk in trend['risks'])
 
 STYLE="""<style>
 .stApp,[data-testid="stHeader"]{background:#0B1424;color:#F1F5F9}
@@ -108,7 +108,17 @@ def card_html(row,now,trend=None):
             if original['forecast_prediction']:
                 body+=section('SENAST GILTIGA PROGNOS · HISTORISK', ''.join(line(k,value) for k,value in original['forecast_rows'])+'<div class="radar-small">Inte aktuell eller kvarvarande potential.</div>')
                 break
+    if item.get('forecast_v54'):
+        body=header
+        forecast=''
+        for h in v['multi_horizon']:
+            if 'potential' in h:
+                forecast+=line(h['label'],h['potential']+' · '+h['chance'])
+                forecast+=f'<div class="radar-small">{esc(h["status"])} · {esc(h["source"])} · {esc(h["at"])} · {esc(h["basis"])}<br>Motgång {esc(h["adverse"])} · slut {esc(h["close"])} · intervall {esc(h["interval"])} · n={esc(h["n"])} · validering {esc(h["validation_n"])}</div>'
+            else:forecast+=line(h['label'],h['status'])+f'<div class="radar-small">Underlag: {esc(h["cases"])} fall</div>'
+        body+=section('KURSPROGNOS 5.4 · POTENTIAL / CHANS 2 % I SIGNALRIKTNINGEN',forecast+'<div class="radar-small">Median maximal rörelse, inte förväntad avkastning. Simulerad entré, ej livekurs.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
+    body+=section('SMART EXIT · KONTEXT',f'<div class="radar-small">{esc(v["exit_context"])}</div>')
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))
     else:body+=section('EKONOMISK PÅVERKAN','<div class="radar-small">Inga kvantifierade ekonomiska nyckeltal i underlaget.</div>')

@@ -185,7 +185,12 @@ def main():
                 'telegram_api_seconds':round((confirmed-sent_at).total_seconds(),3),
                 'publication_to_telegram_seconds':round((confirmed-published).total_seconds(),1) if exact else None})
     from forecast_v50 import forecast as forecast50
+    from forecast_v54 import forecast as forecast54
     def add_forecast(item,obs=None,phase=None):
+        try:item['forecast_v54']=forecast54(item,datetime.now(timezone.utc),obs)
+        except Exception as exc:
+            item['forecast_v54']={'version':'5.4','horizons':{}}
+            print('Forecast 5.4 unavailable:',type(exc).__name__,flush=True)
         try:item['forecast_v50']=forecast50(item,datetime.now(timezone.utc).isoformat(),obs,phase=phase)
         except Exception as exc:
             item['forecast_v50']={'version':'5.0','status':'Prognosunderlag saknas'}
@@ -213,6 +218,7 @@ def main():
                 continue
             add_forecast(item,phase='alert')
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
+            entry['item']['forecast_v54']=dict(item['forecast_v54'])
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -236,6 +242,7 @@ def main():
                 continue
             add_forecast(item,phase='alert')
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
+            entry['item']['forecast_v54']=dict(item['forecast_v54'])
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)

@@ -144,11 +144,11 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
            short(v['title'],180),'',
            'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
     if item.get('forecast_v54'):
-        lines=lines[:-2]+['PROGNOS 5.4 · UPPÅT / NEDÅT']
+        lines=lines[:-2]+['PROGNOS 5.4 · POTENTIAL I SIGNALRIKTNINGEN']
         for h in v['multi_horizon']:
             if 'potential' in h:
-                lines.append(f"{h['label']}: {h['upside']} / {h['downside']} · {h['status']} ({h['source']})")
-                lines.append(f"  Chans 2 % i signalriktningen {h['chance']} · slut {h['close']} · n={h['n']}")
+                lines.append(f"{h['label']}: {h['potential']} · {h['status']} ({h['source']})")
+                lines.append(f"  Motrörelse {h['adverse']} · slut {h['close']} · n={h['n']}")
             else:lines.append(f"{h['label']}: {h['status']} (n={h['cases']})")
         lines+=['Entréproxy: nästa stapel / nästa handelsdags öppning.']
     else:

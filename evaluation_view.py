@@ -16,8 +16,10 @@ def fetch_journal():
         return load(),'Lokal reservkopia'
 
 def render_evaluation():
-    st.header('Motorutvärdering · 4.9')
+    st.header('Motorutvärdering · 5.0')
     st.caption('Separat, automatisk uppföljning. Dagsutfall är inte avkastning från Telegram. Historiskt rekonstruerade poäng är inte första poäng.')
+    from forecast_view_v50 import render_lab
+    render_lab()
     days=st.selectbox('Period (kalenderdagar)',[14,7,30,90],index=0)
     data,source=fetch_journal()
     result=summarize(data,days)

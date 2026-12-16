@@ -249,8 +249,13 @@ def attach_context(items, state, config, cache=None):
         item['v43_news_only_score']=item.get('news_score')
         context=evaluate_context(item,tickers.get(item['company'],''),history,cache)
         apply_v43(item,context)
-        item['engine_version']='4.9'
+        item['engine_version']='5.0'
         from risk_v49 import assess_risk
         item['risk_v49']=assess_risk(item,history)
         from potential_v48 import forecast
         item['potential_v48']=forecast(item,tickers.get(item['company'],''),history,cache)
+        from forecast_v50 import forecast as forecast50
+        try:item['forecast_v50']=forecast50(item,datetime.now(timezone.utc).isoformat())
+        except Exception as exc:
+            item['forecast_v50']={'version':'5.0','status':'Prognosunderlag saknas'}
+            print('Forecast 5.0 unavailable:',type(exc).__name__,flush=True)

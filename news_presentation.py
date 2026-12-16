@@ -56,16 +56,17 @@ def financial_rows(item):
     return rows
 
 def decision_view(item):
+    from forecast_v50 import feature_snapshot
     facts=[short(f,320) for f in (item.get('decision_facts') or [item.get('summary_sv') or item.get('title')]) if f]
     excerpts=[short(e,420) for e in item.get('decision_evidence',[]) if e]
-    return dict(company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
+    return dict(features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
         side=direction_label(item),score=item.get('news_score'),kind=item.get('news_type') or 'Nyhet',
         signal=item.get('analysis_signal','AVVAKTA'),confidence=item.get('confidence','Ej bedömd'),
         financial_rows=financial_rows(item),facts=facts,excerpts=excerpts,
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
+        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def pct(value):
     return f'{value:+.1f} %'.replace('.',',') if number(value) else '–'
@@ -86,8 +87,27 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None):
         flags=overlay.get('flags') or []
         if flags:add('Riskflaggor',' · '.join(x['label'] for x in flags[:4]))
         if (overlay.get('financing') or {}).get('unresolved'):add('Emissionsrisk',overlay['financing']['status'])
+    forecast50=item.get('forecast_v50') or {}
+    if forecast50:
+        from forecast_v50 import stamp as forecast_stamp
+        now=datetime.now(timezone.utc)
+        t=forecast_stamp(forecast50.get('at'))
+        valid=t and timedelta(0)<=now-t<=timedelta(minutes=30)
+        pred=forecast50.get('prediction') if valid and not overlay.get('forecast_hold') else None
+        add('Prognos 5.0',forecast50.get('status','Ej bedömd') if not forecast50.get('prediction') or valid else 'Inaktuell – inväntar ny prognos')
+        if pred:
+            add('60 min: +2 % i riktningen',sv_number(100*pred['p_up2'],0)+' %')
+            add('60 min: −2 % mot riktningen',sv_number(100*pred['p_down2'],0)+' %')
+            add('Median maxrörelse (proxy)',pct(pred['mid']))
+            add('80 % prognosintervall',pct(pred['low'])+' / '+pct(pred['high']))
+            add('Historik / validering',str(pred['n'])+' / '+str(forecast50['validation_n'])+' fall')
+            add('Prognos gjord',local_time(forecast50.get('at'))+' · entréproxy, ej livekurs')
     keys=('low','mid','high')
     sc=p.get('scenarios') or {}
+    if forecast50:
+        # Do not present legacy publication-based scenarios as a competing current entry forecast.
+        p=dict(p,scenarios={},targets={},remaining={})
+        sc={}
     if all(number(sc.get(k)) for k in keys):
         add('Totalpotential (låg/mitt/hög)', ' / '.join(pct(sc[k]) for k in keys))
         targets=p.get('targets') or {}
@@ -100,7 +120,7 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None):
             add('Kvar i riktningen','Kurs/referens saknas')
         if number(p.get('threshold_2pct')):
             add('2 % kvar, mittscenario',('≤ ' if p.get('side')=='Positiv' else '≥ ')+price(p['threshold_2pct']))
-    else:
+    elif not forecast50:
         add('Kurspotential',p.get('status') or 'Otillräckligt underlag')
     if p.get('method')=='empirical' and number(p.get('historical_hit_2pct_count')):
         add('Historiska ≥2 % från referens',f"{p['historical_hit_2pct_count']}/{p['n']} (ej efter entré)")
@@ -114,7 +134,7 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None):
     if number(risk.get('atr14_pct')):add('ATR14',sv_number(risk['atr14_pct'])+' %')
     if number(risk.get('median_turnover_sek')):add('Normal dagsomsättning',sv_number(risk['median_turnover_sek']/1e6)+' Mkr')
     method=p.get('method')
-    quality=('Historiska scenarier · n='+str(p.get('n',0))+' · cirka 20–80 handelsmin' if method=='empirical' else
+    quality=('5.0: nästa 5-minutersstapels öppning efter 1 min reaktionstid; 60 min, ej faktiska avslut' if forecast50 else 'Historiska scenarier · n='+str(p.get('n',0))+' · cirka 20–80 handelsmin' if method=='empirical' else
              'Prognos avstår – riskregel, ej validerad' if method=='risk_hold' else
              'Otillräcklig prognoshistorik')
     return dict(v, key_figures=rows, potential_quality=quality, potential=p,

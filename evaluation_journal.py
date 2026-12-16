@@ -15,7 +15,8 @@ def stamp(v):
 def number(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
 def snapshot(item,at,source='first_scan'):
-    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48','risk_v49')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
+    from forecast_v50 import feature_snapshot
+    return {'features_v50':feature_snapshot(item),**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48','risk_v49','forecast_v50')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
 def load(path=PATH):
     if not path.exists(): return {'schema':1,'records':{}}
     data=json.loads(path.read_text(encoding='utf-8'))
@@ -49,7 +50,7 @@ def ingest(data,state,config,source='archive_snapshot'):
             first_alert=min([a['sent_at'] for a in candidates]+times,key=stamp)
             matched=next((a for a in candidates if stamp(a['sent_at'])==stamp(first_alert)),{})
             view=matched.get('view') or {}
-            alert=dict(at=first_alert,score=view.get('score'),side=view.get('side'),mode=matched.get('mode'),potential_v48=deepcopy(view.get('potential_v48')),risk_v49=deepcopy(view.get('risk_v49')))
+            alert=dict(at=first_alert,score=view.get('score'),side=view.get('side'),mode=matched.get('mode'),potential_v48=deepcopy(view.get('potential_v48')),risk_v49=deepcopy(view.get('risk_v49')),forecast_v50=deepcopy(view.get('forecast_v50')),features_v50=deepcopy(view.get('features_v50')))
             if not row.get('alert') or stamp(first_alert)<stamp(row['alert']['at']) or (stamp(first_alert)==stamp(row['alert']['at']) and row['alert'].get('score') is None):
                 row['alert']=alert
         samples=row.setdefault('samples',{})

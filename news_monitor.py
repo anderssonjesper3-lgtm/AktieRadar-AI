@@ -184,6 +184,12 @@ def main():
                 'detection_to_telegram_seconds':round((confirmed-detected).total_seconds(),3),
                 'telegram_api_seconds':round((confirmed-sent_at).total_seconds(),3),
                 'publication_to_telegram_seconds':round((confirmed-published).total_seconds(),1) if exact else None})
+    from forecast_v50 import forecast as forecast50
+    def add_forecast(item,obs=None,phase=None):
+        try:item['forecast_v50']=forecast50(item,datetime.now(timezone.utc).isoformat(),obs,phase=phase)
+        except Exception as exc:
+            item['forecast_v50']={'version':'5.0','status':'Prognosunderlag saknas'}
+            print('Forecast 5.0 unavailable:',type(exc).__name__,flush=True)
     # Only send assessed directional alerts; retain all items for research.
     result = run_news_only(config, on_match=None)
     from news_followup import advance, load_state, save_state, stamp
@@ -207,6 +213,7 @@ def main():
                 continue
             if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
                 continue
+            add_forecast(item,phase='alert')
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -228,6 +235,7 @@ def main():
             now = datetime.now(timezone.utc)
             if not yellow_candidate(item, entry, now, seen):
                 continue
+            add_forecast(item,phase='alert')
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -245,6 +253,20 @@ def main():
                         direction=item.get('direction'), score=item.get('news_score')))
             save_state(followup)
     followup = advance(followup, [], config, datetime.now(timezone.utc))
+    # Dynamic forecast is calculated only with a newly available, timestamped observation.
+    from potential_v48 import latest_observation
+    for entry in followup.values():
+        if entry.get('superseded_by'):continue
+        item=entry['item']; obs=latest_observation(entry)
+        if obs and obs.get('bar_end')!= (entry.get('forecast_update_v50') or {}).get('quote_asof'):
+            checked=stamp(obs['checked_at']) if obs.get('checked_at') else None
+            end=stamp(obs['bar_end'])
+            now=datetime.now(timezone.utc)
+            if checked and timedelta(0)<=now-end<=timedelta(minutes=30) and checked<=now:
+                add_forecast(item,obs)
+                entry['forecast_update_v50']=dict(item['forecast_v50'],quote_asof=obs['bar_end'])
+        if entry.get('forecast_update_v50'):
+            item['forecast_v50']=entry['forecast_update_v50']
     if args.send:
         now = datetime.now(timezone.utc)
         for entry in followup.values():
@@ -254,6 +276,7 @@ def main():
             obs = momentum_update_candidate(item, entry, now, seen)
             if obs is None:
                 continue
+            add_forecast(item,obs)
             message = format_alert(item, obs, followup=True)
             try:
                 telegram_send(message)

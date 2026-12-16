@@ -58,7 +58,7 @@ st.markdown("""<style>
 .brand-status {color:#26D9C7;font-size:12px;letter-spacing:1.5px;font-weight:600;}
 </style>
 <div class="brand"><svg width="52" height="52" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="brand-name">AKTIERADAR AI</div><div class="brand-sub">Svensk börsbevakning</div></div></div>
-<div class="brand-status">● NYHETSRADAR · 4.9</div>
+<div class="brand-status">● NYHETSRADAR · 5.0</div>
 """, unsafe_allow_html=True)
 st.caption('Mid Cap · Small Cap · First North')
 
@@ -110,7 +110,7 @@ except Exception:
             stored,events={},[]
         snapshot_source='Lokal reservkopia'
     st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.9','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
+mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 5.0','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
 if mode=='📊 Motorutvärdering':
     from evaluation_view import render_evaluation
     render_evaluation()
@@ -190,7 +190,7 @@ st.caption(f'Visar {len(active)} av {total} nyheter · Telegramgränser oförän
 if not active:
     st.info('Inga nyheter i valt filter. Välj Alla nyheter för hela flödet.' if total else 'Inga sparade nyheter inom 24 timmar. Kontrollera driftstatus ovan.')
 result = dict(result,items=active)
-if mode=='Samlad radar 4.9':
+if mode=='Samlad radar 5.0':
     from radar_v46_view import render_overview
     render_overview(config,stored,active)
     st.stop()

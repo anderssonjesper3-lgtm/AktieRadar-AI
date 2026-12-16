@@ -97,6 +97,25 @@ def settle(journal,datasets,now):
             journal['outcomes'][key]=dict(evaluated_at=now.isoformat(),outcome=c['outcome'])
             break
 
+def settle_intraday(journal,source,now,fetch=None):
+    from forecast_data_v50 import normalise,outcome
+    pending={}
+    for key,p in journal['predictions'].items():
+        at=stamp(p['at'])
+        if p['horizon']!='60m' or key in journal['outcomes'] or not at or not timedelta(hours=2)<=now-at<=timedelta(days=28):continue
+        row=source.get('records',{}).get(p['id'],{})
+        if row.get('ticker') and not row.get('superseded_by'):pending.setdefault(row['ticker'],[]).append((key,p,row))
+    if fetch is None:
+        import yfinance as yf
+        fetch=lambda s:normalise(yf.Ticker(s).history(period='30d',interval='5m',auto_adjust=False,timeout=12))
+    from forecast_v50 import side
+    for ticker,entries in list(pending.items())[:40]:
+        try:bars=fetch(ticker)
+        except Exception:continue
+        for key,p,row in entries:
+            y=outcome(bars,stamp(p['at']),side(p['features']),now,publication=stamp(row.get('published')))
+            if y:journal['outcomes'][key]=dict(evaluated_at=now.isoformat(),outcome=dict(y,close_pct=y['close_returns']['60']))
+
 def capture_live(now=None):
     from news_followup import load_state
     now=now or datetime.now(timezone.utc)
@@ -154,10 +173,11 @@ def run():
                 if not e.get('duplicate') and e.get('feature_status')=='observed_first_scan':
                     append_forecast(journal,e,h,phase,slot.get('incumbent'),now)
     settle(journal,datasets,now)
+    settle_intraday(journal,source,now)
     pairs=[dict(predictions={'shadow':journal['predictions'][k]['prediction']},outcome=v['outcome']) for k,v in journal['outcomes'].items() if k in journal['predictions']]
     write('forecast_journal_v53.json',journal)
     write('forecast_registry_v53.json',registry)
-    write('forecast_dynamic_v53.json',dict(version='5.3',generated_at=now.isoformat(),mode='shadow',live_forecast_authorized=False,results=results,journal_count=len(journal['predictions']),settled_count=len(journal['outcomes']),prospective_metrics=stats(pairs,'shadow')))
+    write('forecast_dynamic_v53.json',dict(version='5.3',generated_at=now.isoformat(),mode='shadow',live_forecast_authorized=False,results=results,journal_count=len(journal['predictions']),settled_count=len(journal['outcomes']),prospective_metrics={phase:{h:stats([dict(predictions={'shadow':journal['predictions'][k]['prediction']},outcome=v['outcome']) for k,v in journal['outcomes'].items() if k in journal['predictions'] and journal['predictions'][k]['phase']==phase and journal['predictions'][k]['horizon']==h],'shadow') for h in HORIZONS} for phase in ('initial','update')}))
     print(results)
 if __name__=='__main__':
     import sys

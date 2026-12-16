@@ -60,11 +60,11 @@ def rows(item,now,legacy=None):
         source='5.3'
         if h=='60m' and not p and legacy and not risk:
             p=legacy;fresh=True;source='5.0 reserv'
-        if not p and not risk:
+        if not p and not risk and direction in ('Positiv','Negativ'):
             ref=r.get('reference') if obj.get('direction')==direction else None
             if not ref:
                 from forecast_reference_v54 import reference,price_reference
-                ref=reference(item,now,h) or price_reference(item,now,h)
+                ref=reference(item,now,h)
             if ref:
                 p=ref;source=ref.get('reference_kind','Liknande nyheter');fresh=False
         if p and all(number(p.get(k)) for k in ('mid','p_up2','p_down2','median_adverse','low','high','n')):

@@ -312,8 +312,8 @@ class PresentationTests(unittest.TestCase):
         self.assertIn('04/12 16:50',message)
         for label,value in v['financial_rows']:
             self.assertIn(label+': '+value,message)
-        self.assertIn(v['facts'][0],message)
-        self.assertIn(v['excerpts'][0],message)
+        self.assertIn(item['title'],message)
+        self.assertNotIn(v['excerpts'][0],message)
         self.assertIn(v['impact'],message)
         self.assertIn(v['risk'],message)
         self.assertIn('inte köporder',message)

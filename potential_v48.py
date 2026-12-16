@@ -125,7 +125,7 @@ def lines(item,observation=None,manual_price=None,manual_reference=None):
     v=view(item,observation,manual_price,manual_reference)
     if not v.get('scenarios'):return ['Kurspotential 4.8: otillräckligt underlag.']
     direction='uppgång' if v.get('side')=='Positiv' else 'nedgång'
-    result=['KURSPOTENTIAL 4.8 · '+v['status'],
+    result=['KURSPOTENTIAL 4.8 · '+v.get('status','Scenario'),
             'Riktning: '+direction+' · '+v.get('cohort','')+' · n='+str(v.get('n',0)),
             'Total potential i riktningen (låg / mitt / hög): '+' / '.join(f'{v["scenarios"][k]:+.1f} %' for k in ('low','mid','high'))]
     result+=['Horisont: '+v.get('horizon','')]

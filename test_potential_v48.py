@@ -38,3 +38,10 @@ class PotentialTests(unittest.TestCase):
         self.assertAlmostEqual(view(item,obs)['opening_gap_pct'],19.05)
         self.assertAlmostEqual(view(item,obs)['remaining']['mid'],9.2)
         self.assertTrue(any('Fördröjd' in x for x in lines(item,obs)))
+
+    def test_compact_filter(self):
+        from news_presentation import select_visible_news
+        items=[{'news_score':55},{'news_score':None},{'news_score':15},{'news_score':80}]
+        self.assertEqual(select_visible_news(items,[items[-1]],'50+ / granskning'),[items[0],items[1],items[3]])
+        self.assertEqual(select_visible_news(items,[items[-1]],'Telegram / starka'),[items[-1]])
+        self.assertEqual(select_visible_news(items,[],'Alla nyheter'),items)

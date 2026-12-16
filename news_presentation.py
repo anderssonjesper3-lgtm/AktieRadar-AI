@@ -67,72 +67,75 @@ def decision_view(item):
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
         potential_v48=item.get('potential_v48'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
-def format_alert(item,observation=None,*,pre_alert=False,followup=False):
+def pct(value):
+    return f'{value:+.1f} %'.replace('.',',') if number(value) else '–'
+
+def price(value):
+    return f'{value:.6f}'.rstrip('0').rstrip('.').replace('.',',')+' kr' if number(value) else '–'
+
+def compact_view(item,observation=None,manual_price=None,manual_reference=None):
+    from potential_v48 import view
     v=decision_view(item)
+    p=view(item,observation,manual_price,manual_reference)
+    rows=[]
+    def add(label,value):
+        rows.append((label,value))
+    keys=('low','mid','high')
+    sc=p.get('scenarios') or {}
+    if all(number(sc.get(k)) for k in keys):
+        add('Totalpotential (låg/mitt/hög)', ' / '.join(pct(sc[k]) for k in keys))
+        targets=p.get('targets') or {}
+        if all(number(targets.get(k)) for k in keys):
+            add('Scenarionivåer', ' / '.join(price(targets[k]) for k in keys))
+        rem=p.get('remaining') or {}
+        if all(number(rem.get(k)) for k in keys):
+            add('Kvar i riktningen', ' / '.join(pct(rem[k]) for k in keys))
+        else:
+            add('Kvar i riktningen','Kurs/referens saknas')
+        if number(p.get('threshold_2pct')):
+            add('2 % kvar, mittscenario',('≤ ' if p.get('side')=='Positiv' else '≥ ')+price(p['threshold_2pct']))
+    else:
+        add('Kurspotential','Otillräckligt underlag')
+    if number(p.get('opening_gap_pct')):add('Öppningsgap',pct(p['opening_gap_pct']))
+    if number(p.get('price')):
+        add('Kursunderlag',price(p['price'])+' · '+str(p.get('price_source',''))+(' '+local_time(p['price_time']) if p.get('price_time') else ''))
+    if observation and number(observation.get('change_pct')):
+        add('Kursreaktion',f"{observation['change_pct']:+.2f} %")
+        if number(observation.get('relative_volume')):add('Volym',f"{observation['relative_volume']:.2f}×")
+    risk=((v['market_context'].get('research') or {}).get('daily_risk') or {})
+    if number(risk.get('atr14_pct')):add('ATR14',sv_number(risk['atr14_pct'])+' %')
+    if number(risk.get('median_turnover_sek')):add('Normal dagsomsättning',sv_number(risk['median_turnover_sek']/1e6)+' Mkr')
+    method=p.get('method')
+    quality=('Historiska scenarier · n='+str(p.get('n',0))+' · cirka 20–80 handelsmin' if method=='empirical' else
+             'Volatilitetsscenarier (ATR), inte prognos' if method=='atr_sensitivity' else
+             'Otillräcklig prognoshistorik')
+    return dict(v, key_figures=rows, potential_quality=quality, potential=p,
+                impact_short=short(v['impact'],220),risk_short=short(v['risk'],180))
+
+def format_alert(item,observation=None,*,pre_alert=False,followup=False):
+    v=compact_view(item,observation)
     side=v['side']
     emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
     mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
-    if followup:
-        emoji,mode='📊','MOMENTUM UPPFÖLJNING'
-    if pre_alert:
-        emoji,mode='🟡','FÖRHANDSVAKTA'
+    if followup:emoji,mode='📊','MOMENTUM UPPFÖLJNING'
+    if pre_alert:emoji,mode='🟡','FÖRHANDSVAKTA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
-           f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",
-           f"Publicerad: {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
-           '',v['title']]
-    from potential_v48 import lines as potential_lines
-    lines+=['']+potential_lines(item,observation)
-    research=v['market_context'].get('research') or {}
-    if research:
-        lines+=[('4.3: ' if v['market_context'].get('version')=='4.3' else '4.3 TEST: ')+short(research.get('novelty'),100)]
-        expectation=research.get('expectation',{})
-        if 'volume_5d_ratio' in expectation:
-            lines+=[f"Före nyheten: {expectation['label']} · volym 1d {expectation['volume_1d_ratio']:.1f}× / 5d {expectation['volume_5d_ratio']:.1f}× normal"]
-        acceleration=research.get('acceleration',{})
-        if acceleration:
-            lines+=[f"Mot föregående jämförbara order: {acceleration['change_pct']:+.1f} %"]
-        if research.get('cash_timing')!='Ej fastställt':lines+=[research['cash_timing']]
-        reaction=research.get('reaction',{})
-        if reaction.get('n',0)>=3:lines+=[f"Historisk reaktion: {reaction['label']} (n={reaction['n']})"]
-        daily=research.get('daily_risk',{})
-        if daily:lines+=[f"Normal dagsomsättning (estimat): {sv_number(daily['median_turnover_sek']/1e6)} Mkr · ATR {daily['atr14_pct']:.1f} %"]
-    lines+=['','VIKTIGASTE FAKTA']
-    lines+=['• '+f for f in v['facts'][:4]]
-    if v['financial_rows']:
-        lines+=['','EKONOMISK STORLEK']+[f'{k}: {value}' for k,value in v['financial_rows'][:7]]
-    if v['excerpts']:
-        lines+=['','UR ORIGINALTEXTEN','”'+v['excerpts'][0]+'”']
-    lines+=['','BOLAGSPÅVERKAN',v['impact'],'','RISK / MOTARGUMENT',v['risk']]
-    if v['missing']:lines+=['Att kontrollera: '+v['missing'][0]]
-    if item.get('catalyst_bonus',0):
-        lines+=['',f"Nyhetsgrund: {item['base_news_score']}/100 · Kommersiell trigger: +{item['catalyst_bonus']} (ej momentum)"]
-    context=v['market_context']
-    if context:
-        lines+=['','HISTORISK KONTEXT (aktiv 4.3)' if context.get('version')=='4.3' else 'HISTORISK KONTEXT (test, påverkar inte poängen)']
-        returns=context.get('returns',{})
-        if returns:
-            lines+=['Stängningskurser t.o.m. '+context['price_asof']+': '+ ' · '.join(f"{n}d {returns[n]:+.1f} %" for n in ('1','5','20') if n in returns)]
-        else:lines+=['Historiska kursdata saknas/är inaktuella.']
-        lines+=['• '+short(note,160) for note in context.get('notes',[])[:3]]
-        if context.get('similar_events'):
-            lines+=['Tidigare: '+short(context['similar_events'][0]['title'],150)]
-        if context.get('adjustment') is not None:
-            lines+=[f"Poängjustering 4.3: {context['applied_adjustment']:+g}" if context.get('version')=='4.3' and context.get('applied_adjustment') is not None else f"Testjustering: {context['adjustment']:+d} (ej aktiv)"]
-        lines+=['Förväntningar är en hypotes, inte verifierad konsensus.']
-    if pre_alert:
-        lines+=['','Direkt nyhetsnotis: momentum krävs inte. Bedöm kurs, spread och orderdjup. En separat uppföljning kan följa.']
-    if followup:
-        lines+=['','Uppföljning av tidigare nyhetsnotis – inte en ny köpsignal. Kursrörelsen kan redan ha skett.']
-    if observation is not None:
-        lines+=['',f"Kursreaktion: {observation['change_pct']:+.2f} % · Volym: {observation['relative_volume']:.2f}×",
-                'Stapelslut: '+local_time(observation.get('bar_end'))+' · Fördröjd kursdata']
-    lines+=['','Kontrollera aktuell kurs och spread i Avanza. VAKTA, inte köporder.',v['url']]
-    # Keep below Telegram's 4096-character limit even with supplementary emoji.
+           f"{score} · {v['kind']} · Underlag: {v['confidence']}",
+           'Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact'),
+           '',short(v['title'],180),'']
+    lines += [k+': '+value for k,value in v['key_figures']]
+    lines += [v['potential_quality']]
+    if observation is not None:lines+=['Fördröjd kursdata · '+local_time(observation.get('bar_end'))]
+    financial=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
+    if financial:lines+=['','EKONOMI']+[k+': '+value for k,value in financial]
+    if v['impact_short']:lines+=['','Påverkan: '+v['impact_short']]
+    if v['risk_short'] and v['risk_short']!=v['impact_short']:lines+=['Risk: '+v['risk_short']]
+    if followup:lines+=['Uppföljning – inte en ny köpsignal.']
+    lines+=['','Scenario, ej kursmål. VAKTA, inte köporder. Kontrollera livekurs/spread.',v['url']]
     message='\n'.join(lines)
     if len(message.encode('utf-16-le'))//2>3900:
-        tail='\n\nOriginal: '+v['url']
-        message=message[:3000].rstrip()+'…'+tail
+        message=message[:3000].rstrip()+'…\n\n'+v['url']
     return message
 
 def momentum_candidate(item, observations, now, *, allow_strong=False):
@@ -150,3 +153,8 @@ def momentum_candidate(item, observations, now, *, allow_strong=False):
         if side=='BULL' and o['change_pct']>=1 and o.get('reaction')=='Positiv reaktion':valid.append((end,o))
         if side=='BEAR' and o['change_pct']<=-1 and o.get('reaction')=='Negativ reaktion':valid.append((end,o))
     return max(valid,key=lambda pair:pair[0])[1] if valid else None
+
+def select_visible_news(items,priority,mode):
+    if mode=='Alla nyheter':return list(items)
+    if mode=='Telegram / starka':return list(priority)
+    return [i for i in items if i in priority or i.get('news_score') is None or (number(i.get('news_score')) and i['news_score']>=50)]

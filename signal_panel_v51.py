@@ -86,15 +86,15 @@ def card_html(row,now,trend=None):
     if len(row['sends'])>1:
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
     body=header
-    forecast='<div class="radar-line" style="font-size:12px"><span>Period</span><strong>Uppåt / nedåt</strong></div>'
+    forecast='<div class="radar-line" style="font-size:12px"><span>Period</span><strong>Potential i signalriktningen</strong></div>'
     for h in v['multi_horizon']:
         if 'potential' in h:
-            forecast+=line(h['label'],h['upside']+' / '+h['downside'])
-            forecast+=f'<div class="radar-small">{esc(h["status"])} · {esc(h["source"])} · {esc(h["at"])} · {esc(h["basis"])}<br>Chans 2 % i signalriktningen {esc(h["chance"])} · slut {esc(h["close"])} · intervall {esc(h["interval"])} · n={esc(h["n"])}</div>'
+            forecast+=line(h['label'],h['potential'])
+            forecast+=f'<div class="radar-small">{esc(h["status"])} · {esc(h["source"])} · {esc(h["at"])} · {esc(h["basis"])}<br>Risk för motrörelse {esc(h["adverse"])} · slut {esc(h["close"])} · intervall {esc(h["interval"])} · n={esc(h["n"])}</div>'
         else:
-            forecast+=line(h['label'],'– / –')
+            forecast+=line(h['label'],'–')
             forecast+=f'<div class="radar-small">{esc(h["status"])} · Underlag: {esc(h["cases"])} fall</div>'
-    body+=section('KURSPOTENTIAL 5.4',forecast+'<div class="radar-small">Uppåt/nedåt = typiska maximala rörelser från simulerad entré. Normal kursrörelse är inte en uppskattad nyhetseffekt. Historiska nyhetsjämförelser är preliminära. Inte livekurs.</div>')
+    body+=section('KURSPOTENTIAL 5.4',forecast+'<div class="radar-small">Potential = typisk maximal rörelse i bedömd signalriktning från simulerad entré. Normal kursrörelse är inte en uppskattad nyhetseffekt. Historiska nyhetsjämförelser är preliminära. Inte livekurs.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))

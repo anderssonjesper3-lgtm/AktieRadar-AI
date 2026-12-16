@@ -5,8 +5,20 @@ from news_presentation import compact_view
 def render_potential(item,entry,view=None):
     from potential_v48 import latest_observation
     v=view or compact_view(item,latest_observation(entry))
+    individual=v['individual_v56'];main=individual['main']
+    st.markdown('**Kursprognos 5.6 · individuell uppskattning**')
+    st.caption(individual['status'])
+    if main:
+        st.metric('Individuell uppskattning · '+main['label'],main['value'])
+        st.caption(main['quality']+' · invägt: '+main['used_text'])
+    if individual.get('conflict'):st.caption('Modellens uppskattning går emot nyhetens signalriktning.')
+    for h in individual['rows']:
+        st.write(f"{h['label']}: **{h['value']}** · intervall {h['interval']} · n={h['n']}")
+        st.caption(h['basis']+(' · momentum invägt' if h['phase']=='momentum' else ''))
+    if individual.get('momentum_status'):st.caption(individual['momentum_status'])
+    if individual.get('retrospective'):st.caption('Individuell uppskattning beräknad i efterhand.')
     history=v['history_v55']
-    st.markdown('**Kursprognos 5.5 · historisk median vid periodslut**')
+    st.markdown('**Historisk referens 5.5 · median vid periodslut**')
     if history['best']:
         b=history['best'];st.metric('Historisk median · '+b['label'],b['close_text'])
     else:st.caption(history['status'])

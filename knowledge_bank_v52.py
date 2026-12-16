@@ -111,6 +111,9 @@ def run():
     bank=build(journal,events,prices,cases,config,now)
     from forecast_v55 import audit as audit55
     bank['forecast_audit_v55']=audit55(bank,journal)
+    from forecast_v56 import audit as audit56,prepare as prepare56,replay as replay56
+    bank['forecast_audit_v56']=audit56(bank,journal,now)
+    bank['forecast_replay_v56']=replay56(prepare56(bank,{'events':events},prices),now)
     write('knowledge_bank_v52.json',bank)
     print(json.dumps(bank['coverage'],ensure_ascii=False))
 if __name__=='__main__':run()

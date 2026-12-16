@@ -87,12 +87,23 @@ def card_html(row,now,trend=None):
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
     body=header
     history=v['history_v55'];best=history['best']
+    individual=v['individual_v56'];main=individual['main']
     forecast=''
-    if best:
-        forecast='<div class="radar-hero">'+tile('Historisk median vid periodslut',best['close_text'],tone(best['close_text']))+f'<div class="radar-small">{esc(best["label"])} · {esc(best["n"])} jämförelser · ej validerad</div></div>'
-    else:forecast='<div class="radar-small">'+esc(history['status'])+'</div>'
+    if main:
+        forecast='<div class="radar-hero">'+tile('Individuell uppskattning · '+main['label'],main['value'],tone(main['value']))+f'<div class="radar-small">{esc(individual["status"])} · spann {esc(main["interval"])} · effektivt n={esc(main["effective_n"])} · {esc(main["quality"])} · samma nyhetstyp n={esc(main["same_type_n"])}</div></div>'
+    else:forecast='<div class="radar-small">'+esc(individual['status'])+'</div>'
+    if main:forecast+='<div class="radar-small">Invägda jämförelsemått: '+esc(main['used_text'])+'</div>'
+    if individual.get('conflict'):forecast+='<div class="radar-small">Modellens uppskattning går emot nyhetens signalriktning.</div>'
+    for h in individual['rows']:
+        forecast+=line(h['label'],h['value'])+f'<div class="radar-small">Intervall {esc(h["interval"])} · n={esc(h["n"])} · {esc(h["basis"])}'+(' · momentum invägt' if h['phase']=='momentum' else '')+'</div>'
+    if individual.get('momentum_status'):forecast+='<div class="radar-small">'+esc(individual['momentum_status'])+'</div>'
+    if individual.get('retrospective'):forecast+='<div class="radar-small">Individuell uppskattning beräknad i efterhand.</div>'
+    forecast+='<div class="radar-small"><strong>Historisk referens 5.5</strong></div>'
+    if best and not main:
+        forecast+='<div class="radar-hero">'+tile('Historisk median vid periodslut',best['close_text'],tone(best['close_text']))+f'<div class="radar-small">{esc(best["label"])} · {esc(best["n"])} jämförelser · ej validerad</div></div>'
+    else:forecast+='<div class="radar-small">'+esc(history['status'])+'</div>'
     if history.get('retrospective'):forecast+='<div class="radar-small">Historisk referens beräknad i efterhand · inte ursprunglig prognos.</div>'
-    for h in history['rows']:
+    for h in (history['rows'] if not main else [h for h in history['rows'] if h['horizon']==main['horizon']]):
         forecast+=line(h['label'],h['close_text'])
         forecast+=f'<div class="radar-small">{esc(h["status"])} · n={esc(h["n"])} · {esc(h["direction_text"])} slutade i signalriktning · ≥2 %: {esc(h["hit2_text"])} · intervall {esc(h["interval"])}<br>{esc(h["method"])} · {esc(h["basis"])}</div>'
         if h['market_median'] is not None:
@@ -100,7 +111,7 @@ def card_html(row,now,trend=None):
     for h in v['multi_horizon']:
         if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
             forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
-    body+=section('KURSPROGNOS 5.5',forecast+'<div class="radar-small">Median vid periodslut, inte maximal rörelse eller garanterad kurs. Endast jämförbar historik före nyheten. Kursobservationer nedan är separat utfall.</div>')
+    body+=section('KURSPROGNOS 5.6',forecast+'<div class="radar-small">Individuell modelluppskattning och separat historisk median vid periodslut, inte maximal rörelse eller garanterad kurs. Endast jämförbar historik före nyheten. Kursobservationer nedan är separat utfall.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))

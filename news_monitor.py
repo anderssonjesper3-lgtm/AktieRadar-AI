@@ -187,13 +187,22 @@ def main():
     from forecast_v50 import forecast as forecast50
     from forecast_v54 import forecast as forecast54
     from forecast_v55 import forecast as forecast55
+    from forecast_v56 import forecast as forecast56
     def add_history(item):
         if item.get('forecast_v55'):return
         try:item['forecast_v55']=forecast55(item,datetime.now(timezone.utc))
         except Exception as exc:
             print('Forecast 5.5 unavailable:',type(exc).__name__,flush=True)
+    def add_individual(item,obs=None,retrospective=False):
+        if not obs and item.get('forecast_v56'):return
+        try:
+            key='forecast_update_v56' if obs else 'forecast_v56'
+            item[key]=forecast56(item,datetime.now(timezone.utc),obs,retrospective=retrospective)
+        except Exception as exc:
+            print('Forecast 5.6 unavailable:',type(exc).__name__,flush=True)
     def add_forecast(item,obs=None,phase=None):
         add_history(item)
+        add_individual(item,obs)
         try:item['forecast_v54']=forecast54(item,datetime.now(timezone.utc),obs)
         except Exception as exc:
             item['forecast_v54']={'version':'5.4','horizons':{}}
@@ -209,7 +218,9 @@ def main():
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
     for item in result['items']:
-        if item.get('id') not in previous_state:add_history(item)
+        if item.get('id') not in previous_state:
+            add_history(item)
+            add_individual(item)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
@@ -229,6 +240,7 @@ def main():
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
+            if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -254,6 +266,7 @@ def main():
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
+            if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -316,6 +329,8 @@ def main():
             save_state(followup)
     from forecast_v55 import backfill_existing
     backfill_existing(followup,datetime.now(timezone.utc))
+    from forecast_v56 import backfill_existing as backfill56
+    backfill56(followup,datetime.now(timezone.utc))
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],

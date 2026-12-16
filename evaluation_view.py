@@ -22,7 +22,15 @@ def render_evaluation():
     render_lab()
     from knowledge_bank_v52 import read
     from forecast_v55 import HORIZONS
-    audit=read('knowledge_bank_v52.json',{}).get('forecast_audit_v55',{})
+    bank=read('knowledge_bank_v52.json',{})
+    st.markdown('**5.6 · individuell prognos: framåttest och verkliga utfall**')
+    for title,key in [('Rekonstruerat framåttest','forecast_replay_v56'),('Frysta liveprognoser – senare utfall','forecast_audit_v56')]:
+        data=bank.get(key,{})
+        st.caption(title+' · inte godkännande av liveprognoser')
+        if any(v.get('n') for v in data.values()):
+            st.dataframe(pd.DataFrame([{'Period':label,'Fall':data.get(h,{}).get('n',0),'Medelabsolutfel (pp)':data.get(h,{}).get('mae'),'Referensfel (pp)':data.get(h,{}).get('baseline_mae'),'Riktningsträff (%)':100*data[h]['direction_accuracy'] if data.get(h,{}).get('n') else None} for h,label in HORIZONS]),hide_index=True,use_container_width=True)
+        else:st.caption('Inväntar jämförbara avslutade utfall.')
+    audit=bank.get('forecast_audit_v55',{})
     st.markdown('**5.5 · frysta prognoser mot senare utfall**')
     st.caption('Följer framtida utfall från samma entréproxy; inte avkastning från faktisk Telegram-affär.')
     if any(v.get('n') for v in audit.values()):

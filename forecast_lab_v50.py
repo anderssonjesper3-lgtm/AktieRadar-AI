@@ -27,7 +27,7 @@ def run():
     benchmark=[]
     try:benchmark=normalise(yf.Ticker('^OMX').history(period='30d',interval='5m',auto_adjust=False,timeout=12))
     except Exception:pass
-    successful=0
+    successful=0; usable_rows=0; candidate_rows=0; phase_counts={'initial':0,'alert':0,'update':0}
     for i in range(0,len(selected),20):
         batch=selected[i:i+20]
         try:
@@ -40,7 +40,12 @@ def run():
             if not bars:continue
             successful+=1
             for row in by[ticker]:
-                for case in cases_for(row,bars,now,benchmark):saved.setdefault(case['id'],case)
+                candidate_rows+=1
+                found=cases_for(row,bars,now,benchmark)
+                if found:usable_rows+=1
+                for case in found:
+                    phase_counts[case['phase']]+=1
+                    saved.setdefault(case['id'],case)
     # Discard cases whose source was subsequently identified as a duplicate.
     superseded={str(r['id']) for r in journal['records'].values() if r.get('superseded_by')}
     cases=[r for r in saved.values() if r['id'].rsplit(':',2)[0] not in superseded]
@@ -54,7 +59,7 @@ def run():
         reports[phase]=report
         coefficients[phase]=build_models(training_cases(cases,now.isoformat(),phase))
     obj=dict(version='5.0',generated_at=now.isoformat(),offset=(offset+len(selected))%max(1,len(symbols)),cases=cases,
-        reports=reports,coefficients=coefficients,coverage=dict(symbols=len(symbols),requested=len(selected),downloaded=successful,eligible_news=sum(len(v) for v in by.values())))
+        reports=reports,coefficients=coefficients,coverage=dict(symbols=len(symbols),requested=len(selected),downloaded=successful,eligible_news=sum(len(v) for v in by.values()),rows_with_download=candidate_rows,rows_with_usable_window=usable_rows,phase_counts=phase_counts))
     tmp=PATH.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,allow_nan=False,separators=(',',':')),encoding='utf-8');tmp.replace(PATH)
     print(json.dumps({k:{'cases':v['cases'],'ready':v['ready'],'chosen':v['chosen'],'validated':v['validated']} for k,v in reports.items()},ensure_ascii=False),flush=True)
 if __name__=='__main__':run()

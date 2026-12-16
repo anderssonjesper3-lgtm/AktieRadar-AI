@@ -21,6 +21,8 @@ def render_lab():
     st.caption(source+' · '+str(data.get('generated_at','–'))+' · rekonstruerade 5-minutersstaplar, inte verkliga avslut')
     c=data.get('coverage') or {}
     st.write(f"Historik: {len(data.get('cases',[]))} fall · {c.get('downloaded',0)}/{c.get('requested',0)} symboler hämtade i senaste batchen")
+    if 'rows_with_download' in c:
+        st.caption(f"Användbara kursfönster: {c['rows_with_usable_window']}/{c['rows_with_download']} nyheter med hämtad kursdata. Övriga får inte räknas som nollutfall.")
     phases={'Vid upptäckt':'initial','Vid Telegram':'alert','Efter kursuppföljning':'update'}
     phase=phases[st.selectbox('Prognosfas',list(phases))]
     report=(data.get('reports') or {}).get(phase) or {}

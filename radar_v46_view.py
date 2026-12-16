@@ -15,7 +15,7 @@ def clear_overview():
 
 def render_overview(config, stored, active):
     st.header('AktieRadar 5.0 · Samlad radar')
-    st.caption('Intradag · Kurspotential · Trend 2–20 börsdagar · Smart Exit. Separata poäng, inte sannolikheter.')
+    st.caption('Nyhetspoäng · Risk · 5.0-prognos. Trend och Smart Exit är separata underlag.')
     now=datetime.now(timezone.utc)
     trends=[]
     exits={}

@@ -140,7 +140,8 @@ def walk_forward(cases,phase):
     h={m:metrics(hold,m) for m in MODELS}
     validated=metrics(hold,chosen+'_calibrated') if chosen else {'n':0}
     baseline=h['A_cohort']
-    ready=bool(chosen and validated['n']>=30 and baseline['n']>=30 and validated.get('coverage',0)>=.65 and validated['n']==baseline['n'] and validated['brier']<=baseline['brier'] and validated['mae']<=baseline['mae']*1.05 and .65<=validated['interval_coverage']<=.95)
+    same_cases=bool(chosen) and all(('A_cohort' in r['predictions'])==(chosen+'_calibrated' in r['predictions']) for r in hold)
+    ready=bool(chosen and same_cases and validated['n']>=30 and baseline['n']>=30 and validated.get('coverage',0)>=.65 and validated['brier']<=baseline['brier'] and validated['mae']<=baseline['mae']*1.05 and .65<=validated['interval_coverage']<=.95)
     return dict(phase=phase,cases=len(preds),selection=scores,holdout=h,chosen=chosen,calibration=bins,validated=validated,ready=ready,holdout_start=cut,holdout_predictions=hold)
 @lru_cache(maxsize=1)
 def load_cache():
@@ -153,6 +154,10 @@ def forecast(item,asof,obs=None,cache=None,phase=None):
     phase=phase or ('update' if obs else 'initial')
     out=dict(version='5.0',phase=phase,at=str(asof),status='Otillräckligt historiskt underlag',horizon_minutes=60)
     if item.get('direction') not in ('Positiv','Negativ') or item.get('publication_precision')!='exact':return out
+    if obs:
+        t=stamp(asof); end=stamp(obs.get('bar_end')); checked=stamp(obs.get('checked_at'))
+        if not t or not end or not checked or not end<=checked<=t or not timedelta(0)<=t-end<=timedelta(minutes=30):
+            out['status']='Avstår – kursobservation inaktuell eller ej verifierad';return out
     if (item.get('risk_v49') or {}).get('forecast_hold'):
         out['status']='Avstår – hög identifierad risk';return out
     cache=load_cache() if cache is None else cache

@@ -74,71 +74,59 @@ def pct(value):
 def price(value):
     return f'{value:.6f}'.rstrip('0').rstrip('.').replace('.',',')+' kr' if number(value) else '–'
 
-def compact_view(item,observation=None,manual_price=None,manual_reference=None):
-    from potential_v48 import view
+def compact_view(item,observation=None,manual_price=None,manual_reference=None,now=None):
+    """Single current forecast contract; legacy potential remains archival."""
+    from forecast_v50 import stamp as forecast_stamp
     v=decision_view(item)
-    p=view(item,observation,manual_price,manual_reference)
-    rows=[]
-    def add(label,value):
-        rows.append((label,value))
+    now=now or datetime.now(timezone.utc)
     overlay=item.get('risk_v49') or {}
-    if overlay:
-        add('Risknivå',overlay.get('level','Ej bedömd'))
-        flags=overlay.get('flags') or []
-        if flags:add('Riskflaggor',' · '.join(x['label'] for x in flags[:4]))
-        if (overlay.get('financing') or {}).get('unresolved'):add('Emissionsrisk',overlay['financing']['status'])
-    forecast50=item.get('forecast_v50') or {}
-    if forecast50:
-        from forecast_v50 import stamp as forecast_stamp
-        now=datetime.now(timezone.utc)
-        t=forecast_stamp(forecast50.get('at'))
-        valid=t and timedelta(0)<=now-t<=timedelta(minutes=30)
-        pred=forecast50.get('prediction') if valid and not overlay.get('forecast_hold') else None
-        add('Prognos 5.0',forecast50.get('status','Ej bedömd') if not forecast50.get('prediction') or valid else 'Inaktuell – inväntar ny prognos')
-        if pred:
-            add('60 min: +2 % i riktningen',sv_number(100*pred['p_up2'],0)+' %')
-            add('60 min: −2 % mot riktningen',sv_number(100*pred['p_down2'],0)+' %')
-            add('Median maxrörelse (proxy)',pct(pred['mid']))
-            add('80 % prognosintervall',pct(pred['low'])+' / '+pct(pred['high']))
-            add('Historik / validering',str(pred['n'])+' / '+str(forecast50['validation_n'])+' fall')
-            add('Prognos gjord',local_time(forecast50.get('at'))+' · entréproxy, ej livekurs')
-    keys=('low','mid','high')
-    sc=p.get('scenarios') or {}
-    if forecast50:
-        # Do not present legacy publication-based scenarios as a competing current entry forecast.
-        p=dict(p,scenarios={},targets={},remaining={})
-        sc={}
-    if all(number(sc.get(k)) for k in keys):
-        add('Totalpotential (låg/mitt/hög)', ' / '.join(pct(sc[k]) for k in keys))
-        targets=p.get('targets') or {}
-        if all(number(targets.get(k)) for k in keys):
-            add('Scenarionivåer', ' / '.join(price(targets[k]) for k in keys))
-        rem=p.get('remaining') or {}
-        if all(number(rem.get(k)) for k in keys):
-            add('Kvar i riktningen', ' / '.join(pct(rem[k]) for k in keys))
-        else:
-            add('Kvar i riktningen','Kurs/referens saknas')
-        if number(p.get('threshold_2pct')):
-            add('2 % kvar, mittscenario',('≤ ' if p.get('side')=='Positiv' else '≥ ')+price(p['threshold_2pct']))
-    elif not forecast50:
-        add('Kurspotential',p.get('status') or 'Otillräckligt underlag')
-    if p.get('method')=='empirical' and number(p.get('historical_hit_2pct_count')):
-        add('Historiska ≥2 % från referens',f"{p['historical_hit_2pct_count']}/{p['n']} (ej efter entré)")
-    if number(p.get('opening_gap_pct')):add('Öppningsgap',pct(p['opening_gap_pct']))
-    if number(p.get('price')):
-        add('Kursunderlag',price(p['price'])+' · '+str(p.get('price_source',''))+(' '+local_time(p['price_time']) if p.get('price_time') else ''))
+    f=item.get('forecast_v50') or {}
+    current=f.get('version')=='5.0'
+    t=forecast_stamp(f.get('at'))
+    fresh=bool(t and timedelta(0)<=now-t<=timedelta(minutes=30))
+    quote=forecast_stamp(f.get('quote_asof'))
+    if f.get('phase')=='update':
+        fresh=fresh and bool(quote and timedelta(0)<=now-quote<=timedelta(minutes=30))
+    pred=f.get('prediction') if current and fresh and not overlay.get('forecast_hold') and f.get('status')=='Historiskt validerad modell (stapelproxy)' else None
+    if not isinstance(pred,dict) or not all(number(pred.get(k)) for k in ('p_up2','p_down2','mid','low','high','n')) or not number(f.get('validation_n')):
+        pred=None
+    status=('Äldre analys – ingen aktuell 5.0-prognos' if not current else
+            'Avstår – hög identifierad risk' if overlay.get('forecast_hold') else
+            'Inaktuell – inväntar ny prognos' if f.get('prediction') and not fresh else
+            f.get('status','Otillräckligt historiskt underlag'))
+    if not pred and status=='Historiskt validerad modell (stapelproxy)':status='Prognosunderlag saknas'
+    risk_rows=[('Risknivå',overlay.get('level','Ej bedömd'))]
+    flags=overlay.get('flags') or []
+    if flags:risk_rows.append(('Riskflaggor',' · '.join(x['label'] for x in flags[:3])))
+    market_rows=[]
     if observation and number(observation.get('change_pct')):
-        add('Kursreaktion',f"{observation['change_pct']:+.2f} %")
-        if number(observation.get('relative_volume')):add('Volym',f"{observation['relative_volume']:.2f}×")
-    risk=((v['market_context'].get('research') or {}).get('daily_risk') or {})
-    if number(risk.get('atr14_pct')):add('ATR14',sv_number(risk['atr14_pct'])+' %')
-    if number(risk.get('median_turnover_sek')):add('Normal dagsomsättning',sv_number(risk['median_turnover_sek']/1e6)+' Mkr')
-    method=p.get('method')
-    quality=('5.0: nästa 5-minutersstapels öppning efter 1 min reaktionstid; 60 min, ej faktiska avslut' if forecast50 else 'Historiska scenarier · n='+str(p.get('n',0))+' · cirka 20–80 handelsmin' if method=='empirical' else
-             'Prognos avstår – riskregel, ej validerad' if method=='risk_hold' else
-             'Otillräcklig prognoshistorik')
-    return dict(v, key_figures=rows, potential_quality=quality, potential=p,
-                impact_short=short(v['impact'],220),risk_short=short(v['risk'],180))
+        market_rows.append(('Kursreaktion',f"{observation['change_pct']:+.2f} %"))
+        if number(observation.get('relative_volume')):market_rows.append(('Relativ volym',f"{observation['relative_volume']:.2f}×"))
+        if number(observation.get('close')):market_rows.append(('Senast observerad kurs',price(observation['close'])))
+        if observation.get('bar_end'):market_rows.append(('Kursdata',local_time(observation['bar_end'])+' · Fördröjd kursdata'))
+        if number(observation.get('opening_price')) and number(observation.get('baseline_close')) and observation['baseline_close']>0:
+            market_rows.append(('Öppningsgap',pct(100*(observation['opening_price']/observation['baseline_close']-1))))
+    r=(v['market_context'].get('research') or {})
+    daily=r.get('daily_risk') or {}; returns=v['market_context'].get('returns') or {}
+    if number(returns.get('1')):market_rows.append(('Föregående handelsdag',pct(returns['1'])))
+    if number(daily.get('atr14_pct')):market_rows.append(('ATR14',sv_number(daily['atr14_pct'])+' %'))
+    if number(daily.get('median_turnover_sek')):market_rows.append(('Normal dagsomsättning (est.)',sv_number(daily['median_turnover_sek']/1e6)+' Mkr'))
+    if not market_rows:market_rows=[('Kursdata','Saknas')]
+    forecast_rows=[]
+    if pred:
+        bear=v['side']=='BEAR'
+        forecast_rows=[('Chans att nå '+('−2 %' if bear else '+2 %'),sv_number(100*pred['p_up2'],0)+' %'),
+            ('Risk att nå '+('+2 %' if bear else '−2 %'),sv_number(100*pred['p_down2'],0)+' %'),
+            ('Median maximal '+('nedgång' if bear else 'uppgång'),pct(-pred['mid'] if bear else pred['mid'])),
+            ('Historiskt 10–90 %-intervall',pct(-pred['high'] if bear else pred['low'])+' / '+pct(-pred['low'] if bear else pred['high'])),
+            ('Historik / validering',str(pred['n'])+' / '+str(f['validation_n'])+' fall'),
+            ('Prognostid',local_time(f['at'])+' · 60 min')]
+    elif number(f.get('n')):forecast_rows=[('Historiskt underlag',str(f['n'])+' fall')]
+    return dict(v,forecast_status=status,forecast_rows=forecast_rows,risk_rows=risk_rows,market_rows=market_rows,
+                forecast_prediction=pred,forecast_phase=f.get('phase'),
+                key_figures=risk_rows+[('Prognos 5.0',status)]+forecast_rows+market_rows,
+                potential_quality='60 handelsminuter · hypotetisk entréproxy, ej livekurs',
+                potential={},impact_short=short(v['impact'],220),risk_short=short(v['risk'],180))
 
 def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     v=compact_view(item,observation)
@@ -149,18 +137,19 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     if pre_alert:emoji,mode='🟡','FÖRHANDSVAKTA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
-           f"{score} · {v['kind']} · Underlag: {v['confidence']}",
-           'Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact'),
-           '',short(v['title'],180),'']
-    lines += [k+': '+value for k,value in v['key_figures']]
-    lines += [v['potential_quality']]
-    if observation is not None:lines+=['Fördröjd kursdata · '+local_time(observation.get('bar_end'))]
+           f"Nyhet: {score} · Risk: {v['risk_rows'][0][1]}",
+           f"{v['kind']} · {v['confidence']} underlag · {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
+           short(v['title'],180),'',
+           'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
+    lines += [k+': '+value for k,value in v['forecast_rows']]
+    lines += ['','MARKNAD']+[k+': '+value for k,value in v['market_rows']]
     financial=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if financial:lines+=['','EKONOMI']+[k+': '+value for k,value in financial]
     if v['impact_short']:lines+=['','Påverkan: '+v['impact_short']]
+    if len(v['risk_rows'])>1:lines+=['Riskflaggor: '+v['risk_rows'][1][1]]
     if v['risk_short'] and v['risk_short']!=v['impact_short']:lines+=['Risk: '+v['risk_short']]
     if followup:lines+=['Uppföljning – inte en ny köpsignal.']
-    lines+=['','Scenario, ej kursmål. VAKTA, inte köporder. Kontrollera livekurs/spread.',v['url']]
+    lines+=['','Entréproxy, inte köporder. Kontrollera livekurs/spread.',v['url']]
     message='\n'.join(lines)
     if len(message.encode('utf-16-le'))//2>3900:
         message=message[:3000].rstrip()+'…\n\n'+v['url']

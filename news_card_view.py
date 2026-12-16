@@ -16,11 +16,11 @@ def render_news_card(item,entry,trend=None,exit_label=None):
         a,b,c=st.columns(3)
         a.metric('Nyhetspoäng',str(score)+'/100' if number(score) else 'Ej bedömd')
         b.metric('Riktning',side)
-        c.metric('Trend',str(trend['score'])+'/100' if trend and number(trend.get('score')) else '–')
-        if trend:st.caption('Trend: '+str(trend.get('stage','–')))
-        if exit_label:st.caption('Smart Exit: '+exit_label)
+        c.metric('Risknivå',v['risk_rows'][0][1])
+        if len(v['risk_rows'])>1:st.caption(v['risk_rows'][1][1])
+        if trend:st.caption('Trend '+str(trend['score'])+'/100 · '+str(trend.get('stage','–'))+' (separat modell)')
         st.caption('Signal: '+v['signal']+' · '+('Telegram bekräftat' if entry.get('directional_alert_sent') or entry.get('pre_alert_sent') else 'Ingen bekräftad Telegramnotis'))
-        render_potential(item,entry)
+        render_potential(item,entry,v)
         rows=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
         if rows:
             st.markdown('**Ekonomiska nyckeltal**')
@@ -31,7 +31,8 @@ def render_news_card(item,entry,trend=None,exit_label=None):
         if item.get('review_v47'):st.caption('Granskning: '+str(item['review_v47']))
         if str(v.get('url','')).startswith('https://'):st.link_button('Originalnyhet',v['url'])
         with st.expander('Analysunderlag / tidigare notiser'):
-            st.caption('Motor '+str(item.get('engine_version') or item.get('analysis_version') or '–'))
+            st.caption('Nyhetsanalys '+str(item.get('engine_version') or item.get('analysis_version') or '–')+' · historiska notiser visas oförändrade')
+            if exit_label:st.caption('Smart Exit (separat skuggmodell): '+exit_label)
             financing=(item.get('risk_v49') or {}).get('financing') or {}
             if financing:
                 st.write(financing.get('title',''))
@@ -50,4 +51,4 @@ def render_news_card(item,entry,trend=None,exit_label=None):
                 if snap.get('text'):
                     st.caption(local_time(snap.get('sent_at'))+' · '+str(snap.get('mode','Telegram')))
                     st.text(snap['text'])
-        st.caption('Scenario, inte köporder. Kontrollera livekurs/spread.')
+        st.caption('Kontrollera livekurs/spread i Avanza. Inga köp- eller säljorder.')

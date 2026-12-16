@@ -35,6 +35,9 @@ def merge_entry(local, remote):
                 (old.get('status') == 'OK', timestamp(old.get('checked_at')))):
                 observations[slot] = obs
     result['observations'] = observations
+    updates=[e['forecast_update_v50'] for e in (local,remote) if e.get('first_seen')==result['first_seen'] and e.get('forecast_update_v50')]
+    if updates:result['forecast_update_v50']=max(updates,key=lambda x:timestamp(x.get('at')))
+    else:result.pop('forecast_update_v50',None)
     for sent, snapshot in (('pre_alert_sent','pre_alert_snapshot'),
                            ('directional_alert_sent','alert_snapshot'),
                            ('momentum_update_sent','momentum_update_snapshot')):

@@ -249,11 +249,14 @@ def attach_context(items, state, config, cache=None):
         item['v43_news_only_score']=item.get('news_score')
         context=evaluate_context(item,tickers.get(item['company'],''),history,cache)
         apply_v43(item,context)
+        # Finalise the inherited news rules BEFORE computing any model features.
+        from sector_v46 import property_adjustment
+        property_adjustment(item)
         item['engine_version']='5.0'
         from risk_v49 import assess_risk
         item['risk_v49']=assess_risk(item,history)
-        from potential_v48 import forecast
-        item['potential_v48']=forecast(item,tickers.get(item['company'],''),history,cache)
+        # Legacy directional forecasts belong in the historical journal only.
+        item.pop('potential_v48',None)
         from forecast_v50 import forecast as forecast50
         try:item['forecast_v50']=forecast50(item,datetime.now(timezone.utc).isoformat())
         except Exception as exc:

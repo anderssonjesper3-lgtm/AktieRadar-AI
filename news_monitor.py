@@ -196,8 +196,6 @@ def main():
     previous_state = load_state()
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
-    from sector_v46 import apply_sector_v46
-    apply_sector_v46(result['items'])
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
@@ -214,6 +212,7 @@ def main():
             if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
                 continue
             add_forecast(item,phase='alert')
+            entry['item']['forecast_v50']=dict(item['forecast_v50'])
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -236,6 +235,7 @@ def main():
             if not yellow_candidate(item, entry, now, seen):
                 continue
             add_forecast(item,phase='alert')
+            entry['item']['forecast_v50']=dict(item['forecast_v50'])
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -265,8 +265,12 @@ def main():
             if checked and timedelta(0)<=now-end<=timedelta(minutes=30) and checked<=now:
                 add_forecast(item,obs)
                 entry['forecast_update_v50']=dict(item['forecast_v50'],quote_asof=obs['bar_end'])
-        if entry.get('forecast_update_v50'):
-            item['forecast_v50']=entry['forecast_update_v50']
+        update=entry.get('forecast_update_v50') or {}
+        current=item.get('forecast_v50') or {}
+        from forecast_v50 import stamp as forecast_stamp
+        ut=forecast_stamp(update.get('at')); ct=forecast_stamp(current.get('at'))
+        if ut and (not ct or ut>=ct) and timedelta(0)<=datetime.now(timezone.utc)-ut<=timedelta(minutes=30):
+            item['forecast_v50']=update
     if args.send:
         now = datetime.now(timezone.utc)
         for entry in followup.values():
@@ -277,6 +281,7 @@ def main():
             if obs is None:
                 continue
             add_forecast(item,obs)
+            entry['forecast_update_v50']=dict(item['forecast_v50'],quote_asof=obs.get('bar_end'))
             message = format_alert(item, obs, followup=True)
             try:
                 telegram_send(message)

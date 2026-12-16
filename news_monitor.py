@@ -314,6 +314,8 @@ def main():
             record(dict(event='momentum_update_telegram_confirmed', id=item['id'], confirmed=entry['momentum_update_sent'],
                         direction=item.get('direction'), score=item.get('news_score'), bar_end=obs.get('bar_end')))
             save_state(followup)
+    from forecast_v55 import backfill_existing
+    backfill_existing(followup,datetime.now(timezone.utc))
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],

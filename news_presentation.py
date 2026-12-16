@@ -148,13 +148,15 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     lines=lines[:-2]+['KURSPROGNOS 5.5 · historisk median vid periodslut']
     best=history['best']
     if best:lines.append(f"Trolig historisk nivå: {best['close_text']} · {best['label']} (n={best['n']}, ej validerad)")
-    else:lines.append(history['status'] if not history['rows'] else 'Ingen tydligt stödd huvudhorisont')
+    else:lines.append(history['status'])
     for h in history['rows']:
-        lines.append(f"{h['label']}: {h['close_text']} · {h['direction_text']} i signalriktning · n={h['n']}")
+        lines.append(f"{h['label']}: {h['close_text']} · {h['direction_text']} i signalriktning · n={h['n']}" + (' · bred referens' if h.get('scope')=='broad_reference' else ''))
         if h['market_median'] is not None:lines.append(f"  Indexjusterat {h['market_text']} · max {h['max_text']} · motrörelse {h['adverse_text']}")
         lines.append(f"  Intervall {h['interval']} · slut ≥2 % i signalriktning {h['hit2_text']}")
     if history['rows']:
-        if any('ej poängkalibrerad' in h['method'] for h in history['rows']):lines.append('Underlag: samma nyhetstyp/riktning; ej poängkalibrerat där poänghistorik saknas.')
+        if history.get('retrospective'):lines.append('Historisk referens beräknad i efterhand; utfall före publicering.')
+        if any(h.get('scope')=='broad_reference' for h in history['rows']):lines.append('Bred referens: olika nyhetstyper, ej specifik prognos.')
+        if any('ej poängkalibrerad' in h['method'] for h in history['rows']):lines.append('Ej poängkalibrerat där poänghistorik saknas.')
         lines+=['Historisk jämförelse, ej validerad. Dagar: nästa handelsdags öppning; minuter: nästa 5-minutersstapel efter upptäckt.']
     if not history['rows'] and not item.get('forecast_v54'):lines += [v['forecast_status']]+[k+': '+value for k,value in v['forecast_rows']]
     for h in v['multi_horizon']:

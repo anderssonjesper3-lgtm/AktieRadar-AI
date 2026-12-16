@@ -9,7 +9,8 @@ def render_potential(item,entry,view=None):
     st.markdown('**Kursprognos 5.5 · historisk median vid periodslut**')
     if history['best']:
         b=history['best'];st.metric('Historisk median · '+b['label'],b['close_text'])
-    else:st.caption(history['status'] if not history['rows'] else 'Ingen tydligt stödd huvudhorisont')
+    else:st.caption(history['status'])
+    if history.get('retrospective'):st.caption('Historisk referens beräknad i efterhand · inte ursprunglig prognos.')
     for h in history['rows']:
         st.write(f"{h['label']}: **{h['close_text']}** · {h['direction_text']} i signalriktning · n={h['n']}")
         st.caption(f"{h['status']} · {h['method']} · intervall {h['interval']} · {h['basis']}")

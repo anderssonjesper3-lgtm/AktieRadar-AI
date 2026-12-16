@@ -28,6 +28,9 @@ def merge_entry(local, remote):
     frozen=[f for f in frozen if f and f.get('at')]
     if frozen:
         result['item']=dict(result.get('item') or {},forecast_v55=min(frozen,key=lambda f:timestamp(f.get('at'))))
+    backfills=[(e.get('item') or {}).get('forecast_backfill_v55') for e in (local,remote)]
+    backfills=[f for f in backfills if f and f.get('horizons')]
+    if backfills:result['item']=dict(result.get('item') or {},forecast_backfill_v55=max(backfills,key=lambda f:timestamp(f.get('at'))))
     observations = {}
     for entry in (remote, local):
         if entry['first_seen'] != result['first_seen']:

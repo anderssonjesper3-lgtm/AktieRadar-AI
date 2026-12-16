@@ -90,7 +90,8 @@ def card_html(row,now,trend=None):
     forecast=''
     if best:
         forecast='<div class="radar-hero">'+tile('Historisk median vid periodslut',best['close_text'],tone(best['close_text']))+f'<div class="radar-small">{esc(best["label"])} · {esc(best["n"])} jämförelser · ej validerad</div></div>'
-    else:forecast='<div class="radar-small">'+esc(history['status'] if not history['rows'] else 'Ingen tydligt stödd huvudhorisont')+'</div>'
+    else:forecast='<div class="radar-small">'+esc(history['status'])+'</div>'
+    if history.get('retrospective'):forecast+='<div class="radar-small">Historisk referens beräknad i efterhand · inte ursprunglig prognos.</div>'
     for h in history['rows']:
         forecast+=line(h['label'],h['close_text'])
         forecast+=f'<div class="radar-small">{esc(h["status"])} · n={esc(h["n"])} · {esc(h["direction_text"])} slutade i signalriktning · ≥2 %: {esc(h["hit2_text"])} · intervall {esc(h["interval"])}<br>{esc(h["method"])} · {esc(h["basis"])}</div>'

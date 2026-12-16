@@ -70,3 +70,22 @@ class Intraday120Tests(unittest.TestCase):
         self.assertNotIn('120',short['close_returns'])
         self.assertEqual(long['close_returns']['120'],3)
         self.assertEqual(long['favorable_pct'],short['favorable_pct'])
+
+class LegacyReferenceTests(unittest.TestCase):
+    def test_broad_reference_no_main_target(self):
+        b,a=fixture(n=15)
+        for e in a.values():e['kind']='Produktlansering'
+        i=item();i['forecast_backfill_v55']=forecast(i,NOW,(b,a),reference_only=True)
+        v=view(i,NOW)
+        self.assertEqual(v['rows'][0]['scope'],'broad_reference')
+        self.assertIsNone(v['best'])
+        self.assertIn('bred historisk',v['status'])
+    def test_risk_reference_does_not_override_hold(self):
+        i=item();i['risk_v49']={'forecast_hold':True}
+        self.assertFalse(forecast(i,NOW,fixture())['horizons'])
+        i['forecast_backfill_v55']=forecast(i,NOW,fixture(),reference_only=True)
+        v=view(i,NOW)
+        self.assertTrue(v['rows'])
+        self.assertIsNone(v['best'])
+        self.assertIn('hög risk',v['status'])
+        self.assertIn('Avstår prognos',format_alert(i))

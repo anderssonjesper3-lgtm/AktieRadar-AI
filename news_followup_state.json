@@ -1,310 +1,4 @@
 {
-  "NEWS:a22dea667a4552c5d2ea4b8e": {
-    "first_seen": "2026-12-09T14:57:34.632393+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Alzinova",
-      "title": "Alzinova: Heads of Terms signed with Fujirebio",
-      "description": "",
-      "url": "https://mfn.se/a/redeye/alzinova-heads-of-terms-signed-with-fujirebio",
-      "published": "2026-12-09 14:55:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:a22dea667a4552c5d2ea4b8e",
-      "detected_at": "2026-12-10T06:56:40.465027+00:00",
-      "variants": [
-        {
-          "id": "NEWS:a22dea667a4552c5d2ea4b8e",
-          "title": "Alzinova: Heads of Terms signed with Fujirebio",
-          "url": "https://mfn.se/a/redeye/alzinova-heads-of-terms-signed-with-fujirebio",
-          "published": "2026-12-09 14:55:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:712eced96cf270376bcd70ff6f141b6d",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Analyskommentar från tredje part, inte ett nytt bolagsbesked.",
-      "risk": "Underliggande analys kan vara uppdragsfinansierad eller avse redan känd information.",
-      "article_status": "ok",
-      "article_text": "Alzinova: Heads of Terms signed with Fujirebio 2026-12-09 15:55:00 Redeye’s analyst just published a Research Note on Alzinova. Click here to read the article Make sure to add Alzinova to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Alzinova: Heads of Terms signed with Fujirebio Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Extern analysnotis. Ingen ny bolagshändelse verifierad.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 707,
-      "company_profile": {
-        "totalRevenue": 180000,
-        "marketCap": 113307304,
-        "operatingMargins": -114.03889,
-        "totalCash": 744000,
-        "totalDebt": 800000,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Alzinova AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/ALZ.ST/",
-        "symbol": "ALZ.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.2",
-      "news_type": "Extern analys",
-      "news_score": 20,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Extern analysnotis. Ingen ny bolagshändelse verifierad."
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "base_news_score": 20,
-      "catalyst_bonus": 0,
-      "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-09T16:15:00+01:00",
-        "age_minutes": 2.6,
-        "close": 0.35600000619888306,
-        "interval_minutes": 15,
-        "change_pct": -3.78,
-        "relative_volume": 0.0,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T15:22:33.160266+00:00",
-        "target_at": "2026-12-09T15:17:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-09T16:30:00+01:00",
-        "age_minutes": 2.6,
-        "close": 0.35499998927116394,
-        "interval_minutes": 5,
-        "change_pct": -2.07,
-        "relative_volume": 0.0,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T15:37:22.167366+00:00",
-        "target_at": "2026-12-09T15:32:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-09T16:45:00+01:00",
-        "age_minutes": 2.6,
-        "close": 0.3580000102519989,
-        "interval_minutes": 5,
-        "change_pct": -1.24,
-        "relative_volume": 0.03,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T15:52:25.959047+00:00",
-        "target_at": "2026-12-09T15:47:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-09T17:00:00+01:00",
-        "age_minutes": 2.6,
-        "close": 0.36000001430511475,
-        "interval_minutes": 5,
-        "change_pct": -0.69,
-        "relative_volume": 0.04,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T16:07:25.589484+00:00",
-        "target_at": "2026-12-09T16:02:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-09T17:15:00+01:00",
-        "age_minutes": 2.6,
-        "close": 0.35899999737739563,
-        "interval_minutes": 5,
-        "change_pct": -0.97,
-        "relative_volume": 0.04,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T16:22:13.443793+00:00",
-        "target_at": "2026-12-09T16:17:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
-  "NEWS:d1476f26273893ae6d2f273c": {
-    "first_seen": "2026-12-09T14:57:34.632393+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Xspray Pharma",
-      "title": "Xspray Pharma: Comments on the circulating Form 483",
-      "description": "",
-      "url": "https://mfn.se/a/redeye/xspray-pharma-comments-on-the-circulating-form-483",
-      "published": "2026-12-09 14:52:00+00:00",
-      "publication_precision": "exact",
-      "id": "NEWS:d1476f26273893ae6d2f273c",
-      "detected_at": "2026-12-10T06:56:40.475115+00:00",
-      "variants": [
-        {
-          "id": "NEWS:d1476f26273893ae6d2f273c",
-          "title": "Xspray Pharma: Comments on the circulating Form 483",
-          "url": "https://mfn.se/a/redeye/xspray-pharma-comments-on-the-circulating-form-483",
-          "published": "2026-12-09 14:52:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:dde161ade1d62efbecdce58aa7871f60",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Analyskommentar från tredje part, inte ett nytt bolagsbesked.",
-      "risk": "Underliggande analys kan vara uppdragsfinansierad eller avse redan känd information.",
-      "article_status": "ok",
-      "article_text": "Xspray Pharma: Comments on the circulating Form 483 2026-12-09 15:52:00 Redeye’s analyst just published a Research Note on Xspray Pharma. Click here to read the article Make sure to add Xspray Pharma to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companies About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Xspray Pharma: Comments on the circulating Form 483 Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Extern analysnotis. Ingen ny bolagshändelse verifierad.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 727,
-      "company_profile": {
-        "totalRevenue": 7188000,
-        "marketCap": 393097824,
-        "operatingMargins": -18.828459,
-        "totalCash": 88840000,
-        "totalDebt": 96337000,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Xspray Pharma AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/XSPRAY.ST/",
-        "symbol": "XSPRAY.ST"
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.2",
-      "news_type": "Extern analys",
-      "news_score": 20,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Extern analysnotis. Ingen ny bolagshändelse verifierad."
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "base_news_score": 20,
-      "catalyst_bonus": 0,
-      "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.2 – utan betald AI"
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-09T16:15:00+01:00",
-        "age_minutes": 2.6,
-        "close": 7.929999828338623,
-        "interval_minutes": 5,
-        "change_pct": 0.0,
-        "relative_volume": 1.35,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T15:22:33.160266+00:00",
-        "target_at": "2026-12-09T15:17:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-09T16:30:00+01:00",
-        "age_minutes": 2.6,
-        "close": 8.039999961853027,
-        "interval_minutes": 5,
-        "change_pct": 1.39,
-        "relative_volume": 0.02,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T15:37:22.167366+00:00",
-        "target_at": "2026-12-09T15:32:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-09T16:45:00+01:00",
-        "age_minutes": 2.6,
-        "close": 8.029999732971191,
-        "interval_minutes": 5,
-        "change_pct": 1.26,
-        "relative_volume": 1.18,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T15:52:25.959047+00:00",
-        "target_at": "2026-12-09T15:47:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-09T17:00:00+01:00",
-        "age_minutes": 2.6,
-        "close": 8.020000457763672,
-        "interval_minutes": 5,
-        "change_pct": 1.13,
-        "relative_volume": 13.12,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T16:07:25.589484+00:00",
-        "target_at": "2026-12-09T16:02:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-09T17:15:00+01:00",
-        "age_minutes": 2.6,
-        "close": 7.989999771118164,
-        "interval_minutes": 5,
-        "change_pct": 0.76,
-        "relative_volume": 0.3,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-09T16:22:13.443793+00:00",
-        "target_at": "2026-12-09T16:17:34.632393+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    }
-  },
   "NEWS:d0b8577f55ec247e3aaf8f7b": {
     "first_seen": "2026-12-09T15:32:26.218390+00:00",
     "item": {
@@ -65564,7 +65258,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 17.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:47:32.337123+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65754,14 +65448,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T15:52:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:07:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65784,7 +65478,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:37:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -65792,7 +65486,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:52:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66008,14 +65702,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T15:52:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:07:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66053,7 +65747,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:52:32.223389+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66330,7 +66024,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 27.4,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:57:24.938097+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66543,7 +66237,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.3,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:37:19.024024+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66551,7 +66245,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 37.3,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:52:19.024024+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66559,7 +66253,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 52.3,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:07:19.024024+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66567,7 +66261,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 67.3,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:22:19.024024+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -66774,35 +66468,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:47:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:02:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:17:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:32:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:47:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67011,35 +66705,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T16:47:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:02:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:17:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:32:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-15T17:47:21.754885+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67273,7 +66967,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67281,7 +66975,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -67289,7 +66983,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68188,7 +67882,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68196,7 +67890,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68204,7 +67898,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -68212,7 +67906,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 65.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -69364,7 +69058,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -69372,7 +69066,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -69414,7 +69108,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-16T14:56:51.400540+00:00",
+      "detected_at": "2026-12-16T15:02:02.675405+00:00",
       "variants": [
         {
           "id": "TED:dd2555a2ab84fc2d5dde631e",
@@ -69442,7 +69136,7 @@
       "article_chars": 307,
       "company_profile": {
         "totalRevenue": 19118999552,
-        "marketCap": 20370026496,
+        "marketCap": 20411457536,
         "operatingMargins": 0.10557,
         "totalCash": 1108000000,
         "totalDebt": 16833999872,
@@ -69671,7 +69365,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-16T14:56:51.400542+00:00",
+      "detected_at": "2026-12-16T15:02:02.675407+00:00",
       "variants": [
         {
           "id": "TED:998df87d239a39e57733f52f",
@@ -69820,35 +69514,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -69890,7 +69584,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-16T14:56:51.400543+00:00",
+      "detected_at": "2026-12-16T15:02:02.675409+00:00",
       "variants": [
         {
           "id": "TED:9ce82783efef16708780e21a",
@@ -69918,7 +69612,7 @@
       "article_chars": 286,
       "company_profile": {
         "totalRevenue": 4930899968,
-        "marketCap": 3288321792,
+        "marketCap": 3274620416,
         "operatingMargins": 0.07106,
         "totalCash": 65200000,
         "totalDebt": 1206599936,
@@ -70051,7 +69745,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70142,7 +69836,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-16T14:56:51.400545+00:00",
+      "detected_at": "2026-12-16T15:02:02.675410+00:00",
       "variants": [
         {
           "id": "TED:edbde74ec16cb1353d3d13e6",
@@ -70309,7 +70003,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70317,7 +70011,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70325,7 +70019,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70333,7 +70027,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 65.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70375,7 +70069,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-16T14:56:51.400547+00:00",
+      "detected_at": "2026-12-16T15:02:02.675412+00:00",
       "variants": [
         {
           "id": "TED:bb13a3afef4ab149476eb6e9",
@@ -70405,7 +70099,7 @@
       "article_chars": 276,
       "company_profile": {
         "totalRevenue": 12542729216,
-        "marketCap": 862635072,
+        "marketCap": 867821248,
         "operatingMargins": 0.00679,
         "totalCash": 29351000,
         "totalDebt": 196404000,
@@ -70532,7 +70226,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70555,7 +70249,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "detection",
         "reconstructed": true
@@ -70614,7 +70308,7 @@
         "result-framework-maximum-value-notice": null,
         "result-framework-maximum-value-cur-notice": null
       },
-      "detected_at": "2026-12-16T14:56:51.400548+00:00",
+      "detected_at": "2026-12-16T15:02:02.675414+00:00",
       "variants": [
         {
           "id": "TED:a7b3d9b401b2d53852944dc2",
@@ -70642,7 +70336,7 @@
       "article_chars": 640,
       "company_profile": {
         "totalRevenue": 21006000128,
-        "marketCap": 2030796416,
+        "marketCap": 2033511296,
         "operatingMargins": 0.01271,
         "totalCash": 1023000000,
         "totalDebt": 3022000128,
@@ -71693,7 +71387,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -71909,35 +71603,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72157,35 +71851,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72426,7 +72120,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72466,7 +72160,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72713,35 +72407,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -72982,35 +72676,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -75897,7 +75591,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 20.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -75905,7 +75599,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 35.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -75913,7 +75607,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 50.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -75921,7 +75615,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 65.0,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -76574,14 +76268,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:37:27.301519+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T08:52:27.301519+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -76900,7 +76594,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:07:27.301519+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -76908,7 +76602,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 37.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:22:27.301519+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -76916,7 +76610,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 52.5,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:37:27.301519+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -76947,7 +76641,7 @@
       "published": "2026-12-16 09:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c0ec140c5433a158feef1ef9",
-      "detected_at": "2026-12-16T14:56:37.281545+00:00",
+      "detected_at": "2026-12-16T15:01:44.785839+00:00",
       "variants": [
         {
           "id": "NEWS:c0ec140c5433a158feef1ef9",
@@ -77517,7 +77211,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.2,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T09:57:09.318984+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -79638,7 +79332,7 @@
       "published": "2026-12-16 10:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:a9b9662c06fc8ad2401ffbff",
-      "detected_at": "2026-12-16T14:56:37.921954+00:00",
+      "detected_at": "2026-12-16T15:01:44.703638+00:00",
       "variants": [
         {
           "id": "NEWS:a9b9662c06fc8ad2401ffbff",
@@ -79665,7 +79359,7 @@
       "article_chars": 2391,
       "company_profile": {
         "totalRevenue": 5938000,
-        "marketCap": 71073208,
+        "marketCap": 70797192,
         "operatingMargins": -5.1975403,
         "totalCash": 24304000,
         "totalDebt": 0,
@@ -79910,7 +79604,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.2,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:07:12.902924+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -79957,7 +79651,7 @@
       "published": "2026-12-16 10:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:35aefb994113a9daed4e296e",
-      "detected_at": "2026-12-16T14:56:37.907865+00:00",
+      "detected_at": "2026-12-16T15:01:44.687170+00:00",
       "variants": [
         {
           "id": "NEWS:35aefb994113a9daed4e296e",
@@ -79984,7 +79678,7 @@
       "article_chars": 2422,
       "company_profile": {
         "totalRevenue": 261240000,
-        "marketCap": 1813702016,
+        "marketCap": 1809776256,
         "operatingMargins": 0.56328,
         "totalCash": 44033000,
         "totalDebt": 710000,
@@ -80274,7 +79968,7 @@
       "published": "2026-12-16 10:55:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:ae15b0e009cbb6529ea2d089",
-      "detected_at": "2026-12-16T14:56:37.914754+00:00",
+      "detected_at": "2026-12-16T15:01:44.695068+00:00",
       "variants": [
         {
           "id": "NEWS:ae15b0e009cbb6529ea2d089",
@@ -80301,7 +79995,7 @@
       "article_chars": 2408,
       "company_profile": {
         "totalRevenue": 261240000,
-        "marketCap": 1813702016,
+        "marketCap": 1809776256,
         "operatingMargins": 0.56328,
         "totalCash": 44033000,
         "totalDebt": 710000,
@@ -80591,7 +80285,7 @@
       "published": "2026-12-16 11:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b5fe89fc21edb90888010d5a",
-      "detected_at": "2026-12-16T14:56:37.137472+00:00",
+      "detected_at": "2026-12-16T15:01:43.974692+00:00",
       "variants": [
         {
           "id": "NEWS:b5fe89fc21edb90888010d5a",
@@ -80792,28 +80486,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:22:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:37:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:52:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:07:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -80877,7 +80571,7 @@
       "published": "2026-12-16 11:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3f6968ff98c8d1cdafc07885",
-      "detected_at": "2026-12-16T14:56:37.887900+00:00",
+      "detected_at": "2026-12-16T15:01:44.664586+00:00",
       "variants": [
         {
           "id": "NEWS:3f6968ff98c8d1cdafc07885",
@@ -81075,14 +80769,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:22:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:37:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -81180,7 +80874,7 @@
       "published": "2026-12-16 11:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:81cc3949002ee88114d200cc",
-      "detected_at": "2026-12-16T14:56:37.896008+00:00",
+      "detected_at": "2026-12-16T15:01:44.673673+00:00",
       "variants": [
         {
           "id": "NEWS:81cc3949002ee88114d200cc",
@@ -81378,14 +81072,14 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:22:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:37:14.726386+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -81483,7 +81177,7 @@
       "published": "2026-12-16 11:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5d7e52656f46ac0ae3212954",
-      "detected_at": "2026-12-16T14:56:37.817579+00:00",
+      "detected_at": "2026-12-16T15:01:44.571500+00:00",
       "variants": [
         {
           "id": "NEWS:5d7e52656f46ac0ae3212954",
@@ -81693,28 +81387,28 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T11:52:12.095223+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:07:12.095223+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:22:12.095223+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:37:12.095223+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -81778,7 +81472,7 @@
       "published": "2026-12-16 12:01:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c612445fce8eb6741025b949",
-      "detected_at": "2026-12-16T14:56:37.536924+00:00",
+      "detected_at": "2026-12-16T15:01:43.802948+00:00",
       "variants": [
         {
           "id": "NEWS:c612445fce8eb6741025b949",
@@ -82125,7 +81819,7 @@
       "published": "2026-12-16 12:01:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:216a00f6f1a5abec105b6247",
-      "detected_at": "2026-12-16T14:56:37.549257+00:00",
+      "detected_at": "2026-12-16T15:01:43.816970+00:00",
       "variants": [
         {
           "id": "NEWS:216a00f6f1a5abec105b6247",
@@ -82154,7 +81848,7 @@
       "article_chars": 4860,
       "company_profile": {
         "totalRevenue": -735000,
-        "marketCap": 110113912,
+        "marketCap": 110807552,
         "operatingMargins": 40.58231,
         "totalCash": 29937000,
         "totalDebt": 0,
@@ -82521,7 +82215,7 @@
       "published": "2026-12-16 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f8acbbe093590a0540a42719",
-      "detected_at": "2026-12-16T14:56:37.784623+00:00",
+      "detected_at": "2026-12-16T15:01:44.521618+00:00",
       "variants": [
         {
           "id": "NEWS:f8acbbe093590a0540a42719",
@@ -82553,7 +82247,7 @@
       "article_chars": 2164,
       "company_profile": {
         "totalRevenue": 5182000128,
-        "marketCap": 9680345088,
+        "marketCap": 9672747008,
         "operatingMargins": 0.105170004,
         "totalCash": 574000000,
         "totalDebt": 4310000128,
@@ -82878,7 +82572,7 @@
       "published": "2026-12-16 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:3d71efc27519d8ab0484ad5d",
-      "detected_at": "2026-12-16T14:56:37.791545+00:00",
+      "detected_at": "2026-12-16T15:01:44.529941+00:00",
       "variants": [
         {
           "id": "NEWS:3d71efc27519d8ab0484ad5d",
@@ -82908,7 +82602,7 @@
       "article_chars": 2108,
       "company_profile": {
         "totalRevenue": 5182000128,
-        "marketCap": 9680345088,
+        "marketCap": 9672747008,
         "operatingMargins": 0.105170004,
         "totalCash": 574000000,
         "totalDebt": 4310000128,
@@ -83231,7 +82925,7 @@
       "published": "2026-12-16 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:86408e6b04840c0a0083233f",
-      "detected_at": "2026-12-16T14:56:37.802310+00:00",
+      "detected_at": "2026-12-16T15:01:44.553971+00:00",
       "variants": [
         {
           "id": "NEWS:86408e6b04840c0a0083233f",
@@ -83483,7 +83177,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:52:23.955557+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -83610,7 +83304,7 @@
       "published": "2026-12-16 12:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:8d3b2c9b084ec9d1abb95b2f",
-      "detected_at": "2026-12-16T14:56:37.809916+00:00",
+      "detected_at": "2026-12-16T15:01:44.562659+00:00",
       "variants": [
         {
           "id": "NEWS:8d3b2c9b084ec9d1abb95b2f",
@@ -83861,7 +83555,7 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 22.4,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T12:52:23.955557+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -83988,7 +83682,7 @@
       "published": "2026-12-16 12:01:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dd07414f4c0b50e2c33f9694",
-      "detected_at": "2026-12-16T14:56:37.108628+00:00",
+      "detected_at": "2026-12-16T15:01:43.918202+00:00",
       "variants": [
         {
           "id": "NEWS:dd07414f4c0b50e2c33f9694",
@@ -84333,7 +84027,7 @@
       "published": "2026-12-16 12:01:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:73d607fd5f33847695bc4744",
-      "detected_at": "2026-12-16T14:56:37.120907+00:00",
+      "detected_at": "2026-12-16T15:01:43.948212+00:00",
       "variants": [
         {
           "id": "NEWS:73d607fd5f33847695bc4744",
@@ -84362,7 +84056,7 @@
       "article_chars": 5001,
       "company_profile": {
         "totalRevenue": -735000,
-        "marketCap": 110113912,
+        "marketCap": 110807552,
         "operatingMargins": 40.58231,
         "totalCash": 29937000,
         "totalDebt": 0,
@@ -84729,7 +84423,7 @@
       "published": "2026-12-16 12:52:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b0c9d46ac3ffcd322c1d0268",
-      "detected_at": "2026-12-16T14:56:37.772281+00:00",
+      "detected_at": "2026-12-16T15:01:44.507462+00:00",
       "variants": [
         {
           "id": "NEWS:b0c9d46ac3ffcd322c1d0268",
@@ -85125,7 +84819,7 @@
       "published": "2026-12-16 12:52:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:795d4a2a2afc22ded0d2dfd3",
-      "detected_at": "2026-12-16T14:56:37.779308+00:00",
+      "detected_at": "2026-12-16T15:01:44.515533+00:00",
       "variants": [
         {
           "id": "NEWS:795d4a2a2afc22ded0d2dfd3",
@@ -85513,7 +85207,7 @@
       "published": "2026-12-16 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:641c213694cad9c012660527",
-      "detected_at": "2026-12-16T14:56:37.081817+00:00",
+      "detected_at": "2026-12-16T15:01:43.887138+00:00",
       "variants": [
         {
           "id": "NEWS:641c213694cad9c012660527",
@@ -85772,7 +85466,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.6,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:07:33.982183+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -85780,7 +85474,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.6,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:22:33.982183+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -85868,7 +85562,7 @@
       "published": "2026-12-16 13:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:d2f9e3202370d00c1befe9af",
-      "detected_at": "2026-12-16T14:56:37.496792+00:00",
+      "detected_at": "2026-12-16T15:01:43.757104+00:00",
       "variants": [
         {
           "id": "NEWS:d2f9e3202370d00c1befe9af",
@@ -86133,7 +85827,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 22.6,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:07:33.982183+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -86141,7 +85835,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 37.6,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:22:33.982183+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -86229,7 +85923,7 @@
       "published": "2026-12-16 13:17:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:23ce50473139cdefae70e8dc",
-      "detected_at": "2026-12-16T14:56:37.721975+00:00",
+      "detected_at": "2026-12-16T15:01:44.448924+00:00",
       "variants": [
         {
           "id": "NEWS:23ce50473139cdefae70e8dc",
@@ -86587,7 +86281,7 @@
       "published": "2026-12-16 13:17:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:5f4f3785f388c19dc939c929",
-      "detected_at": "2026-12-16T14:56:37.729588+00:00",
+      "detected_at": "2026-12-16T15:01:44.457768+00:00",
       "variants": [
         {
           "id": "NEWS:5f4f3785f388c19dc939c929",
@@ -86938,7 +86632,7 @@
       "published": "2026-12-16 13:15:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:da1fbb8774815d52f357bf41",
-      "detected_at": "2026-12-16T14:56:37.743728+00:00",
+      "detected_at": "2026-12-16T15:01:44.474312+00:00",
       "variants": [
         {
           "id": "NEWS:da1fbb8774815d52f357bf41",
@@ -86965,7 +86659,7 @@
       "article_chars": 1563,
       "company_profile": {
         "totalRevenue": 962574976,
-        "marketCap": 1634090624,
+        "marketCap": 1613916672,
         "operatingMargins": 0.100360006,
         "totalCash": 53991000,
         "totalDebt": 463273984,
@@ -87127,7 +86821,7 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T13:42:17.186008+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -87169,7 +86863,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 27.3,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:27:17.186008+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -87177,7 +86871,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 42.3,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:42:17.186008+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -87254,7 +86948,7 @@
       "published": "2026-12-16 13:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:1b0bf1167c299cc580dd22ed",
-      "detected_at": "2026-12-16T14:56:37.702609+00:00",
+      "detected_at": "2026-12-16T15:01:44.427239+00:00",
       "variants": [
         {
           "id": "NEWS:1b0bf1167c299cc580dd22ed",
@@ -87455,10 +87149,10 @@
       "forecast_v50": {
         "version": "5.0",
         "phase": "update",
-        "at": "2026-12-16T14:52:33.327580+00:00",
+        "at": "2026-12-16T15:02:55.698954+00:00",
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60,
-        "quote_asof": "2026-12-16T15:45:00+01:00"
+        "quote_asof": "2026-12-16T16:00:00+01:00"
       },
       "first_detected_at": "2026-12-16T13:41:41.715324+00:00"
     },
@@ -87528,6 +87222,23 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-16T14:52:26.421028+00:00",
         "target_at": "2026-12-16T14:47:30.959987+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-16T16:00:00+01:00",
+        "age_minutes": 2.5,
+        "baseline_close": 0.02979999966919422,
+        "opening_price": null,
+        "close": 0.02979999966919422,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.0,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
+        "target_at": "2026-12-16T15:02:30.959987+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -87606,10 +87317,10 @@
     "forecast_update_v50": {
       "version": "5.0",
       "phase": "update",
-      "at": "2026-12-16T14:52:33.327580+00:00",
+      "at": "2026-12-16T15:02:55.698954+00:00",
       "status": "Otillräckligt historiskt underlag",
       "horizon_minutes": 60,
-      "quote_asof": "2026-12-16T15:45:00+01:00"
+      "quote_asof": "2026-12-16T16:00:00+01:00"
     }
   },
   "NEWS:e45578346b08bed339d6672c": {
@@ -87624,7 +87335,7 @@
       "published": "2026-12-16 13:40:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e45578346b08bed339d6672c",
-      "detected_at": "2026-12-16T14:56:37.709913+00:00",
+      "detected_at": "2026-12-16T15:01:44.435538+00:00",
       "variants": [
         {
           "id": "NEWS:e45578346b08bed339d6672c",
@@ -87825,10 +87536,10 @@
       "forecast_v50": {
         "version": "5.0",
         "phase": "update",
-        "at": "2026-12-16T14:52:33.327649+00:00",
+        "at": "2026-12-16T15:02:55.699052+00:00",
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60,
-        "quote_asof": "2026-12-16T15:45:00+01:00"
+        "quote_asof": "2026-12-16T16:00:00+01:00"
       },
       "first_detected_at": "2026-12-16T13:41:41.722094+00:00"
     },
@@ -87898,6 +87609,23 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-16T14:52:26.421028+00:00",
         "target_at": "2026-12-16T14:47:30.959987+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "80": {
+        "status": "OK",
+        "bar_end": "2026-12-16T16:00:00+01:00",
+        "age_minutes": 2.5,
+        "baseline_close": 0.02979999966919422,
+        "opening_price": null,
+        "close": 0.02979999966919422,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.0,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
+        "target_at": "2026-12-16T15:02:30.959987+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -87976,10 +87704,10 @@
     "forecast_update_v50": {
       "version": "5.0",
       "phase": "update",
-      "at": "2026-12-16T14:52:33.327649+00:00",
+      "at": "2026-12-16T15:02:55.699052+00:00",
       "status": "Otillräckligt historiskt underlag",
       "horizon_minutes": 60,
-      "quote_asof": "2026-12-16T15:45:00+01:00"
+      "quote_asof": "2026-12-16T16:00:00+01:00"
     }
   },
   "NEWS:e1fc929595615e90c60288a9": {
@@ -87994,7 +87722,7 @@
       "published": "2026-12-16 13:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:e1fc929595615e90c60288a9",
-      "detected_at": "2026-12-16T14:56:37.691065+00:00",
+      "detected_at": "2026-12-16T15:01:44.413849+00:00",
       "variants": [
         {
           "id": "NEWS:e1fc929595615e90c60288a9",
@@ -88364,7 +88092,7 @@
       "published": "2026-12-16 13:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:c61514bf805d6562ffac5467",
-      "detected_at": "2026-12-16T14:56:37.488330+00:00",
+      "detected_at": "2026-12-16T15:01:43.747247+00:00",
       "variants": [
         {
           "id": "NEWS:c61514bf805d6562ffac5467",
@@ -88593,8 +88321,16 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 27.7,
-        "checked_at": "2026-12-16T14:57:21.805625+00:00",
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
         "target_at": "2026-12-16T14:42:41.251859+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 42.7,
+        "checked_at": "2026-12-16T15:02:47.240353+00:00",
+        "target_at": "2026-12-16T14:57:41.251859+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -88676,7 +88412,7 @@
       "published": "2026-12-16 14:00:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:dc6383c4ff707091f67f9cd2",
-      "detected_at": "2026-12-16T14:56:37.642480+00:00",
+      "detected_at": "2026-12-16T15:01:44.383111+00:00",
       "variants": [
         {
           "id": "NEWS:dc6383c4ff707091f67f9cd2",
@@ -88706,7 +88442,7 @@
       "article_chars": 2833,
       "company_profile": {
         "totalRevenue": 172640992,
-        "marketCap": 60697648,
+        "marketCap": 64624736,
         "operatingMargins": -0.22900999,
         "totalCash": 45002000,
         "totalDebt": 522844000,
@@ -89030,7 +88766,7 @@
       "published": "2026-12-16 14:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:b20652df2f6cda0bd8387430",
-      "detected_at": "2026-12-16T14:56:37.441284+00:00",
+      "detected_at": "2026-12-16T15:01:43.689428+00:00",
       "variants": [
         {
           "id": "NEWS:b20652df2f6cda0bd8387430",
@@ -89061,7 +88797,7 @@
       "article_chars": 2583,
       "company_profile": {
         "totalRevenue": 1191000064,
-        "marketCap": 10889710592,
+        "marketCap": 10917922816,
         "operatingMargins": 0.86061996,
         "totalCash": 6000000,
         "totalDebt": 10412999680,
@@ -89315,7 +89051,7 @@
       "published": "2026-12-16 14:30:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:f3f796e835b467f8022d76e9",
-      "detected_at": "2026-12-16T14:56:37.068228+00:00",
+      "detected_at": "2026-12-16T15:01:43.871869+00:00",
       "variants": [
         {
           "id": "NEWS:f3f796e835b467f8022d76e9",
@@ -89344,7 +89080,7 @@
       "article_chars": 2238,
       "company_profile": {
         "totalRevenue": 1191000064,
-        "marketCap": 10889710592,
+        "marketCap": 10917922816,
         "operatingMargins": 0.86061996,
         "totalCash": 6000000,
         "totalDebt": 10412999680,
@@ -89616,7 +89352,7 @@
       "published": "2026-12-16 14:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:391f68dd457b5aab0e7a2cec",
-      "detected_at": "2026-12-16T14:56:37.409412+00:00",
+      "detected_at": "2026-12-16T15:01:43.651617+00:00",
       "variants": [
         {
           "id": "NEWS:391f68dd457b5aab0e7a2cec",
@@ -90059,7 +89795,7 @@
       "published": "2026-12-16 14:45:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:af7aeaf49814ba92e1e1ad93",
-      "detected_at": "2026-12-16T14:56:37.049071+00:00",
+      "detected_at": "2026-12-16T15:01:43.851437+00:00",
       "variants": [
         {
           "id": "NEWS:af7aeaf49814ba92e1e1ad93",
@@ -90332,7 +90068,7 @@
       "published": "2026-12-16 14:50:00+00:00",
       "publication_precision": "exact",
       "id": "NEWS:53be7777aaf57e310c1f3dd4",
-      "detected_at": "2026-12-16T14:56:37.583773+00:00",
+      "detected_at": "2026-12-16T15:01:44.315077+00:00",
       "variants": [
         {
           "id": "NEWS:53be7777aaf57e310c1f3dd4",
@@ -90359,7 +90095,7 @@
       "article_chars": 4299,
       "company_profile": {
         "totalRevenue": 5938000,
-        "marketCap": 71073208,
+        "marketCap": 70797192,
         "operatingMargins": -5.1975403,
         "totalCash": 24304000,
         "totalDebt": 0,
@@ -90591,6 +90327,1116 @@
         "horizon_minutes": 60
       },
       "at": "2026-12-16T14:52:26.257491+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:14c027c4746ac6f80e588398": {
+    "first_seen": "2026-12-16T15:02:47.049569+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Profoto",
+      "title": "Amanda Åström appointed CFO at Profoto",
+      "description": "",
+      "url": "https://mfn.se/a/profoto/amanda-astrom-appointed-cfo-at-profoto",
+      "published": "2026-12-16 15:00:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:14c027c4746ac6f80e588398",
+      "detected_at": "2026-12-16T15:01:44.274660+00:00",
+      "variants": [
+        {
+          "id": "NEWS:14c027c4746ac6f80e588398",
+          "title": "Amanda Åström appointed CFO at Profoto",
+          "url": "https://mfn.se/a/profoto/amanda-astrom-appointed-cfo-at-profoto",
+          "published": "2026-12-16 15:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:e6626fe26ab6263b5f4e297eabbb5490",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Ny ledningsperson; direkt ekonomisk effekt har inte fastställts.",
+      "risk": "Kontrollera skälet till förändringen.",
+      "article_status": "ok",
+      "article_text": "Amanda Åström appointed CFO at Profoto 2026-12-16 16:00:00 Profoto Holding AB (publ) has appointed Amanda Åström, currently Head of Investor Relations and Finance Business Partner, as new CFO. Amanda will take up the role after the publication of the year-end report for 2026 on February 11, 2027, and will continue as a member of Group Management. She succeeds Linus Marmstedt, who has decided on his own initiative to leave Profoto. Amanda Åström has worked at Profoto since 2018, including as Group Business Controller and acting CFO. She is currently Head of Investor Relations and Finance Business Partner and will retain responsibility for Investor Relations in her new role. Linus Marmstedt will remain CFO until Amanda takes up the role and will be responsible for the year-end report for 2026, to ensure a smooth transition. \"During her years at Profoto, Amanda has built a deep understanding of our business and has been a driving force in establishing the financial processes required before and after the IPO. I am very pleased that she is now stepping into the role of CFO, and I look forward to continuing our joint work in Group Management. I would also like to thank Linus for his contributions during a period of significant change for Profoto, and for helping to ensure a good handover. I respect his decision and wish him all the best for the future,\" says Anders Hedebark, CEO of Profoto. Contact Anders Hedebark President and CEO Phone +46 70-655 63 64 E-mail anders.hedebark@profoto.com About Profoto Profoto was founded more than 50 years ago and has since then been a world leader in lighting equipment for professional photographers, driving innovation and awareness of how to create better images through light. We know that light is the indispensable source in all image creation – regardless of camera or situation. Creating great images is about mastering and shaping light. The end users are professional photographers and commercial customers, including major consumer brands and e-commerce companies. The company currently has sales in approximately 50 countries worldwide. Net sales in 2025 totaled SEK 617m, with an adjusted EBIT margin of 7 percent. Profoto has ~110 employees at its headquarters in Stockholm and in subsidiaries in the USA, Japan, China, and the Netherlands. For more information about Profoto, please visit https://investors.profoto.com Attachments Amanda Åström appointed CFO at Profoto Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Amanda Åström appointed CFO at Profoto",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2451,
+      "company_profile": {
+        "totalRevenue": 582000000,
+        "marketCap": 258400000,
+        "operatingMargins": -0.17525999,
+        "totalCash": 61000000,
+        "totalDebt": 212000000,
+        "industry": "Leisure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Profoto Holding AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PRFO.ST/",
+        "symbol": "PRFO.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-16",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.536140441894531,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.319199562072754,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.534440040588379,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0462000370025635,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.514240026473999,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Net sales in 2025 totaled SEK 617m, with an adjusted EBIT margin of 7 percent."
+      ],
+      "contract_evidence": [
+        "Amanda will take up the role after the publication of the year-end report for 2026 on February 11, 2027, and will continue as a member of Group Management.",
+        "Linus Marmstedt will remain CFO until Amanda takes up the role and will be responsible for the year-end report for 2026, to ensure a smooth transition.",
+        "\"During her years at Profoto, Amanda has built a deep understanding of our business and has been a driving force in establishing the financial processes required before and after the IPO.",
+        "Contact Anders Hedebark President and CEO Phone +46 70-655 63 64 E-mail anders.hedebark@profoto.com About Profoto Profoto was founded more than 50 years ago and has since then been a world leader in lighting equipment for professional photographers, driving innovation and awareness of how to create better images through light."
+      ],
+      "analysis_version": "4.3",
+      "economic_evidence": [
+        "Net sales in 2025 totaled SEK 617m, with an adjusted EBIT margin of 7 percent."
+      ],
+      "news_type": "Ledningsförändring",
+      "news_score": 30,
+      "confidence": "Hög",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [
+        "Amanda Åström appointed CFO at Profoto"
+      ],
+      "decision_missing": [],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {},
+      "base_news_score": 30,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 30,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 30,
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": 30,
+        "returns": {
+          "1": 4.89,
+          "5": 6.52,
+          "20": 37.2
+        },
+        "prior_count_30d": 0,
+        "prior_count_90d": 0,
+        "similar_events": [],
+        "notes": [],
+        "history_start": null,
+        "price_asof": "2026-12-15",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -0.17525999,
+            "totalCash": 61000000,
+            "totalDebt": 212000000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-15",
+            "sessions": 20,
+            "atr14_pct": 8.43,
+            "median_turnover_sek": 122602,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-15",
+            "volume_1d_ratio": 0.31,
+            "volume_5d_ratio": 0.66,
+            "return_1d": 4.89,
+            "return_5d": 6.52,
+            "normal_daily_abs_return": 1.87,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": 0
+      },
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Hög",
+        "flags": [
+          {
+            "code": "liquidity",
+            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
+            "severity": 2
+          },
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          },
+          {
+            "code": "volatility",
+            "label": "Hög volatilitet (ATR14 ≥8 %)",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": true,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.888334+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "first_detected_at": "2026-12-16T15:01:44.274660+00:00"
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Profoto",
+        "kind": "Ledningsförändring",
+        "direction": "Neutral",
+        "score": 30.0,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 8.412292509323047,
+        "turnover_log": 5.088497554863303,
+        "atr": 8.43,
+        "margin": -0.17525999,
+        "ret1": 4.89,
+        "ret5": 6.52,
+        "ret20": 37.2,
+        "volume1": 0.31,
+        "risk": 4,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "news_score": 30,
+      "direction": "Neutral",
+      "analysis_version": "5.0",
+      "news_type": "Ledningsförändring",
+      "confidence": "Hög",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": null,
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Hög",
+        "flags": [
+          {
+            "code": "liquidity",
+            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
+            "severity": 2
+          },
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          },
+          {
+            "code": "volatility",
+            "label": "Hög volatilitet (ATR14 ≥8 %)",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": true,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.888334+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "at": "2026-12-16T15:02:47.049569+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:713418401aeb2673d57379a2": {
+    "first_seen": "2026-12-16T15:02:47.049569+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Smart Eye",
+      "title": "Smart Eye Appoints Viktor Siewertz as Chief Financial Officer",
+      "description": "",
+      "url": "https://mfn.se/a/smart-eye/smart-eye-appoints-viktor-siewertz-as-chief-financial-officer",
+      "published": "2026-12-16 15:00:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:713418401aeb2673d57379a2",
+      "detected_at": "2026-12-16T15:01:44.287423+00:00",
+      "variants": [
+        {
+          "id": "NEWS:713418401aeb2673d57379a2",
+          "title": "Smart Eye Appoints Viktor Siewertz as Chief Financial Officer",
+          "url": "https://mfn.se/a/smart-eye/smart-eye-appoints-viktor-siewertz-as-chief-financial-officer",
+          "published": "2026-12-16 15:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:088d6d9db2270180d4396e5966ee9a3c",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Smart Eye Appoints Viktor Siewertz as Chief Financial Officer 2026-12-16 16:00:00 Viktor Siewertz brings more than 25 years of experience in finance, capital markets and corporate governance, including eight years as CFO of IRLAB Therapeutics. Gothenburg, Sweden – December 16, 2026 – Smart Eye AB (publ) today announced the appointment of Viktor Siewertz as Chief Financial Officer (CFO), effective no later than March 1, 2027. He will be a member of Smart Eye’s Executive Management Team. Viktor joins Smart Eye from PulPac, where he has served as CFO since September 2025. Before that, he was CFO of IRLAB Therapeutics from 2017 to 2025. At IRLAB, he led the company’s listings on Nasdaq First North Growth Market and Nasdaq Stockholm’s Main Market. His earlier career spans auditing, corporate finance and financial advisory, with experience in capital raising, mergers and acquisitions, and business development. “Viktor brings extensive experience of financial management and capital markets, including the responsibilities of a CFO in a company listed on Nasdaq Stockholm’s Main Market. That experience will be valuable as we prepare for the next stage of Smart Eye’s development as a listed company and build on our improving profitability. I am pleased to welcome him to the team,” says Martin Krantz, CEO and Founder of Smart Eye. “Smart Eye is at an exciting stage in its development. I look forward to contributing my experience of capital markets and financial management in listed companies, and to working with the team as the business continues to grow,” says Viktor Siewertz, incoming CFO of Smart Eye. Viktor succeeds Tural Bababejli, who has served as interim CFO since December 2026. For more information: Martin Krantz, CEO Smart Eye AB +46 70-329 26 98 martin.krantz@smarteye.se About Smart Eye Smart Eye is the leading provider of Human Insight AI, technology that understands, supports and predicts human behavior in complex environments. The company is on a mission to bridge the gap between humans and machines for a safe and sustainable future. Supported by Affectiva and iMotions – companies it acquired in 2021 – Smart Eye’s multimodal software and hardware solutions provide unparalleled insight into human behavior. In automotive, Smart Eye’s driver monitoring systems and interior sensing solutions improve road safety and the mobility experience. The company’s eye tracking technology and iMotions biosensor software platform are also used in behavioral research to enable advanced research in academic and commercial sectors. In media analytics, Affectiva’s Emotion AI provides the world’s largest brands and market researchers with a deeper understanding of how consumers engage with content, products, and services. Founded in 1999, Smart Eye is a global company headquartered in Sweden, with customers including NASA, Nissan, Boeing, Honeywell, Volvo, GM, BMW, Polestar, Geely, Harvard University, 28 percent of the Fortune Global 500 companies, and over 1,300 research organizations around the world. Visit www.smarteye.ai for more information. Visit our investor web for more financial information: https://smarteye.se/investors/ Smart Eye is listed on the Nasdaq First North Growth Market. The Company’s Certified Adviser is Bergs Securities AB. Image Attachments Viktor Siewertz Attachments Smart Eye Appoints Viktor Siewertz as Chief Financial Officer Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Supported by Affectiva and iMotions – companies it acquired in 2021 – Smart Eye’s multimodal software and hardware solutions provide unparalleled insight into human behavior."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Smart Eye Appoints Viktor Siewertz as Chief Financial Officer",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3403,
+      "company_profile": {
+        "totalRevenue": 524464992,
+        "marketCap": 1665947264,
+        "operatingMargins": -0.16188,
+        "totalCash": 63987000,
+        "totalDebt": 432336000,
+        "industry": "Software - Application",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Smart Eye AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SEYE.ST/",
+        "symbol": "SEYE.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-16",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.536140441894531,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.319199562072754,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.534440040588379,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0462000370025635,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.514240026473999,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "Smart Eye Appoints Viktor Siewertz as Chief Financial Officer 2026-12-16 16:00:00 Viktor Siewertz brings more than 25 years of experience in finance, capital markets and corporate governance, including eight years as CFO of IRLAB Therapeutics."
+      ],
+      "analysis_version": "4.3",
+      "economic_evidence": [],
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": -0.91,
+          "5": -4.76,
+          "20": -7.35
+        },
+        "prior_count_30d": 3,
+        "prior_count_90d": 3,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-08",
+        "price_asof": "2026-12-15",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -0.16188,
+            "totalCash": 63987000,
+            "totalDebt": 432336000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-15",
+            "sessions": 20,
+            "atr14_pct": 3.89,
+            "median_turnover_sek": 6169299,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-15",
+            "volume_1d_ratio": 0.4,
+            "volume_5d_ratio": 0.57,
+            "return_1d": -0.91,
+            "return_5d": -4.76,
+            "normal_daily_abs_return": 1.93,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": null
+      },
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.896615+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "first_detected_at": "2026-12-16T15:01:44.287423+00:00"
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Smart Eye",
+        "kind": "Ej klassificerad",
+        "direction": "Oklar",
+        "score": null,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 9.221661249581997,
+        "turnover_log": 6.790235819182754,
+        "atr": 3.89,
+        "margin": -0.16188,
+        "ret1": -0.91,
+        "ret5": -4.76,
+        "ret20": -7.35,
+        "volume1": 0.4,
+        "risk": 1,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "news_score": null,
+      "direction": "Oklar",
+      "analysis_version": "5.0",
+      "news_type": "Ej klassificerad",
+      "confidence": "Låg",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.896615+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "at": "2026-12-16T15:02:47.049569+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:191fd4c59329ac849c9aa903": {
+    "first_seen": "2026-12-16T15:02:47.049569+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Smart Eye",
+      "title": "Smart Eye utser Viktor Siewertz till CFO",
+      "description": "",
+      "url": "https://mfn.se/a/smart-eye/smart-eye-utser-viktor-siewertz-till-cfo",
+      "published": "2026-12-16 15:00:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:191fd4c59329ac849c9aa903",
+      "detected_at": "2026-12-16T15:01:44.295823+00:00",
+      "variants": [
+        {
+          "id": "NEWS:191fd4c59329ac849c9aa903",
+          "title": "Smart Eye utser Viktor Siewertz till CFO",
+          "url": "https://mfn.se/a/smart-eye/smart-eye-utser-viktor-siewertz-till-cfo",
+          "published": "2026-12-16 15:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:8e88411af5d200271fff130578194f1f",
+      "direction": "Neutral",
+      "importance": "Låg",
+      "economic_case": "Ny ledningsperson; direkt ekonomisk effekt har inte fastställts.",
+      "risk": "Kontrollera skälet till förändringen.",
+      "article_status": "ok",
+      "article_text": "Smart Eye utser Viktor Siewertz till CFO 2026-12-16 16:00:00 Viktor Siewertz har över 25 års erfarenhet av ekonomi, kapitalmarknad och bolagsstyrning, varav åtta år som CFO för IRLAB Therapeutics. Göteborg, Sverige – 16 december 2026 – Smart Eye AB (publ) meddelar idag att Viktor Siewertz har utsetts till Chief Financial Officer (CFO). Han tillträder senast den 1 mars 2027 och kommer att ingå i Smart Eyes koncernledning. Viktor kommer närmast från PulPac, där han har varit CFO sedan september 2025. Dessförinnan var han CFO för IRLAB Therapeutics mellan 2017 och 2025. På IRLAB ledde han bolagets notering på Nasdaq First North Growth Market och det efterföljande listbytet till Nasdaq Stockholms huvudlista. Han har tidigare arbetat med revision, corporate finance och finansiell rådgivning och har erfarenhet av kapitalanskaffning, företagsförvärv, fusioner och affärsutveckling. ”Viktor har gedigen erfarenhet av ekonomistyrning och kapitalmarknaden, bland annat från rollen som CFO i ett bolag noterat på Nasdaq Stockholms huvudlista. Den erfarenheten kommer att vara värdefull när vi förbereder oss för nästa steg i Smart Eyes utveckling som noterat bolag och fortsätter att stärka vår lönsamhet. Jag är glad över att kunna välkomna honom till teamet”, säger Martin Krantz, VD och grundare av Smart Eye. ”Smart Eye befinner sig i en spännande fas. Jag ser fram emot att bidra med min erfarenhet av kapitalmarknaden och ekonomistyrning i noterade bolag och att arbeta tillsammans med teamet när verksamheten fortsätter att växa”, säger Viktor Siewertz, tillträdande CFO för Smart Eye. Viktor efterträder Tural Bababejli, som har varit tillförordnad CFO sedan december 2026. För mer information: Martin Krantz, VD Smart Eye AB +46 70-329 26 98 martin.krantz@smarteye.se Om Smart Eye Smart Eye är den ledande leverantören av Human Insight AI – en teknik som förstår, stöder och förutspår mänskligt beteende i komplexa miljöer. Företaget har som mål att överbrygga avståndet mellan människor och maskiner för en säker och hållbar framtid. Med stöd av Affectiva och iMotions – företag som förvärvades 2021 – erbjuder Smart Eye multimodala mjukvaru- och hårdvarulösningar som ger oöverträffade insikter i mänskligt beteende. Inom fordonsindustrin förbättrar Smart Eyes Driver Monitoring-system och Interior Sensing-lösningar både trafiksäkerheten och upplevelsen i fordonet. Företagets eyetracking-teknik och iMotions mjukvaruplattform för biosensorer används även inom beteendeforskning för att möjliggöra avancerad forskning inom akademi och näringsliv. Inom Media Analytics ger Affectivas Emotion AI världens största varumärken och marknadsanalytiker en djupare förståelse för hur konsumenter interagerar med medieinnehåll, produkter och tjänster. Smart Eye grundades 1999 och är ett globalt företag med huvudkontor i Sverige. Bland kunderna finns NASA, Nissan, Boeing, Honeywell, Volvo, GM, BMW, Polestar, Geely, Harvard University, 28 procent av Fortune Global 500-företagen och mer än 1 300 forskningsorganisationer världen över. Besök www.smarteye.ai för mer information. Besök vår investerarweb för mer finansiell information: https://smarteye.se/investors/ Smart Eye är noterade på Nasdaq First North Growth Market. Bolagets Certified Adviser är Bergs Securities AB. Bifogade bilder Viktor Siewertz Bifogade filer Smart Eye utser Viktor Siewertz till CFO Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Smart Eye utser Viktor Siewertz till CFO",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 3377,
+      "company_profile": {
+        "totalRevenue": 524464992,
+        "marketCap": 1665947264,
+        "operatingMargins": -0.16188,
+        "totalCash": 63987000,
+        "totalDebt": 432336000,
+        "industry": "Software - Application",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Smart Eye AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/SEYE.ST/",
+        "symbol": "SEYE.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-16",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.536140441894531,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.319199562072754,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.534440040588379,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0462000370025635,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.514240026473999,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "Smart Eye utser Viktor Siewertz till CFO 2026-12-16 16:00:00 Viktor Siewertz har över 25 års erfarenhet av ekonomi, kapitalmarknad och bolagsstyrning, varav åtta år som CFO för IRLAB Therapeutics."
+      ],
+      "analysis_version": "4.3",
+      "economic_evidence": [],
+      "news_type": "Ledningsförändring",
+      "news_score": 30,
+      "confidence": "Hög",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [
+        "Smart Eye utser Viktor Siewertz till CFO"
+      ],
+      "decision_missing": [],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Begränsad identifierad betydelse",
+      "score_components": {},
+      "base_news_score": 30,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 30,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 30,
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": 30,
+        "returns": {
+          "1": -0.91,
+          "5": -4.76,
+          "20": -7.35
+        },
+        "prior_count_30d": 3,
+        "prior_count_90d": 3,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-12-08",
+        "price_asof": "2026-12-15",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -0.16188,
+            "totalCash": 63987000,
+            "totalDebt": 432336000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-15",
+            "sessions": 20,
+            "atr14_pct": 3.89,
+            "median_turnover_sek": 6169299,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-15",
+            "volume_1d_ratio": 0.4,
+            "volume_5d_ratio": 0.57,
+            "return_1d": -0.91,
+            "return_5d": -4.76,
+            "normal_daily_abs_return": 1.93,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": 0
+      },
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.901074+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "first_detected_at": "2026-12-16T15:01:44.295823+00:00"
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Smart Eye",
+        "kind": "Ledningsförändring",
+        "direction": "Neutral",
+        "score": 30.0,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 9.221661249581997,
+        "turnover_log": 6.790235819182754,
+        "atr": 3.89,
+        "margin": -0.16188,
+        "ret1": -0.91,
+        "ret5": -4.76,
+        "ret20": -7.35,
+        "volume1": 0.4,
+        "risk": 1,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "news_score": 30,
+      "direction": "Neutral",
+      "analysis_version": "5.0",
+      "news_type": "Ledningsförändring",
+      "confidence": "Hög",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": null,
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.901074+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "at": "2026-12-16T15:02:47.049569+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:738b76ba63e29072c926bd4b": {
+    "first_seen": "2026-12-16T15:02:47.049569+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "ORDER/AVTAL – GRANSKA",
+      "company": "Profoto",
+      "title": "Amanda Åström utses till CFO hos Profoto",
+      "description": "",
+      "url": "https://mfn.se/a/profoto/amanda-astrom-utses-till-cfo-hos-profoto",
+      "published": "2026-12-16 15:00:00+00:00",
+      "publication_precision": "exact",
+      "id": "NEWS:738b76ba63e29072c926bd4b",
+      "detected_at": "2026-12-16T15:01:44.300319+00:00",
+      "variants": [
+        {
+          "id": "NEWS:738b76ba63e29072c926bd4b",
+          "title": "Amanda Åström utses till CFO hos Profoto",
+          "url": "https://mfn.se/a/profoto/amanda-astrom-utses-till-cfo-hos-profoto",
+          "published": "2026-12-16 15:00:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:df3d0db544cd34c66d5c7c10a3c5ef3c",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Amanda Åström utses till CFO hos Profoto 2026-12-16 16:00:00 Profoto Holding AB (publ) har utsett Amanda Åström, i dag Head of Investor Relations och Finance Business Partner, till ny CFO. Amanda tillträder rollen efter publiceringen av bokslutskommunikén för 2026 den 11 februari 2027 och fortsätter som medlem i koncernledningen. Hon efterträder Linus Marmstedt, som på eget initiativ har valt att lämna Profoto. Amanda Åström har arbetat på Profoto sedan 2018, bland annat som Group Business Controller och tillförordnad CFO. Hon är i dag Head of Investor Relations och Finance Business Partner och behåller IR-ansvaret i sin nya roll. Linus Marmstedt kvarstår som CFO fram till dess att Amanda tillträder och ansvarar för bokslutskommunikén för 2026, för att säkerställa en smidig övergång. ”Amanda har under sina år på Profoto byggt upp en djup förståelse för vår verksamhet och varit drivande i att etablera de finansiella processer som krävdes inför och efter börsnoteringen. Jag är mycket glad över att hon nu tar steget in som CFO och ser fram emot att fortsätta vårt gemensamma arbete i koncernledningen. Jag vill samtidigt tacka Linus för hans insatser under en period av stora förändringar för Profoto, och för att han bidrar till en god överlämning. Jag respekterar hans beslut och önskar honom lycka till framöver”, säger Anders Hedebark, vd för Profoto. Kontakt Anders Hedebark Vd och koncernchef Telefon +46 70-655 63 64 E-post anders.hedebark@profoto.com Om Profoto Profoto grundades för mer än 50 år sedan och har sedan dess varit världsledande inom ljussättningsprodukter för professionella fotografer genom att driva innovation och medvetenhet kring hur man skapar bättre bilder genom ljus. Vi vet att ljus är den oumbärliga källan i allt bildskapande – oavsett kamera eller situation. Att skapa fantastiska bilder handlar om att bemästra och forma ljuset. Slutanvändarna är professionella fotografer och kommersiella kunder, bland annat stora konsumentinriktade varumärken och e-handelsföretag. Bolaget har idag försäljning i cirka 50 länder globalt. Nettoomsättningen 2025 uppgick till SEK 617m med en justerad EBIT- marginal på 7 procent. Profoto har ~110 anställda på huvudkontoret i Stockholm och i dotterbolag i USA, Japan, Kina och Nederländerna. För mer information om Profoto, besök gärna https://investors.profoto.com Bifogade filer Amanda Åström utses till CFO hos Profoto Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Amanda Åström utses till CFO hos Profoto",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2413,
+      "company_profile": {
+        "totalRevenue": 582000000,
+        "marketCap": 258400000,
+        "operatingMargins": -0.17525999,
+        "totalCash": 61000000,
+        "totalDebt": 212000000,
+        "industry": "Leisure",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Profoto Holding AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/PRFO.ST/",
+        "symbol": "PRFO.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-16",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.536140441894531,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.319199562072754,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.534440040588379,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0462000370025635,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.514240026473999,
+            "date": "2026-12-15",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Nettoomsättningen 2025 uppgick till SEK 617m med en justerad EBIT- marginal på 7 procent."
+      ],
+      "contract_evidence": [
+        "”Amanda har under sina år på Profoto byggt upp en djup förståelse för vår verksamhet och varit drivande i att etablera de finansiella processer som krävdes inför och efter börsnoteringen.",
+        "Kontakt Anders Hedebark Vd och koncernchef Telefon +46 70-655 63 64 E-post anders.hedebark@profoto.com Om Profoto Profoto grundades för mer än 50 år sedan och har sedan dess varit världsledande inom ljussättningsprodukter för professionella fotografer genom att driva innovation och medvetenhet kring hur man skapar bättre bilder genom ljus."
+      ],
+      "analysis_version": "4.3",
+      "economic_evidence": [
+        "Nettoomsättningen 2025 uppgick till SEK 617m med en justerad EBIT- marginal på 7 procent."
+      ],
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 4.89,
+          "5": 6.52,
+          "20": 37.2
+        },
+        "prior_count_30d": 0,
+        "prior_count_90d": 0,
+        "similar_events": [],
+        "notes": [],
+        "history_start": null,
+        "price_asof": "2026-12-15",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": -0.17525999,
+            "totalCash": 61000000,
+            "totalDebt": 212000000,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-15",
+            "sessions": 20,
+            "atr14_pct": 8.43,
+            "median_turnover_sek": 122602,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-15",
+            "volume_1d_ratio": 0.31,
+            "volume_5d_ratio": 0.66,
+            "return_1d": 4.89,
+            "return_5d": 6.52,
+            "normal_daily_abs_return": 1.87,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": null
+      },
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Hög",
+        "flags": [
+          {
+            "code": "liquidity",
+            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
+            "severity": 2
+          },
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          },
+          {
+            "code": "volatility",
+            "label": "Hög volatilitet (ATR14 ≥8 %)",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": true,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.905208+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "first_detected_at": "2026-12-16T15:01:44.300319+00:00"
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Profoto",
+        "kind": "Ej klassificerad",
+        "direction": "Oklar",
+        "score": null,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 8.412292509323047,
+        "turnover_log": 5.088497554863303,
+        "atr": 8.43,
+        "margin": -0.17525999,
+        "ret1": 4.89,
+        "ret5": 6.52,
+        "ret20": 37.2,
+        "volume1": 0.31,
+        "risk": 4,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "news_score": null,
+      "direction": "Oklar",
+      "analysis_version": "5.0",
+      "news_type": "Ej klassificerad",
+      "confidence": "Låg",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Hög",
+        "flags": [
+          {
+            "code": "liquidity",
+            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
+            "severity": 2
+          },
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
+          },
+          {
+            "code": "volatility",
+            "label": "Hög volatilitet (ATR14 ≥8 %)",
+            "severity": 1
+          }
+        ],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": true,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-16T15:02:46.905208+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "at": "2026-12-16T15:02:47.049569+00:00",
       "source": "first_scan"
     }
   }

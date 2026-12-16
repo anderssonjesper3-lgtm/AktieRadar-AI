@@ -36,7 +36,7 @@ def fetch_page(slug):
         raw=res.read(2_000_000).decode('utf-8',errors='replace')
     return extract_mfn_html(raw,url)
 
-def backfill(events,now,progress=None,fetch=fetch_page,article_fetch=read_article):
+def backfill(events,now,progress=None,fetch=fetch_page,article_fetch=read_article,lookback_days=90):
     progress=dict(progress or {})
     issuers=known_issuers(events)
     urls={e.get('url','').replace('://www.','://').removesuffix('.iframe') for e in events}
@@ -58,7 +58,7 @@ def backfill(events,now,progress=None,fetch=fetch_page,article_fetch=read_articl
             pub=stamp(r.get('date'))
             url=r.get('link','')
             u=urlparse(url);parts=u.path.strip('/').split('/')
-            if not pub or r.get('publication_precision')!='exact' or not timedelta(0)<now-pub<=timedelta(days=90):continue
+            if not pub or r.get('publication_precision')!='exact' or not timedelta(0)<now-pub<=timedelta(days=lookback_days):continue
             if u.hostname not in ('mfn.se','www.mfn.se') or len(parts)!=3 or parts[:2]!=['a',slug]:continue
             if url.replace('://www.','://').removesuffix('.iframe') in urls:continue
             key='HISTORY:'+hashlib.sha256(url.encode()).hexdigest()[:24]

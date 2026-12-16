@@ -70,6 +70,8 @@ def preserve_forecast(item,entry):
     """Rediscovering a news event is not a new initial forecast opportunity."""
     if item.get('engine_version')!='5.0':return
     from forecast_v50 import stamp as parse_stamp
+    saved54=entry.get('item',{}).get('forecast_v54')
+    if saved54:item['forecast_v54']=saved54
     old=entry.get('item',{}).get('forecast_v50') or {}
     candidates=[f for f in (old,entry.get('forecast_update_v50') or {}) if f.get('version')=='5.0' and parse_stamp(f.get('at'))]
     if candidates:

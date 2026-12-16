@@ -37,6 +37,13 @@ def forecast(item,now,obs=None,registry=None,report=None,approval=None):
         if not p or not all(number(p.get(k)) for k in ('mid','p_up2','p_down2','median_adverse','expected_close','low','high','n','effective_n')):continue
         if not (0<=p['p_up2']<=1 and 0<=p['p_down2']<=1 and 0<=p['low']<=p['mid']<=p['high'] and p['median_adverse']<=0 and p['n']>=30 and p['effective_n']>=12):continue
         row.update(status='Godkänd modell',prediction=p,model_id=bundle['model_id'],validation_n=bundle['validation']['n'])
+    if not reason and not obs:
+        from forecast_reference_v54 import reference
+        for h,_ in HORIZONS:
+            row=out['horizons'][h]
+            if not row.get('prediction'):
+                ref=reference(item,now,h)
+                if ref:row.update(reference=ref,cases=ref['n'])
     return out
 def rows(item,now,legacy=None):
     obj=item.get('forecast_v54') or {}
@@ -53,9 +60,16 @@ def rows(item,now,legacy=None):
         source='5.3'
         if h=='60m' and not p and legacy and not risk:
             p=legacy;fresh=True;source='5.0 reserv'
+        if not p and not risk:
+            ref=r.get('reference') if obj.get('direction')==direction else None
+            if not ref and not obj:
+                from forecast_reference_v54 import reference
+                ref=reference(item,now,h)
+            if ref:
+                p=ref;source='Historiskt riktmärke';fresh=False
         if p and all(number(p.get(k)) for k in ('mid','p_up2','p_down2','median_adverse','low','high','n')):
-            status='Aktuell' if fresh else 'Historisk – ej aktuell'
-            result.append(dict(horizon=h,label=label,status=status,source=source,potential=pct(sign*p['mid']),chance=f"{100*p['p_up2']:.0f} %",risk=f"{100*p['p_down2']:.0f} %",adverse=pct(sign*p['median_adverse']),close=pct(sign*p.get('expected_close')) if number(p.get('expected_close')) else '–',interval=pct(sign*(p['high'] if bear else p['low']))+' / '+pct(sign*(p['low'] if bear else p['high'])),n=p['n'],effective_n=p.get('effective_n'),validation_n=r.get('validation_n'),at=local_time(obj.get('at')) if source=='5.3' else local_time((item.get('forecast_v50') or {}).get('at')),basis='Nästa 5-minutersöppning' if h=='60m' else 'Nästa handelsdags öppning',phase=obj.get('phase') if source=='5.3' else (item.get('forecast_v50') or {}).get('phase')))
+            status='Preliminär · ej validerad' if source=='Historiskt riktmärke' else 'Aktuell' if fresh else 'Historisk – ej aktuell'
+            result.append(dict(horizon=h,label=label,status=status,source=source,potential=pct(sign*p['mid']),chance=f"{100*p['p_up2']:.0f} %",risk=f"{100*p['p_down2']:.0f} %",adverse=pct(sign*p['median_adverse']),close=pct(sign*p.get('expected_close')) if number(p.get('expected_close')) else '–',interval=pct(sign*(p['high'] if bear else p['low']))+' / '+pct(sign*(p['low'] if bear else p['high'])),n=p['n'],effective_n=p.get('effective_n'),validation_n=r.get('validation_n'),at='Före nyheten' if source=='Historiskt riktmärke' else local_time(obj.get('at')) if source=='5.3' else local_time((item.get('forecast_v50') or {}).get('at')),basis='Nästa 5-minutersöppning' if h=='60m' else 'Nästa handelsdags öppning',phase=obj.get('phase') if source=='5.3' else (item.get('forecast_v50') or {}).get('phase')))
         else:result.append(dict(horizon=h,label=label,status='Avstår – hög risk' if risk else r.get('status','Inväntar validering'),cases=r.get('cases',0)))
     return result
 def exit_context(item,observation,now):

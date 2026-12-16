@@ -52,7 +52,15 @@ def observe(frame, published, now, minutes, target=None):
     ema21 = close.ewm(span=21,adjust=False).mean()
     change = (float(after.Close.iloc[-1])/baseline-1)*100
     relative = float(after.Volume.iloc[-1])/normal
-    return {'status':'OK','bar_end':end.isoformat(),'age_minutes':round(age,1),
+    opening=None
+    from zoneinfo import ZoneInfo
+    local=published.astimezone(ZoneInfo('Europe/Stockholm'))
+    first=after.index[0].astimezone(ZoneInfo('Europe/Stockholm'))
+    if local.hour<9 and first.date()==local.date() and first.hour==9 and first.minute==0 and 'Open' in after:
+        import math
+        value=float(after.Open.iloc[0])
+        if math.isfinite(value) and value>0:opening=value
+    return {'status':'OK','bar_end':end.isoformat(),'age_minutes':round(age,1),'baseline_close':baseline,'opening_price':opening,
             'close':float(after.Close.iloc[-1]),'interval_minutes':minutes,'change_pct':round(change,2),'relative_volume':round(relative,2),
             'momentum':'Positivt' if ema9.iloc[-1]>ema21.iloc[-1] else 'Negativt' if ema9.iloc[-1]<ema21.iloc[-1] else 'Neutralt',
             'reaction':'Positiv reaktion' if change>0 and relative>=1.5 and ema9.iloc[-1]>ema21.iloc[-1] else

@@ -107,7 +107,7 @@ except Exception:
             stored,events={},[]
         snapshot_source='Lokal reservkopia'
     st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.7','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
+mode=st.sidebar.selectbox('Radar / fördjupning', ['Samlad radar 4.8','⚡ Snabbradar','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
 if mode=='📊 Motorutvärdering':
     from evaluation_view import render_evaluation
     render_evaluation()
@@ -183,7 +183,7 @@ if not show_all:
     active = prioritized + [i for i in review_items if show_review and i not in prioritized]
     st.caption(f'{hidden_count} övriga nyheter före granskningsfilter.')
 result = dict(result,items=active)
-if mode=='Samlad radar 4.7':
+if mode=='Samlad radar 4.8':
     from radar_v46_view import render_overview
     render_overview(config,stored,active)
     st.stop()
@@ -253,6 +253,8 @@ for item in sorted(result['items'], key=lambda x: (feed_time(x)[0], stamp(x['pub
     with card, st.expander(card_label, expanded=False):
         st.subheader(item['company'])
         st.markdown('**'+item['title']+'**')
+        from potential_v48_view import render_potential
+        render_potential(item,stored.get(item['id'],{}))
         st.write({'Positiv':'🟢','Negativ':'🔴','Blandad':'🟡','Osäker':'🟠'}.get(item['direction'],'⚪') + ' ' + item['direction'])
         publication = stamp(item['published'])
         if item.get('publication_precision') == 'exact':

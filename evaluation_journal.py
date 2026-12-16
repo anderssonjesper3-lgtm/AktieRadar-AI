@@ -15,7 +15,7 @@ def stamp(v):
 def number(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
 def snapshot(item,at,source='first_scan'):
-    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
+    return {**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
 def load(path=PATH):
     if not path.exists(): return {'schema':1,'records':{}}
     data=json.loads(path.read_text(encoding='utf-8'))
@@ -49,13 +49,13 @@ def ingest(data,state,config,source='archive_snapshot'):
             first_alert=min([a['sent_at'] for a in candidates]+times,key=stamp)
             matched=next((a for a in candidates if stamp(a['sent_at'])==stamp(first_alert)),{})
             view=matched.get('view') or {}
-            alert=dict(at=first_alert,score=view.get('score'),side=view.get('side'),mode=matched.get('mode'))
+            alert=dict(at=first_alert,score=view.get('score'),side=view.get('side'),mode=matched.get('mode'),potential_v48=deepcopy(view.get('potential_v48')))
             if not row.get('alert') or stamp(first_alert)<stamp(row['alert']['at']) or (stamp(first_alert)==stamp(row['alert']['at']) and row['alert'].get('score') is None):
                 row['alert']=alert
         samples=row.setdefault('samples',{})
         for slot,o in (e.get('observations') or {}).items():
             if o.get('status')=='OK' and stamp(o.get('bar_end')) and number(o.get('close')) and o['close']>0:
-                samples[str(slot)]={k:o.get(k) for k in ('bar_end','close','change_pct','relative_volume','baseline_type','interval_minutes')}
+                samples[str(slot)]={k:o.get(k) for k in ('bar_end','close','change_pct','relative_volume','baseline_type','interval_minutes','checked_at','baseline_close','opening_price')}
     return data
 def evaluate(data,market,now):
     cutoff=now.astimezone(TZ).date().isoformat()
@@ -94,6 +94,18 @@ def evaluate(data,market,now):
             if post:
                 p=post[0]['close']
                 out['post_alert_proxy']={'reference_time':post[0]['bar_end'],'reference_close':p,'sample_count':len(post),'max_pct':round(100*(max(o['close'] for o in post)/p-1),4),'min_pct':round(100*(min(o['close'] for o in post)/p-1),4)}
+        # Compare frozen empirical forecast with the same sampled excursion, never a hindsight forecast.
+        f=alert.get('potential_v48') or {}
+        if f.get('method')=='empirical' and row.get('publication_precision')=='exact' and at and stamp(row.get('published')) and now-at>timedelta(days=1):
+            from potential_v48 import excursion
+            sign={'Positiv':1,'Negativ':-1}.get(f.get('side'))
+            sc=f.get('scenarios') or {}
+            x=excursion(samples,stamp(row['published']),now,sign) if sign else None
+            if x and all(number(sc.get(k)) for k in ('low','mid','high')):
+                out['potential_v48']={'peak_pct':x[0],'adverse_pct':x[1],'mid_error_pct':round(x[0]-sc['mid'],2),'inside_range':sc['low']<=x[0]<=sc['high']}
+        gaps=[o for o in samples if number(o.get('opening_price')) and number(o.get('baseline_close')) and o['baseline_close']>0 and o.get('baseline_type')=='publication']
+        if gaps:
+            o=gaps[0]; out['opening_gap_pct']=round(100*(o['opening_price']/o['baseline_close']-1),2)
         # Explicitly distinguish unknown score and unobserved quote.
         ret=out.get('D0',{}).get('return_pct')
         s=row['first'].get('news_score')

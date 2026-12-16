@@ -14,6 +14,7 @@ def refresh():
     prices=dict(old.get('prices',{}))
     fx=dict(old.get('fx',{}))
     daily=dict(old.get('daily_ohlcv',{}))
+    raw_prices=dict(old.get('raw_prices',{}))
     symbols=sorted({c['ticker'].replace(' ','-')+'.ST' for c in load_config()['companies']
                     if c.get('segment_verified') and re.fullmatch(r'[A-Za-z0-9 .-]+',c.get('ticker') or '')})
     def fetch(symbols, adjusted, target, names, capture_daily=False):
@@ -39,6 +40,7 @@ def refresh():
             except Exception as exc:print('History batch failed:',type(exc).__name__,flush=True)
         return good
     good=fetch(symbols,True,prices,lambda x:x,capture_daily=True)
+    fetch(symbols,False,raw_prices,lambda x:x)
     fx_symbols=[c+'SEK=X' for c in ('USD','EUR','GBP','NOK','DKK')]
     good_fx=fetch(fx_symbols,False,fx,lambda x:x[:3])
     # Restore known prior snapshots without changing production observation state.
@@ -92,7 +94,7 @@ def refresh():
         events,progress,archive_coverage=backfill(events,now,progress)
     except Exception as exc:
         print('Historical backfill unavailable:',type(exc).__name__,flush=True)
-    data=dict(generated_at=now.isoformat(),prices=prices,fx=fx,events=events,daily_ohlcv=daily,
+    data=dict(generated_at=now.isoformat(),prices=prices,raw_prices=raw_prices,fx=fx,events=events,daily_ohlcv=daily,
               archive_progress=progress,archive_coverage=archive_coverage,
               coverage=dict(requested=len(symbols),downloaded=good,fx_downloaded=good_fx,ohlcv_symbols=len(daily),restored_snapshots=restored))
     # Trend evaluation is isolated: never prevent the historical cache refresh.

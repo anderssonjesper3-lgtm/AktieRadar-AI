@@ -65,7 +65,7 @@ def decision_view(item):
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
+        potential_v48=item.get('potential_v48'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     v=decision_view(item)
@@ -81,6 +81,8 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
            f"Poäng: {score} · {v['kind']} · Underlag: {v['confidence']}",
            f"Publicerad: {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
            '',v['title']]
+    from potential_v48 import lines as potential_lines
+    lines+=['']+potential_lines(item,observation)
     research=v['market_context'].get('research') or {}
     if research:
         lines+=[('4.3: ' if v['market_context'].get('version')=='4.3' else '4.3 TEST: ')+short(research.get('novelty'),100)]

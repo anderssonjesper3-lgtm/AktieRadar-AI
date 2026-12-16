@@ -14,8 +14,8 @@ def clear_overview():
     exit_snapshot.clear()
 
 def render_overview(config, stored, active):
-    st.header('AktieRadar 4.7 · Samlad radar')
-    st.caption('Intradag · Trend 2–20 börsdagar · Smart Exit. Separata poäng, inte sannolikheter.')
+    st.header('AktieRadar 4.8 · Samlad radar')
+    st.caption('Intradag · Kurspotential · Trend 2–20 börsdagar · Smart Exit. Separata poäng, inte sannolikheter.')
     now=datetime.now(timezone.utc)
     trends=[]
     exits={}
@@ -71,6 +71,8 @@ def render_overview(config, stored, active):
                     if i.get('review_v47'): st.warning(i['review_v47'])
                     if v.get('risk'): st.write('Risk: '+v['risk'])
                     entry=stored.get(i.get('id'),{})
+                    from potential_v48_view import render_potential
+                    render_potential(i,entry)
                     obs=entry.get('observations') or {}
                     good=[(int(k),o) for k,o in obs.items() if str(k).isdigit() and o.get('status')=='OK']
                     if good:

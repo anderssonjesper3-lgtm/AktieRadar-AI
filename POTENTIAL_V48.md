@@ -1,0 +1,6 @@
+# AktieRadar 4.8 – dynamisk kurspotential
+Separat experimentellt analysben. 4.7-poäng, alertgränser, skanningsintervall och exitlogik är oförändrade.
+Empiriska kvartiler av riktad maximal observerad stängningskursreaktion i arkiverade cirka 20–80-minutersstaplar; minst åtta unika bolagsdagar, samma nyhetstyp/riktning, i första hand samma bolag. Även negativa observationer ingår. Ingen framtidsdata eller history_only-arkiv. Små urval och ofullständiga staplar begränsar validiteten; kvartiler är inte kalibrerade sannolikheter.
+Vid otillräckligt urval visas 0,5/1/2 ATR14 som uttryckliga volatilitetsscenarier, inte prognoser. Utan ATR visas inget numeriskt estimat.
+Före öppning kan ojusterad stängningskurs visas preliminärt efter separat historikuppdatering. Under handel krävs observerad råkurs och baslinje eller manuellt angivna värden. Telegram innehåller uppskattad total rörelse och scenarionivåer när möjliga; uppföljning använder fördröjd stapel med tidsstämpel. Appen erbjuder manuell aktuell kurs. Inga order.
+Journalen fryser Telegram-prognosen, visar öppningsgap där första stapel finns och jämför empirisk prognos med observerad riktad topp. Befintliga D0/D1/D3/D5 och efter-Telegram-proxy behålls. Ingen automatisk omviktning, inga påstådda verkliga avslut. Dagliga råkurser kan påverkas av företagsåtgärder.

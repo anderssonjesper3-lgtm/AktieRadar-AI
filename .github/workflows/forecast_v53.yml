@@ -1,13 +1,13 @@
 name: Forecast lab 5.3 (shadow)
 on:
   workflow_run:
-    workflows: ['Knowledge bank 5.2']
+    workflows: ['Knowledge bank 5.2', 'News radar monitor']
     types: [completed]
     branches: [main]
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['forecast_v53.py','test_forecast_v53.py','.github/workflows/forecast_v53.yml']
+    paths: ['forecast_v53.py','test_forecast_v53.py','forecast_dynamic_v53.py','test_dynamic_v53.py','.github/workflows/forecast_v53.yml']
 permissions:
   contents: write
 concurrency:
@@ -26,13 +26,19 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python -m unittest -v test_forecast_v53 test_knowledge_v52
+      - run: python -m unittest -v test_forecast_v53 test_knowledge_v52 test_dynamic_v53
+        if: github.event.workflow_run.name != 'News radar monitor'
       - run: python forecast_v53.py
+        if: github.event.workflow_run.name != 'News radar monitor'
+      - run: python forecast_dynamic_v53.py
+        if: github.event.workflow_run.name != 'News radar monitor'
+      - run: python forecast_dynamic_v53.py --capture
+        if: github.event.workflow_run.name == 'News radar monitor'
       - name: Save shadow research only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add forecast_v53_report.json forecast_v53_cases.json
+          git add forecast_*v53*.json
           git commit -m "Update shadow forecast research 5.3" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || { git rebase --abort; exit 1; }

@@ -1,0 +1,42 @@
+name: Forecast lab 5.3 (shadow)
+on:
+  workflow_run:
+    workflows: ['Knowledge bank 5.2']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['forecast_v53.py','test_forecast_v53.py','.github/workflows/forecast_v53.yml']
+permissions:
+  contents: write
+concurrency:
+  group: forecast-lab-v53
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v test_forecast_v53 test_knowledge_v52
+      - run: python forecast_v53.py
+      - name: Save shadow research only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forecast_v53_report.json forecast_v53_cases.json
+          git commit -m "Update shadow forecast research 5.3" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            git push origin HEAD:main && exit 0
+            sleep 2
+          done
+          exit 1

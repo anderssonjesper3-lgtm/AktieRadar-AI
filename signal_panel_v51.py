@@ -4,7 +4,18 @@ from html import escape
 from urllib.parse import urlsplit
 import streamlit as st
 from signal_data_v51 import signal_rows,scan_status,panel_view,TZ
-from news_presentation import number,local_time
+from news_presentation import number,local_time,pct
+
+def trend_snapshot(state,now):
+    from trend_view import history_snapshot,ranked
+    from news_scanner import load_config
+    asof=now.replace(minute=now.minute//15*15,second=0,microsecond=0)
+    return {r['company']:r for r in ranked(load_config(),history_snapshot(),state,asof)}
+
+def trend_html(trend):
+    if not trend:return '<div class="radar-small">Trendunderlag saknas. Ingen flerdagarsprognos kan anges.</div>'
+    m=trend['metrics']
+    return '<div class="radar-grid">'+tile('Trendstyrka',str(trend['score'])+'/100')+tile('Trendstatus',trend['stage'])+'</div>'+line('Senaste 5 handelsdagar (utfall)',pct(m['ret5']))+line('Senaste 20 handelsdagar (utfall)',pct(m['ret20']))+line('Potential 1–3 dagar','Ej validerad')+line('Potential 5–10 dagar','Ej validerad')+f'<div class="radar-small">Dagsdata: {esc(m["date"])} · Experimentell trendbedömning, inte kursprognos.</div>'+''.join(f'<div class="radar-small">{esc(risk)}</div>' for risk in trend['risks'])
 
 STYLE="""<style>
 .stApp,[data-testid="stHeader"]{background:#0B1424;color:#F1F5F9}
@@ -59,7 +70,7 @@ def safe_url(url):
         return str(url) if p.scheme=='https' and p.hostname and not p.username and not p.password else ''
     except ValueError:return ''
 
-def card_html(row,now):
+def card_html(row,now,trend=None):
     v=panel_view(row,now); item=row['item']; side=v['side']; sent_side=v.get('sent_side') or side
     accent=GREEN if sent_side=='BULL' else RED if sent_side=='BEAR' else YELLOW
     risk=v['risk_rows'][0][1]
@@ -84,6 +95,20 @@ def card_html(row,now):
         for k,value in v['forecast_rows']:hero+=f'<div class="radar-small">{esc(k)}: {esc(value)}</div>'
         hero+='</div>'
     body=header+section('KURSPROGNOS · 60 MIN',hero)
+    if not v['forecast_prediction']:
+        f=item.get('forecast_v50') or {}
+        from news_presentation import compact_view
+        from forecast_v50 import stamp
+        from datetime import timedelta
+        candidates=[f]+[(snap.get('view') or {}).get('forecast_v50') or {} for _,snap in row['sends']]
+        for old in sorted(candidates,key=lambda x:str(x.get('at','')),reverse=True):
+            at=stamp(old.get('at'))
+            if not at or at>now:continue
+            original=compact_view(dict(item,forecast_v50=old),now=at)
+            if original['forecast_prediction']:
+                body+=section('SENAST GILTIGA PROGNOS · HISTORISK', ''.join(line(k,value) for k,value in original['forecast_rows'])+'<div class="radar-small">Inte aktuell eller kvarvarande potential.</div>')
+                break
+    body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))
     else:body+=section('EKONOMISK PÅVERKAN','<div class="radar-small">Inga kvantifierade ekonomiska nyckeltal i underlaget.</div>')
@@ -118,8 +143,12 @@ def render_panel(state,events,source,now=None):
     if not rows:
         st.markdown('<div class="radar-empty">Inga bekräftade Telegramnyheter under de senaste 24 timmarna. Nya signaler visas här när Telegram har bekräftat utskicket.</div>',unsafe_allow_html=True)
         return
+    try:
+        trends=trend_snapshot(state,now)
+    except Exception:
+        trends={}
     for row in rows:
-        st.markdown(card_html(row,now),unsafe_allow_html=True)
+        st.markdown(card_html(row,now,trends.get(row['item'].get('company'))),unsafe_allow_html=True)
         v=panel_view(row,now);item=row['item']
         with st.expander('Analysdetaljer · '+v['company']):
             st.caption('Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact')+' · '+v['kind']+' · '+v['confidence'])

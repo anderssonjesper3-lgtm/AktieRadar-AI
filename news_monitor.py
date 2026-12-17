@@ -188,6 +188,12 @@ def main():
     from forecast_v54 import forecast as forecast54
     from forecast_v55 import forecast as forecast55
     from forecast_v56 import forecast as forecast56
+    from reaction_v57 import forecast as reaction57
+    def add_reaction(item,obs=None):
+        key='reaction_update_v57' if obs else 'reaction_v57'
+        if not obs and item.get(key) and item[key].get('direction')==item.get('direction'):return
+        try:item[key]=reaction57(item,datetime.now(timezone.utc),obs)
+        except Exception as exc:print('Reaction 5.7 unavailable:',type(exc).__name__,flush=True)
     def add_history(item):
         if item.get('forecast_v55'):return
         try:item['forecast_v55']=forecast55(item,datetime.now(timezone.utc))
@@ -203,6 +209,7 @@ def main():
     def add_forecast(item,obs=None,phase=None):
         add_history(item)
         add_individual(item,obs)
+        add_reaction(item,obs)
         try:item['forecast_v54']=forecast54(item,datetime.now(timezone.utc),obs)
         except Exception as exc:
             item['forecast_v54']={'version':'5.4','horizons':{}}
@@ -221,6 +228,7 @@ def main():
         if item.get('id') not in previous_state:
             add_history(item)
             add_individual(item)
+            add_reaction(item)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
@@ -241,6 +249,7 @@ def main():
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
+            if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -267,6 +276,7 @@ def main():
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
+            if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -331,6 +341,9 @@ def main():
     backfill_existing(followup,datetime.now(timezone.utc))
     from forecast_v56 import backfill_existing as backfill56
     backfill56(followup,datetime.now(timezone.utc))
+    from reaction_v57 import backfill_existing as backfill57
+    try:backfill57(followup,datetime.now(timezone.utc),latest_observation)
+    except Exception as exc:print('Reaction 5.7 backfill unavailable:',type(exc).__name__,flush=True)
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],

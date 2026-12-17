@@ -111,7 +111,12 @@ def card_html(row,now,trend=None):
     for h in v['multi_horizon']:
         if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
             forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
-    body+=section('KURSPROGNOS 5.6',forecast+'<div class="radar-small">Individuell modelluppskattning och separat historisk median vid periodslut, inte maximal rörelse eller garanterad kurs. Endast jämförbar historik före nyheten. Kursobservationer nedan är separat utfall.</div>')
+    reaction=v['reaction_details']
+    reaction_html='<div class="radar-grid">'+tile('Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid kursobservation',reaction['remaining'],tone(reaction['remaining']))+'</div>'
+    reaction_html+=line(reaction['risk_label'],reaction['risk'])
+    reaction_html+=''.join(line(k,value) for k,value in reaction['rows'])
+    reaction_html+='<div class="radar-small">'+esc(reaction['explanation'])+(' · Beräknad i efterhand.' if reaction['retrospective'] else '')+'</div>'
+    body+=section('KURSPROGNOS 5.7',reaction_html+'<div class="radar-small"><strong>Individuella periodprognoser 5.6</strong></div>'+forecast+'<div class="radar-small">Individuell modelluppskattning och separat historisk median vid periodslut, inte maximal rörelse eller garanterad kurs. Endast jämförbar historik före nyheten. Kursobservationer nedan är separat utfall.</div>')
     body+=section('LÄNGRE TRENDPOTENTIAL · 2–20 BÖRSDAGAR',trend_html(trend))
     finance=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
     if finance:body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in finance))

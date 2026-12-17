@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['knowledge_bank_v52.py','test_knowledge_v52.py','knowledge_quality_v52.py','.github/workflows/knowledge_v52.yml']
+    paths: ['knowledge_bank_v52.py','test_knowledge_v52.py','knowledge_quality_v52.py','reaction_v57.py','reaction_collect_v57.py','.github/workflows/knowledge_v52.yml']
 permissions:
   contents: write
 concurrency:
@@ -26,11 +26,13 @@ jobs:
       - run: python -m unittest -v test_knowledge_v52
       - run: python knowledge_bank_v52.py
       - run: python knowledge_quality_v52.py
+      - run: python -m unittest -v test_reaction_v57
+      - run: python reaction_collect_v57.py
       - name: Save independent knowledge bank
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add knowledge_prices_v52.json knowledge_archive_v52.json knowledge_bank_v52.json knowledge_quality_v52.json
+          git add knowledge_prices_v52.json knowledge_archive_v52.json knowledge_bank_v52.json knowledge_quality_v52.json reaction_history_v57.json
           git commit -m "Refresh independent knowledge bank 5.2" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || { git rebase --abort; exit 1; }

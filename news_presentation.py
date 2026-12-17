@@ -66,13 +66,50 @@ def decision_view(item):
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),forecast_v54=item.get('forecast_v54'),forecast_v55=item.get('forecast_v55'),forecast_v56=item.get('forecast_v56'),forecast_update_v56=item.get('forecast_update_v56'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
+        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),forecast_v54=item.get('forecast_v54'),forecast_v55=item.get('forecast_v55'),forecast_v56=item.get('forecast_v56'),forecast_update_v56=item.get('forecast_update_v56'),reaction_v57=item.get('reaction_v57'),reaction_update_v57=item.get('reaction_update_v57'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def pct(value):
     return f'{value:+.1f} %'.replace('.',',') if number(value) else '–'
 
 def price(value):
     return f'{value:.6f}'.rstrip('0').rstrip('.').replace('.',',')+' kr' if number(value) else '–'
+
+def reaction_details(item,now,observation=None):
+    """Same compact values on every Telegram and app card; no network calls."""
+    try:
+        from reaction_v57 import view
+        r=view(item,now,observation)
+    except Exception:
+        r={'status':'Reaktionsprognos saknas','total':None,'remaining':None}
+    total=r.get('total') or {}; rest=r.get('remaining') or {}
+    def share(value):
+        return sv_number(100*value,0)+' %' if number(value) else 'Otillräckligt underlag'
+    def movement(value):
+        return pct(value) if number(value) else 'Otillräckligt underlag'
+    def minutes(value):
+        return f'ca {value:g} min' if number(value) else 'Otillräckligt underlag'
+    totals=movement(total.get('potential'))
+    remaining=movement(rest.get('potential')) if rest else r.get('remaining_status','Inväntar verifierad kursdata')
+    risk_obj=rest or total
+    risk=movement(risk_obj.get('adverse_p90'))
+    rows=[]
+    if r.get('segment'):rows.append(('Bevakat segment',r['segment']))
+    if total:
+        rows+=[('Typiskt kurstopp',minutes(total.get('peak_minutes'))),
+               ('Reaktionsprofil',total.get('profile') or 'Otillräckligt underlag'),
+               ('Median vid stängning från nyhetsreferens',movement(total.get('expected_close'))),
+               ('Uthållighet till stängning · historisk andel',share(total.get('sustained_rate'))),
+               ('Total potential · historiskt 10–90 %', ' / '.join(pct(x) for x in total.get('range',[]))),
+               ('Underlag',f"{total.get('scope')} · n={total.get('n')} · effektivt n={total.get('effective_n')} · samma segment n={total.get('same_segment_n')} · {total.get('quality')}")]
+    else:rows.append(('Underlag',r.get('status','Otillräckligt underlag')))
+    if rest:
+        rows+=[('Kvarstående ≥2 % före motrörelse · historisk andel',share(rest.get('hit_first_rate'))),
+               ('Kvarstående uthållighet · historisk andel',share(rest.get('sustained_rate'))),
+               ('Kursreferens',local_time(r.get('quote_asof'))+' · observerad, ej livekurs'),
+               ('Dynamiskt underlag',f"{rest.get('scope')} · n={rest.get('n')} · effektivt n={rest.get('effective_n')}")]
+    return dict(total=totals,remaining=remaining,risk=risk,risk_label='Risk: historisk 90:e percentil motrörelse från observation' if rest else 'Risk: historisk 90:e percentil motrörelse före nyheten som referens',
+                has_remaining=bool(rest),rows=rows,status=r.get('status'),retrospective=r.get('retrospective',False),
+                explanation='Maximal rörelse i signalriktning under nyhetens handelssession; förhandsnyhet från föregående stängning. Uthållighet = ≥2 % vid stängning och minst halva kurstoppen kvar. Riskmåttet är en historisk motrörelsepercentil, inte en gräns. Historisk andel, ej validerad sannolikhet.')
 
 def compact_view(item,observation=None,manual_price=None,manual_reference=None,now=None):
     """Single current forecast contract; legacy potential remains archival."""
@@ -126,7 +163,7 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None,n
     multi=horizon_rows(item,now,pred)
     from forecast_v55 import view as history_view
     from forecast_v56 import view as individual_view
-    return dict(v,individual_v56=individual_view(item,now,observation),history_v55=history_view(item,now),multi_horizon=multi,exit_context=exit_context(item,observation,now),forecast_status=status,forecast_rows=forecast_rows,risk_rows=risk_rows,market_rows=market_rows,
+    return dict(v,reaction_details=reaction_details(item,now,observation),individual_v56=individual_view(item,now,observation),history_v55=history_view(item,now),multi_horizon=multi,exit_context=exit_context(item,observation,now),forecast_status=status,forecast_rows=forecast_rows,risk_rows=risk_rows,market_rows=market_rows,
                 forecast_prediction=pred,forecast_phase=f.get('phase'),
                 key_figures=risk_rows+[('Prognos 5.0',status)]+forecast_rows+market_rows,
                 potential_quality='60 handelsminuter · hypotetisk entréproxy, ej livekurs',
@@ -147,7 +184,15 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
            'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
     history=v['history_v55']
     individual=v['individual_v56'];main=individual['main']
-    lines=lines[:-2]+['KURSPROGNOS 5.6 · individuell uppskattning',individual['status']]
+    reaction=v['reaction_details']
+    lines=lines[:-2]+['KURSPROGNOS 5.7 · intradag',reaction['status'] or 'Preliminärt underlag',
+        'Total kurspotential: '+reaction['total'],
+        'Kvar vid observation: '+reaction['remaining'],
+        reaction['risk_label']+': '+reaction['risk']]
+    lines.extend(k+': '+value for k,value in reaction['rows'])
+    if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
+    lines+=['Uthållighet: ≥2 % vid stängning och ≥halva toppen kvar. Ej livevaliderad.','',
+            'KURSPROGNOS 5.6 · individuell uppskattning',individual['status']]
     if main:
         lines.append(f"Huvudhorisont {main['label']}: {main['value']} · intervall {main['interval']} · n_eff={main['effective_n']}")
         lines.append(f"{main['quality']} · samma nyhetstyp n={main['same_type_n']} · invägt: {main['used_text']}")

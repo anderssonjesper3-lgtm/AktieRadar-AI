@@ -70,7 +70,7 @@ def preserve_forecast(item,entry):
     """Rediscovering a news event is not a new initial forecast opportunity."""
     if item.get('engine_version')!='5.0':return
     from forecast_v50 import stamp as parse_stamp
-    for key in ('forecast_v56','forecast_update_v56'):
+    for key in ('forecast_v56','forecast_update_v56','reaction_v57','reaction_update_v57'):
         saved=entry.get('item',{}).get(key)
         if saved:item[key]=saved
     backfill55=entry.get('item',{}).get('forecast_backfill_v55')

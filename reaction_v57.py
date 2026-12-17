@@ -20,7 +20,7 @@ MIN_CASES=5
 MIN_EFFECTIVE=4
 MIN_COMPANIES=3
 MAX_QUOTE_AGE=30
-SEGMENTS=('Mid Cap','Small Cap','First North','Large Cap')
+SEGMENTS=('Mid Cap','Small Cap','First North','Large Cap','OMXS30')
 
 def num(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
@@ -116,15 +116,17 @@ def family(kind):
 def inputs():
     try:cases=json.loads(HISTORY.read_text(encoding='utf-8')).get('cases',[])
     except (ValueError,OSError,AttributeError):cases=[]
-    try:config=json.loads((ROOT/'news_watchlist.json').read_text(encoding='utf-8'))
+    try:
+        from news_scanner import load_config
+        config=load_config()
     except (ValueError,OSError):config={}
-    segments={c['name']:c.get('segment') for c in config.get('companies',[]) if c.get('name') and c.get('segment_verified')}
+    segments={c['name']:('OMXS30' if c.get('omxs30') else c.get('segment')) for c in config.get('companies',[]) if c.get('name') and c.get('segment_verified')}
     return cases,segments
 
 def target(item,now,segments):
     p=stamp(item.get('published')); direction=item.get('direction')
     if not p or p>now or item.get('publication_precision')!='exact' or direction not in ('Positiv','Negativ') or not num(item.get('news_score')):return None
-    a=anchor(p);segment=segments.get(item.get('company')) or item.get('segment')
+    a=anchor(p);segment='OMXS30' if item.get('omxs30') else segments.get(item.get('company')) or item.get('segment')
     if segment not in SEGMENTS:segment=None
     return dict(company=item.get('company'),segment=segment,score=item['news_score'],direction=direction,
                 kind=item.get('news_type'),pub=p,anchor=a,phase='pre' if a!=p else 'intraday')

@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime,timezone
-from segment_v58 import policy,reference,augment_config,rows,adjust_largecap
+from segment_v58 import policy,reference,augment_config,rows,adjust_largecap,visible_alert
 from report_v58 import assess,apply
 from news_scanner import load_config, classify_news
 class TestSegment58(unittest.TestCase):
@@ -42,6 +42,23 @@ class TestSegment58(unittest.TestCase):
     def test_midcap_unchanged(self):
         self.assertTrue(policy(self.item(segment='Mid Cap',news_score=55))['allowed'])
     def test_largecap_threshold(self):
-        self.assertTrue(policy(self.item(news_score=65))['allowed'])
-        self.assertFalse(policy(self.item(news_score=64))['allowed'])
+        for seg in ('Large Cap','OMXS30','Mid Cap'):
+            self.assertTrue(policy(self.item(segment=seg,news_score=50))['allowed'])
+            self.assertFalse(policy(self.item(segment=seg,news_score=49))['allowed'])
+    def test_confirmed_only(self):
+        self.assertFalse(visible_alert({}))
+        self.assertFalse(visible_alert({'item':self.item(news_score=95)}))
+        self.assertTrue(visible_alert({'directional_alert_sent':'2026-12-17T08:01:00+01:00'}))
+        self.assertTrue(visible_alert({'pre_alert_sent':'2026-12-17T08:01:00+01:00'}))
+    def test_same_score_yellow_rules(self):
+        from news_monitor import yellow_candidate
+        now=datetime(2026,12,17,6,5,tzinfo=timezone.utc)
+        entry={'first_seen':now.isoformat()}
+        for seg in ('Large Cap','OMXS30','Mid Cap'):
+            x=self.item(segment=seg,news_score=60)
+            self.assertTrue(yellow_candidate(x,entry,now,set()))
+            x['news_score']=55
+            self.assertFalse(yellow_candidate(x,entry,now,set()))
+            x['classifier_v47']={'concrete':True}
+            self.assertTrue(yellow_candidate(x,entry,now,set()))
 if __name__=='__main__':unittest.main()

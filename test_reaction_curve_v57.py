@@ -1,5 +1,5 @@
 import unittest
-from reaction_curve_v57 import curve_data,curve_html
+from reaction_curve_v57 import curve_data,curve_html,native_curve_payload,render_reaction_curve
 
 class ReactionCurveTests(unittest.TestCase):
     def model(self,peak=7,close=1,minute=15,**kw):
@@ -45,6 +45,25 @@ class ReactionCurveTests(unittest.TestCase):
         b['total']['adverse_p90']=4
         self.assertIn('+4,0 %',curve_html(b))
         self.assertIn('otillräckliga hållpunkter',curve_html({'risk_reference':True}))
+
+    def test_native_image_and_missing_status(self):
+        from unittest.mock import Mock
+        r=self.model(risk_reference=True)
+        r['total']['adverse_p90']=-9
+        r['risk_atr_pct']=9.3
+        payload=native_curve_payload(r)
+        self.assertTrue(payload['svg'].startswith('<svg '))
+        self.assertTrue(payload['svg'].endswith('</svg>'))
+        self.assertIn('width="644"',payload['svg'])
+        self.assertIn('-9,0 %',payload['risk'])
+        self.assertIn('9,3 %',payload['warning'])
+        ui=Mock()
+        self.assertTrue(render_reaction_curve({'company':'Test'},model=r,ui=ui))
+        ui.image.assert_called_once_with(payload['svg'],use_container_width=True)
+        ui=Mock()
+        self.assertFalse(render_reaction_curve({'company':'Test'},model={'status':'Otillräckligt historiskt underlag'},ui=ui))
+        ui.image.assert_not_called()
+        ui.caption.assert_called_once_with('Kurva saknas: Otillräckligt historiskt underlag')
 
     def test_first_bar(self):
         self.assertIn('första stapeln',curve_html(self.model(minute=0)))

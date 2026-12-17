@@ -105,6 +105,10 @@ def forecast(item,now,cases=None,consensus=None,broad=None):
         if cs!=seg and not (cs in LARGE and seg in LARGE):continue
         m=c.get('entries',{}).get(str(wait))
         if not m or not all(num(m.get(k)) for k in ('max','adverse','close','peak_minutes')):continue
+        # The actual historical news score must have existed before the
+        # corresponding hypothetical trade. A later alert cannot predict an earlier entry.
+        signal_at=stamp(c.get('signal_at')); entry=stamp(m.get('entry'))
+        if not signal_at or not entry or signal_at>entry:continue
         own_company=c.get('ticker')==ticker
         same_kind=c.get('kind')==out['kind']
         score=item.get('news_score'); other=c.get('score')

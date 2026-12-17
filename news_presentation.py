@@ -93,6 +93,7 @@ def reaction_details(item,now,observation=None):
     risk_obj=rest or total
     risk=movement(risk_obj.get('adverse_p90'))
     rows=[]
+    if r.get('risk_reference'):rows.append(('Prognosbegränsning','Hög risk – historisk jämförelse, inte aktuell intradagsprognos'))
     if r.get('segment'):rows.append(('Bevakat segment',r['segment']))
     if total:
         rows+=[('Typiskt kurstopp',minutes(total.get('peak_minutes'))),
@@ -108,7 +109,7 @@ def reaction_details(item,now,observation=None):
                ('Kursreferens',local_time(r.get('quote_asof'))+' · observerad, ej livekurs'),
                ('Dynamiskt underlag',f"{rest.get('scope')} · n={rest.get('n')} · effektivt n={rest.get('effective_n')}")]
     return dict(total=totals,remaining=remaining,risk=risk,risk_label='Risk: historisk 90:e percentil motrörelse från observation' if rest else 'Risk: historisk 90:e percentil motrörelse före nyheten som referens',
-                has_remaining=bool(rest),rows=rows,status=r.get('status'),retrospective=r.get('retrospective',False),
+                has_remaining=bool(rest),risk_reference=bool(r.get('risk_reference')),rows=rows,status=r.get('status'),retrospective=r.get('retrospective',False),
                 explanation='Maximal rörelse i signalriktning under nyhetens handelssession; förhandsnyhet från föregående stängning. Uthållighet = ≥2 % vid stängning och minst halva kurstoppen kvar. Riskmåttet är en historisk motrörelsepercentil, inte en gräns. Historisk andel, ej validerad sannolikhet.')
 
 def compact_view(item,observation=None,manual_price=None,manual_reference=None,now=None):
@@ -186,7 +187,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     individual=v['individual_v56'];main=individual['main']
     reaction=v['reaction_details']
     lines=lines[:-2]+['KURSPROGNOS 5.7 · intradag',reaction['status'] or 'Preliminärt underlag',
-        'Total kurspotential: '+reaction['total'],
+        ('Total kurspotential · historisk referens: ' if reaction['risk_reference'] else 'Total kurspotential: ')+reaction['total'],
         'Kvar vid observation: '+reaction['remaining'],
         reaction['risk_label']+': '+reaction['risk']]
     lines.extend(k+': '+value for k,value in reaction['rows'])

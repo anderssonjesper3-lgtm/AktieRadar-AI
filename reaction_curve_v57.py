@@ -18,14 +18,16 @@ def curve_data(model):
     shape=('Återgång eller vändning' if sign*close<=0 else
            'Tydlig rekyl' if sign*close<abs(peak)*.5 else
            'Mer uthållig rörelse')
-    return dict(peak=peak,close=close,minute=minute,length=length,
+    risk=t.get('adverse_p90')
+    risk=risk if num(risk) and sign*risk<0 else None
+    return dict(peak=peak,close=close,minute=minute,length=length,risk=risk,high_risk=bool(model.get('risk_reference')),
                 pre=model.get('phase')=='pre',profile=speed+' · '+shape,
                 sign=sign)
 
 def curve_html(model):
     d=curve_data(model)
     if not d:
-        return ''
+        return '<div class="radar-small">Reaktionskurva: hög risk och otillräckliga hållpunkter för en ärlig kurva.</div>' if model.get('risk_reference') else ''
     peak,close,minute,length=(d[k] for k in ('peak','close','minute','length'))
     color='#4ADE80' if d['sign']==1 else '#FB7185'
     # Actual elapsed time on horizontal axis; first-minute peak has a small
@@ -33,7 +35,8 @@ def curve_html(model):
     x0,x1,x2=20,38+264*minute/length,302
     if minute==length:
         x1=x2
-    low,high=min(0,peak,close),max(0,peak,close)
+    risk=d['risk']
+    low,high=min(0,peak,close,risk or 0),max(0,peak,close,risk or 0)
     span=max(high-low,0.01)
     def y(value):return 12+78*(high-value)/span
     y0,y1,y2=y(0),y(peak),y(close)
@@ -45,8 +48,23 @@ def curve_html(model):
     timing='Tiden räknas från öppning. Öppningsgapets storlek är inte en separat prognos.' if d['pre'] else 'Tid från nyhetsrelease (Nyhetsrelease = 0 min).'
     title=escape(d['profile'])
     description=escape(f'{d["profile"]}. Referens 0 %, extrempunkt {fmt(peak)}, stängning {fmt(close)}. Illustrativ, inte en minutprognos.')
+    # Adverse historical percentile is a horizontal reference, not a second price forecast.
+    risk_line=''
+    risk_note=''
+    if risk is not None:
+        yr=y(risk)
+        risk_line=(f'<rect x="20" y="{min(y0,yr):.2f}" width="282" height="{abs(yr-y0):.2f}" fill="#F59E0B" opacity="0.11"/>'
+                   f'<path d="M20 {yr:.2f} H302" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>')
+        risk_note=f'<div class="radar-small" style="color:#FBBF24">╌ Historisk motrörelse (90:e percentil): <strong>{escape(fmt(risk))}</strong> · inte en kursgräns.</div>'
+    warning=''
+    if d['high_risk']:
+        atr=model.get('risk_atr_pct')
+        atr_note=f' Bolagets ATR14: {atr:.1f} % av kursen (normal historisk dagsrörelse, ej nedsidesprognos).'.replace('.',',',1) if num(atr) and atr>=0 else ''
+        warning=('<div class="radar-small" style="color:#FBBF24"><strong>Hög risk – endast historisk referens.</strong> '
+                 'Jämförelserna är inte riskkalibrerade. Spread, likviditet och större motrörelser kan ge högre förluster.'
+                 +escape(atr_note)+'</div>')
     svg=(f'<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 322 108" role="img" aria-label="{description}">'
-         f'<path d="M20 {y0:.2f} H302" stroke="#64748B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>'
+         +risk_line+f'<path d="M20 {y0:.2f} H302" stroke="#64748B" stroke-width="1" stroke-dasharray="3 4" fill="none"/>'
          f'<path d="M{x0} {y0:.2f} L{x1:.2f} {y1:.2f} L{x2} {y2:.2f}" fill="none" stroke="{color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>'
          f'<circle cx="{x0}" cy="{y0:.2f}" r="3" fill="#B9C9DB"/>'
          f'<circle cx="{x1:.2f}" cy="{y1:.2f}" r="4" fill="{color}"/>'
@@ -57,5 +75,5 @@ def curve_html(model):
     return (f'<div style="background:#17263B;border-radius:12px;padding:12px;margin:12px 0">'
             '<div class="radar-label">Illustrativ reaktionskurva</div>'
             f'<div style="font-size:15px;font-weight:700;color:{color};margin:4px 0">{title}</div>'
-            +svg+f'<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px">{columns}</div>'
+            +warning+svg+risk_note+f'<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px">{columns}</div>'
             f'<div class="radar-small">Från {ref}. Historiska hållpunkter, ej minutprognos eller verklig kurs. {timing}</div></div>')

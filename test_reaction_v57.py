@@ -48,12 +48,27 @@ class ReactionTests(unittest.TestCase):
         bear=forecast(dict(self.item,direction='Negativ'),self.now,data=([self.case(i,direction='Negativ') for i in range(6)],{}))
         self.assertEqual(bear['total']['potential'],-3)
         self.assertEqual(bear['total']['adverse_p90'],2)
-    def test_pre_anchor_separate_and_risk_gate(self):
+    def test_pre_anchor_separate_and_high_risk_reference(self):
         p=datetime(2026,12,12,15,tzinfo=TZ)
         self.assertEqual(anchor(p),datetime(2026,12,14,9,tzinfo=TZ))
         i=dict(self.item,published=(self.pub-timedelta(hours=2)).isoformat())
         self.assertIsNone(forecast(i,self.now,data=self.data())['total'])
-        self.assertIsNone(forecast(dict(self.item,risk_v49={'forecast_hold':True}),self.now,data=self.data())['total'])
+        high=dict(self.item,risk_v49={'forecast_hold':True})
+        r=forecast(high,self.now,data=self.data())
+        self.assertEqual(r['total']['potential'],3)
+        self.assertTrue(r['risk_reference'])
+        self.assertIsNone(r['remaining'])
+        self.assertIn('Hög risk',r['status'])
+        legacy=dict(high,reaction_v57=dict(version='5.7',direction='Positiv',total=None))
+        from unittest.mock import patch
+        with patch('reaction_v57.inputs',return_value=self.data()):
+            restored=view(legacy,self.now)
+            self.assertTrue(restored['retrospective'])
+            self.assertEqual(restored['total']['potential'],3)
+            self.assertTrue(reaction_details(legacy,self.now)['risk_reference'])
+        stale_update=dict(version='5.7',direction='Positiv',remaining={'potential':99},quote_asof=self.now.isoformat())
+        self.assertIsNone(view(dict(high,reaction_v57=r,reaction_update_v57=stale_update),self.now)['remaining'])
+        self.assertIsNone(forecast(high,self.now,data=([],{}))['total'])
     def test_case_completed_only_and_checkpoint(self):
         a=datetime(2026,12,10,9,30,tzinfo=TZ)
         event=dict(company='Test',ticker='TEST.ST',segment='Mid Cap',direction='Positiv',score=60,pub=a.isoformat())

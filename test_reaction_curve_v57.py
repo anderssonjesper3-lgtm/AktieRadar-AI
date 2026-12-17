@@ -33,6 +33,19 @@ class ReactionCurveTests(unittest.TestCase):
                   self.model(peak=3,close=6),self.model(peak=0),self.model(minute=float('nan'))):
             self.assertEqual(curve_html(r),'')
 
+    def test_risk_visualization(self):
+        r=self.model(risk_reference=True)
+        r['total']['adverse_p90']=-9
+        html=curve_html(r)
+        self.assertIn('Hög risk',html)
+        self.assertIn('-9,0 %',html)
+        self.assertIn('#F59E0B',html)
+        self.assertIn('inte en kursgräns',html)
+        b=self.model(peak=-6,close=-3,direction='Negativ')
+        b['total']['adverse_p90']=4
+        self.assertIn('+4,0 %',curve_html(b))
+        self.assertIn('otillräckliga hållpunkter',curve_html({'risk_reference':True}))
+
     def test_first_bar(self):
         self.assertIn('första stapeln',curve_html(self.model(minute=0)))
 

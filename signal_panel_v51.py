@@ -112,7 +112,7 @@ def card_html(row,now,trend=None):
         if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
             forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
     reaction=v['reaction_details']
-    reaction_html='<div class="radar-grid">'+tile('Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid kursobservation',reaction['remaining'],tone(reaction['remaining']))+'</div>'
+    reaction_html='<div class="radar-grid">'+tile('Historisk kurspotential · hög risk' if reaction.get('risk_reference') else 'Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid kursobservation',reaction['remaining'],tone(reaction['remaining']))+'</div>'
     # App-only illustration; total is the same publication-reference model as the tiles.
     from reaction_v57 import view as reaction_view
     from reaction_curve_v57 import curve_html

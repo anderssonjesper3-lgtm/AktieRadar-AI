@@ -124,7 +124,6 @@ def inputs():
 def target(item,now,segments):
     p=stamp(item.get('published')); direction=item.get('direction')
     if not p or p>now or item.get('publication_precision')!='exact' or direction not in ('Positiv','Negativ') or not num(item.get('news_score')):return None
-    if (item.get('risk_v49') or {}).get('forecast_hold'):return None
     a=anchor(p);segment=segments.get(item.get('company')) or item.get('segment')
     if segment not in SEGMENTS:segment=None
     return dict(company=item.get('company'),segment=segment,score=item['news_score'],direction=direction,
@@ -207,11 +206,16 @@ def observation(t,obs,now):
 def forecast(item,now,obs=None,data=None,retrospective=False):
     cases,segments=inputs() if data is None else data
     t=target(item,now,segments)
-    result=dict(version='5.7',at=now.isoformat(),direction=item.get('direction'),status='Ingen entydig riktning/nyhetstid eller hög risk',retrospective=retrospective,total=None,remaining=None)
+    high_risk=bool((item.get('risk_v49') or {}).get('forecast_hold'))
+    result=dict(version='5.7',at=now.isoformat(),direction=item.get('direction'),status='Ingen entydig riktning eller nyhetstid',retrospective=retrospective,total=None,remaining=None,risk_reference=high_risk)
     if not t:return result
     result.update(segment=t['segment'],phase=t['phase'],anchor=t['anchor'].isoformat(),status='Otillräckligt historiskt underlag')
     pool,scope=choose(t,cases)
     result['total']=summarize(t,pool,scope)
+    if high_risk:
+        result['status']='Hög risk – endast historisk referens, ej validerad prognos' if result['total'] else 'Hög risk – otillräckligt historiskt underlag'
+        result['remaining_status']='Avstår från aktuell kvarvarande potential – hög risk'
+        return result
     if result['total']:result['status']='Historisk modelluppskattning · ej livevaliderad'
     sample=observation(t,obs,now)
     result['remaining_status']='Inväntar aktuell verifierad kursobservation'
@@ -225,12 +229,18 @@ def forecast(item,now,obs=None,data=None,retrospective=False):
 
 def view(item,now,obs=None):
     """Shared app/Telegram contract, with stale-price guard on every rendering."""
-    if (item.get('risk_v49') or {}).get('forecast_hold'):
-        return dict(total=None,remaining=None,status='Avstår – hög identifierad risk')
+    high_risk=bool((item.get('risk_v49') or {}).get('forecast_hold'))
     obj=item.get('reaction_v57') or {}
-    if obj.get('version')!='5.7' or obj.get('direction')!=item.get('direction'):
+    if obj.get('version')!='5.7' or obj.get('direction')!=item.get('direction') or bool(obj.get('risk_reference'))!=high_risk:
         obj=forecast(item,now,retrospective=True)
     obj=dict(obj)
+    if high_risk:
+        daily=((item.get('market_context') or {}).get('research') or {}).get('daily_risk') or {}
+        obj['risk_atr_pct']=daily.get('atr14_pct') if num(daily.get('atr14_pct')) else None
+        # Never turn descriptive historical data into an actionable residual estimate.
+        obj['remaining']=None
+        obj['remaining_status']='Avstår från aktuell kvarvarande potential – hög risk'
+        return obj
     update=item.get('reaction_update_v57') or {}
     if update.get('version')=='5.7' and update.get('direction')==item.get('direction'):
         obj.update({k:update[k] for k in ('remaining','remaining_status','quote_asof','elapsed') if k in update})

@@ -5,7 +5,7 @@ from learn_v59 import measure, build_case, audit
 PUB=datetime(2026,12,17,10,38,tzinfo=TZ)
 ITEM=dict(ticker='ABC',company='ABC',published=PUB.isoformat(),publication_precision='exact',segment='Large Cap',news_type='Order',direction='Positiv',news_score=78)
 def fixture(i,segment='Large Cap',direction='Positiv'):
-    return dict(ticker='ABC.ST' if i==0 else f'T{i}.ST',segment=segment,direction=direction,phase='intraday',score=80,kind='Order/avtal',published=f'2026-11-{10+i:02d}T10:38:00+01:00',available_at='2026-12-01T18:00:00+01:00',entries={'10':dict(max=3+i*.2,adverse=.5,close=2.3,peak_minutes=20,path={'15':1,'30':2,'60':2.3})})
+    return dict(ticker='ABC.ST' if i==0 else f'T{i}.ST',segment=segment,direction=direction,phase='intraday',score=80,kind='Order/avtal',published=f'2026-11-{10+i:02d}T10:38:00+01:00',available_at='2026-12-01T18:00:00+01:00',signal_at=f'2026-11-{10+i:02d}T10:39:00+01:00',entries={'10':dict(entry=f'2026-11-{10+i:02d}T10:50:00+01:00',max=3+i*.2,adverse=.5,close=2.3,peak_minutes=20,path={'15':1,'30':2,'60':2.3})})
 def test_entry_wait_and_signal():
     assert entry_wait(PUB,PUB+timedelta(minutes=1))==10
     f=forecast(ITEM,PUB+timedelta(minutes=1),[fixture(i) for i in range(7)],{},[])
@@ -34,3 +34,7 @@ def test_measure_and_audit():
     assert audit([dict(raw_up=m,alert=False)])['missed_opportunities']['max_at_least_2']==1
 def test_no_fabricated_forecast():
     assert 'result' not in forecast(ITEM,PUB,[],{},[])
+
+def test_late_historical_score_not_used():
+    rows=[dict(fixture(i),signal_at=f'2026-11-{10+i:02d}T11:00:00+01:00') for i in range(7)]
+    assert 'result' not in forecast(ITEM,PUB+timedelta(minutes=1),rows,{},[])

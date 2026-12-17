@@ -1,4 +1,6 @@
 import unittest
+# Include app-curve regression cases in the existing configured CI suite.
+from test_reaction_curve_v57 import ReactionCurveTests
 from datetime import datetime,timedelta
 from reaction_v57 import TZ,anchor,build_case,forecast,view,stamp
 from news_presentation import reaction_details,format_alert

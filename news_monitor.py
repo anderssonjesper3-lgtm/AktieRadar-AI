@@ -207,7 +207,16 @@ def main():
             item[key]=forecast56(item,datetime.now(timezone.utc),obs,retrospective=retrospective)
         except Exception as exc:
             print('Forecast 5.6 unavailable:',type(exc).__name__,flush=True)
+    from forecast_v59 import forecast as forecast59
+    ticker_by_name={c['name']:c.get('ticker') for c in config['companies']}
+    def add59(item,obs=None):
+        try:
+            item.setdefault('ticker',ticker_by_name.get(item.get('company')))
+            key='forecast_update_v59' if obs else 'forecast_v59'
+            item[key]=forecast59(item,datetime.now(timezone.utc))
+        except Exception as exc:print('Forecast 5.9 unavailable:',type(exc).__name__,flush=True)
     def add_forecast(item,obs=None,phase=None):
+        add59(item,obs)
         add_history(item)
         add_individual(item,obs)
         add_reaction(item,obs)
@@ -231,6 +240,7 @@ def main():
             add_individual(item)
         add_reaction(item)
         add_policy(item)
+        if item.get('id') not in previous_state: add59(item)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
@@ -253,6 +263,7 @@ def main():
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
+            if item.get('forecast_v59'):entry['item']['forecast_v59']=dict(item['forecast_v59'])
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
             entry['item']['segment_policy_v58']=add_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
@@ -283,6 +294,7 @@ def main():
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
+            if item.get('forecast_v59'):entry['item']['forecast_v59']=dict(item['forecast_v59'])
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
             entry['item']['segment_policy_v58']=add_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])

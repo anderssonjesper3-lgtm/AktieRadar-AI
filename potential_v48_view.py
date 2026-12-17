@@ -5,6 +5,11 @@ from news_presentation import compact_view
 def render_potential(item,entry,view=None):
     from potential_v48 import latest_observation
     v=view or compact_view(item,latest_observation(entry))
+    from reaction_curve_v57 import render_reaction_curve
+    try:
+        render_reaction_curve(item)
+    except Exception:
+        st.caption('Reaktionskurvan kunde inte visas.')
     individual=v['individual_v56'];main=individual['main']
     st.markdown('**Kursprognos 5.6 · individuell uppskattning**')
     st.caption(individual['status'])

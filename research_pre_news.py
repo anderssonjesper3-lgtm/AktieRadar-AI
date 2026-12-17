@@ -72,9 +72,10 @@ def measure(bars,t,window=30,interval=5):
     valid=[b for b in bars if b[0].date()==end.date() and b[2]>0 and b[0]+step<=end]
     prev=[b for b in valid if b[0]+step<=begin]
     post=[b for b in valid if begin<=b[0] and b[0]+step<=end]
-    if not prev or len(post)<max(1,window//interval//2):return None
+    if not prev or not post:return None
     age1=(begin-prev[-1][0]-step).total_seconds()/60;age2=(end-post[-1][0]-step).total_seconds()/60
-    if age1>max(interval,5) or age2>max(interval,5):return None
+    limit=10 if window>=30 else 5 if window>=15 else max(interval,2)
+    if age1>limit or age2>limit:return None
     return dict(ret=100*(post[-1][1]/prev[-1][1]-1),vol=sum(b[2] for b in post),n=len(post),
                 first=prev[-1][0].isoformat(),last=(post[-1][0]+step).isoformat(),baseline=prev[-1][1],close=post[-1][1])
 def controls(e,bars,t,window,interval=5):
@@ -103,20 +104,24 @@ def analyze(e,bars,interval=5):
             m['control_med_aligned']=stats.median(c['ret']*sign for c in ref)
         out[str(w)]=m
     return out
+# Two-minute data provide a finer view without the short 1m retention window.
+with ThreadPoolExecutor(max_workers=5) as ex: data2=dict(ex.map(lambda t:dl(t,'2m'),tickers))
+print('DATA_COVERAGE_2M',sum(bool(v) for v in data2.values()),len(data2),flush=True)
 rows=[]
 for e in events:
-    a=analyze(e,data.get(e['ticker'],[]))
-    rows.append({**{k:v for k,v in e.items() if k!='priority'},'p':e['p'].isoformat(),**a})
+    a=analyze(e,data2.get(e['ticker'],[]),2)
+    a5=analyze(e,data.get(e['ticker'],[]),5)
+    rows.append({**{k:v for k,v in e.items() if k!='priority'},'p':e['p'].isoformat(),**a,'fallback5':a5})
 # Focused recent 1-minute analysis only within Yahoo's seven-day data horizon.
-recent=[e for e in events if e['company']=='Cell Impact' and e['p'].date()>=now.date()-timedelta(days=5)]
+recent=[e for e in events if e['p'].date()>=now.date()-timedelta(days=5) and e['p'].weekday()<5 and time(9)<=e['p'].time()<time(17,30)]
 fine=[]
 for ticker in set(e['ticker'] for e in recent):
     _,bars=dl(ticker,'1m',now.date()-timedelta(days=5))
     for e in recent:
         if e['ticker']!=ticker:continue
         p=e['p']
-        series=[{'time':t.strftime('%H:%M'),'close':c,'volume':v} for t,c,v in bars if p-timedelta(minutes=35)<=t<p+timedelta(minutes=10)]
-        fine.append({'company':e['company'],'p':p.isoformat(),'analysis':analyze(e,bars,1),'series':series})
+        series=[{'time':t.strftime('%H:%M'),'close':c,'volume':v} for t,c,v in bars if e['company']=='Cell Impact' and p-timedelta(minutes=35)<=t<p+timedelta(minutes=10)]
+        fine.append({'company':e['company'],'p':p.isoformat(),'side':e['side'],'score':e['score'],'analysis':analyze(e,bars,1),'series':series})
 print('RESULT_JSON_BEGIN',flush=True)
 print(json.dumps(dict(rows=rows,fine=fine,generated=now.isoformat()),ensure_ascii=False,separators=(',',':')),flush=True)
 print('RESULT_JSON_END',flush=True)

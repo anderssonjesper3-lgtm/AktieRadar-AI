@@ -47,6 +47,9 @@ def load_config(path=CONFIG_PATH):
             parsed = urlparse(feed)
             if parsed.scheme != 'https' or not parsed.hostname:
                 raise ValueError('Nyhetsflöden måste ha giltiga HTTPS-adresser')
+    if Path(path).resolve()==CONFIG_PATH.resolve():
+        from segment_v58 import augment_config
+        config=augment_config(config)
     return config
 
 
@@ -328,6 +331,7 @@ def classify_news_detailed(item, company, now, max_age_hours=24):
     key = hashlib.sha256((company['name'] + '\n' + link).encode()).hexdigest()[:24]
     return {'kind': 'NYHET-VAKTA', 'category': category, 'company': company['name'],
             'title': item['title'][:180], 'description': item.get('description', '')[:4000], 'url': link, 'published': published,
+            'segment':company.get('segment'),'omxs30':bool(company.get('omxs30')),'segment_verified':company.get('segment_verified') is True,
             'publication_precision': item.get('publication_precision', 'unknown'), 'id': 'NEWS:' + key}, 'match'
 
 

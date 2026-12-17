@@ -113,13 +113,7 @@ def card_html(row,now,trend=None):
             forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
     reaction=v['reaction_details']
     reaction_html='<div class="radar-grid">'+tile('Historisk kurspotential · hög risk' if reaction.get('risk_reference') else 'Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid kursobservation',reaction['remaining'],tone(reaction['remaining']))+'</div>'
-    # App-only illustration; total is the same publication-reference model as the tiles.
-    from reaction_v57 import view as reaction_view
-    from reaction_curve_v57 import curve_html
-    try:
-        reaction_html+=curve_html(reaction_view(item,now))
-    except Exception:
-        pass  # The numerical card remains available even if a legacy record is malformed.
+    reaction_html+='<div class="radar-small">Reaktionskurva med risknivå visas direkt under nyhetskortet.</div>'
     reaction_html+=line(reaction['risk_label'],reaction['risk'])
     reaction_html+=''.join(line(k,value) for k,value in reaction['rows'])
     reaction_html+='<div class="radar-small">'+esc(reaction['explanation'])+(' · Beräknad i efterhand.' if reaction['retrospective'] else '')+'</div>'
@@ -166,6 +160,11 @@ def render_panel(state,events,source,now=None):
     for row in rows:
         st.markdown(card_html(row,now,trends.get(row['item'].get('company'))),unsafe_allow_html=True)
         v=panel_view(row,now);item=row['item']
+        from reaction_curve_v57 import render_reaction_curve
+        try:
+            render_reaction_curve(item,now)
+        except Exception:
+            st.caption('Reaktionskurvan kunde inte visas. Prognosens siffror finns i kortet ovan.')
         with st.expander('Analysdetaljer · '+v['company']):
             st.caption('Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact')+' · '+v['kind']+' · '+v['confidence'])
             if len(v['risk_rows'])>1:st.write(v['risk_rows'][1][1])

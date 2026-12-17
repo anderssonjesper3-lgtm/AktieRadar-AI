@@ -6,7 +6,10 @@ def render_potential(item,entry,view=None):
     from potential_v48 import latest_observation
     v=view or compact_view(item,latest_observation(entry))
     from forecast_v59 import lines as lines59
-    f=item.get('forecast_v59') or {}
+    snapshots=sorted((entry.get(k) or {} for k in ('pre_alert_snapshot','alert_snapshot','momentum_update_snapshot')),key=lambda s:s.get('sent_at') or '9999')
+    first=next((s for s in snapshots if s.get('sent_at')), {})
+    frozen=first.get('view') or {}
+    f=(frozen.get('forecast_update_v59') if first.get('mode')=='MOMENTUM UPPFÖLJNING' else frozen.get('forecast_v59')) or item.get('forecast_v59') or {}
     if f:
         for k,value in lines59(f):st.write(f"**{k}:** {value}")
         points=f.get('curve') or []

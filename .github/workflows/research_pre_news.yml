@@ -1,0 +1,23 @@
+name: One-off pre-news research
+on:
+  push:
+    branches: [research-pre-news-20261217]
+    paths: ['.github/workflows/research_pre_news.yml']
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'yfinance>=0.2.65,<2'
+      - run: python research_pre_news.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pre-news-results
+          path: pre_news_results.json
+          retention-days: 7

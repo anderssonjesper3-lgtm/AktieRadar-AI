@@ -183,6 +183,8 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
            f"{v['kind']} · {v['confidence']} underlag · {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
            short(v['title'],180),'',
            'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
+    from segment_v58 import rows as segment_rows
+    profile_rows=segment_rows(item)
     history=v['history_v55']
     individual=v['individual_v56'];main=individual['main']
     reaction=v['reaction_details']
@@ -190,6 +192,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         ('Total kurspotential · historisk referens: ' if reaction['risk_reference'] else 'Total kurspotential: ')+reaction['total'],
         'Kvar vid observation: '+reaction['remaining'],
         reaction['risk_label']+': '+reaction['risk']]
+    if profile_rows:lines[3:3]=[k+': '+value for k,value in profile_rows]
     lines.extend(k+': '+value for k,value in reaction['rows'])
     if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
     lines+=['Uthållighet: ≥2 % vid stängning och ≥halva toppen kvar. Ej livevaliderad.','',

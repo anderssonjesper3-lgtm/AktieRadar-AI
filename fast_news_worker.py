@@ -46,7 +46,7 @@ def run(interval, state_path, send=False, once=False):
         try:
             config = load_config()
             companies = [dict(c, feeds=[]) for c in config['companies']
-                         if c.get('segment_verified') is True and c.get('segment') in ('Mid Cap','Small Cap','First North')]
+                         if c.get('segment_verified') is True and c.get('segment') in ('Large Cap','OMXS30','Mid Cap')]
             _, failures, diagnostics = scan_detailed(dict(companies=companies, shared_feeds=config.get('shared_feeds', [])), on_match=matched)
             print(json.dumps(dict(event='poll', failures=failures, sources=[dict(feed=d['feed'],status=d['status'],raw_items=d['raw_items']) for d in diagnostics], seconds=round(time.monotonic()-started,3))), flush=True)
             delay = min(300, delay*2) if failures else interval

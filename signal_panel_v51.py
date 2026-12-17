@@ -113,6 +113,13 @@ def card_html(row,now,trend=None):
             forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
     reaction=v['reaction_details']
     reaction_html='<div class="radar-grid">'+tile('Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid kursobservation',reaction['remaining'],tone(reaction['remaining']))+'</div>'
+    # App-only illustration; total is the same publication-reference model as the tiles.
+    from reaction_v57 import view as reaction_view
+    from reaction_curve_v57 import curve_html
+    try:
+        reaction_html+=curve_html(reaction_view(item,now))
+    except Exception:
+        pass  # The numerical card remains available even if a legacy record is malformed.
     reaction_html+=line(reaction['risk_label'],reaction['risk'])
     reaction_html+=''.join(line(k,value) for k,value in reaction['rows'])
     reaction_html+='<div class="radar-small">'+esc(reaction['explanation'])+(' · Beräknad i efterhand.' if reaction['retrospective'] else '')+'</div>'

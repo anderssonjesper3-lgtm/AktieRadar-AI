@@ -5,6 +5,19 @@ from news_presentation import compact_view
 def render_potential(item,entry,view=None):
     from potential_v48 import latest_observation
     v=view or compact_view(item,latest_observation(entry))
+    from forecast_v59 import lines as lines59
+    f=item.get('forecast_v59') or {}
+    if f:
+        for k,value in lines59(f):st.write(f"**{k}:** {value}")
+        points=f.get('curve') or []
+        if len(points)>1:
+            import pandas as pd
+            st.line_chart(pd.DataFrame(points).set_index('minute')[['low','mid','high']].rename(columns={'low':'P10','mid':'Median','high':'P90'}))
+            st.caption('Kursreaktion % från hypotetisk entré · handelsminuter · historiska percentiler, ej livekurs.')
+        update=item.get('forecast_update_v59') or {}
+        if update.get('result') and update.get('wait')!=f.get('wait'):
+            with st.expander('Senare prognosuppdatering 5.9'):
+                for k,value in lines59(update):st.write(f"**{k}:** {value}")
     from reaction_curve_v57 import render_reaction_curve
     try:
         render_reaction_curve(item)

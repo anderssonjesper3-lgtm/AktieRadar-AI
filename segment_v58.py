@@ -71,7 +71,7 @@ def reference(item,cases=None):
         g=[r for r in selected if all(num(r.get(k+str(w))) for k in ('max','close','min'))]
         if len(g)<5:continue
         mx,cl,mn=('max'+str(w),'close'+str(w),'min'+str(w))
-        result['windows'][str(w)]={'n':len(g),'max_median':round(median(r[mx] for r in g),2),'close_median':round(median(r[cl] for r in g),2),'adverse_median':round(median(r[mn] for r in g),2),
+        result['windows'][str(w)]={'n':len(g),'max_median':round(median(r[mx] for r in g),2),'max_p90':round(sorted(r[mx] for r in g)[max(0,math.ceil(.9*len(g))-1)],2),'close_median':round(median(r[cl] for r in g),2),'adverse_median':round(median(r[mn] for r in g),2),
           'hit2':round(sum(r[mx]>=2 for r in g)/len(g),3),
           'steady':round(sum(r[mx]>=2 and r[cl]>=max(1,r[mx]/2) and r[mn]>=-1 for r in g)/len(g),3)}
     return result
@@ -114,6 +114,9 @@ def rows(item):
     ref=p.get('reference') or {}; w=(ref.get('windows') or {}).get('10')
     if w:
         out.append(('Historisk +2 % efter 10 min',f"{100*w['hit2']:.0f} % · n={w['n']} (blandade riktningar)"))
+        out.append(('Historisk maxrörelse efter 10 min',f"Median {w['max_median']:+.1f} % · 90:e percentil {w.get('max_p90',w['max_median']):+.1f} %"))
+        w30=(ref.get('windows') or {}).get('30')
+        if w30:out.append(('Efter 30 min',f"Median max {w30['max_median']:+.1f} % · +2 % nåddes i {100*w30['hit2']:.0f} % (n={w30['n']})"))
         out.append(('Historisk uthållighet',f"{100*w['steady']:.0f} % · ej individuell sannolikhet"))
         if num(ref.get('peak_minutes')):out.append(('Historisk mediantid till topp',f"{ref['peak_minutes']:.0f} min · {ref['scope']}"))
     return out

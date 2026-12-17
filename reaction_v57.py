@@ -166,6 +166,10 @@ def choose(t,cases,obs=None):
         if len(a)<MIN_CASES or len({x[0]['company'] for x in a})<MIN_COMPANIES:return False
         return sum(x[2] for x in a)**2/sum(x[2]**2 for x in a)>=MIN_EFFECTIVE
     if sufficient(same):return same,'Samma segment'
+    if t['segment'] in ('Large Cap','OMXS30'):
+        large=[x for x in pool if x[0].get('segment') in ('Large Cap','OMXS30')]
+        if sufficient(large):return large,'Bred storbolagsreferens'
+        return [],'Otillräcklig poängsatt storbolagshistorik'
     if sufficient(pool):return pool,'Segmentviktad bred referens'
     return [],'Otillräckligt historiskt underlag'
 

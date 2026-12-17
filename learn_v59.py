@@ -122,12 +122,20 @@ def run():
     # Revisit newly discovered past cases; cap provider requests, retry missing data on later runs.
     rows=sorted(journal['records'].values(),key=lambda r:r.get('first_seen') or '',reverse=True)
     symbols={}
+    segments={symbol(c):label(c) for c in config['companies'] if c.get('ticker')}
     for row in rows:
         pub=stamp(row.get('published')); ticker=row.get('ticker')
         if not pub or not ticker or row['id'] in cases or row.get('superseded_by') or not timedelta(0)<=now-pub<=timedelta(days=55):continue
         if row.get('publication_precision')!='exact' or now<anchor(pub).replace(hour=18,minute=0,second=0,microsecond=0):continue
+        # Old frozen scans predate segment fields; current verified watchlist is a documented proxy.
+        first=row.get('first') or {}
+        if not first.get('segment') and not first.get('forecast_v59') and ticker in segments:
+            first['segment']=segments[ticker]
         symbols.setdefault(ticker,[]).append(row)
-    for ticker,group in list(symbols.items())[:24]:
+    groups=list(symbols.items())
+    offset=existing.get('offset',0)%max(1,len(groups))
+    selected=(groups+groups)[offset:offset+min(24,len(groups))]
+    for ticker,group in selected:
         try:
             start=min(stamp(r['published']).date() for r in group)
             frame=yf.Ticker(ticker).history(start=start.isoformat(),end=(now.astimezone(TZ).date()+timedelta(days=1)).isoformat(),interval='5m',auto_adjust=False,raise_errors=True)
@@ -138,7 +146,7 @@ def run():
                 if case:cases[case['id']]=case
         except Exception as e:print('Price unavailable',ticker,type(e).__name__)
     values=list(cases.values())
-    write('forecast_cases_v59.json',dict(version='5.9',cases=values))
+    write('forecast_cases_v59.json',dict(version='5.9',cases=values,offset=(offset+len(selected))%max(1,len(groups))))
     write('forecast_audit_v59.json',audit(values))
     write('consensus_v59.json',consensus(config,now,yf))
     print('5.9 collected',len(values),'cases; frozen forecasts evaluated',audit(values)['evaluated'])

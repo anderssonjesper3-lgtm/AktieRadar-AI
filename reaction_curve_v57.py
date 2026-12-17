@@ -39,9 +39,10 @@ def curve_html(model):
     y0,y1,y2=y(0),y(peak),y(close)
     # Dashed connecting segments are only a schematic guide.
     def fmt(x):return f'{x:+.1f}'.replace('.',',')+' %'
-    start='Öppning' if d['pre'] else 'Nyhetsrelease'
-    peak_label='Första stapeln' if minute==0 else f'ca {minute:g} min'
+    start='Föreg. stängning' if d['pre'] else 'Före nyheten'
+    peak_label='Topp: första stapeln' if minute==0 else f'Topp ca {minute:g} min'
     ref='föregående stängning' if d['pre'] else 'kurs före nyheten'
+    timing='Tiden räknas från öppning. Öppningsgapets storlek är inte en separat prognos.' if d['pre'] else 'Tid från nyhetsrelease (Nyhetsrelease = 0 min).'
     title=escape(d['profile'])
     description=escape(f'{d["profile"]}. Referens 0 %, extrempunkt {fmt(peak)}, stängning {fmt(close)}. Illustrativ, inte en minutprognos.')
     svg=(f'<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 322 108" role="img" aria-label="{description}">'
@@ -57,4 +58,4 @@ def curve_html(model):
             '<div class="radar-label">Illustrativ reaktionskurva</div>'
             f'<div style="font-size:15px;font-weight:700;color:{color};margin:4px 0">{title}</div>'
             +svg+f'<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px">{columns}</div>'
-            f'<div class="radar-small">Från {ref}. Historiska hållpunkter, ej minutprognos eller verklig kurs. Öppningsgapets storlek är inte en separat prognos.</div></div>')
+            f'<div class="radar-small">Från {ref}. Historiska hållpunkter, ej minutprognos eller verklig kurs. {timing}</div></div>')

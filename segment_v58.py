@@ -80,7 +80,7 @@ def policy(item):
     """Conservative alert gate. Small-company BUY-side candidates must have
     independently supported same-segment non-explosive reaction and no severe risk.
     BEAR risk alerts remain possible, but are not long entries."""
-    seg=label(item); threshold={'OMXS30':65,'Large Cap':65,'Mid Cap':50,'Small Cap':75,'First North':80}.get(seg,100)
+    seg=label(item); threshold={'OMXS30':50,'Large Cap':50,'Mid Cap':50,'Small Cap':75,'First North':80}.get(seg,100)
     score=item.get('news_score'); side=item.get('direction')
     reasons=[];risk=item.get('risk_v49') or {}; reaction=item.get('reaction_v57') or {}; total=reaction.get('total') or {}
     if seg not in SUPPORTED:reasons.append('Segment ej verifierat')
@@ -88,6 +88,11 @@ def policy(item):
     if side not in ('Positiv','Negativ'):reasons.append('Ingen entydig riktning')
     if item.get('article_status')!='ok' or not item.get('article_text') or item.get('confidence') not in ('Medel','Hög'):reasons.append('Otillräcklig verifierad artikelanalys')
     if side=='Positiv' and (risk.get('forecast_hold') or reaction.get('risk_reference')):reasons.append('Hög risk – avstår från positiv notis')
+    if seg in ('OMXS30','Large Cap') and side=='Positiv' and category(item)=='Order/avtal':
+        metrics=item.get('decision_metrics') or {}
+        material=metrics.get('annual_revenue_pct',metrics.get('revenue_pct'))
+        if not num(material) or material<1:
+            reasons.append('Storbolagsorder: ekonomisk betydelse relativt årsomsättningen ej styrkt')
     if seg in ('Small Cap','First North') and side=='Positiv':
         if risk.get('level') in (None,'Otillräckligt underlag'):reasons.append('Riskunderlag saknas')
         if not (total.get('scope')=='Samma segment' and num(total.get('effective_n')) and total['effective_n']>=5 and num(total.get('same_segment_n')) and total['same_segment_n']>=5):reasons.append('Otillräcklig jämförbar segmenthistorik')
@@ -132,3 +137,8 @@ def adjust_largecap(item):
     if item['news_score']!=old:
         item['analysis_signal']='AVVAKTA';item['importance']='Medel'
         item.setdefault('decision_missing',[]).append('Storbolagsorder: ekonomisk betydelse relativt koncernens omsättning ej styrkt (1 % testgräns).')
+
+
+def visible_alert(entry):
+    """App view mirrors delivered, analysed Telegram alerts; rejected news stays in research archive."""
+    return bool(entry.get('directional_alert_sent') or entry.get('pre_alert_sent') or entry.get('momentum_update_sent'))

@@ -21,6 +21,8 @@ def render_news_card(item,entry,trend=None,exit_label=None):
         if trend:st.caption('Trend '+str(trend['score'])+'/100 · '+str(trend.get('stage','–'))+' (separat modell)')
         st.caption('Signal: '+v['signal']+' · '+('Telegram bekräftat' if entry.get('directional_alert_sent') or entry.get('pre_alert_sent') else 'Ingen bekräftad Telegramnotis'))
         render_potential(item,entry,v)
+        from segment_v58 import rows as segment_rows
+        for k,value in segment_rows(item):st.caption(k+': '+value)
         rows=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
         if rows:
             st.markdown('**Ekonomiska nyckeltal**')
@@ -31,7 +33,7 @@ def render_news_card(item,entry,trend=None,exit_label=None):
         if item.get('review_v47'):st.caption('Granskning: '+str(item['review_v47']))
         if str(v.get('url','')).startswith('https://'):st.link_button('Originalnyhet',v['url'])
         with st.expander('Analysunderlag / tidigare notiser'):
-            st.caption('Nyhetsanalys '+str(item.get('engine_version') or item.get('analysis_version') or '–')+' · historiska notiser visas oförändrade')
+            st.caption('Nyhetsanalys '+str(item.get('segment_engine_version') or item.get('engine_version') or item.get('analysis_version') or '–')+' · historiska notiser visas oförändrade')
             if exit_label:st.caption('Smart Exit (separat skuggmodell): '+exit_label)
             financing=(item.get('risk_v49') or {}).get('financing') or {}
             if financing:

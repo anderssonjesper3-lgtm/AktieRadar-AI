@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 from news_scanner import load_config
 from news_ai_pilot import run_news_only, news_event_key, generic_headline
 from news_presentation import format_alert, momentum_candidate, decision_view, number
+from segment_v58 import add_policy, policy
 
 def alert_text(item):
     return format_alert(item)
@@ -228,11 +229,14 @@ def main():
         if item.get('id') not in previous_state:
             add_history(item)
             add_individual(item)
-            add_reaction(item)
+        add_reaction(item)
+        add_policy(item)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
         for item in result['items']:
+            if not add_policy(item)['allowed']:
+                continue
             signal = item.get('analysis_signal')
             if signal not in ('VAKTA', 'BEAR – VAKTA') or not item.get('detected_at'):
                 continue
@@ -250,6 +254,9 @@ def main():
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
+            entry['item']['segment_policy_v58']=add_policy(item)
+            if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
+            if not entry['item']['segment_policy_v58']['allowed']:continue
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -269,7 +276,7 @@ def main():
         for item in result['items']:
             entry = followup.get(item['id'])
             now = datetime.now(timezone.utc)
-            if not yellow_candidate(item, entry, now, seen):
+            if not add_policy(item)['allowed'] or not yellow_candidate(item, entry, now, seen):
                 continue
             add_forecast(item,phase='alert')
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
@@ -277,6 +284,9 @@ def main():
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
+            entry['item']['segment_policy_v58']=add_policy(item)
+            if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
+            if not entry['item']['segment_policy_v58']['allowed']:continue
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -318,6 +328,7 @@ def main():
             if entry.get('superseded_by'):
                 continue
             item = entry['item']
+            if item.get('segment_policy_v58') and not policy(item)['allowed']:continue
             obs = momentum_update_candidate(item, entry, now, seen)
             if obs is None:
                 continue
@@ -347,6 +358,7 @@ def main():
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
+                selected_v58=sum(bool((i.get('segment_policy_v58') or {}).get('allowed')) for i in result['items']),
                 classified_v47=sum(bool(i.get('classifier_v47')) for i in result['items']),
                 unclassified=sum(i.get('news_score') is None for i in result['items']),
                 diagnostics=[{k:d[k] for k in ('feed','status','raw_items','matched','warnings','error','recent_items') if k in d} for d in result['diagnostics']]))

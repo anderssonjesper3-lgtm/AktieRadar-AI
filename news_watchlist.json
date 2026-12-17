@@ -361,7 +361,8 @@
       "ticker": "MILDEF",
       "aliases": [
         "MilDef Group",
-        "MilDef"
+        "MilDef",
+        "mildef"
       ],
       "order_book_id": "1235164",
       "annual_revenue_sek": null,
@@ -369,10 +370,10 @@
         "https://investors.mildef.com/news-room/press-releases/?lang=en&m-page=0"
       ],
       "source_type": "official_investor_relations",
-      "segment": "Mid Cap",
+      "segment": "Large Cap",
       "segment_verified": true,
-      "segment_source": "https://attachment.news.eu.nasdaq.com/a3f02bcd5d42f4f2e8687516fb6bfcefa",
-      "segment_effective": "2026-08-31",
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
       "subsidiaries": [
         "MilDef International AB",
         "MilDef Products AB",
@@ -401,7 +402,8 @@
           "https://mildef.com/defense-insights/news/roda-and-westek-become-mildef/"
         ],
         "note": "2025 annual report note 14 and September 2026 legal name changes; current complete ownership not verified."
-      }
+      },
+      "omxs30": false
     },
     {
       "name": "AcadeMedia",
@@ -9272,6 +9274,1981 @@
       "segment_verification": "third-party list, not exchange-verified",
       "segment_checked": "2026-12-05",
       "feeds": []
+    },
+    {
+      "name": "AAK",
+      "ticker": "AAK",
+      "aliases": [
+        "AAK",
+        "aak"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "ABB",
+      "ticker": "ABB",
+      "aliases": [
+        "ABB",
+        "abb"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "AddLife",
+      "ticker": "ALIF-B",
+      "aliases": [
+        "AddLife",
+        "addlife"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Addnode",
+      "ticker": "ANOD-B",
+      "aliases": [
+        "Addnode",
+        "addnode",
+        "Addnode Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Addtech",
+      "ticker": "ADDT-B",
+      "aliases": [
+        "Addtech",
+        "addtech"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "AFRY",
+      "ticker": "AFRY",
+      "aliases": [
+        "AFRY",
+        "afry"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Alfa Laval",
+      "ticker": "ALFA",
+      "aliases": [
+        "Alfa Laval",
+        "alfa laval"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Alimak",
+      "ticker": "ALIG",
+      "aliases": [
+        "Alimak",
+        "alimak",
+        "Alimak Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Alleima",
+      "ticker": "ALLEI",
+      "aliases": [
+        "Alleima",
+        "alleima"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Altra Fastigheter",
+      "ticker": "ALTRA",
+      "aliases": [
+        "Altra Fastigheter",
+        "altra fastigheter",
+        "Nyfosa"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Alvotech",
+      "ticker": "ALVO-SDB",
+      "aliases": [
+        "Alvotech",
+        "alvotech"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "AQ Group",
+      "ticker": "AQ",
+      "aliases": [
+        "AQ Group",
+        "aq group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Arion Banki",
+      "ticker": "ARION-SDB",
+      "aliases": [
+        "Arion Banki",
+        "arion banki",
+        "Arion Bank"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Asker Healthcare",
+      "ticker": "ASKER",
+      "aliases": [
+        "Asker Healthcare",
+        "asker healthcare",
+        "Asker Healthcare Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Asmodee",
+      "ticker": "ASMDEE-B",
+      "aliases": [
+        "Asmodee",
+        "asmodee"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Assa Abloy",
+      "ticker": "ASSA-B",
+      "aliases": [
+        "Assa Abloy",
+        "assa abloy"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "aliases": [
+        "AstraZeneca",
+        "astrazeneca"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Atlas Copco",
+      "ticker": "ATCO-A",
+      "aliases": [
+        "Atlas Copco",
+        "atlas copco",
+        "Atlas Copco AB"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Atrium Ljungberg",
+      "ticker": "ATRLJ-B",
+      "aliases": [
+        "Atrium Ljungberg",
+        "atrium ljungberg"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Autoliv",
+      "ticker": "ALIV-SDB",
+      "aliases": [
+        "Autoliv",
+        "autoliv"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Avanza",
+      "ticker": "AVANZ",
+      "aliases": [
+        "Avanza",
+        "avanza",
+        "Avanza Bank Holding",
+        "Avanza Bank"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Axfood",
+      "ticker": "AXFO",
+      "aliases": [
+        "Axfood",
+        "axfood"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Balder",
+      "ticker": "BALD-B",
+      "aliases": [
+        "Balder",
+        "balder",
+        "Fastighets AB Balder",
+        "Fastighets Balder"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Beijer Alma",
+      "ticker": "BEIA-B",
+      "aliases": [
+        "Beijer Alma",
+        "beijer alma"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Beijer Ref",
+      "ticker": "BEIJ-B",
+      "aliases": [
+        "Beijer Ref",
+        "beijer ref"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Betsson",
+      "ticker": "BETS-B",
+      "aliases": [
+        "Betsson",
+        "betsson"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Bilia",
+      "ticker": "BILI-A",
+      "aliases": [
+        "Bilia",
+        "bilia"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Billerud",
+      "ticker": "BILL",
+      "aliases": [
+        "Billerud",
+        "billerud"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "BioArctic",
+      "ticker": "BIOA-B",
+      "aliases": [
+        "BioArctic",
+        "bioarctic"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Boliden",
+      "ticker": "BOL",
+      "aliases": [
+        "Boliden",
+        "boliden"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Bonesupport",
+      "ticker": "BONEX",
+      "aliases": [
+        "Bonesupport",
+        "bonesupport"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Bravida",
+      "ticker": "BRAV",
+      "aliases": [
+        "Bravida",
+        "bravida"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Bufab",
+      "ticker": "BUFAB",
+      "aliases": [
+        "Bufab",
+        "bufab"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Bure Equity",
+      "ticker": "BURE",
+      "aliases": [
+        "Bure Equity",
+        "bure"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Camurus",
+      "ticker": "CAMX",
+      "aliases": [
+        "Camurus",
+        "camurus"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Castellum",
+      "ticker": "CAST",
+      "aliases": [
+        "Castellum",
+        "castellum"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Catena",
+      "ticker": "CATE",
+      "aliases": [
+        "Catena",
+        "catena"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Clas Ohlson",
+      "ticker": "CLAS-B",
+      "aliases": [
+        "Clas Ohlson",
+        "clas ohlson"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Corem",
+      "ticker": "CORE-B",
+      "aliases": [
+        "Corem",
+        "corem",
+        "Corem Property Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Creades",
+      "ticker": "CRED-A",
+      "aliases": [
+        "Creades",
+        "creades"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Dometic",
+      "ticker": "DOM",
+      "aliases": [
+        "Dometic",
+        "dometic"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Electrolux",
+      "ticker": "ELUX-B",
+      "aliases": [
+        "Electrolux",
+        "electrolux",
+        "AB Electrolux"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Electrolux Professional",
+      "ticker": "EPRO-B",
+      "aliases": [
+        "Electrolux Professional",
+        "electrolux professional"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Elekta",
+      "ticker": "EKTA-B",
+      "aliases": [
+        "Elekta",
+        "elekta"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Embracer",
+      "ticker": "EMBRAC-B",
+      "aliases": [
+        "Embracer",
+        "embracer",
+        "Embracer Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "engcon",
+      "ticker": "ENGCON-B",
+      "aliases": [
+        "engcon"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Epiroc",
+      "ticker": "EPI-A",
+      "aliases": [
+        "Epiroc",
+        "epiroc"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "EQT",
+      "ticker": "EQT",
+      "aliases": [
+        "EQT",
+        "eqt"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Ericsson",
+      "ticker": "ERIC-B",
+      "aliases": [
+        "Ericsson",
+        "ericsson",
+        "Telefonaktiebolaget LM Ericsson",
+        "LM Ericsson"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Essity",
+      "ticker": "ESSITY-B",
+      "aliases": [
+        "Essity",
+        "essity"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Evolution",
+      "ticker": "EVO",
+      "aliases": [
+        "Evolution",
+        "evolution"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Fabege",
+      "ticker": "FABG",
+      "aliases": [
+        "Fabege",
+        "fabege"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Fastpartner",
+      "ticker": "FPAR-A",
+      "aliases": [
+        "Fastpartner",
+        "fastpartner"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Fenix Outdoor",
+      "ticker": "FOI-B",
+      "aliases": [
+        "Fenix Outdoor",
+        "fenix outdoor",
+        "Fenix Outdoor International"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Getinge",
+      "ticker": "GETI-B",
+      "aliases": [
+        "Getinge",
+        "getinge"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Gränges",
+      "ticker": "GRNG",
+      "aliases": [
+        "Gränges",
+        "granges"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "H&M",
+      "ticker": "HM-B",
+      "aliases": [
+        "H&M",
+        "hm",
+        "H & M",
+        "Hennes & Mauritz",
+        "H M Hennes Mauritz",
+        "handm"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Hacksaw",
+      "ticker": "HACK",
+      "aliases": [
+        "Hacksaw",
+        "hacksaw"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Handelsbanken",
+      "ticker": "SHB-A",
+      "aliases": [
+        "Handelsbanken",
+        "handelsbanken",
+        "Svenska Handelsbanken"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Hemnet",
+      "ticker": "HEM",
+      "aliases": [
+        "Hemnet",
+        "hemnet"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Hexagon",
+      "ticker": "HEXA-B",
+      "aliases": [
+        "Hexagon",
+        "hexagon"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Hexpol",
+      "ticker": "HPOL-B",
+      "aliases": [
+        "Hexpol",
+        "hexpol"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "HMS Networks",
+      "ticker": "HMS",
+      "aliases": [
+        "HMS Networks",
+        "hms networks"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Holmen",
+      "ticker": "HOLM-B",
+      "aliases": [
+        "Holmen",
+        "holmen"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Hufvudstaden",
+      "ticker": "HUFV-A",
+      "aliases": [
+        "Hufvudstaden",
+        "hufvudstaden"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Husqvarna",
+      "ticker": "HUSQ-B",
+      "aliases": [
+        "Husqvarna",
+        "husqvarna"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Industrivärden",
+      "ticker": "INDU-C",
+      "aliases": [
+        "Industrivärden",
+        "industrivarden"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Indutrade",
+      "ticker": "INDT",
+      "aliases": [
+        "Indutrade",
+        "indutrade"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "International Petroleum",
+      "ticker": "IPCO",
+      "aliases": [
+        "International Petroleum",
+        "international petroleum",
+        "International Petroleum Corporation"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Investor",
+      "ticker": "INVE-B",
+      "aliases": [
+        "Investor",
+        "investor"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Invisio",
+      "ticker": "IVSO",
+      "aliases": [
+        "Invisio",
+        "invisio"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "JM",
+      "ticker": "JM",
+      "aliases": [
+        "JM",
+        "jm"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Kinnevik",
+      "ticker": "KINV-B",
+      "aliases": [
+        "Kinnevik",
+        "kinnevik"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Lagercrantz",
+      "ticker": "LAGR-B",
+      "aliases": [
+        "Lagercrantz",
+        "lagercrantz"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Latour",
+      "ticker": "LATO-B",
+      "aliases": [
+        "Latour",
+        "latour",
+        "Investment AB Latour",
+        "Investment Latour"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Lifco",
+      "ticker": "LIFCO-B",
+      "aliases": [
+        "Lifco",
+        "lifco"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Lindab",
+      "ticker": "LIAB",
+      "aliases": [
+        "Lindab",
+        "lindab",
+        "Lindab International"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Loomis",
+      "ticker": "LOOMIS",
+      "aliases": [
+        "Loomis",
+        "loomis"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Lundbergföretagen",
+      "ticker": "LUND-B",
+      "aliases": [
+        "Lundbergföretagen",
+        "lundbergforetagen",
+        "L E Lundbergföretagen"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Lundin Gold",
+      "ticker": "LUG",
+      "aliases": [
+        "Lundin Gold",
+        "lundin gold"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Lundin Mining",
+      "ticker": "LUMI",
+      "aliases": [
+        "Lundin Mining",
+        "lundin mining"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Medicover",
+      "ticker": "MCOV-B",
+      "aliases": [
+        "Medicover",
+        "medicover"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Mips",
+      "ticker": "MIPS",
+      "aliases": [
+        "Mips",
+        "mips"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "MTG",
+      "ticker": "MTG-B",
+      "aliases": [
+        "MTG",
+        "mtg",
+        "Modern Times Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Munters",
+      "ticker": "MTRS",
+      "aliases": [
+        "Munters",
+        "munters"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Mycronic",
+      "ticker": "MYCR",
+      "aliases": [
+        "Mycronic",
+        "mycronic"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "NCC",
+      "ticker": "NCC-B",
+      "aliases": [
+        "NCC",
+        "ncc",
+        "NCC AB"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "New Wave Group",
+      "ticker": "NEWA-B",
+      "aliases": [
+        "New Wave Group",
+        "new wave group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "NIBE",
+      "ticker": "NIBE-B",
+      "aliases": [
+        "NIBE",
+        "nibe",
+        "NIBE Industrier"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "NOBA Bank",
+      "ticker": "NOBA",
+      "aliases": [
+        "NOBA Bank",
+        "noba bank",
+        "NOBA Bank Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Nolato",
+      "ticker": "NOLA-B",
+      "aliases": [
+        "Nolato",
+        "nolato"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Nordea",
+      "ticker": "NDA-SE",
+      "aliases": [
+        "Nordea",
+        "nordea"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Nordnet",
+      "ticker": "SAVE",
+      "aliases": [
+        "Nordnet",
+        "nordnet",
+        "Nordnet AB"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "NP3 Fastigheter",
+      "ticker": "NP3",
+      "aliases": [
+        "NP3 Fastigheter",
+        "np3 fastigheter"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Octave Intelligence",
+      "ticker": "OCTV-SDB",
+      "aliases": [
+        "Octave Intelligence",
+        "octave intelligence"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "OEM International",
+      "ticker": "OEM-B",
+      "aliases": [
+        "OEM International",
+        "oem international"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Pandox",
+      "ticker": "PNDX-B",
+      "aliases": [
+        "Pandox",
+        "pandox"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Paradox Interactive",
+      "ticker": "PDX",
+      "aliases": [
+        "Paradox Interactive",
+        "paradox interactive"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Peab",
+      "ticker": "PEAB-B",
+      "aliases": [
+        "Peab",
+        "peab"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Public Property Invest",
+      "ticker": "PUBLI",
+      "aliases": [
+        "Public Property Invest",
+        "public property invest"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Röko",
+      "ticker": "ROKO-B",
+      "aliases": [
+        "Röko",
+        "roko"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Saab",
+      "ticker": "SAAB-B",
+      "aliases": [
+        "Saab",
+        "saab"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sagax",
+      "ticker": "SAGA-B",
+      "aliases": [
+        "Sagax",
+        "sagax"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sampo",
+      "ticker": "SAMPO-SEK",
+      "aliases": [
+        "Sampo",
+        "sampo",
+        "Sampo Oyj"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sandvik",
+      "ticker": "SAND",
+      "aliases": [
+        "Sandvik",
+        "sandvik"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "SCA",
+      "ticker": "SCA-B",
+      "aliases": [
+        "SCA",
+        "sca",
+        "Svenska Cellulosa"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Scandic Hotels",
+      "ticker": "SHOT",
+      "aliases": [
+        "Scandic Hotels",
+        "scandic hotels",
+        "Scandic Hotels Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "SEB",
+      "ticker": "SEB-A",
+      "aliases": [
+        "SEB",
+        "seb",
+        "Skandinaviska Enskilda Banken"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sectra",
+      "ticker": "SECT-B",
+      "aliases": [
+        "Sectra",
+        "sectra"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Securitas",
+      "ticker": "SECU-B",
+      "aliases": [
+        "Securitas",
+        "securitas"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sinch",
+      "ticker": "SINCH",
+      "aliases": [
+        "Sinch",
+        "sinch"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Skanska",
+      "ticker": "SKA-B",
+      "aliases": [
+        "Skanska",
+        "skanska"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "SKF",
+      "ticker": "SKF-B",
+      "aliases": [
+        "SKF",
+        "skf"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "SkiStar",
+      "ticker": "SKIS-B",
+      "aliases": [
+        "SkiStar",
+        "skistar"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sobi",
+      "ticker": "SOBI",
+      "aliases": [
+        "Sobi",
+        "sobi",
+        "Swedish Orphan Biovitrum"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "SSAB",
+      "ticker": "SSAB-B",
+      "aliases": [
+        "SSAB",
+        "ssab"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Stora Enso",
+      "ticker": "STE-R",
+      "aliases": [
+        "Stora Enso",
+        "stora enso"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Storskogen",
+      "ticker": "STOR-B",
+      "aliases": [
+        "Storskogen",
+        "storskogen"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Svolder",
+      "ticker": "SVOL-B",
+      "aliases": [
+        "Svolder",
+        "svolder"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Sweco",
+      "ticker": "SWEC-B",
+      "aliases": [
+        "Sweco",
+        "sweco"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Swedbank",
+      "ticker": "SWED-A",
+      "aliases": [
+        "Swedbank",
+        "swedbank"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Systemair",
+      "ticker": "SYSR",
+      "aliases": [
+        "Systemair",
+        "systemair"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Tele2",
+      "ticker": "TEL2-B",
+      "aliases": [
+        "Tele2",
+        "tele2",
+        "Tele2 AB"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Telia",
+      "ticker": "TELIA",
+      "aliases": [
+        "Telia",
+        "telia",
+        "Telia Company"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Thule",
+      "ticker": "THULE",
+      "aliases": [
+        "Thule",
+        "thule",
+        "Thule Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Tieto",
+      "ticker": "TIETOS",
+      "aliases": [
+        "Tieto",
+        "tieto",
+        "TietoEVRY"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Traton",
+      "ticker": "8TRA",
+      "aliases": [
+        "Traton",
+        "traton"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Trelleborg",
+      "ticker": "TREL-B",
+      "aliases": [
+        "Trelleborg",
+        "trelleborg"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Troax",
+      "ticker": "TROAX",
+      "aliases": [
+        "Troax",
+        "troax"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Truecaller",
+      "ticker": "TRUE-B",
+      "aliases": [
+        "Truecaller",
+        "truecaller"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Vimian",
+      "ticker": "VIMIAN",
+      "aliases": [
+        "Vimian",
+        "vimian"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Vitec Software",
+      "ticker": "VIT-B",
+      "aliases": [
+        "Vitec Software",
+        "vitec software",
+        "Vitec Software Group"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Vitrolife",
+      "ticker": "VITR",
+      "aliases": [
+        "Vitrolife",
+        "vitrolife"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Volvo",
+      "ticker": "VOLV-B",
+      "aliases": [
+        "Volvo",
+        "volvo",
+        "Volvo Group",
+        "AB Volvo"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": true,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Volvo Cars",
+      "ticker": "VOLCAR-B",
+      "aliases": [
+        "Volvo Cars",
+        "volvo cars",
+        "Volvo Car"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Wallenstam",
+      "ticker": "WALL-B",
+      "aliases": [
+        "Wallenstam",
+        "wallenstam"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Wihlborgs",
+      "ticker": "WIHL",
+      "aliases": [
+        "Wihlborgs",
+        "wihlborgs"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
+    },
+    {
+      "name": "Yubico",
+      "ticker": "YUBICO",
+      "aliases": [
+        "Yubico",
+        "yubico"
+      ],
+      "segment": "Large Cap",
+      "segment_verified": true,
+      "omxs30": false,
+      "segment_source": "https://aktieradar.se/large-cap/",
+      "segment_effective": "2026-12-17",
+      "feeds": []
     }
   ],
   "shared_feeds": [
@@ -9291,5 +11268,12 @@
       "https://aktieradar.se/first-north/"
     ],
     "note": "Third-party roster snapshot; existing entries preserved including MilDef. Exchange-wide official reconciliation pending. segment_verified denotes accepted roster evidence, not exchange verification."
+  },
+  "largecap_universe_source": "https://aktieradar.se/large-cap/",
+  "largecap_universe_review": {
+    "as_of": "2026-12-17",
+    "source": "https://aktieradar.se/large-cap/",
+    "index_reference": "https://indexes.nasdaq.com/Index/Overview/OMXS30",
+    "note": "139 large-cap issuer representatives including 30 OMXS30; secondary list snapshot; refresh membership periodically. Existing other segments and feeds preserved."
   }
 }

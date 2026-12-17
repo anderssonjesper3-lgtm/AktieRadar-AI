@@ -96,7 +96,8 @@ def inputs():
     prices=read('knowledge_prices_v52.json',{}).get('prices',{})
     if not prices:prices=read('market_history.json',{}).get('daily_ohlcv',{})
     data=prepare(bank,archive,prices)
-    for c in read('news_watchlist.json',{}).get('companies',[]):
+    from news_scanner import load_config
+    for c in load_config().get('companies',[]):
         if c.get('name') and c.get('ticker') and c.get('segment_verified'):
             data['tickers'].setdefault(c['name'],str(c['ticker']).replace(' ','-')+'.ST')
     return data

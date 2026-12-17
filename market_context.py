@@ -252,6 +252,17 @@ def attach_context(items, state, config, cache=None):
         # Finalise the inherited news rules BEFORE computing any model features.
         from sector_v46 import property_adjustment
         property_adjustment(item)
+        from report_v58 import apply as apply_report
+        from segment_v58 import adjust_largecap
+        before=item.get('news_score')
+        apply_report(item)
+        if item.get('report_v58') and item.get('news_score')!=before and isinstance(item.get('news_score'),(int,float)):
+            penalty=context.get('applied_adjustment',context.get('adjustment'))
+            if isinstance(penalty,(int,float)) and penalty<0:
+                item['news_score']=max(0,item['news_score']+max(-20,penalty))
+                if item['news_score']<70:item['analysis_signal']='AVVAKTA'
+        adjust_largecap(item)
+        item['segment_engine_version']='5.8'
         item['engine_version']='5.0'
         from risk_v49 import assess_risk
         item['risk_v49']=assess_risk(item,history)

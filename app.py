@@ -123,14 +123,10 @@ for ted in [i for i in all_items if i.get('source')=='TED']:
         press.setdefault('related_procurements',[]).append(ted)
         hidden.add(ted['id'])
 active = [i for i in all_items if i['id'] not in hidden and (timedelta(0) <= now-stamp(stored.get(i['id'],{}).get('first_seen',i['published']) if i.get('publication_precision') != 'exact' else i['published']) < timedelta(hours=24) or any(timedelta(0)<=now-stamp(t['published'])<timedelta(hours=24) for t in i.get('related_procurements',[])))]
-# Preserve all archived research; hide new small-company events rejected by the
-# selective policy, while retaining historical delivered alerts.
-def selective_visible(item):
-    policy=item.get('segment_policy_v58') or {}
-    if policy.get('segment') not in ('Small Cap','First North') or policy.get('allowed'):return True
-    entry=stored.get(item['id'],{})
-    return bool(entry.get('directional_alert_sent') or entry.get('pre_alert_sent'))
-active=[i for i in active if selective_visible(i)]
+# Only analysed news confirmed by Telegram belongs on the main news screen.
+# Non-alerted events remain in the stored archive for self-evaluation.
+from segment_v58 import visible_alert
+active=[i for i in active if visible_alert(stored.get(i['id'],{}))]
 result = dict(result,items=active)
 from news_card_view import render_news_card
 st.subheader('Senaste nyheter')
@@ -138,6 +134,7 @@ st.caption(f"{result['eligible_count']} bevakade bolag · 5 min planerad skannin
 def received_time(item):
     try:return stamp(stored.get(item['id'],{})['first_seen'])
     except (ValueError,TypeError,KeyError):return stamp(item['published'])
+if not active:st.info('Inga analyserade Telegramnotiser senaste 24 timmarna.')
 for item in sorted(active,key=received_time,reverse=True):
     render_news_card(item,stored.get(item['id'],{}))
 with st.expander('Källkontroll'):

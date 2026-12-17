@@ -24,8 +24,8 @@ GUIDE_UP=r'\b(?:raises? (?:its |the )?(?:full.year |2026 |2027 )?(?:guidance|out
 GUIDE_DOWN=r'\b(?:lowers? (?:its |the )?(?:full.year |2026 |2027 )?(?:guidance|outlook|forecast)|cuts? (?:its )?(?:guidance|outlook)|sänker (?:sin |bolagets )?(?:helårs|resultat|vinst)?prognos(?:en)?|withdraws guidance|drar tillbaka prognosen|profit warning|vinstvarning)\b'
 GUIDE_SAME=r'\b(?:maintains? (?:its )?(?:guidance|outlook)|reiterates? (?:its )?(?:guidance|outlook)|oförändrad prognos|bibehåller prognosen)\b'
 # Evidence must explicitly refer to analysts/market consensus, not management's own target.
-CONS_UP=r'(?:överträffade|översteg|bättre än|above|exceeded|beat|ahead of)\s+(?:analytikernas|marknadens|analysts[’\x27]?|market|the market[’\x27]?|consensus)(?:\s+(?:förväntningar|estimates|expectations|forecast|prognos(?:er)?))?'
-CONS_DOWN=r'(?:understeg|sämre än|lägre än|below|missed|fell short of)\s+(?:analytikernas|marknadens|analysts[’\x27]?|market|the market[’\x27]?|consensus)(?:\s+(?:förväntningar|estimates|expectations|forecast|prognos(?:er)?))?'
+CONS_UP=r'(?:överträffade|översteg|bättre än|above|exceeded|beat|ahead of)\s+(?:consensus(?:\s+(?:estimates|expectations|forecast))?|(?:analytikernas|marknadens|analysts[’\x27]?|market|the market[’\x27]?)\s+(?:förväntningar|estimates|expectations|forecast|prognos(?:er)?))'
+CONS_DOWN=r'(?:understeg|sämre än|lägre än|below|missed|fell short of)\s+(?:consensus(?:\s+(?:estimates|expectations|forecast))?|(?:analytikernas|marknadens|analysts[’\x27]?|market|the market[’\x27]?)\s+(?:förväntningar|estimates|expectations|forecast|prognos(?:er)?))'
 def assess(item):
     if label(item) not in ('Large Cap','OMXS30') or category(item)!='Rapport':return None
     if item.get('article_status')!='ok' or not item.get('article_text') or item.get('news_type')=='Extern analys':return None

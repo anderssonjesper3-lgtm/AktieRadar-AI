@@ -15,7 +15,8 @@ class ReactionCurveTests(unittest.TestCase):
         self.assertEqual((d['peak'],d['close'],d['minute']),(7,1,15))
         self.assertIn('+7,0 %',curve_html(r))
         self.assertIn('ej minutprognos',curve_html(r))
-        self.assertIn('Öppning',curve_html(r))
+        self.assertIn('Föreg. stängning',curve_html(r))
+        self.assertIn('Tiden räknas från öppning',curve_html(r))
 
     def test_sustained(self):
         self.assertIn('Mer uthållig rörelse',curve_data(self.model(close=6,minute=150))['profile'])
@@ -33,6 +34,6 @@ class ReactionCurveTests(unittest.TestCase):
             self.assertEqual(curve_html(r),'')
 
     def test_first_bar(self):
-        self.assertIn('Första stapeln',curve_html(self.model(minute=0)))
+        self.assertIn('första stapeln',curve_html(self.model(minute=0)))
 
 if __name__=='__main__':unittest.main()

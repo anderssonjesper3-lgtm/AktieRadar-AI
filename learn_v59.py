@@ -48,14 +48,20 @@ def build_case(row,bars,now):
     if now<end+timedelta(minutes=30):return None
     session=[b for b in bars if b['t'].date()==a.date() and time(9)<=b['t'].time()<time(17,30)]
     if not session or session[-1]['t']<end-timedelta(minutes=15):return None
-    f=first.get('forecast_v59') or {}; direction=first.get('direction') if first.get('source')=='first_scan' else None; score=first.get('news_score') if first.get('source')=='first_scan' else None
+    f=first.get('forecast_v59') or {}
+    alert=row.get('alert') or {}; alert_at=stamp(alert.get('at'))
+    direction=first.get('direction') if first.get('source')=='first_scan' else None
+    score=first.get('news_score') if first.get('source')=='first_scan' else None
+    signal_at=stamp(first.get('at')) if first.get('source')=='first_scan' else None
+    if alert_at and alert.get('side') in ('BULL','BEAR') and num(alert.get('score')):
+        direction='Positiv' if alert['side']=='BULL' else 'Negativ'
+        score=alert['score'];signal_at=alert_at
     sign=-1 if direction=='Negativ' else 1
     entries={}
     for w in WAITS:
         v=measure(session,a+timedelta(minutes=w),sign)
         if v:entries[str(w)]=v
     if not entries:return None
-    alert=row.get('alert') or {}; alert_at=stamp(alert.get('at'))
     decision=alert_at or stamp(row.get('first_seen'))
     forecast=alert.get('forecast_v59') if alert_at else f
     proxy=measure(session,max(a,decision+timedelta(minutes=5)),sign) if decision and decision.date()<=a.date() else None
@@ -63,7 +69,7 @@ def build_case(row,bars,now):
     evaluable=bool(predicted and decision and predicted>=max(a,decision+timedelta(minutes=0)) and frozen.get('result') and frozen.get('direction')==direction)
     actual=measure(session,predicted,sign) if evaluable else None
     raw_up=measure(session,max(a,decision+timedelta(minutes=5)),1) if decision and decision.date()<=a.date() else None
-    return dict(id=row['id'],event_key=row.get('event_key'),ticker=row.get('ticker'),segment=f.get('segment') or ('OMXS30' if first.get('omxs30') else first.get('segment')) or 'Okänd',
+    return dict(schema=2,signal_at=signal_at.isoformat() if signal_at else None,id=row['id'],event_key=row.get('event_key'),ticker=row.get('ticker'),segment=f.get('segment') or ('OMXS30' if first.get('omxs30') else first.get('segment')) or 'Okänd',
         kind=f.get('kind') or category({'news_type':first.get('news_type'),'title':row.get('title')}),direction=direction,score=score,
         published=pub.isoformat(),phase='pre' if a>pub else 'intraday',available_at=now.isoformat(),entries=entries,alert=bool(alert_at),
         proxy=proxy,raw_up=raw_up,forecast=frozen if actual else None,actual=actual,
@@ -125,14 +131,14 @@ def run():
     segments={symbol(c):label(c) for c in config['companies'] if c.get('ticker')}
     for row in rows:
         pub=stamp(row.get('published')); ticker=row.get('ticker')
-        if not pub or not ticker or row['id'] in cases or row.get('superseded_by') or not timedelta(0)<=now-pub<=timedelta(days=55):continue
+        if not pub or not ticker or (row['id'] in cases and cases[row['id']].get('schema')==2) or row.get('superseded_by') or not timedelta(0)<=now-pub<=timedelta(days=55):continue
         if row.get('publication_precision')!='exact' or now<anchor(pub).replace(hour=18,minute=0,second=0,microsecond=0):continue
         # Old frozen scans predate segment fields; current verified watchlist is a documented proxy.
         first=row.get('first') or {}
         if not first.get('segment') and not first.get('forecast_v59') and ticker in segments:
             first['segment']=segments[ticker]
         symbols.setdefault(ticker,[]).append(row)
-    groups=list(symbols.items())
+    groups=sorted(symbols.items(),key=lambda g:(not any(r.get('alert') for r in g[1]),-max([r.get('first',{}).get('news_score') or 0 for r in g[1]]),g[0]))
     offset=existing.get('offset',0)%max(1,len(groups))
     selected=(groups+groups)[offset:offset+min(24,len(groups))]
     for ticker,group in selected:

@@ -1,0 +1,40 @@
+name: Forecast learning 5.9
+on:
+  schedule:
+    - cron: '35 18 * * 1-5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - forecast_v59.py
+      - learn_v59.py
+      - .github/workflows/forecast-v59.yml
+permissions:
+  contents: write
+concurrency:
+  group: forecast-learning-v59
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'yfinance>=0.2.65,<2' 'pandas>=2,<3' pytest
+      - run: python -m pytest -q test_forecast_v59.py
+      - run: python learn_v59.py
+      - name: Save independent learning files
+        run: |
+          git config user.name "AktieRadar learning bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add forecast_cases_v59.json forecast_audit_v59.json consensus_v59.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update forecast 5.9 evidence"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

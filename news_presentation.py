@@ -66,7 +66,7 @@ def decision_view(item):
         impact=short(item.get('economic_case') or 'Ingen säker ekonomisk slutsats.',500),
         risk=short(item.get('risk') or 'Kontrollera originalet.',420),
         missing=[short(g,220) for g in item.get('decision_missing',[]) if g],
-        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),forecast_v54=item.get('forecast_v54'),forecast_v55=item.get('forecast_v55'),forecast_v56=item.get('forecast_v56'),forecast_update_v56=item.get('forecast_update_v56'),reaction_v57=item.get('reaction_v57'),reaction_update_v57=item.get('reaction_update_v57'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
+        risk_v49=item.get('risk_v49'),potential_v48=item.get('potential_v48'),forecast_v50=item.get('forecast_v50'),forecast_v54=item.get('forecast_v54'),forecast_v55=item.get('forecast_v55'),forecast_v56=item.get('forecast_v56'),forecast_update_v56=item.get('forecast_update_v56'),reaction_v57=item.get('reaction_v57'),reaction_update_v57=item.get('reaction_update_v57'),forecast_v59=item.get('forecast_v59'),forecast_update_v59=item.get('forecast_update_v59'),novelty=short(item.get('decision_novelty'),220),market_context=item.get('market_context') or {},url=item.get('url',''))
 
 def pct(value):
     return f'{value:+.1f} %'.replace('.',',') if number(value) else '–'
@@ -193,6 +193,9 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         'Kvar vid observation: '+reaction['remaining'],
         reaction['risk_label']+': '+reaction['risk']]
     if profile_rows:lines[3:3]=[k+': '+value for k,value in profile_rows]
+    from forecast_v59 import lines as lines59
+    extra=lines59(item.get('forecast_update_v59') if observation is not None and item.get('forecast_update_v59') else item.get('forecast_v59'))
+    if extra:lines[3:3]=[k+': '+value for k,value in extra]
     lines.extend(k+': '+value for k,value in reaction['rows'])
     if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
     lines+=['Uthållighet: ≥2 % vid stängning och ≥halva toppen kvar. Ej livevaliderad.','',

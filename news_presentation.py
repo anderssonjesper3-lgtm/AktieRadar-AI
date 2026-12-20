@@ -195,6 +195,9 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     if profile_rows:lines[3:3]=[k+': '+value for k,value in profile_rows]
     from forecast_v59 import lines as lines59
     extra=lines59(item.get('forecast_update_v59') if observation is not None and item.get('forecast_update_v59') else item.get('forecast_v59'))
+    if observation is None and (item.get('forecast_v59') or {}).get('first60'):
+        from first_alert_v60 import lines as first_lines
+        extra=first_lines(item['forecast_v59'])+[row for row in extra if row[0] in ('Rapportförväntan','Bolagshistorik')]
     if extra:lines[3:3]=[k+': '+value for k,value in extra]
     lines.extend(k+': '+value for k,value in reaction['rows'])
     if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
@@ -259,4 +262,3 @@ def select_visible_news(items,priority,mode):
     if mode=='Alla nyheter':return list(items)
     if mode=='Telegram / starka':return list(priority)
     return [i for i in items if i in priority or i.get('news_score') is None or (number(i.get('news_score')) and i['news_score']>=50)]
-

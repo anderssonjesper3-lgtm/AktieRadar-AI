@@ -228,7 +228,11 @@ def main():
         try:
             item.setdefault('ticker',ticker_by_name.get(item.get('company')))
             key='forecast_update_v59' if obs else 'forecast_v59'
-            item[key]=forecast59(item,datetime.now(timezone.utc))
+            now=datetime.now(timezone.utc)
+            item[key]=forecast59(item,now)
+            if not obs:
+                from first_alert_v60 import attach
+                attach(item,item[key],now)
         except Exception as exc:print('Forecast 5.9 unavailable:',type(exc).__name__,flush=True)
     def add_forecast(item,obs=None,phase=None):
         add59(item,obs)
@@ -269,7 +273,7 @@ def main():
                 continue
             entry = followup.get(item['id'])
             direction_key = 'direction:' + news_event_key(item)
-            if not entry or entry.get('superseded_by') or entry.get('directional_alert_sent') or direction_key in seen:
+            if not entry or entry.get('superseded_by') or entry.get('directional_alert_sent') or entry.get('pre_alert_sent') or direction_key in seen:
                 continue
             if datetime.now(timezone.utc) - datetime.fromisoformat(entry['first_seen']) > timedelta(minutes=45):
                 continue
@@ -297,8 +301,7 @@ def main():
             record(dict(event='directional_telegram_confirmed', id=item['id'], confirmed=entry['directional_alert_sent'], detected_at=item.get('detected_at'), published=str(item['published']) if item.get('publication_precision') == 'exact' else None))
             save_state(followup)
     if args.send:
-        # Send preliminary yellow alerts before any price collection; use a
-        # separate event key so an eventual green/red alert remains possible.
+        # One initial alert per event. Momentum remains a separate follow-up.
         for item in result['items']:
             entry = followup.get(item['id'])
             now = datetime.now(timezone.utc)
@@ -400,4 +403,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

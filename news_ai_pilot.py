@@ -184,6 +184,14 @@ def _event_tokens(item, title_override=None):
     if company:
         title=re.sub(r'\b'+re.escape(company)+r"(?:[’']s|s)\b",company,title)
     rules = [
+        (r'\b(?:contract amendment|tilläggsavtal)\b',' amendment '),
+        (r'\bbrasilien\b',' brazil '),
+        (r'\bkund\b',' customer '),
+        (r'\bbefintlig\b',' existing '),
+        (r'\blandström\b',' shore power '),
+        (r'\bcontainerhamn\b',' container port '),
+        (r'\bstor\b',' major '),
+        (r'\bmeur\b',' eur million '),
         (r'\b(?:särläkemedelsstatus|orphan drug designation)\b', ' orphandesignation '),
         (r'\b(?:chd2-relaterad neurologisk utvecklingsstörning|chd2-related neurodevelopmental disorder)\b', ' chd2disorder '),
         (r'\b(?:avslutar översynen av finansiella mål|completes review of financial targets)\b', ' financialtargetreview '),
@@ -351,6 +359,17 @@ def same_news_event(a,b):
         return True
     if a.get('source')=='TED' or b.get('source')=='TED' or _identity_sensitive(a) or _identity_sensitive(b):
         return False
+    if _event_minute(a) and _event_minute(a)==_event_minute(b) and _swedish(a)!=_swedish(b):
+        # A translated headline may round to SEK. Require matching original
+        # EUR order value and the same named joint venture in both releases.
+        def venture(x):
+            body=(x.get('article_text') or '')[:1300]
+            if not re.search(r'\border\b',x.get('title',''),re.I):return None
+            value=re.search(r'(?:ordervärdet uppgår till|order value is)\s+(\d+(?:[.,]\d+)?)\s+(?:miljoner|million) euro',body,re.I)
+            party=re.search(r'joint venture(?:-bolaget)?\s+([A-Z][\w-]+(?: [A-Z][\w-]+){2,5})\s*\([A-Z]{2,8}\)',body)
+            if value and party:return value[1].replace(',','.'),party[1]
+        key=venture(a)
+        if key and key==venture(b):return True
     if _cross_currency_event(a,b):
         return True
     # Explicit same-minute same-amount order translations may omit "existing".

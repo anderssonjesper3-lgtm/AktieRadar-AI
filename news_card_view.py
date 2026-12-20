@@ -20,6 +20,10 @@ def render_news_card(item,entry,trend=None,exit_label=None):
         if len(v['risk_rows'])>1:st.caption(v['risk_rows'][1][1])
         if trend:st.caption('Trend '+str(trend['score'])+'/100 · '+str(trend.get('stage','–'))+' (separat modell)')
         st.caption('Signal: '+v['signal']+' · '+('Telegram bekräftat' if entry.get('directional_alert_sent') or entry.get('pre_alert_sent') else 'Ingen bekräftad Telegramnotis'))
+        from first_alert_v60 import lines as first_lines
+        snapshot=entry.get('pre_alert_snapshot') or entry.get('alert_snapshot') or {}
+        for k,value in first_lines((snapshot.get('view') or {}).get('forecast_v59')):
+            st.caption(k+' · '+value)
         render_potential(item,entry,v)
         from segment_v58 import rows as segment_rows
         for k,value in segment_rows(item):st.caption(k+': '+value)

@@ -68,11 +68,28 @@ def build_case(row,bars,now):
     frozen=forecast or {}; predicted=stamp(frozen.get('entry_at'))
     evaluable=bool(predicted and decision and predicted>=max(a,decision+timedelta(minutes=0)) and frozen.get('result') and frozen.get('direction')==direction)
     actual=measure(session,predicted,sign) if evaluable else None
+    first60=frozen.get('first60') or {}
+    start=stamp(first60.get('entry_at'))
+    issued=stamp(frozen.get('at'))
+    review=None
+    if (alert_at and issued and start and pub<=issued<=alert_at<=start and
+            start.date()==a.date() and start>=a and first60.get('model') and
+            frozen.get('direction')==direction):
+        observed=measure(session,start,sign)
+        if observed:
+            goal=first60['model']['max']
+            price=observed['entry_price']
+            hits=[b['t'] for b in session if b['t']>=start and
+                  100*sign*((b['high'] if sign==1 else b['low'])/price-1)>=goal-1e-8]
+            review=dict(source=first60['source'],entry=observed['entry'],target=goal,
+                actual=observed['max'],adverse=observed['adverse'],close=observed['close'],
+                close_error=abs(observed['close']-first60['model']['close']),
+                hit_bar_start=hits[0].isoformat() if hits and goal>0 else None)
     raw_up=measure(session,max(a,decision+timedelta(minutes=5)),1) if decision and decision.date()<=a.date() else None
     return dict(schema=2,signal_at=signal_at.isoformat() if signal_at else None,id=row['id'],event_key=row.get('event_key'),ticker=row.get('ticker'),segment=f.get('segment') or ('OMXS30' if first.get('omxs30') else first.get('segment')) or 'Okänd',
         kind=f.get('kind') or category({'news_type':first.get('news_type'),'title':row.get('title')}),direction=direction,score=score,
         published=pub.isoformat(),phase='pre' if a>pub else 'intraday',available_at=now.isoformat(),entries=entries,alert=bool(alert_at),
-        proxy=proxy,raw_up=raw_up,forecast=frozen if actual else None,actual=actual,
+        first60_review=review,proxy=proxy,raw_up=raw_up,forecast=frozen if actual else None,actual=actual,
         expectation=f.get('expectation'),source='Yahoo Finance 5m OHLC; hypothetical entry, no costs')
 
 def audit(cases):
@@ -85,7 +102,16 @@ def audit(cases):
           mae_peak_minutes=round(sum(abs(c['actual']['peak_minutes']-c['forecast']['result']['peak_minutes']) for c in rows)/len(rows),2),
           max_interval_coverage=round(sum(c['forecast']['result']['max_low']<=c['actual']['max']<=c['forecast']['result']['max_high'] for c in rows)/len(rows),3))
     rejected=[c for c in cases if not c.get('alert') and c.get('raw_up')]
-    return dict(version='5.9',cases=len(cases),evaluated=report(valid),alerts=report([c for c in valid if c['alert']]),
+    reviews={}
+    for source in ('signal','historik'):
+        group=[c['first60_review'] for c in cases if (c.get('first60_review') or {}).get('source')==source]
+        goals=[x for x in group if x['target']>0]
+        if group:
+            reviews[source]=dict(n=len(group),positive_targets=len(goals),
+                reached=sum(bool(x['hit_bar_start']) for x in goals),
+                mae_max=round(sum(abs(x['target']-x['actual']) for x in group)/len(group),2),
+                mae_close=round(sum(x['close_error'] for x in group)/len(group),2))
+    return dict(first60=reviews,version='5.9',cases=len(cases),evaluated=report(valid),alerts=report([c for c in valid if c['alert']]),
         rejected_forecasts=report([c for c in valid if not c['alert']]),
         by_segment={s:report([c for c in valid if c['segment']==s]) for s in sorted({c['segment'] for c in valid})},
         missed_opportunities=dict(n=len(rejected),max_at_least_2=sum(c['raw_up']['max']>=2 for c in rejected),

@@ -70,6 +70,17 @@ def concrete_trigger(item):
     return False
 
 
+def extra_watch(item,entry,now,seen):
+    # This route relaxes only small-company score and persistence filters.
+    if not (item.get('radar62') or {}).get('live') or not entry:return False
+    if any(entry.get(k) for k in ('superseded_by','directional_alert_sent','pre_alert_sent','momentum_update_sent')):return False
+    if not fresh_for_alert(item,now,45) or item.get('publication_precision')!='exact':return False
+    from forecast_v59 import stamp
+    first=stamp(entry.get('first_seen'))
+    if not first or not timedelta(0)<=now-first<=timedelta(minutes=45):return False
+    key=news_event_key(item)
+    return 'yellow:'+key not in seen and 'direction:'+key not in seen
+
 def yellow_candidate(item, entry, now, seen):
     """Early directional alert, distinct from the existing confirmed alert."""
     if not entry or entry.get('superseded_by') or entry.get('pre_alert_sent') or entry.get('directional_alert_sent'):
@@ -253,6 +264,10 @@ def main():
     previous_state = load_state()
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
+    from catalyst_v62 import enrich,evaluate
+    for item in result['items']:
+        try:enrich(item)
+        except Exception as exc:print('6.2 facts unavailable',type(exc).__name__,flush=True)
     for item in result['items']:
         if item.get('id') not in previous_state:
             add_history(item)
@@ -260,6 +275,9 @@ def main():
         add_reaction(item)
         add_policy(item)
         if item.get('id') not in previous_state: add59(item)
+        try:
+            item['radar62']=evaluate(item,datetime.now(timezone.utc),concrete_trigger(item))
+        except Exception as exc:print('6.2 unavailable',type(exc).__name__,flush=True)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
@@ -305,9 +323,12 @@ def main():
         for item in result['items']:
             entry = followup.get(item['id'])
             now = datetime.now(timezone.utc)
-            if not add_policy(item)['allowed'] or not yellow_candidate(item, entry, now, seen):
-                continue
+            ordinary=add_policy(item)['allowed'] and yellow_candidate(item, entry, now, seen)
+            if not ordinary and not extra_watch(item,entry,now,seen):continue
             add_forecast(item,phase='alert')
+            if not ordinary:
+                item['watch62']=True
+                entry['item']['watch62']=True
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
@@ -316,7 +337,7 @@ def main():
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
             entry['item']['segment_policy_v58']=add_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
-            if not entry['item']['segment_policy_v58']['allowed']:continue
+            if not ordinary and not extra_watch(item,entry,datetime.now(timezone.utc),seen):continue
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -325,7 +346,7 @@ def main():
                 continue
             confirmed = datetime.now(timezone.utc).isoformat()
             entry['pre_alert_sent'] = confirmed
-            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='FÖRHANDSVAKTA', policy='news-first-v43',
+            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='EXPLOSIV NYHET' if not ordinary else 'FÖRHANDSVAKTA', policy='news-first-v43',
                                               view=decision_view(item), text=message)
             seen.add('yellow:' + news_event_key(item))
             persist_seen()

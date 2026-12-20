@@ -59,7 +59,7 @@ def decision_view(item):
     from forecast_v50 import feature_snapshot
     facts=[short(f,320) for f in (item.get('decision_facts') or [item.get('summary_sv') or item.get('title')]) if f]
     excerpts=[short(e,420) for e in item.get('decision_evidence',[]) if e]
-    return dict(features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
+    return dict(radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
         side=direction_label(item),score=item.get('news_score'),kind=item.get('news_type') or 'Nyhet',
         signal=item.get('analysis_signal','AVVAKTA'),confidence=item.get('confidence','Ej bedömd'),
         financial_rows=financial_rows(item),facts=facts,excerpts=excerpts,
@@ -177,6 +177,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
     if followup:emoji,mode='📊','MOMENTUM UPPFÖLJNING'
     if pre_alert:emoji,mode='🟡','FÖRHANDSVAKTA'
+    if pre_alert and item.get('watch62'):emoji,mode='🚀','EXPLOSIV NYHET · BEVAKA'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
            f"Nyhet: {score} · Risk: {v['risk_rows'][0][1]}",
@@ -199,6 +200,9 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         from first_alert_v60 import lines as first_lines
         extra=first_lines(item['forecast_v59'])+[row for row in extra if row[0] in ('Rapportförväntan','Bolagshistorik')]
     if extra:lines[3:3]=[k+': '+value for k,value in extra]
+    if item.get('radar62') and side=='BULL' and not followup:
+        from catalyst_v62 import lines as catalyst_lines
+        lines[3:3]=[k+': '+value for k,value in catalyst_lines(item['radar62'])]
     lines.extend(k+': '+value for k,value in reaction['rows'])
     if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
     lines+=['Uthållighet: ≥2 % vid stängning och ≥halva toppen kvar. Ej livevaliderad.','',

@@ -184,9 +184,12 @@ def run():
         frame=yf.Ticker(ticker).history(period='5d',interval='1m',auto_adjust=False,timeout=8,raise_errors=True)
         return bars_for(frame)
     report=audit(values)
-    old=read('forecast_audit_v59.json',{}).get('paper61',{})
+    prior=read('forecast_audit_v59.json',{})
+    old=prior.get('paper61',{})
     report['paper61']=collect(journal['records'].values(),old,now,minutes)
     report['paper_at']=now.isoformat()
+    from review_v62 import review
+    report['review62']=review(journal['records'].values(),prior.get('review62',{}),now,minutes)
     write('forecast_audit_v59.json',report)
     write('consensus_v59.json',consensus(config,now,yf))
     print('5.9 collected',len(values),'cases; frozen forecasts evaluated',audit(values)['evaluated'])

@@ -16,7 +16,7 @@ def number(x):
     return isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
 def snapshot(item,at,source='first_scan'):
     from forecast_v50 import feature_snapshot
-    return {'features_v50':feature_snapshot(item),**{k:item.get(k) for k in ('news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48','risk_v49','forecast_v50','forecast_v55','forecast_v56','forecast_v59','segment','omxs30','reaction_v57')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
+    return {'features_v50':feature_snapshot(item),**{k:item.get(k) for k in ('radar62','news_score','direction','analysis_version','news_type','confidence','analysis_signal','article_status','review_v47','potential_v48','risk_v49','forecast_v50','forecast_v55','forecast_v56','forecast_v59','segment','omxs30','reaction_v57')},'analysis_version':item.get('engine_version') or item.get('analysis_version'),'at':at,'source':source}
 def load(path=PATH):
     if not path.exists(): return {'schema':1,'records':{}}
     data=json.loads(path.read_text(encoding='utf-8'))

@@ -360,6 +360,8 @@ def same_news_event(a,b):
     if a.get('source')=='TED' or b.get('source')=='TED' or _identity_sensitive(a) or _identity_sensitive(b):
         return False
     if _event_minute(a) and _event_minute(a)==_event_minute(b) and _swedish(a)!=_swedish(b):
+        from catalyst_v62 import twin
+        if twin(a,b):return True
         # A translated headline may round to SEK. Require matching original
         # EUR order value and the same named joint venture in both releases.
         def venture(x):

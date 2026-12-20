@@ -111,6 +111,8 @@ def rows(item):
     p=item.get('segment_policy_v58') or {}
     if not p:return []
     out=[('Segment / urval',str(p.get('segment'))+' · '+str(p.get('mode'))+' · '+str(p.get('threshold'))+'p')]
+    if item.get('watch62'):
+        out=[('Segment / urval',str(p.get('segment'))+' · särskild bevakning 6.2 · uthållighet ej krav')]
     report=item.get('report_v58') or {}
     if report:
         out.append(('Förväntan',report['expectation']))

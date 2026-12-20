@@ -86,6 +86,11 @@ def card_html(row,now,trend=None):
     if len(row['sends'])>1:
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
     from entry_view_v61 import entry_block
+    frozen=(row['sends'][0][1].get('view') or {}).get('radar62')
+    if frozen and sent_side=='BULL':
+        from catalyst_v62 import lines as catalyst_lines
+        heading='🚀 EXPLOSIV NYHET' if row['sends'][0][1].get('mode')=='EXPLOSIV NYHET' else 'REAKTION 6.2'
+        header+=section(heading,''.join(line(k,value) for k,value in catalyst_lines(frozen)))
     body=header+entry_block(row,now)
     history=v['history_v55'];best=history['best']
     individual=v['individual_v56'];main=individual['main']

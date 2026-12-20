@@ -236288,7 +236288,7 @@
       "first_detected_at": "2026-12-18T23:21:57.654903+00:00",
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T18:01:48.849833+00:00",
+        "at": "2026-12-20T18:06:36.199271+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -236689,7 +236689,7 @@
       "first_detected_at": "2026-12-18T23:21:57.838276+00:00",
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T18:01:48.849833+00:00",
+        "at": "2026-12-20T18:06:36.199271+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237046,7 +237046,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T18:01:48.849833+00:00",
+        "at": "2026-12-20T18:06:36.199271+00:00",
         "direction": "Osäker",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237422,7 +237422,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T18:01:48.849833+00:00",
+        "at": "2026-12-20T18:06:36.199271+00:00",
         "direction": "Osäker",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237538,7 +237538,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d3ff130d107663c2dd678cd9",
-      "detected_at": "2026-12-20T18:01:43.951855+00:00",
+      "detected_at": "2026-12-20T18:06:32.387580+00:00",
       "variants": [
         {
           "id": "NEWS:d3ff130d107663c2dd678cd9",
@@ -237749,6 +237749,12 @@
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60
       },
+      "facts62": {
+        "special": null,
+        "tags": [],
+        "notes": [],
+        "flags": []
+      },
       "reaction_v57": {
         "version": "5.7",
         "at": "2026-12-20T10:01:49.782241+00:00",
@@ -237772,6 +237778,39 @@
         "mode": "Mycket selektiv",
         "reference": {}
       },
+      "radar62": {
+        "version": "6.2",
+        "burst": 12,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Osäker eller äldre publicering",
+          "Artikelunderlag otillräckligt",
+          "Hög risk eller otillräckligt riskunderlag"
+        ],
+        "old": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys",
+          "Under 50 nyhetspoäng"
+        ],
+        "tags": [
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
+            "Låg likviditet · högre risk",
+            4
+          ]
+        ],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-20T18:06:35.970475+00:00"
+      },
       "first_detected_at": "2026-12-20T10:01:45.762201+00:00",
       "forecast_v56": {
         "version": "5.6",
@@ -237794,7 +237833,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T18:01:48.849833+00:00",
+        "at": "2026-12-20T18:06:36.199271+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237915,7 +237954,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:69af76c360c29b881b6362cd",
-      "detected_at": "2026-12-20T18:01:43.965004+00:00",
+      "detected_at": "2026-12-20T18:06:32.400196+00:00",
       "variants": [
         {
           "id": "NEWS:69af76c360c29b881b6362cd",
@@ -238125,6 +238164,12 @@
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60
       },
+      "facts62": {
+        "special": null,
+        "tags": [],
+        "notes": [],
+        "flags": []
+      },
       "reaction_v57": {
         "version": "5.7",
         "at": "2026-12-20T10:01:50.041608+00:00",
@@ -238148,6 +238193,39 @@
         "mode": "Mycket selektiv",
         "reference": {}
       },
+      "radar62": {
+        "version": "6.2",
+        "burst": 12,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Osäker eller äldre publicering",
+          "Artikelunderlag otillräckligt",
+          "Hög risk eller otillräckligt riskunderlag"
+        ],
+        "old": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys",
+          "Under 50 nyhetspoäng"
+        ],
+        "tags": [
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
+            "Låg likviditet · högre risk",
+            4
+          ]
+        ],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-20T18:06:35.972179+00:00"
+      },
       "first_detected_at": "2026-12-20T10:01:45.878380+00:00",
       "forecast_v56": {
         "version": "5.6",
@@ -238170,7 +238248,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T18:01:48.849833+00:00",
+        "at": "2026-12-20T18:06:36.199271+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"

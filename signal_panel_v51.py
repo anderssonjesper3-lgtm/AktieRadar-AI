@@ -85,7 +85,8 @@ def card_html(row,now,trend=None):
         header+=f'<div class="radar-small">Vid första Telegram: {esc(sent_side)} · {esc(v["sent_score"])} poäng. Aktuell riktning: {esc(side)}.</div>'
     if len(row['sends'])>1:
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
-    body=header
+    from entry_view_v61 import entry_block
+    body=header+entry_block(row,now)
     history=v['history_v55'];best=history['best']
     individual=v['individual_v56'];main=individual['main']
     forecast=''
@@ -112,7 +113,7 @@ def card_html(row,now,trend=None):
         if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
             forecast+=line(h['label']+' · separat modell',h['potential'])+f'<div class="radar-small">Maximal rörelse · slut {esc(h["close"])} · {esc(h["status"])}</div>'
     reaction=v['reaction_details']
-    reaction_html='<div class="radar-grid">'+tile('Historisk kurspotential · hög risk' if reaction.get('risk_reference') else 'Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid kursobservation',reaction['remaining'],tone(reaction['remaining']))+'</div>'
+    reaction_html='<div class="radar-grid">'+tile('Historisk kurspotential · hög risk' if reaction.get('risk_reference') else 'Total kurspotential · intradag',reaction['total'],tone(reaction['total']))+tile('Kvar vid radarns mätning · 5.7',reaction['remaining'],tone(reaction['remaining']))+'</div>'
     reaction_html+='<div class="radar-small">Reaktionskurva med risknivå visas direkt under nyhetskortet.</div>'
     reaction_html+=line(reaction['risk_label'],reaction['risk'])
     reaction_html+=''.join(line(k,value) for k,value in reaction['rows'])
@@ -176,4 +177,3 @@ def render_panel(state,events,source,now=None):
                     st.caption('Bekräftat Telegram '+local_time(t))
                     st.text(snap['text'])
         st.write('')
-

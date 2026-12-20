@@ -179,7 +179,15 @@ def run():
         except Exception as e:print('Price unavailable',ticker,type(e).__name__)
     values=list(cases.values())
     write('forecast_cases_v59.json',dict(version='5.9',cases=values,offset=(offset+len(selected))%max(1,len(groups))))
-    write('forecast_audit_v59.json',audit(values))
+    from entry_v61 import collect
+    def minutes(ticker):
+        frame=yf.Ticker(ticker).history(period='5d',interval='1m',auto_adjust=False,timeout=8,raise_errors=True)
+        return bars_for(frame)
+    report=audit(values)
+    old=read('forecast_audit_v59.json',{}).get('paper61',{})
+    report['paper61']=collect(journal['records'].values(),old,now,minutes)
+    report['paper_at']=now.isoformat()
+    write('forecast_audit_v59.json',report)
     write('consensus_v59.json',consensus(config,now,yf))
     print('5.9 collected',len(values),'cases; frozen forecasts evaluated',audit(values)['evaluated'])
 if __name__=='__main__':run()

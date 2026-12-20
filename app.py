@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 st.set_page_config(page_title='AktieRadar AI', page_icon='📈', layout='wide')
 from signal_panel_v51 import render_panel, STYLE
 st.markdown(STYLE,unsafe_allow_html=True)
-st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">Nyhetsanalys 5.0 · Prognosradar 5.7</div></div></div>""",unsafe_allow_html=True)
+st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">Entréradar 6.1 · Telegram</div></div></div>""",unsafe_allow_html=True)
 
 # The production monitor is the single source of analysis. Streamlit never
 # runs a competing assessment when displaying confirmed notifications.
@@ -38,30 +38,44 @@ def production_snapshot():
         raise ValueError('Invalid snapshot schema')
     return state,events
 
-if st.button('Uppdatera nyhetsradar'):
-    production_snapshot.clear()
-    st.rerun()
-try:
-    with st.spinner('Hämtar radarns sparade analys'):
-        stored,events=production_snapshot()
-    st.session_state['last_production_snapshot']=(stored,events)
-    snapshot_source='GitHub · produktionsradarn'
-except Exception:
-    if 'last_production_snapshot' in st.session_state:
-        stored,events=st.session_state['last_production_snapshot']
-        snapshot_source='Senast hämtade produktionsdata'
-    else:
-        try:
-            stored=load_state()
-            events=json.loads(Path(__file__).with_name('news_latency.json').read_text())
-        except (ValueError,OSError):
-            stored,events={},[]
-        snapshot_source='Lokal reservkopia'
-    st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
-mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
-if mode=='Telegram-signaler':
-    render_panel(stored,events,snapshot_source)
+mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Simulerade affärer','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
+if mode=='Simulerade affärer':
+    from entry_view_v61 import render_paper
+    render_paper()
     st.stop()
+
+def dashboard_data():
+    try:
+        with st.spinner('Hämtar radarns sparade analys'):
+            stored,events=production_snapshot()
+        st.session_state['last_production_snapshot']=(stored,events)
+        snapshot_source='GitHub · produktionsradarn'
+    except Exception:
+        if 'last_production_snapshot' in st.session_state:
+            stored,events=st.session_state['last_production_snapshot']
+            snapshot_source='Senast hämtade produktionsdata'
+        else:
+            try:
+                stored=load_state()
+                events=json.loads(Path(__file__).with_name('news_latency.json').read_text())
+            except (ValueError,OSError):
+                stored,events={},[]
+            snapshot_source='Lokal reservkopia'
+        st.warning('Kunde inte uppdatera från GitHub. Visar reservdata; nyheter kan saknas.')
+    return stored,events,snapshot_source
+
+if mode=='Telegram-signaler':
+    @st.fragment(run_every=60)
+    def refresh_signals():
+        if st.button('Uppdatera nyhetsradar'):
+            production_snapshot.clear()
+            from entry_view_v61 import quotes
+            quotes.clear()
+        st.caption('Automatisk kontroll varje minut · kursdata kan vara fördröjda')
+        render_panel(*dashboard_data())
+    refresh_signals()
+    st.stop()
+stored,events,snapshot_source=dashboard_data()
 if mode=='📊 Motorutvärdering':
     from evaluation_view import render_evaluation
     render_evaluation()
@@ -140,4 +154,3 @@ for item in sorted(active,key=received_time,reverse=True):
 with st.expander('Källkontroll'):
     st.dataframe(pd.DataFrame(result['diagnostics']))
     st.caption(f"Dubbletter: {result['duplicates']} · Källfel: {result['failures']}")
-

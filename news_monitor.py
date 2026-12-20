@@ -10,6 +10,21 @@ from news_ai_pilot import run_news_only, news_event_key, generic_headline
 from news_presentation import format_alert, momentum_candidate, decision_view, number
 from segment_v58 import add_policy, policy
 
+def shared_feed_health(diagnostics, shared, now):
+    """Keep weekday freshness strict. Weekend fallback requires two independent hosts."""
+    from urllib.parse import urlsplit
+    feeds = [d for d in diagnostics if d['feed'] in shared and d['raw_items'] > 0]
+    if any(d['status'] == 'OK' for d in feeds):
+        return 'live'
+    if now.astimezone(ZoneInfo('Europe/Stockholm')).weekday() >= 5:
+        quiet = {urlsplit(d['feed']).hostname for d in feeds
+                 if d['status'] == 'VARNING' and not d.get('error')
+                 and d.get('warnings') == ['Inga poster inom tidsfönstret']}
+        quiet.discard(None)
+        if len(quiet) >= 2:
+            return 'quiet_weekend'
+    return 'failed'
+
 def alert_text(item):
     return format_alert(item)
 
@@ -377,8 +392,10 @@ def main():
     print(json.dumps(result, default=str, ensure_ascii=False))
     if args.live_check:
         shared = set(load_config().get('shared_feeds', []))
-        if not any(d['feed'] in shared and d['status'] == 'OK' and d['raw_items'] > 0
-                   for d in result['diagnostics']):
+        health = shared_feed_health(result['diagnostics'], shared, datetime.now(timezone.utc))
+        if health == 'quiet_weekend':
+            print('::warning::Weekend: multiple feeds readable but no fresh shared entries. Check source diagnostics.')
+        if health == 'failed':
             raise SystemExit('No verified live shared-feed entries')
 
 if __name__ == '__main__':

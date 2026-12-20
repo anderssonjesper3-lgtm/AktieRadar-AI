@@ -236288,7 +236288,7 @@
       "first_detected_at": "2026-12-18T23:21:57.654903+00:00",
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T20:06:54.788457+00:00",
+        "at": "2026-12-20T20:11:37.881647+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -236689,7 +236689,7 @@
       "first_detected_at": "2026-12-18T23:21:57.838276+00:00",
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T20:06:54.788457+00:00",
+        "at": "2026-12-20T20:11:37.881647+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237046,7 +237046,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T20:06:54.788457+00:00",
+        "at": "2026-12-20T20:11:37.881647+00:00",
         "direction": "Osäker",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237422,7 +237422,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T20:06:54.788457+00:00",
+        "at": "2026-12-20T20:11:37.881647+00:00",
         "direction": "Osäker",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237538,7 +237538,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d3ff130d107663c2dd678cd9",
-      "detected_at": "2026-12-20T20:06:50.194404+00:00",
+      "detected_at": "2026-12-20T20:11:31.264011+00:00",
       "variants": [
         {
           "id": "NEWS:d3ff130d107663c2dd678cd9",
@@ -237809,7 +237809,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-20T20:06:54.477999+00:00"
+        "at": "2026-12-20T20:11:37.662547+00:00"
       },
       "first_detected_at": "2026-12-20T10:01:45.762201+00:00",
       "forecast_v56": {
@@ -237833,7 +237833,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T20:06:54.788457+00:00",
+        "at": "2026-12-20T20:11:37.881647+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237954,7 +237954,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:69af76c360c29b881b6362cd",
-      "detected_at": "2026-12-20T20:06:50.207456+00:00",
+      "detected_at": "2026-12-20T20:11:31.270246+00:00",
       "variants": [
         {
           "id": "NEWS:69af76c360c29b881b6362cd",
@@ -238224,7 +238224,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-20T20:06:54.480293+00:00"
+        "at": "2026-12-20T20:11:37.662691+00:00"
       },
       "first_detected_at": "2026-12-20T10:01:45.878380+00:00",
       "forecast_v56": {
@@ -238248,7 +238248,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-20T20:06:54.788457+00:00",
+        "at": "2026-12-20T20:11:37.881647+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -238351,6 +238351,822 @@
         "risk_reference": true
       },
       "at": "2026-12-20T10:01:50.041739+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:f29c3f2eb0c7662e3a37fede": {
+    "first_seen": "2026-12-20T20:11:37.662832+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Avarda Bank",
+      "title": "Leadership Changes in Avarda Bank AB",
+      "description": "",
+      "url": "https://mfn.se/a/avarda-bank/leadership-changes-in-avarda-bank-ab",
+      "published": "2026-12-20 20:10:00+00:00",
+      "segment": "Mid Cap",
+      "omxs30": false,
+      "segment_verified": true,
+      "publication_precision": "exact",
+      "id": "NEWS:f29c3f2eb0c7662e3a37fede",
+      "detected_at": "2026-12-20T20:11:31.923354+00:00",
+      "variants": [
+        {
+          "id": "NEWS:f29c3f2eb0c7662e3a37fede",
+          "title": "Leadership Changes in Avarda Bank AB",
+          "url": "https://mfn.se/a/avarda-bank/leadership-changes-in-avarda-bank-ab",
+          "published": "2026-12-20 20:10:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:f95bfae8c26d0079952782ff6695861b",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Leadership Changes in Avarda Bank AB 2026-12-20 21:10:00 The Board of Directors of Avarda Bank AB has today received the resignation of the Bank’s Chief Executive Officer, Joakim Jansson, who has decided to leave the Bank to take up a position in a different line of business. Joakim Jansson will remain in his role for all or part of his notice period of up to six months. “Joakim Jansson has played a valuable part in Avarda Bank’s transformation in recent years from a traditional niche bank into a pan-European credit and payments platform. On behalf of the Board, and personally, I would like to thank Joakim for his strong contribution to Avarda Bank and wish him every success in the future,” says John Brehmer, Chairman of the Board of Avarda Bank. The Board will now initiate the search for a successor. For further information, please contact: John Brehmer, Chairman of the Board Mobile: +46 (0) 706 70 40 67 Mikael Meomuttel, Group CFO Mobile: +46 (0) 70 626 95 33 This information is information that Avarda Bank is obliged to make public pursuant to the EU Market Abuse Regulation. The information was submitted for publication, through the agency of the contact persons set out above, 20 December 2026 21:10 CET. About Avarda Group Avarda Group simplifies how customers across Europe manage their personal finances. We have been listed on Nasdaq Stockholm since 2016. Rooted in our Swedish heritage, we combine a pragmatic and disciplined business mindset, with cutting-edge technology and innovation, always with a strong focus on cost-efficiency and profitability. Our proprietary, scalable platform and infrastructure enable efficient expansion across multiple markets. We move customers, partners and ourselves forward – towards new opportunities and evolving needs. Attachments Leadership Changes In Avarda Bank AB Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Leadership Changes in Avarda Bank AB",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1843,
+      "company_profile": {
+        "totalRevenue": 2240155904,
+        "marketCap": 14998800384,
+        "operatingMargins": 0.46333998,
+        "totalCash": 6189434880,
+        "totalDebt": 528708992,
+        "industry": "Banks - Diversified",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Avarda Bank AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/AVARDA.ST/",
+        "symbol": "AVARDA.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-20",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.542699813842773,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.312999725341797,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.485099792480469,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0519399642944336,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5132299661636353,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [
+        "“Joakim Jansson has played a valuable part in Avarda Bank’s transformation in recent years from a traditional niche bank into a pan-European credit and payments platform."
+      ],
+      "analysis_version": "4.3",
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 0.22,
+          "5": -1.9,
+          "20": 2.43
+        },
+        "prior_count_30d": 4,
+        "prior_count_90d": 6,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-11-09",
+        "price_asof": "2026-12-18",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.46333998,
+            "totalCash": 6189434880,
+            "totalDebt": 528708992,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-18",
+            "sessions": 20,
+            "atr14_pct": 2.63,
+            "median_turnover_sek": 17033271,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-18",
+            "volume_1d_ratio": 1.29,
+            "volume_5d_ratio": 1.58,
+            "return_1d": 0.22,
+            "return_5d": -1.9,
+            "normal_daily_abs_return": 0.96,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": null
+      },
+      "segment_engine_version": "5.8",
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-20T20:11:37.508060+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "facts62": {
+        "special": null,
+        "tags": [],
+        "notes": [],
+        "flags": []
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-20T20:11:37.521912+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-20T20:11:37.521922+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning/nyhetstid",
+        "retrospective": false
+      },
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-20T20:11:37.521928+00:00",
+        "direction": "Oklar",
+        "status": "Ingen entydig riktning eller nyhetstid",
+        "retrospective": false,
+        "total": null,
+        "remaining": null,
+        "risk_reference": false
+      },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "Mid Cap",
+        "threshold": 50,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys"
+        ],
+        "mode": "Ordinarie profil",
+        "reference": {}
+      },
+      "ticker": "AVARDA",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-20T20:11:37.659410+00:00",
+        "direction": "Oklar",
+        "segment": "Mid Cap",
+        "ticker": "AVARDA.ST",
+        "kind": "Strategi",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 0,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Artikelunderlag otillräckligt"
+        ],
+        "old": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys",
+          "Under 50 nyhetspoäng"
+        ],
+        "tags": [],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-20T20:11:37.661314+00:00"
+      },
+      "first_detected_at": "2026-12-20T20:11:31.923354+00:00",
+      "forecast_backfill_v55": {
+        "version": "5.5",
+        "at": "2026-12-20T20:11:37.881647+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      }
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Avarda Bank",
+        "kind": "Ej klassificerad",
+        "direction": "Oklar",
+        "score": null,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 10.17605652522614,
+        "turnover_log": 7.23129805611531,
+        "atr": 2.63,
+        "margin": 0.46333998,
+        "ret1": 0.22,
+        "ret5": -1.9,
+        "ret20": 2.43,
+        "volume1": 1.29,
+        "risk": 0,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 0,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Artikelunderlag otillräckligt"
+        ],
+        "old": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys",
+          "Under 50 nyhetspoäng"
+        ],
+        "tags": [],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-20T20:11:37.661314+00:00"
+      },
+      "news_score": null,
+      "direction": "Oklar",
+      "analysis_version": "5.0",
+      "news_type": "Ej klassificerad",
+      "confidence": "Låg",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-20T20:11:37.508060+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-20T20:11:37.521912+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-20T20:11:37.521922+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning/nyhetstid",
+        "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-20T20:11:37.659410+00:00",
+        "direction": "Oklar",
+        "segment": "Mid Cap",
+        "ticker": "AVARDA.ST",
+        "kind": "Strategi",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
+      "segment": "Mid Cap",
+      "omxs30": false,
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-20T20:11:37.521928+00:00",
+        "direction": "Oklar",
+        "status": "Ingen entydig riktning eller nyhetstid",
+        "retrospective": false,
+        "total": null,
+        "remaining": null,
+        "risk_reference": false
+      },
+      "at": "2026-12-20T20:11:37.662832+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:f28edbfd1daf0b4ec82f3f4b": {
+    "first_seen": "2026-12-20T20:11:37.662832+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Avarda Bank",
+      "title": "Ledningsförändring i Avarda Bank AB",
+      "description": "",
+      "url": "https://mfn.se/a/avarda-bank/ledningsforandring-i-avarda-bank-ab",
+      "published": "2026-12-20 20:10:00+00:00",
+      "segment": "Mid Cap",
+      "omxs30": false,
+      "segment_verified": true,
+      "publication_precision": "exact",
+      "id": "NEWS:f28edbfd1daf0b4ec82f3f4b",
+      "detected_at": "2026-12-20T20:11:31.929488+00:00",
+      "variants": [
+        {
+          "id": "NEWS:f28edbfd1daf0b4ec82f3f4b",
+          "title": "Ledningsförändring i Avarda Bank AB",
+          "url": "https://mfn.se/a/avarda-bank/ledningsforandring-i-avarda-bank-ab",
+          "published": "2026-12-20 20:10:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 1,
+      "event_key": "event:80d27932dc5b6642fdb33197776830f9",
+      "direction": "Oklar",
+      "importance": "Ej bedömd",
+      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
+      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
+      "article_status": "ok",
+      "article_text": "Ledningsförändring i Avarda Bank AB 2026-12-20 21:10:00 Styrelsen i Avarda Bank AB har idag mottagit uppsägning från bankens verkställande direktör, Joakim Jansson, som har valt att avsluta sin anställning i banken efter att ha accepterat en tjänst inom en annan typ av verksamhet. Joakim Jansson kommer att kvarstå i sin befattning under hela eller delar av sin uppsägningstid, som uppgår till högst sex månader. ”Joakim Jansson har bidragit positivt till de senaste årens transformering av Avarda Bank, från en traditionell nischbank till en pan-europeisk kredit- och betalplattform. Jag vill å styrelsens vägnar samt för egen del tacka Joakim för de fina insatser han gjort för Avarda Bank och önska honom lycka till i framtiden”, säger Avarda Banks ordförande John Brehmer. Styrelsen inleder nu arbetet med att rekrytera en ersättare. För ytterligare information, kontakta: John Brehmer, styrelseordförande Mobil: +46 (0) 706 70 40 67 Mikael Meomuttel, Group CFO Mobil: +46 (0) 70 626 95 33 Denna information är sådan information som Avarda Bank är skyldigt att offentliggöra enligt EU:s marknadsmissbruksförordning. Informationen lämnades, genom ovanstående kontaktpersoners försorg, för offentliggörande 20 december 2026 21:10 CET. Om Avarda Group Avarda Group gör det enkelt för privatpersoner i Europa att betala, spara och låna. Sedan 2016 är vi noterade på Nasdaq Stockholm med Borås som en fortsatt viktig del av vår identitet. Vi kombinerar sunt förnuft och ett disciplinerat affärsmannaskap med innovation och teknik i framkant, alltid med ett fokus på kostnadseffektivitet och lönsamhet. Vår egenutvecklade, skalbara plattform och infrastruktur möjliggör effektiv tillväxt på flera marknader. Vi driver kunder, partners, investeringar och oss själva framåt – mot nya möjligheter och behov. Bifogade filer Ledningsförändring i Avarda Bank AB Källa MFN",
+      "article_facts": {
+        "excerpts": [],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Ledningsförändring i Avarda Bank AB",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 1864,
+      "company_profile": {
+        "totalRevenue": 2240155904,
+        "marketCap": 14998800384,
+        "operatingMargins": 0.46333998,
+        "totalCash": 6189434880,
+        "totalDebt": 528708992,
+        "industry": "Banks - Diversified",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Avarda Bank AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/AVARDA.ST/",
+        "symbol": "AVARDA.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-20",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.542699813842773,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.312999725341797,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.485099792480469,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0519399642944336,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5132299661636353,
+            "date": "2026-12-18",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [],
+      "contract_evidence": [],
+      "analysis_version": "4.3",
+      "news_type": "Ej klassificerad",
+      "news_score": null,
+      "confidence": "Låg",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [],
+      "decision_missing": [
+        "Händelsetyp behöver manuell granskning."
+      ],
+      "decision_metrics": {},
+      "decision_evidence": [],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Manuell granskning",
+      "score_components": {},
+      "base_news_score": null,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": null,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": null,
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": null,
+        "returns": {
+          "1": 0.22,
+          "5": -1.9,
+          "20": 2.43
+        },
+        "prior_count_30d": 4,
+        "prior_count_90d": 6,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-11-09",
+        "price_asof": "2026-12-18",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.46333998,
+            "totalCash": 6189434880,
+            "totalDebt": 528708992,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-18",
+            "sessions": 20,
+            "atr14_pct": 2.63,
+            "median_turnover_sek": 17033271,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-18",
+            "volume_1d_ratio": 1.29,
+            "volume_5d_ratio": 1.58,
+            "return_1d": 0.22,
+            "return_5d": -1.9,
+            "normal_daily_abs_return": 0.96,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "applied_adjustment": null
+      },
+      "segment_engine_version": "5.8",
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-20T20:11:37.510739+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "facts62": {
+        "special": null,
+        "tags": [],
+        "notes": [],
+        "flags": []
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-20T20:11:37.662404+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-20T20:11:37.662410+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning/nyhetstid",
+        "retrospective": false
+      },
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-20T20:11:37.662414+00:00",
+        "direction": "Oklar",
+        "status": "Ingen entydig riktning eller nyhetstid",
+        "retrospective": false,
+        "total": null,
+        "remaining": null,
+        "risk_reference": false
+      },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "Mid Cap",
+        "threshold": 50,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys"
+        ],
+        "mode": "Ordinarie profil",
+        "reference": {}
+      },
+      "ticker": "AVARDA",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-20T20:11:37.662425+00:00",
+        "direction": "Oklar",
+        "segment": "Mid Cap",
+        "ticker": "AVARDA.ST",
+        "kind": "Strategi",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 0,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Artikelunderlag otillräckligt"
+        ],
+        "old": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys",
+          "Under 50 nyhetspoäng"
+        ],
+        "tags": [],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-20T20:11:37.662449+00:00"
+      },
+      "first_detected_at": "2026-12-20T20:11:31.929488+00:00",
+      "forecast_backfill_v55": {
+        "version": "5.5",
+        "at": "2026-12-20T20:11:37.881647+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      }
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Avarda Bank",
+        "kind": "Ej klassificerad",
+        "direction": "Oklar",
+        "score": null,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 10.17605652522614,
+        "turnover_log": 7.23129805611531,
+        "atr": 2.63,
+        "margin": 0.46333998,
+        "ret1": 0.22,
+        "ret5": -1.9,
+        "ret20": 2.43,
+        "volume1": 1.29,
+        "risk": 0,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 0,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Artikelunderlag otillräckligt"
+        ],
+        "old": [
+          "Under segmentets poänggräns",
+          "Ingen entydig riktning",
+          "Otillräcklig verifierad artikelanalys",
+          "Under 50 nyhetspoäng"
+        ],
+        "tags": [],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-20T20:11:37.662449+00:00"
+      },
+      "news_score": null,
+      "direction": "Oklar",
+      "analysis_version": "5.0",
+      "news_type": "Ej klassificerad",
+      "confidence": "Låg",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-20T20:11:37.510739+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-20T20:11:37.662404+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-20T20:11:37.662410+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Ingen entydig riktning/nyhetstid",
+        "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-20T20:11:37.662425+00:00",
+        "direction": "Oklar",
+        "segment": "Mid Cap",
+        "ticker": "AVARDA.ST",
+        "kind": "Strategi",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
+      "segment": "Mid Cap",
+      "omxs30": false,
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-20T20:11:37.662414+00:00",
+        "direction": "Oklar",
+        "status": "Ingen entydig riktning eller nyhetstid",
+        "retrospective": false,
+        "total": null,
+        "remaining": null,
+        "risk_reference": false
+      },
+      "at": "2026-12-20T20:11:37.662832+00:00",
       "source": "first_scan"
     }
   }

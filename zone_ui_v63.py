@@ -1,6 +1,6 @@
 """Small public summary. Audit and model detail are opt-in."""
 from statistics import mean
-from zone_v63 import stamp, excluded, zone_line, window, num
+from zone_v63 import stamp, MISSING_RISK, excluded, zone_line, window, num
 from news_presentation import price,pct,number,short,local_time
 from guard_v62 import limited
 
@@ -13,8 +13,12 @@ def zone_for(row):
     item=row['item']
     if frozen(row).get('side')=='BEAR':return {}
     z=frozen(row).get('zone63') or {}
-    if z and (excluded(item) or frozen(row).get('side')!='BULL'):
-        return dict(reason=excluded(item) or 'Ingen lång zon')
+    if z:
+        reason=excluded(item)
+        if frozen(row).get('side')!='BULL':return dict(reason='Ingen lång zon')
+        if reason==MISSING_RISK or (not reason and z.get('reason')=='Risk ej godkänd' and (frozen(row).get('risk_v49') or {}).get('level')=='Otillräckligt underlag'):
+            return dict(reason=MISSING_RISK, **{k:z[k] for k in ('ref','ref_at','daily') if k in z})
+        if reason:return dict(reason=reason)
     return z
 
 
@@ -50,7 +54,7 @@ def brief(row,now):
     title=short(item.get('title'),90)
     heading=f'<div class="radar-head"><strong>{esc(side)} · {sent}</strong><span>{esc(label)}</span></div>'
     heading+=f'<div class="radar-company">{esc(item.get("company"))}</div><div class="radar-title">{esc(title)}</div>'
-    heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile('Potential vid notis',move,WHITE)+'</div>'
+    heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile('Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis',move,WHITE)+'</div>'
     if held:heading+=line('⚠ Risk','Prognos spärrad')
     elif side=='BULL':
         if late:heading+=line('Entrézon','Tidsfönster stängt')
@@ -58,7 +62,7 @@ def brief(row,now):
             heading+=line('Testzon · '+window(z),zone_line(z))+line('Modellmål',price(z['target']))
             heading+=f'<div class="radar-small">{esc(z["scope"])} · {z["n"]} fall</div>'
         else:heading+=line('Entrézon',z.get('reason') or 'Ingen zon vid notis')
-        if z.get('ref'):heading+=line('Referens',ref_label(z))
+        if z.get('ref'):heading+=line('Före nyheten',ref_label(z))
     if risk.get('flags'):heading+=line('⚠',short(risk['flags'][0]['label'],58))
     url=safe_url(item.get('url'))
     if url:heading+=f'<a class="radar-source" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Originalnyhet ↗</a>'

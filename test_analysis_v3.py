@@ -50,6 +50,16 @@ class DedupRegressionTests(unittest.TestCase):
                     published='2026-12-04T'+minute+':00+00:00',
                     publication_precision='exact', **extra)
 
+    def test_bilingual_order_swedish_customer(self):
+        sv=self.item('Linjemontage','Linjemontage vinner en order om cirka 127 MSEK över två och ett halvt år från Karlstads Elnät','sv')
+        en=self.item('Linjemontage','Linjemontage wins an order worth approximately SEK 127 million over two and a half years from Karlstads Elnät','en')
+        for pair in ([sv,en],[en,sv]):
+            merged,=deduplicate_news(pair)
+            self.assertEqual(merged['title'],sv['title'])
+        for old,new in [('127','128'),('Karlstads','Lunds'),('two','one')]:
+            other=dict(en,title=en['title'].replace(old,new))
+            self.assertEqual(len(deduplicate_news([sv,other])),2)
+
     def test_friday_bilingual_pairs(self):
         cases = [
             ('Norion Bank','Norion Bank completes sale of NPL portfolio','Norion Bank har slutfört avyttringen av NPL-portfölj'),
@@ -302,6 +312,16 @@ class PresentationTests(unittest.TestCase):
             decision_missing=['Leveransplan behöver kontrolleras.'],
             decision_metrics=dict(amount=71000000,currency='SEK',amount_label='Avtalsvärde',
                 duration_years=3,annual_amount=23666666.67,annual_revenue_pct=3.76))
+
+    def test_missing_risk_is_not_an_entry(self):
+        from news_presentation import format_alert
+        from zone_v63 import build
+        item=dict(self.item(),risk_v49={'level':'Otillräckligt underlag'},forecast_v59={'ticker':'TEST.ST'})
+        item['zone63']=build(item,item['published'],[])
+        self.assertNotIn('high',item['zone63'])
+        msg=format_alert(item,pre_alert=True)
+        self.assertIn('Ingen entrézon · Riskunderlag saknas',msg)
+        self.assertNotIn('Testzon',msg)
 
     def test_bull_message_matches_view(self):
         from news_presentation import format_alert,decision_view

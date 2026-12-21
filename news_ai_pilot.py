@@ -203,6 +203,7 @@ def _event_tokens(item, title_override=None):
         (r'\b(?:rapporterar|reports)\b', ' report '),
         (r'\b(?:hundar med hemangiosarkom i mjälten|dogs with splenic hemangiosarcoma)\b', ' caninehemangiosarcoma '),
         (r'\b(?:portföljbolag|portfolio company)\b', ' portfoliocompany '),
+        (r'\b(?:över två och ett halvt år|over two and a half years)\b', ' 2.5 year '),
         (r'\b(?:över ett och ett halvt år|over one and a half years)\b', ' 1.5 year '),
         (r'\b(?:ingår|enters into)\b', ' enter '),
         (r'\b(?:strategiskt partnerskap|strategic partnership)\b', ' strategicpartnership '),
@@ -403,9 +404,9 @@ def generic_headline(item):
 def _swedish(item):
     title = item.get('title','').casefold()
     # A Finnish or Swedish company/location name alone does not determine language.
-    if re.search(r'\b(?:tecknar|erhåller|förvärvar|publicerar|meddelar|slutför|slutfört|tilldelas|kallelse|öppnar|offentliggör|informerar|förlänger|påbörjar|kommuniké|årsstämma|återköpsprogram|fastställd)\b',title):
+    if re.search(r'\b(?:vinner|tecknar|erhåller|förvärvar|publicerar|meddelar|slutför|slutfört|tilldelas|kallelse|öppnar|offentliggör|informerar|förlänger|påbörjar|kommuniké|årsstämma|återköpsprogram|fastställd)\b',title):
         return True
-    if re.search(r'\b(?:announces|opens|completes|receives|awarded|signs|extends|provides|notice|bulletin|initiates|secures)\b',title):
+    if re.search(r'\b(?:wins|announces|opens|completes|receives|awarded|signs|extends|provides|notice|bulletin|initiates|secures)\b',title):
         return False
     return bool(re.search(r'[åäö]',title))
 

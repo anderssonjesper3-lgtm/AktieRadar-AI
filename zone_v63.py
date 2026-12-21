@@ -12,6 +12,9 @@ COST = 0.30  # percentage points, scenario for spread + fees, not broker-specifi
 MIN = timedelta(minutes=1)
 
 
+MISSING_RISK = 'Riskunderlag saknas'
+
+
 def excluded(item):
     risk = item.get('risk_v49') or {}
     first = (item.get('forecast_v59') or {}).get('first60') or {}
@@ -19,6 +22,8 @@ def excluded(item):
         return 'Ingen lång zon'
     if risk.get('forecast_hold') or first.get('hold') or (item.get('reaction_v57') or {}).get('risk_reference'):
         return 'Riskspärr'
+    if risk.get('level') in (None, 'Otillräckligt underlag'):
+        return MISSING_RISK
     if risk.get('level') not in ('Låg identifierad', 'Förhöjd'):
         return 'Risk ej godkänd'
     if limited(item):
@@ -170,7 +175,13 @@ def build(item, now, cases=None, reference=None):
     pub=stamp(item.get('published'))
     z=dict(version='6.3',at=now.isoformat(),cost=COST)
     reason=excluded(item)
-    if reason:return dict(z,reason=reason)
+    if reason:
+        # A timestamped reference can still be shown without modelling an entry.
+        z['reason']=reason
+        if (reason==MISSING_RISK and pub and pub<=now<anchor(pub)+WINDOW*MIN
+                and item.get('publication_precision')=='exact' and symbol(item)):
+            z['ticker']=symbol(item)
+        return z
     if not pub or pub>now or item.get('publication_precision')!='exact' or not symbol(item) or not num(item.get('news_score')):
         return dict(z,reason='Osäker referens')
     a=anchor(pub)

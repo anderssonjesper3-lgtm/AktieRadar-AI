@@ -19,7 +19,57 @@ def zone_for(row):
         if reason==MISSING_RISK or (not reason and z.get('reason')=='Risk ej godkänd' and (frozen(row).get('risk_v49') or {}).get('level')=='Otillräckligt underlag'):
             return dict(reason=MISSING_RISK, **{k:z[k] for k in ('ref','ref_at','daily') if k in z})
         if reason:return dict(reason=reason)
+    if z.get('wait') and not z.get('ref') and row.get('verified_before'):
+        from zone_v63 import bind
+        ref=row['verified_before']
+        return bind(dict(z,**ref),ref['ref'])
     return z
+
+
+def refresh_reference(row,now,fetch):
+    """Only price an existing frozen profile. Never rewrite a sent notification."""
+    from zone_v63 import ref_before, symbol
+    z=zone_for(row)
+    item=row['item']
+    pub=stamp(item.get('published'))
+    ticker=z.get('ticker') or symbol(item)
+    if (not z.get('wait') or z.get('ref') or not ticker or not pub
+            or item.get('publication_precision')!='exact' or not pub<=stamp(now)<stamp(z['end'])):
+        return
+    try:
+        ref=ref_before(pub,fetch(ticker),1)
+    except Exception:
+        return
+    if ref:row['verified_before']=ref
+
+
+def entry_lines(row,now):
+    from manual_v62 import reference
+    v=frozen(row)
+    z=zone_for(row)
+    saved=v.get('zone63') or {}
+    quote=row.get('verified_before') or saved.get('quote_before') or saved
+    lines=[]
+    if quote.get('ref'):
+        label='Före nyheten' if z.get('ref') else 'Före nyheten · fördröjd'
+        lines.append((label,ref_label(quote)))
+    else:
+        base=reference(row,stamp(now))
+        lines.append(('Före nyheten',price(base)+' · i efterhand' if base else 'Kurs saknas'))
+    if v.get('side')!='BULL':return lines
+    if z.get('high'):
+        closed=stamp(now)>=stamp(z['end'])
+        label='Stängd testzon' if closed else 'Testzon för ingång'
+        lines.append((label+' · '+window(z),zone_line(z)))
+        if not closed:
+            digits=2 if z['ref']>=10 else 4 if z['ref']>=.1 else 6
+            lines.append(('Mitt i spannet',price(round((z['low']+z['high'])/2,digits))))
+            lines.append(('Modellmål',price(z['target'])))
+    else:
+        reason=z.get('reason') or 'Ingen zon vid notis'
+        if z.get('wait') and stamp(now)>=stamp(z['end']):reason='Tidsfönster stängt'
+        lines.append(('Inget entréspann',reason))
+    return lines
 
 
 def ref_label(z):
@@ -63,15 +113,10 @@ def brief(row,now):
     heading=f'<div class="radar-head"><strong>{esc(side)} · {sent}</strong><span>{esc(label)}</span></div>'
     heading+=f'<div class="radar-company">{esc(item.get("company"))}</div><div class="radar-title">{esc(title)}</div>'
     heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile('Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis',move,WHITE)+'</div>'
+    for name,value in entry_lines(row,now):heading+=line(name,value)
     if held:heading+=line('⚠ Risk','Prognos spärrad')
-    elif side=='BULL':
-        if late:heading+=line('Entrézon','Tidsfönster stängt')
-        elif z.get('high'):
-            heading+=line('Testzon · '+window(z),zone_line(z))+line('Modellmål',price(z['target']))
-            heading+=f'<div class="radar-small">{esc(z["scope"])} · {z["n"]} fall</div>'
-        else:heading+=line('Entrézon',z.get('reason') or 'Ingen zon vid notis')
-    quote=quote_line(v.get('zone63') or {})
-    if quote:heading+=line(*quote)
+    if z.get('high'):
+        heading+=f'<div class="radar-small">{esc(z["scope"])} · {z["n"]} fall</div>'
     if risk.get('flags'):heading+=line('⚠',short(risk['flags'][0]['label'],58))
     url=safe_url(item.get('url'))
     if url:heading+=f'<a class="radar-source" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Originalnyhet ↗</a>'
@@ -83,7 +128,7 @@ def details(row):
     if frozen(row).get('side')=='BEAR':return {}
     z=frozen(row).get('zone63') or {}
     if not z:return
-    if z.get('ref'):st.write('Före nyheten · '+ref_label(z))
+
     if z.get('n') is not None:
         st.write(f"{z.get('scope','Historik')} · {z['n']} fall · {z.get('own',0)} med samma bolag och typ")
     if z.get('own_n'):

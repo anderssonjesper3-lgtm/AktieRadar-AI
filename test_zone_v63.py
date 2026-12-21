@@ -45,6 +45,28 @@ def ui_demo():
 
 
 class ZoneTests(unittest.TestCase):
+    def test_backfill(self):
+        from zone_ui_v63 import refresh_reference,entry_lines,zone_for
+        row=sample_row()
+        v=row['sends'][0][1]['view']
+        v['zone63']=build(item,now,cases)
+        refresh_reference(row,now,lambda ticker:[bar(0),bar(-10)])
+        self.assertNotIn('high',zone_for(row))
+        refresh_reference(row,now,lambda ticker:[bar(0,200),bar(-1)])
+        self.assertEqual(zone_for(row)['ref'],100)
+        self.assertNotIn('ref',v['zone63'])
+        self.assertIn('Mitt i spannet',str(entry_lines(row,now)))
+        self.assertIn('Stängd testzon',str(entry_lines(row,pub+31*MIN)))
+        row.pop('verified_before')
+        row['item']=dict(item,risk_v49={'level':'Otillräckligt underlag'})
+        row['entry']=dict(observations={'20':dict(status='OK',baseline_type='publication',
+                          checked_at=now.isoformat(),baseline_close=63.049999237)})
+        refresh_reference(row,now,lambda ticker:[bar(-1)])
+        self.assertNotIn('high',zone_for(row))
+        self.assertIn('63,05 kr',str(entry_lines(row,now)))
+        self.assertNotIn('63,05 kr',str(entry_lines(row,pub)))
+        self.assertIn('Riskunderlag saknas',str(entry_lines(row,now)))
+
     def test_reference(self):
         self.assertEqual(ref_before(pub,[bar(-5),bar(-4,120),bar(0,200)],5)['ref'],100)
         self.assertFalse(ref_before(pub,[bar(-15)],5))

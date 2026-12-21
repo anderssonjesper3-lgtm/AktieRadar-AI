@@ -90,7 +90,8 @@ def result_html(row, history, now):
     z=zone_for(row)
     if z.get('wait') and not z.get('ref') and q.get('manual_ref'):
         z=bind(z,q['manual_ref'])
-    ref = z.get('ref') or reference(row, at)
+    delayed=((view.get('zone63') or {}).get('quote_before') or {}).get('ref')
+    ref = z.get('ref') or delayed or reference(row, at)
     if ref and not blocked(item):
         value, label = q['last'], 'Senaste avslut'
         if value is None:

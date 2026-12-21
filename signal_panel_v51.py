@@ -124,7 +124,8 @@ def card_html(row,now,trend=None):
         from catalyst_v62 import lines as catalyst_lines
         heading='🚀 EXPLOSIV NYHET' if row['sends'][0][1].get('mode')=='EXPLOSIV NYHET' else 'REAKTION 6.2'
         header+=section(heading,''.join(line(k,value) for k,value in catalyst_lines(frozen)))
-    body=header+entry_block(row,now)
+    from zone_ui_v63 import entry_lines
+    body=header+section('INGÅNG 6.3',''.join(line(k,value) for k,value in entry_lines(row,now)))+entry_block(row,now)
     history=v['history_v55'];best=history['best']
     individual=v['individual_v56'];main=individual['main']
     forecast=''
@@ -197,8 +198,10 @@ def render_panel(state,events,source,now=None):
         trends={}
     from manual_v62 import render_manual
     for row in rows:
-        from zone_ui_v63 import brief, details
+        from zone_ui_v63 import brief, details, refresh_reference
+        from entry_view_v61 import quotes
         item=row['item']
+        if not blocked(item):refresh_reference(row,now,quotes)
         st.markdown(card_html(row,now) if blocked(item) else brief(row,now),unsafe_allow_html=True)
         render_manual(row,now)
         if blocked(item):continue

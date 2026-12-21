@@ -2,7 +2,7 @@
 import re
 from datetime import timedelta
 from catalyst_v62 import DANGER, found
-from guard_v62 import blocked, limited
+from guard_v62 import blocked
 from segment_v58 import num, stamp, eligible, category, label
 
 # Headline evidence plus confirmation in the article. Speculation is recorded only.
@@ -39,6 +39,16 @@ def second_pass(i):
 def clamp(x):
     return max(0,min(100,round(x)))
 
+def sent_decision(view):
+    """Only confirmed positive 6.4 decisions, never the latest rescan."""
+    r=(view or {}).get('radar64') or {}
+    return r if r.get('route') in ('Stark','Explosiv') and num(r.get('score')) else {}
+
+
+def current_score(item):
+    return sent_decision(item).get('score',item.get('news_score'))
+
+
 def assess(i,now,legacy=False):
     a=i.get('radar62') or {}
     risk=i.get('risk_v49') or {}
@@ -54,6 +64,17 @@ def assess(i,now,legacy=False):
     model=first.get('model') or {}
     total=(i.get('reaction_v57') or {}).get('total') or {}
     base=i.get('news_score')
+    tags=dict(a.get('tags') or [])
+    repeated=found(r'tidigare kommunicer|previously (?:announced|disclosed)',title)
+    rally='Redan stark kursuppgång' in tags
+    # Undo only overlapping, actually applied 4.3 components in the live calculation.
+    # Preserve the original research score, other deductions and subsequent sector caps.
+    applied=ctx.get('applied_adjustment')
+    original=i.get('v43_news_only_score')
+    if (num(base) and num(original) and num(applied) and applied<0 and base==original+applied
+            and not i.get('sector_v46') and not i.get('report_v58') and not i.get('basis64')):
+        overlap=(ctx.get('prior_deduction',0) if repeated else 0)+(ctx.get('run_deduction',0) if rally else 0)
+        base+=min(-applied,overlap)
     notes=list(a.get('reasons') or [])
     pub=stamp(i.get('published'))
     if not a or not eligible(i) or i.get('publication_precision')!='exact' or not pub or not timedelta(0)<=now-pub<=timedelta(minutes=45):
@@ -64,31 +85,31 @@ def assess(i,now,legacy=False):
         notes.append('Ofullständig artikel')
     if risk.get('forecast_hold') or first.get('hold') or level in ('Hög','Mycket hög') or (i.get('reaction_v57') or {}).get('risk_reference'):
         notes.append('Riskspärr')
-    if limited(i):notes.append('Svag intradagspotential')
     if category(i)=='Order/avtal' and label(i) in ('Large Cap','OMXS30') and (not num(share) or share<1):
         notes.append('Liten eller okänd orderandel')
-    tags=dict(a.get('tags') or [])
-    # Liquidity affects execution only. Avoid counting the old return penalty twice.
+    # Calculate before clamping so the legacy cap cannot hide a prior deduction.
     bonus=i.get('bonus64',0)
     if 'Positiva studiedata' in tags:bonus=0
     # Second-pass events have no legacy catalyst points for a verified milestone.
     if bonus and i.get('basis64'):bonus+=20
-    burst=clamp((a.get('burst') or 0)+bonus-tags.get('Låg likviditet · högre risk',0)
-                -tags.get('Redan stark kursuppgång',0)+(8 if len(i.get('evidence64',[]))>1 else 0))
+    adjustments=sum(n for name,n in a.get('tags',[]) if name not in
+                    ('Låg likviditet · högre risk','Redan stark kursuppgång'))
+    burst=clamp((base or 0)*.6+adjustments+bonus+(8 if len(i.get('evidence64',[]))>1 else 0))
     economic=clamp((base or 0)+min(15,bonus/2)+(10 if num(share) and share>=5 else 0))
     penalties={}
-    if found(r'tidigare kommunicer|previously (?:announced|disclosed)',title):
+    if repeated:
         penalties['Redan kommunicerad']=20
     if category(i)=='Order/avtal' and num(share) and share<1:penalties['Liten order']=15
     years=metrics.get('duration_years')
-    if num(years) and years>=2 and num(share) and share<2:penalties['Låg årseffekt']=10
-    if 'Redan stark kursuppgång' in tags:penalties['Tidigare kursrusning']=15
+    if 'Liten order' not in penalties and num(years) and years>=2 and num(share) and share<2:penalties['Låg årseffekt']=10
+    if rally:penalties['Tidigare kursrusning']=15
     if level not in ('Låg identifierad','Förhöjd','Hög','Mycket hög'):
         penalties['Riskunderlag saknas']=10
         notes.append('Riskunderlag saknas')
     sustained=total.get('sustained_rate')
     peak=total.get('potential')
     history=clamp(100*sustained) if num(sustained) else 40
+    if burst<60 and num(peak) and 0<=peak<2:notes.append('Svag intradagspotential')
     if num(peak) and peak<2 and history<40:penalties['Svag historik']=15
     if total.get('scope') and 'bred' in total['scope'].lower():history=min(55,history)
     remaining=model.get('max')
@@ -99,8 +120,8 @@ def assess(i,now,legacy=False):
     parts=[economic,history,burst,upside,stability,liquidity]
     score=clamp(sum(p*w for p,w in zip(parts,(.25,.20,.20,.15,.10,.10)))-sum(penalties.values()))
     entry=first.get('priority')
-    if num(entry):
-        entry=clamp(entry-sum(penalties.values())-(15 if liquidity==20 else 0))
+    entry_cost=sum(penalties.values())+(15 if liquidity==20 else 0)
+    if num(entry):entry=clamp(entry-entry_cost)
     if notes:
         # Keep catalyst strength separate from trade eligibility.
         score=min(score,49)
@@ -112,7 +133,7 @@ def assess(i,now,legacy=False):
         elif score>=50 and burst>=80 and (i.get('evidence64') or a.get('special') or category(i)=='Order/avtal' or base>=70):
             route='Explosiv'
         else:notes.append('Under gränsen för stark eller explosiv signal')
-    return dict(version='6.4',score=score,entry=entry,burst=burst,route=route,legacy=legacy,
+    return dict(version='6.4.1',entry_cost=entry_cost,score=score,entry=entry,burst=burst,route=route,legacy=legacy,
                 reasons=list(dict.fromkeys(notes)),penalties=penalties,parts=parts,
                 evidence=i.get('evidence64',[]),watch=i.get('watch64'),remaining=remaining)
 

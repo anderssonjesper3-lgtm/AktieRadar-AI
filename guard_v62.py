@@ -37,7 +37,7 @@ def blocked(item):
 
 def limited(item):
     """Deduct priority only for a measured, weak intraday setup."""
-    burst = (item.get('radar62') or {}).get('burst')
+    burst = (item.get('radar64') or item.get('radar62') or {}).get('burst')
     peak = ((item.get('reaction_v57') or {}).get('total') or {}).get('potential')
     def valid(x):
         return type(x) in (float, int) and math.isfinite(x)

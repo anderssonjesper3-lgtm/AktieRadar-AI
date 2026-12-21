@@ -65,7 +65,12 @@ def panel_view(row,now):
     # alert, without presenting the old forecast as current.
     sent_view=row['sends'][0][1].get('view') or {}
     v=compact_view(item,observed(row['entry'],now),now=now)
-    v['sent_score']=sent_view.get('score')
+    from radar_v64 import sent_decision
+    radar=sent_decision(sent_view)
+    v['radar64']=radar
+    v['sent_score']=radar.get('score',sent_view.get('score'))
+    if radar:
+        v.update(score=radar['score'],signal=radar['route'],radar64=radar)
     v['sent_side']=sent_view.get('side')
     v['sent_mode']=row['sends'][0][1].get('mode')
     return v

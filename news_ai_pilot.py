@@ -3,7 +3,12 @@ import asyncio
 import re
 from datetime import datetime, timezone
 from news_scanner import scan_detailed
-from multi_engine import analyze_company
+
+async def analyze_company(company, now):
+    # The optional price pilot is not part of the production news scanner.
+    from multi_engine import analyze_company as analyze
+    return await analyze(company, now)
+
 
 POSITIVE = {
     'höjer prognosen': 85, 'raises guidance': 85,

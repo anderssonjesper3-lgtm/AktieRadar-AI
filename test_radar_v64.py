@@ -81,3 +81,48 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(ledger['x']['actual']['1']['price'],96)
         self.assertEqual(ledger['x']['fills']['1']['price'],100)
         self.assertFalse(collect([dict(r,superseded_by='y')],ledger,now+500*MIN,lambda _:bars))
+
+    def test_followup_keeps_first_score_even_after_rescan(self):
+        from news_monitor import followup_item,momentum_update_candidate
+        from signal_data_v51 import panel_view
+        from segment_v58 import policy
+        from entry_v61 import reprice
+        i=order(segment='Small Cap',news_score=65)
+        self.assertFalse(policy(i)['allowed'])
+        self.assertEqual(i['radar64']['route'],'Stark')
+        view=decision_view(i)
+        snap=dict(sent_at=now.isoformat(),view=view,policy='news-first-v43')
+        obs=dict(status='OK',bar_end=(now+20*MIN).isoformat(),change_pct=3,
+                 relative_volume=2,reaction='Positiv reaktion')
+        e=dict(pre_alert_snapshot=snap,observations={'20':obs})
+        later=dict(i,news_score=22,radar64={'route':'App','score':20},segment_policy_v58=policy(i))
+        frozen=followup_item(later,e)
+        self.assertEqual(momentum_update_candidate(frozen,e,now+25*MIN,set()),obs)
+        self.assertIn('Poäng 80/100',format_alert(frozen,obs,followup=True))
+        self.assertEqual(panel_view(dict(item=later,entry=e,sends=[(now,snap)]),now)['score'],80)
+        self.assertIsNone(followup_item(dict(later,risk_v49={'level':'Hög'}),e))
+        self.assertIsNone(followup_item(dict(later,direction='Negativ'),e))
+        self.assertEqual(later['radar64']['score'],20)
+        self.assertEqual(reprice(view,[],now)['original'],80)
+
+    def test_single_deduction_and_entry(self):
+        from entry_v61 import reprice
+        i=order(title='Previously announced order worth SEK 55 million',news_score=99,
+                company_profile={'currency':'SEK','marketCap':100000000},zone63={'reason':'För lite historik'})
+        view=decision_view(i)
+        self.assertEqual(i['radar64']['route'],'Explosiv')
+        self.assertEqual(reprice(view,[],now)['original'],60)
+        self.assertEqual(view['forecast_v59']['first60']['priority'],80)
+        self.assertIn('Poäng 72/100',format_alert(i,pre_alert=True))
+        self.assertIn('Poäng 72/100',format_alert(i,dict(change_pct=3,relative_volume=3),followup=True))
+        j=dict(i,news_score=94,v43_news_only_score=99,
+               market_context=dict(i['market_context'],applied_adjustment=-5,prior_deduction=5))
+        self.assertEqual(assess(j,now)['score'],i['radar64']['score'])
+        self.assertEqual(assess(j,now)['entry'],60)
+        self.assertEqual(j['news_score'],94)
+
+    def test_missing_entry_stays_missing(self):
+        from entry_v61 import reprice
+        view=decision_view(order())
+        view['radar64']=dict(view['radar64'],route='Explosiv',entry=None)
+        self.assertIsNone(reprice(view,[],now)['original'])

@@ -129,7 +129,7 @@ def result_html(row, history, now):
         note='Ingen entrézon · '+z.get('reason','Underlag saknas')
         if result.get('current') is not None:
             stats.extend([('Entrépoäng',str(result['current'])+'/100'),
-                          ('Kvar enligt 6.1',pct(result['remaining']))])
+                          ('Kvar till modellmål',pct(result['remaining']))])
     elif result.get('current') is None:
         note = result['status']
         if note.startswith('Ingen fryst entréprognos'):

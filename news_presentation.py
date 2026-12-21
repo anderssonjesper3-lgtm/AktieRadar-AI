@@ -182,21 +182,22 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     risk=item.get('risk_v49') or {}
     held=risk.get('forecast_hold') or risk.get('level') in ('Hög','Mycket hög')
     if pre_alert:
-        emoji,mode=('🚀','EXPLOSIV') if item.get('watch62') else ('🟡','BEVAKA')
+        emoji,mode=('🚀','EXPLOSIV NYHET') if item.get('watch62') else ('🟡','BEVAKA')
     if limited(item):emoji,mode='🟡','LÅG PRIORITET'
     if held:emoji,mode='⚠️','HÖG RISK'
     if followup:emoji,mode='📊','UPPFÖLJNING'
     lines=[f'{emoji} {company} · {side} · {mode}']
-    radar=item.get('radar62') or {}
+    radar=item.get('radar64') or item.get('radar62') or {}
     def points(x):
         return f'{x:g}' if number(x) else '–'
-    score=points(item.get('news_score'))
+    from radar_v64 import current_score
+    score=points(current_score(item))
     if score!='–':score+='/100'
     scores='Nyhet '+score
     if side=='BULL':
         entry=(item.get('forecast_v59') or {}).get('first60') or {}
         priority=radar.get('entry')
-        if not number(priority):priority=entry.get('priority')
+        if not item.get('radar64') and not number(priority):priority=entry.get('priority')
         scores+=' · Explosivitet '+points(radar.get('burst'))+' · Entré '+points(None if held or entry.get('hold') else priority)
     lines.append(scores)
     level=risk.get('level') or 'Ej bedömd'
@@ -264,7 +265,8 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
 
 
 def momentum_candidate(item, observations, now, *, allow_strong=False):
-    score=item.get('news_score')
+    from radar_v64 import current_score
+    score=current_score(item)
     side=direction_label(item)
     if not number(score) or not (50<=score<=100 if allow_strong else 50<=score<70) or side not in ('BULL','BEAR'):
         return None

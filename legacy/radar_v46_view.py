@@ -5,7 +5,7 @@ import json
 import streamlit as st
 from trend_view import history_snapshot, ranked
 from smart_exit_view import snapshot as exit_snapshot
-from radar_v46 import build_rows, matches_filter, symbol
+from legacy.radar_v46 import build_rows, matches_filter, symbol
 from news_presentation import decision_view, local_time
 
 def clear_overview():
@@ -45,7 +45,7 @@ def render_overview(config, stored, active):
     st.caption(f'{len(visible)} bolag · markerade aktier och aktuella exitvarningar prioriteras.')
     if not visible: st.info('Inga bolag i detta filter.')
     if mode=='Intradag':
-        from radar_v46 import timestamp
+        from legacy.radar_v46 import timestamp
         visible.sort(key=lambda r: (not r['held'], -(timestamp((r['latest_news'] or {}).get('published')) or datetime.min.replace(tzinfo=timezone.utc)).timestamp()))
     from news_card_view import render_news_card
     for r in visible:

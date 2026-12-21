@@ -175,6 +175,8 @@ def evaluate_context(item, ticker, history, cache=None):
         out['status']='experimentellt underlag'
         adjustment=-(5 if prior_reference else 0)-(5 if larger else 0)-(8 if run and (similar or prior_reference) else 0)
         out['adjustment']=max(-20,adjustment)
+        out['prior_deduction']=5 if prior_reference else 0
+        out['run_deduction']=8 if run and (similar or prior_reference) else 0
         score=item.get('news_score')
         if isinstance(score,(int,float)) and not isinstance(score,bool):out['candidate_score']=max(0,min(100,score+out['adjustment']))
     return out

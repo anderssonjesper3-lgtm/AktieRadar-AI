@@ -120,12 +120,18 @@ def card_html(row,now,trend=None):
         header+=f'<div class="radar-small">Senaste Telegramuppföljning: {esc(local_time(row["latest_sent"]))}</div>'
     from entry_view_v61 import entry_block
     frozen=(row['sends'][0][1].get('view') or {}).get('radar62')
-    if frozen and sent_side=='BULL':
+    if v.get('radar64') and v['radar64'].get('route') in ('Stark','Explosiv') and sent_side=='BULL':
+        header+=line('Explosivitet',str(v['radar64']['burst'])+'/100')
+    elif frozen and sent_side=='BULL':
         from catalyst_v62 import lines as catalyst_lines
         heading='🚀 EXPLOSIV NYHET' if row['sends'][0][1].get('mode')=='EXPLOSIV NYHET' else 'REAKTION 6.2'
         header+=section(heading,''.join(line(k,value) for k,value in catalyst_lines(frozen)))
     from zone_ui_v63 import entry_lines
-    body=header+section('INGÅNG 6.3',''.join(line(k,value) for k,value in entry_lines(row,now)))+entry_block(row,now)
+    body=header+section('INGÅNG',''.join(line(k,value) for k,value in entry_lines(row,now)))+entry_block(row,now)
+    if v.get('radar64') and v['radar64'].get('route') in ('Stark','Explosiv') and sent_side=='BULL':
+        body+=section('MARKNADENS REAKTION',''.join(line(k,value) for k,value in v['market_rows']))
+        body+=section('EKONOMISK PÅVERKAN',''.join(line(k,value) for k,value in v['financial_rows']))
+        return f'<article class="radar-card" style="--accent:{accent}">{body}</article>'
     history=v['history_v55'];best=history['best']
     individual=v['individual_v56'];main=individual['main']
     forecast=''
@@ -215,7 +221,8 @@ def render_panel(state,events,source,now=None):
             st.caption('Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact')+' · '+v['kind']+' · '+v['confidence'])
             if len(v['risk_rows'])>1:st.write(v['risk_rows'][1][1])
             for k,val in v['market_rows']:st.write(k+': '+val)
-            for k,val in (item.get('score_components') or {}).items():st.write(str(k)+': '+str(val))
+            if not v.get('radar64'):
+                for k,val in (item.get('score_components') or {}).items():st.write(str(k)+': '+str(val))
             for gap in v['missing']:st.write(gap)
             for t,snap in row['sends']:
                 if snap.get('text'):

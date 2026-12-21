@@ -1,6 +1,7 @@
 import unittest
 from datetime import datetime,timedelta,timezone
-from news_monitor import concrete_trigger,extra_watch
+from news_monitor import concrete_trigger
+from legacy.watch62 import extra_watch
 from news_ai_pilot import deduplicate_news
 from catalyst_v62 import enrich,evaluate
 from news_presentation import format_alert,decision_view

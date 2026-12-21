@@ -7,9 +7,10 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from news_scanner import load_config
-from news_ai_pilot import run_news_only, news_event_key, generic_headline
+from news_ai_pilot import run_news_only, news_event_key
 from news_presentation import format_alert, momentum_candidate, decision_view, number
 from segment_v58 import add_policy, policy
+from radar_v64 import current_score, sent_decision
 
 def shared_feed_health(diagnostics, shared, now):
     """Keep weekday freshness strict. Weekend fallback requires two independent hosts."""
@@ -71,17 +72,6 @@ def concrete_trigger(item):
     return False
 
 
-def extra_watch(item,entry,now,seen):
-    # This route relaxes only small-company score and persistence filters.
-    if not (item.get('radar62') or {}).get('live') or not entry:return False
-    if any(entry.get(k) for k in ('superseded_by','directional_alert_sent','pre_alert_sent','momentum_update_sent')):return False
-    if not fresh_for_alert(item,now,45) or item.get('publication_precision')!='exact':return False
-    from forecast_v59 import stamp
-    first=stamp(entry.get('first_seen'))
-    if not first or not timedelta(0)<=now-first<=timedelta(minutes=45):return False
-    key=news_event_key(item)
-    return 'yellow:'+key not in seen and 'direction:'+key not in seen
-
 def yellow_candidate(item, entry, now, seen):
     """Early directional alert, distinct from the existing confirmed alert."""
     if not entry or entry.get('superseded_by') or entry.get('pre_alert_sent') or entry.get('directional_alert_sent'):
@@ -105,12 +95,41 @@ def yellow_candidate(item, entry, now, seen):
     return 'yellow:' + event not in seen and 'direction:' + event not in seen
 
 
+def reference_policy(item):
+    """5.8 for BEAR or historical comparisons only. A failed comparison cannot veto BULL."""
+    if item.get('direction')!='Positiv':return add_policy(item)
+    try:return add_policy(item)
+    except Exception as exc:
+        print('5.8 comparison unavailable',type(exc).__name__,flush=True)
+        item['segment_policy_v58']=dict(allowed=False,reasons=['Jämförelse saknas'])
+        return item['segment_policy_v58']
+
+
+def followup_item(item,entry):
+    """Reuse the decision as sent. Current safety and direction can still veto it."""
+    first=entry.get('pre_alert_snapshot') or entry.get('alert_snapshot') or {}
+    view=first.get('view') or {}
+    r=sent_decision(view)
+    if blocked(item):return None
+    if r:
+        risk=item.get('risk_v49') or {}
+        if (view.get('side')!='BULL' or item.get('direction')!='Positiv'
+                or risk.get('forecast_hold') or risk.get('level') not in ('Låg identifierad','Förhöjd')
+                or (item.get('reaction_v57') or {}).get('risk_reference')
+                or ((item.get('forecast_v59') or {}).get('first60') or {}).get('hold')):
+            return None
+        return dict(item,radar64=r)
+    if first.get('policy')=='news-first-v64':return None
+    if item.get('segment_policy_v58') and not policy(item)['allowed']:return None
+    return dict(item,radar64=None)
+
+
 def momentum_update_candidate(item, entry, now, seen):
     """Never use momentum as the first notification; at most one follow-up."""
     if entry.get('superseded_by') or entry.get('momentum_update_sent'):
         return None
     snapshots=[s for s in (entry.get('pre_alert_snapshot'),entry.get('alert_snapshot'))
-               if s and s.get('policy')=='news-first-v43' and s.get('sent_at')]
+               if s and s.get('policy') in ('news-first-v43','news-first-v64') and s.get('sent_at')]
     if not snapshots or 'momentum-update:'+news_event_key(item) in seen:
         return None
     first=min(datetime.fromisoformat(s['sent_at']) for s in snapshots)
@@ -160,9 +179,8 @@ def main():
     run_created = datetime.fromisoformat(created.replace('Z', '+00:00')) if created else None
     record(dict(event='scan_started', scan_started=started.isoformat(), run_created_at=created, run_id=os.getenv('RADAR_RUN_ID'), trigger=os.getenv('RADAR_EVENT'), schedule_offset=2,
                 run_creation_to_scan_seconds=(started-run_created).total_seconds() if run_created else None))
-    notify = None
     if args.send:
-        from aktieradar_telegram import telegram_send
+        from telegram_transport import telegram_send
         state = Path(args.state)
         seen = set(json.loads(state.read_text())) if state.exists() else set()
         from news_followup import load_state
@@ -180,39 +198,7 @@ def main():
             temp = state.with_suffix('.tmp')
             temp.write_text(json.dumps(sorted(seen)))
             temp.replace(state)
-        def notify(item):
-            if blocked(item):return
-            event = news_event_key(item)
-            if generic_headline(item) or item['id'] in seen or event in seen:
-                return
-            detected = datetime.fromisoformat(item['detected_at'])
-            published = item['published']
-            exact = item.get('publication_precision') == 'exact'
-            if exact and not timedelta(0) <= detected-published <= timedelta(hours=24):
-                return
-            local = ZoneInfo('Europe/Stockholm')
-            pub = published.astimezone(local).strftime('%Y-%m-%d %H:%M') if exact else published.date().isoformat() + ' (exakt tid ej verifierad)'
-            message = ('🔔 SNABBNOTIS – VAKTA | ' + item['company'] + '\n'
-                       + item['title'] + '\nPublicerad: ' + pub
-                       + '\nUpptäckt: ' + detected.astimezone(local).strftime('%H:%M:%S')
-                       + '\n' + item['url'] + '\nPreliminär nyhet – djupanalys återstår, inte köpsignal.')
-            sent_at = datetime.now(timezone.utc)
-            try:
-                telegram_send(message)
-            except RuntimeError:
-                print(json.dumps({'event':'telegram_failed','id':item['id']}), flush=True)
-                return
-            confirmed = datetime.now(timezone.utc)
-            seen.update((item['id'], event))
-            persist_seen()
-            record({'event':'telegram_confirmed','id':item['id'],
-                'published':published.isoformat() if exact else None,
-                'publication_precision':item.get('publication_precision','unknown'),
-                'scan_started':started.isoformat(),'detected_at':detected.isoformat(),
-                'send_started':sent_at.isoformat(),'confirmed':confirmed.isoformat(),
-                'detection_to_telegram_seconds':round((confirmed-detected).total_seconds(),3),
-                'telegram_api_seconds':round((confirmed-sent_at).total_seconds(),3),
-                'publication_to_telegram_seconds':round((confirmed-published).total_seconds(),1) if exact else None})
+
     from forecast_v50 import forecast as forecast50
     from forecast_v54 import forecast as forecast54
     from forecast_v55 import forecast as forecast55
@@ -278,15 +264,16 @@ def main():
             add_history(item)
             add_individual(item)
         add_reaction(item)
-        add_policy(item)
+        reference_policy(item)
         now=datetime.now(timezone.utc)
         if item.get('id') not in previous_state or fresh_for_alert(item,now,45):add59(item)
         try:
             item['radar62']=evaluate(item,now,concrete_trigger(item))
-            old=not item.get('basis64') and not blocked(item) and (
-                item['radar62']['live'] or (item['segment_policy_v58']['allowed'] and
-                (item.get('analysis_signal')=='VAKTA' or yellow_candidate(item,{'first_seen':now.isoformat()},now,set()))))
-            item['radar64']=assess(item,now,old)
+            item['radar64']=assess(item,now)
+            if not item.get('basis64') and not blocked(item):
+                item['radar64']['legacy']=bool(item['radar62']['live'] or (
+                    item['segment_policy_v58']['allowed'] and
+                    (item.get('analysis_signal')=='VAKTA' or yellow_candidate(item,{'first_seen':now.isoformat()},now,set()))))
         except Exception as exc:print('6.4 unavailable',type(exc).__name__,flush=True)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
@@ -355,7 +342,7 @@ def main():
             if item.get('forecast_v56'):entry['item']['forecast_v56']=dict(item['forecast_v56'])
             if item.get('forecast_v59'):entry['item']['forecast_v59']=dict(item['forecast_v59'])
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
-            entry['item']['segment_policy_v58']=add_policy(item)
+            entry['item']['segment_policy_v58']=reference_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
             from zone_v63 import attach as attach_zone
             attach_zone(item)
@@ -368,13 +355,13 @@ def main():
                 continue
             confirmed = datetime.now(timezone.utc).isoformat()
             entry['pre_alert_sent'] = confirmed
-            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='EXPLOSIV NYHET' if not ordinary else 'STARK 6.4' if bull else 'FÖRHANDSVAKTA', policy='news-first-v43',
+            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='EXPLOSIV NYHET' if not ordinary else 'STARK 6.4' if bull else 'FÖRHANDSVAKTA', policy='news-first-v64' if bull else 'news-first-v43',
                                               view=decision_view(item), text=message)
             seen.add('yellow:' + news_event_key(item))
             persist_seen()
             record(dict(event='yellow_telegram_confirmed', id=item['id'], confirmed=confirmed,
                         detected_at=item.get('detected_at'), published=str(item['published']),
-                        direction=item.get('direction'), score=item.get('news_score')))
+                        direction=item.get('direction'), score=current_score(item)))
             save_state(followup)
     followup = advance(followup, [], config, datetime.now(timezone.utc))
     # Dynamic forecast is calculated only with a newly available, timestamped observation.
@@ -401,14 +388,16 @@ def main():
             if entry.get('superseded_by'):
                 continue
             item = entry['item']
-            if item.get('segment_policy_v58') and not policy(item)['allowed']:continue
-            if blocked(item):continue
-            obs = momentum_update_candidate(item, entry, now, seen)
+            frozen=followup_item(item,entry)
+            if frozen is None:continue
+            obs = momentum_update_candidate(frozen, entry, now, seen)
             if obs is None:
                 continue
             add_forecast(item,obs)
             entry['forecast_update_v50']=dict(item['forecast_v50'],quote_asof=obs.get('bar_end'))
-            message = format_alert(item, obs, followup=True)
+            frozen=followup_item(item,entry)
+            if frozen is None:continue
+            message = format_alert(frozen, obs, followup=True)
             try:
                 telegram_send(message)
             except Exception as exc:
@@ -418,9 +407,9 @@ def main():
             persist_seen()
             entry['momentum_update_sent'] = datetime.now(timezone.utc).isoformat()
             entry['momentum_update_snapshot'] = dict(sent_at=entry['momentum_update_sent'], mode='MOMENTUM UPPFÖLJNING',
-                                           view=decision_view(item), text=message)
+                                           view=decision_view(frozen), text=message)
             record(dict(event='momentum_update_telegram_confirmed', id=item['id'], confirmed=entry['momentum_update_sent'],
-                        direction=item.get('direction'), score=item.get('news_score'), bar_end=obs.get('bar_end')))
+                        direction=item.get('direction'), score=current_score(frozen), bar_end=obs.get('bar_end')))
             save_state(followup)
     from forecast_v55 import backfill_existing
     backfill_existing(followup,datetime.now(timezone.utc))
@@ -434,7 +423,7 @@ def main():
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
                 assessed_v64=sum(bool(i.get('radar64')) for i in result['items']),
                 selected_v64=sum((i.get('radar64') or {}).get('route') in ('Stark','Explosiv') for i in result['items']),
-                selected_v58=sum(bool((i.get('segment_policy_v58') or {}).get('allowed')) for i in result['items']),
+                routing_version='6.4.1',selected_v58=sum(bool((i.get('segment_policy_v58') or {}).get('allowed')) for i in result['items']),
                 classified_v47=sum(bool(i.get('classifier_v47')) for i in result['items']),
                 unclassified=sum(i.get('news_score') is None for i in result['items']),
                 diagnostics=[{k:d[k] for k in ('feed','status','raw_items','matched','warnings','error','recent_items') if k in d} for d in result['diagnostics']]))

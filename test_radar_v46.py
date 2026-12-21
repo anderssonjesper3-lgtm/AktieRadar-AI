@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime, timezone, timedelta
-from radar_v46 import build_rows, exit_status, matches_filter
+from legacy.radar_v46 import build_rows, exit_status, matches_filter
 from sector_v46 import property_adjustment
 
 class Test46(unittest.TestCase):

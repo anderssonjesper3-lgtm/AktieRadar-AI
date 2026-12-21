@@ -10,7 +10,16 @@ def session(t):
 
 def snapshot(view):
     f=view.get('forecast_v59') or {}
-    return f,f.get('first60') or {}
+    a=f.get('first60') or {}
+    from radar_v64 import sent_decision
+    radar=sent_decision(view)
+    if radar:
+        original=radar.get('entry')
+        cost=radar.get('entry_cost')
+        if not num(cost):
+            cost=max(0,a['priority']-original) if num(a.get('priority')) and num(original) else 0
+        a=dict(a,priority=original,entry_cost=cost)
+    return f,a
 
 def bar_after(bars,target):
     # Do not use the open of an already started bar or fill across a long halt.
@@ -60,7 +69,7 @@ def reprice(view,bars,now,*,manual_price=None):
     # alone must never promote a BULL candidate. No new historical fit.
     expected=(model['close']-move)*start/price
     risk=max(0,(model['adverse']+move)*start/price)
-    score=round(max(0,min(original,50+8*expected+3*remaining-5*risk)))
+    score=round(max(0,min(original,50+8*expected+3*remaining-5*risk-a.get("entry_cost",0))))
     if remaining<=1e-8:score=0
     return dict(result,current=score,status='Målnivån nådd' if score==0 and remaining<=1e-8 else 'Omräknad från första prognosen')
 

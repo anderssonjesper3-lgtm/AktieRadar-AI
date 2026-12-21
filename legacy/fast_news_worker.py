@@ -1,4 +1,4 @@
-"""Standalone fast press-feed worker. Dry run unless --send is supplied."""
+"""Standalone fast press-feed worker. Archived dry run only."""
 import argparse
 import json
 import time
@@ -8,35 +8,24 @@ from datetime import datetime, timezone
 from news_scanner import load_config, scan_detailed
 
 def run(interval, state_path, send=False, once=False):
+    if send:
+        raise RuntimeError('Arkiverad scanner. Telegram hanteras av news_monitor.py.')
     if interval < 30:
         raise ValueError("Minimum interval 30 seconds pending source approval")
     state = Path(state_path)
     seen = set(json.loads(state.read_text())) if state.exists() else set()
-    if send:
-        if not state.exists():
-            raise RuntimeError("Seed state from existing news_seen.json before enabling live alerts")
-        from aktieradar_telegram import telegram_send
     def matched(item):
         if item['id'] in seen:
             return
         detected = datetime.fromisoformat(item['detected_at'])
         exact = item.get('publication_precision') == 'exact'
-        message = ('🔔 SNABBNOTIS – VAKTA | ' + item['company'] + '\n' +
-                   item['title'] + '\n' + item['url'] +
-                   '\nPreliminär nyhet – inte köpsignal.')
         started = time.monotonic()
-        if send:
-            try:
-                telegram_send(message)
-            except RuntimeError:
-                print(json.dumps(dict(event='telegram_failed', id=item['id'])), flush=True)
-                return
         confirmed = datetime.now(timezone.utc)
         seen.add(item['id'])
         tmp = state.with_suffix('.tmp')
         tmp.write_text(json.dumps(sorted(seen)))
         os.replace(tmp, state)
-        print(json.dumps(dict(event='telegram_confirmed' if send else 'dry_run',
+        print(json.dumps(dict(event='dry_run',
             id=item['id'], detected_at=detected.isoformat(), confirmed=confirmed.isoformat(),
             publication_to_confirmation_seconds=(confirmed-item['published']).total_seconds() if exact else None,
             send_seconds=round(time.monotonic()-started,3)), ensure_ascii=False), flush=True)

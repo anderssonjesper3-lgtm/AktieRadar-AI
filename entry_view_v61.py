@@ -18,6 +18,10 @@ def entry_block(row,now):
     view=row['sends'][0][1].get('view') or {}
     f,a=snapshot(view)
     if not a:return ''
+    if view.get('radar64'):
+        from manual_v62 import pause
+        reason=pause(row['item'],view)
+        if reason:return section('UPPFÖLJNING',esc(reason))
     bars=[]
     t=stamp(a.get('entry_at'))
     local=stamp(now)
@@ -39,7 +43,7 @@ def entry_block(row,now):
     if status.startswith('Ingen fryst entréprognos'):
         return section('AUTOMATISK ENTRÉ', '<div class="radar-small">Entrépoäng saknas för den här nyheten.</div>')
     block+='<div class="radar-small">'+esc(status)+' · Fördröjda minutkurser. Poängen kan sjunka eller återhämta sig upp till originalpoängen.</div>'
-    return section('UPPFÖLJNING 6.1 · INTRADAG',block)
+    return section('UPPFÖLJNING · INTRADAG',block)
 
 @st.cache_data(ttl=120,show_spinner=False)
 def ledger():

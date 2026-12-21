@@ -12,6 +12,7 @@ def frozen(row):
 def zone_for(row):
     item=row['item']
     if frozen(row).get('side')=='BEAR':return {}
+    if frozen(row).get('radar64'):item=dict(item,radar64=frozen(row)['radar64'])
     z=frozen(row).get('zone63') or {}
     if z:
         reason=excluded(item)

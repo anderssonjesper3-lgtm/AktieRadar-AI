@@ -16,7 +16,7 @@ def bar_after(bars,target):
     # Do not use the open of an already started bar or fill across a long halt.
     return next((b for b in bars if target<=b['t']<target+2*MINUTE),None)
 
-def reprice(view,bars,now):
+def reprice(view,bars,now,*,manual_price=None):
     f,a=snapshot(view)
     original=a.get('priority')
     result={'original':original}
@@ -36,15 +36,20 @@ def reprice(view,bars,now):
     latest=valid[-1]
     end=latest['t']+MINUTE
     age=(now-end).total_seconds()/60
-    result.update(asof=end,age=int(age),price=latest['close'])
-    if age>20:return stop('Kursen är äldre än 20 minuter · poäng pausad')
+    if manual_price is not None:
+        if not num(manual_price) or manual_price<=0:return stop('Ogiltig kurs')
+        result.update(price=manual_price,manual=True)
+    else:
+        result.update(asof=end,age=int(age),price=latest['close'])
+    if manual_price is None and age>20:return stop('Kursen är äldre än 20 minuter · poäng pausad')
     base=bar_after(valid,t)
     if not base:return stop('Saknar handlad minut nära modellens entré')
     sign=1 if view.get('side')=='BULL' else -1
     if view.get('side') not in ('BULL','BEAR') or f.get('direction')!=('Positiv' if sign==1 else 'Negativ'):
         return stop('Riktning saknas eller har ändrats')
-    price=latest['close']
+    price=result['price']
     start=base['open']
+    if not num(start) or start<=0:return stop('Ogiltig referenskurs')
     move=sign*100*(price/start-1)
     target_price=start*(1+sign*model['max']/100)
     remaining=max(0,100*sign*(target_price/price-1))

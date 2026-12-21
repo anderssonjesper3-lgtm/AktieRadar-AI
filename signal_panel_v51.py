@@ -175,7 +175,9 @@ def render_panel(state,events,source,now=None):
         trends=trend_snapshot(state,now)
     except Exception:
         trends={}
+    from manual_v62 import render_manual
     for row in rows:
+        render_manual(row,now)
         st.markdown(card_html(row,now,trends.get(row['item'].get('company'))),unsafe_allow_html=True)
         if blocked(row['item']):continue
         v=panel_view(row,now);item=row['item']

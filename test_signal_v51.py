@@ -28,3 +28,62 @@ class SignalTests(unittest.TestCase):
     def test_latest_finished(self):
         e={'event':'scan_finished','scan_started':self.t,'seconds':30}
         self.assertEqual(scan_status([e],self.now).isoformat(),(datetime.fromisoformat(self.t)+timedelta(seconds=30)).isoformat())
+
+
+def manual_app():
+    from datetime import datetime, timezone
+    from manual_v62 import render_manual
+    now = datetime(2026, 12, 21, 9, 37, tzinfo=timezone.utc)
+    item = dict(company='Norion Bank', title='Avtal om kreditfacilitet', direction='Blandad')
+    render_manual(dict(item=item, first_sent=now, sends=[(now, {})]), now)
+
+
+class ManualTests(unittest.TestCase):
+    def test_prices(self):
+        from manual_v62 import quote
+        q = quote('76,30', '76.40', '76,30')
+        self.assertAlmostEqual(q['spread'], 0.13098, places=4)
+        self.assertEqual(quote('1 234,50','1235')['bid'],1234.5)
+        for bid,ask in [('0','10'), ('-1','1'), ('21','20'), ('','1'), ('NaN','10'), ('10','inf'), ('1 2','14')]:
+            with self.assertRaises(ValueError):
+                quote(bid, ask)
+
+    def test_check(self):
+        from manual_v62 import check, quote
+        from entry_v61 import TZ
+        at=datetime(2026,12,21,10,37,tzinfo=TZ)
+        base=at-timedelta(minutes=40)
+        a=dict(entry_at=base.isoformat(),priority=82,model=dict(max=4,close=3,adverse=1))
+        f=dict(first60=a,direction='Positiv',ticker='ABC.ST')
+        view=dict(side='BULL', forecast_v59=f)
+        row=dict(item=dict(title='Order',direction='Positiv'),sends=[(at,dict(view=view))])
+        def bars(_):
+            return [dict(t=base,open=100,close=90)]
+        q=quote('101','102','98')
+        v=check(row,q,at,bars)
+        self.assertEqual(v['price'],102)
+        self.assertAlmostEqual(v['remaining'],1.96078,places=4)
+        self.assertLessEqual(v['current'],82)
+        self.assertNotIn('current',check(row,q,at,lambda _:[]))
+        self.assertNotIn('current',check(row,quote('97','98'),at,bars))
+        row['item']['title']='Avtal om kreditfacilitet'
+        self.assertIn('spärrad',check(row,q,at,bars)['status'])
+        row['item'].update(title='Order',risk_v49={'forecast_hold':True})
+        self.assertNotIn('current',check(row,q,at,bars))
+        row['item'].update(direction='Negativ',risk_v49={})
+        view.update(side='BEAR')
+        f.update(direction='Negativ')
+        self.assertEqual(check(row,quote('98','99'),at,bars)['price'],98)
+
+    def test_form(self):
+        from streamlit.testing.v1 import AppTest
+        app=AppTest.from_function(manual_app, default_timeout=15).run()
+        app.text_input[0].set_value('76,30')
+        app.text_input[1].set_value('76,40')
+        app.button[0].click().run()
+        self.assertFalse(app.exception)
+        self.assertIn('0,13 %',str([m.value for m in app.markdown]))
+        self.assertIn('spärrad',app.info[0].value)
+        app.button[1].click().run()
+        self.assertFalse(app.exception)
+        self.assertFalse(app.info)

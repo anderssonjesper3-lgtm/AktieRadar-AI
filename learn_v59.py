@@ -168,7 +168,11 @@ def run():
         symbols.setdefault(ticker,[]).append(row)
     groups=sorted(symbols.items(),key=lambda g:(not any(r.get('alert') for r in g[1]),-max([r.get('first',{}).get('news_score') or 0 for r in g[1]]),g[0]))
     offset=existing.get('offset',0)%max(1,len(groups))
-    selected=(groups+groups)[offset:offset+min(24,len(groups))]
+    # Keep room for recent positive events even when the backlog is large.
+    priority=[g for g in groups if any((r.get('alert') or {}).get('side')=='BULL'
+              or (r.get('first') or {}).get('direction')=='Positiv'
+              or cases.get(r['id'],{}).get('direction')=='Positiv' for r in g[1])][:12]
+    selected=(priority+[g for g in groups[offset:]+groups[:offset] if g not in priority])[:24]
     for ticker,group in selected:
         try:
             start=min(stamp(r['published']).date() for r in group)-timedelta(days=4)

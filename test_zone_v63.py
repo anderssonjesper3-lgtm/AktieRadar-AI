@@ -99,6 +99,18 @@ class ZoneTests(unittest.TestCase):
         seq=[bar(i,100+i*.01) for i in range(-5,450,5)]
         self.assertTrue(training_path(dict(item,score=78,kind='Order',signal_at=now.isoformat()),seq,end)['checkpoints'])
 
+    def test_manual_reference(self):
+        row=sample_row()
+        row['sends'][0][1]['view']['zone63']=build(item,now,cases)
+        q=quote('100.4','100.5')
+        at=pub+9*MIN
+        self.assertIn('Referens saknas',result_html(row,[(at,q,{})],at))
+        q['manual_ref']=100
+        html=result_html(row,[(at,q,{})],at)
+        self.assertIn('Inom zonen',html)
+        self.assertIn('manuellt angiven',html)
+        self.assertNotIn('high',row['sends'][0][1]['view']['zone63'])
+
     def test_app(self):
         from streamlit.testing.v1 import AppTest
         app=AppTest.from_function(ui_demo,default_timeout=15).run()

@@ -127,7 +127,8 @@ def result_html(row, history, now):
     elif z:
         note='Ingen entrézon · '+z.get('reason','Underlag saknas')
         if result.get('current') is not None:
-            stats.append(('Entrépoäng',str(result['current'])+'/100'))
+            stats.extend([('Entrépoäng',str(result['current'])+'/100'),
+                          ('Kvar enligt 6.1',pct(result['remaining']))])
     elif result.get('current') is None:
         note = result['status']
         if note.startswith('Ingen fryst entréprognos'):
@@ -152,6 +153,7 @@ def render_manual(row, now):
     identity = item.get('event_key') or item.get('id') or item.get('title')
     key = f"manual62_{identity}_{row['first_sent'].isoformat()}"
     with st.expander('Manuell kurs · ' + item.get('company', 'Avanza')):
+        history = st.session_state.get(key, [])
         with st.form(key + '_form', clear_on_submit=True):
             left, right = st.columns(2)
             bid = left.text_input('Köp (kr)', placeholder='76,30', key=key+'_bid', max_chars=22)
@@ -161,14 +163,17 @@ def render_manual(row, now):
             z=zone_for(row)
             extra=''
             if z.get('wait') and not z.get('ref') and stamp(z['end'])>now:
+                saved=history[-1][1].get('manual_ref') if history else None
                 extra=st.text_input('Kurs precis före nyheten (kr)',key=key+'_ref',max_chars=22,
+                                    placeholder='Behåll '+price(saved) if saved else 'Ange tidigare kurs',
                                     help='Endast en verifierad tidigare kurs. Vid förhandsnyhet används föregående stängning.')
             submitted = st.form_submit_button('Beräkna')
-        history = st.session_state.get(key, [])
         if submitted:
             try:
                 q = quote(bid, ask, last)
                 if extra.strip():q["manual_ref"]=parse_price(extra)
+                elif history and z.get('wait') and not z.get('ref'):
+                    q['manual_ref']=history[-1][1].get('manual_ref')
             except ValueError as exc:
                 st.warning(str(exc))
                 return

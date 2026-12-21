@@ -11,6 +11,7 @@ def frozen(row):
 
 def zone_for(row):
     item=row['item']
+    if frozen(row).get('side')=='BEAR':return {}
     z=frozen(row).get('zone63') or {}
     if z and (excluded(item) or frozen(row).get('side')!='BULL'):
         return dict(reason=excluded(item) or 'Ingen lång zon')
@@ -66,6 +67,7 @@ def brief(row,now):
 
 def details(row):
     import streamlit as st
+    if frozen(row).get('side')=='BEAR':return {}
     z=frozen(row).get('zone63') or {}
     if not z:return
     if z.get('ref'):st.write('Före nyheten · '+ref_label(z))

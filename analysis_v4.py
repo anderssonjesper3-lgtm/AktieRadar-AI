@@ -1,5 +1,6 @@
 """Rule-based event assessment. Facts, economic implications and uncertainty stay separate."""
 import math
+from guard_v62 import financing, EXPLANATION
 import re
 from urllib.parse import urlparse
 
@@ -189,6 +190,13 @@ def assess_v4(item,article,profile,legacy):
         if prior: score=min(score,65)
         case='Slutförd avyttring kan frigöra kapital och minska risk utan att ge motsvarande resultateffekt.'
         risk='Avyttringen kan redan vara inprisad. Köpeskilling är inte vinst.'
+        known=True
+    elif financing(item, body):
+        kind,direction,score='Skuldfinansiering','Blandad',40
+        case=EXPLANATION
+        risk='Kontrollera ränta, säkerheter, villkor och vem som står för finansieringen.'
+        components={'Finansiering med oklar resultateffekt':40}
+        result.update(category='FINANSIERING – GRANSKA',order_comparison=None)
         known=True
     elif rx(r'(?:förlänger|extends).{0,50}(?:löptid|maturity).{0,40}(?:obligation|bond)|(?:obligationslån|bond).{0,60}(?:förläng|extension)',t):
         kind,direction,score='Skuldfinansiering','Blandad',65

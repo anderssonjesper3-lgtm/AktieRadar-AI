@@ -36,6 +36,8 @@ def assess_risk(item,history):
     profile=item.get('company_profile') or {}
     flags=[]
     def add(code,label,severity):flags.append(dict(code=code,label=label,severity=severity))
+    if item.get('news_type')=='Skuldfinansiering' and item.get('category')=='FINANSIERING – GRANSKA':
+        add('credit_terms','Finansieringsvillkor och resultateffekt kräver granskning',2)
     financing=financing_context(item,history)
     if financing.get('unresolved'):add('financing','Tidigare emissionsbesked – status/villkor måste verifieras',3)
     elif financing:add('recent_financing','Nyligt emissionsutfall – kontrollera kapitalstruktur',1)

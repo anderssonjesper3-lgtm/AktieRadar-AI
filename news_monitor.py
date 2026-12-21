@@ -1,4 +1,5 @@
 import argparse
+from guard_v62 import blocked
 import json
 import os
 import re
@@ -180,6 +181,7 @@ def main():
             temp.write_text(json.dumps(sorted(seen)))
             temp.replace(state)
         def notify(item):
+            if blocked(item):return
             event = news_event_key(item)
             if generic_headline(item) or item['id'] in seen or event in seen:
                 return
@@ -282,6 +284,7 @@ def main():
     save_state(followup)
     if args.send:
         for item in result['items']:
+            if blocked(item):continue
             if not add_policy(item)['allowed']:
                 continue
             signal = item.get('analysis_signal')
@@ -323,6 +326,7 @@ def main():
         for item in result['items']:
             entry = followup.get(item['id'])
             now = datetime.now(timezone.utc)
+            if blocked(item):continue
             ordinary=add_policy(item)['allowed'] and yellow_candidate(item, entry, now, seen)
             if not ordinary and not extra_watch(item,entry,now,seen):continue
             add_forecast(item,phase='alert')
@@ -380,6 +384,7 @@ def main():
                 continue
             item = entry['item']
             if item.get('segment_policy_v58') and not policy(item)['allowed']:continue
+            if blocked(item):continue
             obs = momentum_update_candidate(item, entry, now, seen)
             if obs is None:
                 continue

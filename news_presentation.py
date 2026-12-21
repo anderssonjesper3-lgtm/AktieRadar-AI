@@ -178,9 +178,12 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     if followup:emoji,mode='📊','MOMENTUM UPPFÖLJNING'
     if pre_alert:emoji,mode='🟡','FÖRHANDSVAKTA'
     if pre_alert and item.get('watch62'):emoji,mode='🚀','EXPLOSIV NYHET · BEVAKA'
+    from guard_v62 import limited, trade_risk
+    if limited(item) and not followup:
+        emoji,mode='🟡','LÅG PRIORITET'
     score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
     lines=[f"{emoji} {side} – {mode} | {v['company']}",
-           f"Nyhet: {score} · Risk: {v['risk_rows'][0][1]}",
+           f"Nyhet: {score} · Bolagsrisk: {v['risk_rows'][0][1]}",
            f"{v['kind']} · {v['confidence']} underlag · {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
            short(v['title'],180),'',
            'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
@@ -203,6 +206,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
     if item.get('radar62') and side=='BULL' and not followup:
         from catalyst_v62 import lines as catalyst_lines
         lines[3:3]=[k+': '+value for k,value in catalyst_lines(item['radar62'])]
+    lines.insert(2, 'Affärsrisk: '+trade_risk(item))
     lines.extend(k+': '+value for k,value in reaction['rows'])
     if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
     lines+=['Uthållighet: ≥2 % vid stängning och ≥halva toppen kvar. Ej livevaliderad.','',

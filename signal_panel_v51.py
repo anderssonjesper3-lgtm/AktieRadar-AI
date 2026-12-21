@@ -3,6 +3,7 @@ from datetime import datetime,timezone,timedelta
 from html import escape
 from urllib.parse import urlsplit
 import streamlit as st
+from guard_v62 import blocked, limited, trade_risk, EXPLANATION
 from signal_data_v51 import signal_rows,scan_status,panel_view,TZ
 from news_presentation import number,local_time,pct
 
@@ -71,8 +72,18 @@ def safe_url(url):
     except ValueError:return ''
 
 def card_html(row,now,trend=None):
+    if blocked(row['item']):
+        item=row['item']
+        url=safe_url(item.get('url'))
+        link=f'<a class="radar-source" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Originalnyhet ↗</a>' if url else ''
+        return (f'<article class="radar-card" style="--accent:{YELLOW}">'
+                f'<strong style="color:{YELLOW}">RÄTTELSE · Avvakta</strong>'
+                f'<div class="radar-company">{esc(item.get("company"))}</div>'
+                f'<div class="radar-title">{esc(item.get("title"))}</div>'
+                f'{EXPLANATION} Bortse från tidigare orderpoäng, risknivå och kursprognos. {link}</article>')
     v=panel_view(row,now); item=row['item']; side=v['side']; sent_side=v.get('sent_side') or side
     accent=GREEN if sent_side=='BULL' else RED if sent_side=='BEAR' else YELLOW
+    if limited(item):accent=YELLOW
     risk=v['risk_rows'][0][1]
     rc=RED if risk in ('Hög','Mycket hög') else YELLOW if risk in ('Förhöjd','Otillräckligt underlag','Ej bedömd') else WHITE
     score=v['score']; score_text=f'{score:g}/100' if number(score) else 'Ej bedömd'
@@ -80,7 +91,8 @@ def card_html(row,now,trend=None):
     date=t.strftime('%H:%M') if t.date()==now.astimezone(TZ).date() else t.strftime('%d/%m %H:%M')
     header=f'<div class="radar-head"><strong style="color:{accent}">● {esc(sent_side)}</strong><span>{esc(date)} · Telegram</span></div>'
     header+=f'<div class="radar-company">{esc(v["company"])}</div><div class="radar-title">{esc(v["title"])}</div>'
-    header+='<div class="radar-grid">'+tile('Nyhetspoäng',score_text,accent,score if number(score) else None)+tile('Risknivå',risk,rc)+'</div>'
+    header+='<div class="radar-grid">'+tile('Nyhetspoäng',score_text,accent,score if number(score) else None)+tile('Bolagsrisk',risk,rc)+'</div>'
+    header+=line('Affärsrisk',trade_risk(item))
     if (number(v['sent_score']) and v['sent_score']!=score) or sent_side!=side:
         header+=f'<div class="radar-small">Vid första Telegram: {esc(sent_side)} · {esc(v["sent_score"])} poäng. Aktuell riktning: {esc(side)}.</div>'
     if len(row['sends'])>1:
@@ -165,6 +177,7 @@ def render_panel(state,events,source,now=None):
         trends={}
     for row in rows:
         st.markdown(card_html(row,now,trends.get(row['item'].get('company'))),unsafe_allow_html=True)
+        if blocked(row['item']):continue
         v=panel_view(row,now);item=row['item']
         from reaction_curve_v57 import render_reaction_curve
         try:

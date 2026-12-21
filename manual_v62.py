@@ -1,5 +1,7 @@
 """Private, per-session quote checks. No writes to the scanner or alert history."""
 import re
+from html import escape
+from news_presentation import number
 from datetime import timedelta
 from entry_v61 import stamp, session, snapshot, reprice
 from guard_v62 import blocked
@@ -55,6 +57,71 @@ def check(row, q, at, fetch):
     return reprice(view, bars, at, manual_price=q[side])
 
 
+def reference(row, at):
+    """Use a recorded pre-publication close, never a later trade as the anchor."""
+    item = row['item']
+    published = stamp(item.get('published'))
+    if item.get('publication_precision') != 'exact' or not published or published > at:
+        return None
+    observations = (row.get('entry') or {}).get('observations') or {}
+    for obs in sorted(observations.values(), key=lambda o: o.get('checked_at') or ''):
+        checked = stamp(obs.get('checked_at'))
+        base = obs.get('baseline_close')
+        if (obs.get('status') == 'OK' and obs.get('baseline_type') == 'publication'
+                and checked and published <= checked <= at and number(base) and base > 0):
+            return round(base, 6 if base < 1 else 4)
+    return None
+
+
+def result_html(row, history, now):
+    at, q, result = history[-1]
+    item = row['item']
+    view = row['sends'][0][1].get('view') or {}
+    reason = pause(item, view)
+    stale = not timedelta(0) <= now-at < timedelta(minutes=3)
+    spread = sv_number(q['spread'], 3 if 0 < q['spread'] < .01 else 2)
+    stats = [('Spread', spread+' %')]
+    lines = ['Köp '+price(q['bid'])+' · Sälj '+price(q['ask'])]
+    lines.append('Spread i kronor '+price(q['ask']-q['bid']))
+    if q['last'] is not None:
+        lines.append('Senaste avslut '+price(q['last']))
+    ref = reference(row, at)
+    if ref and not blocked(item):
+        value, label = q['last'], 'Senaste avslut'
+        if value is None:
+            value, label = (q['bid'], 'Köpbud') if view.get('side')=='BEAR' else (q['ask'], 'Säljkurs')
+        diff = 100*(value/ref-1)
+        stats.append((label+' mot referens', f'{diff:+.2f} %'.replace('.',',')))
+        lines.append('Referens före nyheten '+price(ref))
+    if len(history) == 2 and history[0][0].date() == at.date():
+        prev_at, prev, _ = history[0]
+        def delta(k):
+            d = round(q[k]-prev[k], 6)
+            return ('+' if d > 0 else '')+price(d)
+        lines.append('Sedan '+prev_at.strftime('%H:%M:%S')+' · Köp '+delta('bid')+' · Sälj '+delta('ask'))
+    if stale:
+        note = 'Äldre inmatning. Ange nya priser för en aktuell beräkning.'
+    elif reason:
+        note = reason
+    elif not session(now):
+        note = 'Utanför handelstid · ingen entrébedömning'
+    elif result.get('current') is None:
+        note = result['status']
+        if note.startswith('Ingen fryst entréprognos'):
+            note = 'Första notisen saknade entréprognos. Därför kan vi inte räkna ut entrépoäng eller kvarvarande potential.'
+    else:
+        stats.extend([('Manuell entré', str(result['current'])+'/100'),
+                      ('Kvar till modellnivån', pct(result['remaining']))])
+        label = 'Säljkurs' if view['side']=='BULL' else 'Köpkurs'
+        lines.append(label+' '+price(result['price'])+' · Modellnivå '+price(round(result['target'],6)))
+        note = 'Före courtage · ingen bekräftad vändning'
+    title = ('Tidigare kurs' if stale else 'Manuell kurs')+' · '+item.get('company','')+' · '+at.strftime('%H:%M:%S')
+    tiles = ''.join(f'<div class="manual-stat">{escape(k)}<strong>{escape(v)}</strong></div>' for k,v in stats)
+    return (f'<section class="manual-result" aria-live="polite"><div class="manual-title">{escape(title)}</div>'
+            f'<div class="manual-stats">{tiles}</div>'+''.join('<div>'+escape(line)+'</div>' for line in lines)
+            +f'<div class="manual-note">{escape(note)}</div></section>')
+
+
 def render_manual(row, now):
     import streamlit as st
     item = row['item']
@@ -82,31 +149,5 @@ def render_manual(row, now):
         if not history:
             st.caption('Fyll i bästa köp och sälj från Avanza. Bara i din session.')
             return
-        at, q, result = history[-1]
-        if st.button('Rensa', key=key+'_reset'):
-            st.session_state.pop(key, None)
-            return
-        st.caption('Manuellt inmatat '+at.strftime('%H:%M:%S')+' · ingen livekoppling')
-        st.write('Köp '+price(q['bid'])+' · Sälj '+price(q['ask']))
-        spread = sv_number(q['spread'], 3 if 0 < q['spread'] < .01 else 2)
-        st.write('Spread '+price(q['ask']-q['bid'])+' · '+spread+' %')
-        if q['last'] is not None:
-            st.caption('Senaste avslut '+price(q['last']))
-        if len(history) == 2 and history[0][0].date() == at.date():
-            prev_at, prev, _ = history[0]
-            def delta(k):
-                return price(round(q[k]-prev[k], 6)) if q[k]<=prev[k] else '+'+price(q[k]-prev[k])
-            st.caption('Sedan '+prev_at.strftime('%H:%M:%S')+' · Köp '+delta('bid')+' · Sälj '+delta('ask'))
-        if not timedelta(0) <= now-at < timedelta(minutes=3):
-            st.warning('Äldre inmatning · ange nya priser')
-            return
-        view = row['sends'][0][1].get('view') or {}
-        reason = pause(item, view)
-        if reason or result.get('current') is None or not session(now):
-            st.info(reason or ('Utanför handelstid' if not session(now) else result['status']))
-            return
-        label = 'Säljkurs' if view['side']=='BULL' else 'Köpkurs'
-        st.write(f"Manuell entré {result['current']}/100 · Kvar {pct(result['remaining'])}")
-        st.caption(label+' '+price(result['price'])+' · Modellnivå '+price(round(result['target'], 6)))
-        st.caption('Referens '+result['base_at'].strftime('%H:%M')+' · '+price(round(result['base'], 6))+
-                   ' · Före courtage. Ingen bekräftad vändning.')
+    st.markdown(result_html(row, history, now), unsafe_allow_html=True)
+    st.button('Rensa resultat', key=key+'_reset', on_click=st.session_state.pop, args=(key, None))

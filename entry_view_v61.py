@@ -28,15 +28,17 @@ def entry_block(row,now):
     v=reprice(view,bars,now)
     current=v.get('current')
     def score(p):return '–' if p is None else str(p)+'/100'
-    block='<div class="radar-grid">'+tile('Entré vid Telegram',score(v['original']),WHITE,v['original'])+tile('Vid senaste kurs',score(current),WHITE if current is not None else MUTED,current)+'</div>'
+    block='<div class="radar-grid">'+tile('Entré vid Telegram',score(v['original']),WHITE,v['original'])+tile('Automatisk kurs',score(current),WHITE if current is not None else MUTED,current)+'</div>'
     if 'price' in v:
         block+=line('Kurs kl. '+v['asof'].strftime('%H:%M'),price(v['price'])+' · '+str(v['age'])+' min gammal')
     if 'base' in v:
         block+=line('Referens kl. '+v['base_at'].strftime('%H:%M'),price(v['base'])+' · sedan dess '+pct(v['move']))
         block+=line('Kvar till modellens nivå',pct(v['remaining'])+' · '+price(v['target']))
     status='Kurskälla otillgänglig' if error else v['status']
+    if status.startswith('Ingen fryst entréprognos'):
+        return section('AUTOMATISK ENTRÉ', '<div class="radar-small">Entrépoäng saknas för den här nyheten.</div>')
     block+='<div class="radar-small">'+esc(status)+' · Fördröjda minutkurser. Poängen kan sjunka eller återhämta sig upp till originalpoängen.</div>'
-    return section('ENTRÉ 6.1 · INTRADAG',block)
+    return section('AUTOMATISK ENTRÉ · INTRADAG',block)
 
 @st.cache_data(ttl=120,show_spinner=False)
 def ledger():

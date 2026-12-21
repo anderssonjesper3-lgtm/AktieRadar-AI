@@ -83,7 +83,24 @@ class ManualTests(unittest.TestCase):
         app.button[0].click().run()
         self.assertFalse(app.exception)
         self.assertIn('0,13 %',str([m.value for m in app.markdown]))
-        self.assertIn('spärrad',app.info[0].value)
+        self.assertIn('spärrad',str([m.value for m in app.markdown]))
         app.button[1].click().run()
         self.assertFalse(app.exception)
-        self.assertFalse(app.info)
+        self.assertNotIn('manual-result',str([m.value for m in app.markdown]))
+
+    def test_saab_result(self):
+        from manual_v62 import quote, result_html, check, stamp
+        at=stamp('2026-12-21T11:00:00+01:00')
+        item=dict(company='Saab',direction='Positiv',published='2026-12-21T10:00:00+01:00',publication_precision='exact')
+        obs=dict(status='OK',baseline_type='publication',baseline_close=729.4000244140625,checked_at='2026-12-21T10:27:00+01:00')
+        row=dict(item=item,entry=dict(observations={'20':obs}),sends=[(at,dict(view={'side':'BULL'}))])
+        q=quote('730','730,2')
+        history=[(at,q,check(row,q,at,lambda _:[]))]
+        html=result_html(row,history,at)
+        for expected in ('Saab','729,4 kr','+0,11 %','Säljkurs','saknade entréprognos'):
+            self.assertIn(expected,html)
+        q['last']=729.4
+        self.assertIn('Senaste avslut mot referens',result_html(row,history,at))
+        self.assertIn('Äldre inmatning',result_html(row,history,at+timedelta(minutes=3)))
+        obs['baseline_type']='detection'
+        self.assertNotIn('Referens före',result_html(row,history,at))

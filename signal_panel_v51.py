@@ -53,6 +53,27 @@ STYLE="""<style>
 .radar-source{display:inline-block;color:#26D9C7!important;font-weight:650;font-size:14px;text-decoration:none;margin-top:15px}
 .radar-empty{background:#111F30;border:1px solid #294158;padding:26px;border-radius:16px;color:#CBD5E1;line-height:1.6}
 @media(max-width:480px){.radar-card{padding:17px}.radar-tile{padding:12px}.radar-grid{gap:10px}.radar-label{font-size:12px}.radar-value{font-size:23px}.radar-hero .radar-value{font-size:36px}}
+.stApp [data-testid="stSidebar"],.stApp [data-testid="stForm"]{background:#111F30;color:#F8FAFC}
+.stApp [data-testid="stForm"]{border:1px solid #58718C}
+.stApp [data-testid="stExpander"] summary,.stApp [data-testid="stAlert"] [role="alert"]{background:#17263B!important;color:#F8FAFC!important}
+.stApp [data-testid="stExpander"] summary:hover{background:#24405B!important}
+.stApp [data-testid="stTextInput"] [data-baseweb="input"],.stApp [data-baseweb="select"]>div{background:#F8FAFC!important;border:1px solid #96AFC8!important;color:#0B1424!important}
+.stApp [data-testid="stTextInput"] input,.stApp [data-baseweb="select"]>div *{background:#F8FAFC!important;color:#0B1424!important;-webkit-text-fill-color:#0B1424!important;caret-color:#0B1424;font-size:16px}
+.stApp [data-testid="stTextInput"] input::placeholder{color:#52657A!important;-webkit-text-fill-color:#52657A!important;opacity:1}
+.stApp [data-testid="stTextInput"] [data-baseweb="input"]:focus-within{outline:3px solid #26D9C7}
+.stApp [data-testid="stFormSubmitButton"] button,.stApp .stButton button,.stApp .stLinkButton a{background:#5EEAD4!important;border:1px solid #5EEAD4!important;color:#07192A!important}
+.stApp [data-testid="stFormSubmitButton"] button p,.stApp .stButton button p,.stApp .stLinkButton a p{color:#07192A!important;font-weight:750}
+.stApp [data-testid="stFormSubmitButton"] button{min-height:44px}
+.stApp [data-testid="stAlert"] p,.stApp [data-testid="stExpander"] summary p{color:#F8FAFC!important}
+.stApp [data-testid="stCaptionContainer"] p{color:#D8E6F4!important;font-size:15px;line-height:1.5}
+.stApp .radar-card .radar-label,.stApp .radar-card .radar-section-title,.stApp .radar-card .radar-small,.stApp .radar-card .radar-line span,.stApp .radar-head,.stApp .radar-sub{color:#D8E6F4;font-size:14px}
+.stApp .radar-line,.stApp .radar-title,.stApp .radar-assessment{font-size:16px;flex-wrap:wrap;row-gap:3px}
+.manual-result{background:#142A41;border:1px solid #7192B3;border-left:5px solid #5EEAD4;border-radius:14px;color:#F8FAFC;padding:16px;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
+.manual-result .manual-title{font-size:18px;font-weight:750;color:#92F6E5}
+.manual-result .manual-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(114px,1fr));gap:10px;margin:12px 0}
+.manual-result .manual-stat{background:#0B1424;color:#D8E6F4;border-radius:10px;padding:10px;font-size:15px}
+.manual-result .manual-stat strong{display:block;color:#FFFFFF;font-size:22px;line-height:1.3}
+.manual-result .manual-note{color:#FFE28A;font-weight:650;margin-top:8px}
 </style>"""
 GREEN='#4ADE80'; RED='#FB7185'; YELLOW='#FACC15'; WHITE='#F1F5F9'; MUTED='#B9C9DB'
 def esc(value):return escape(str(value if value is not None else '–'),quote=True)

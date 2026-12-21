@@ -104,3 +104,6 @@ class ManualTests(unittest.TestCase):
         self.assertIn('Äldre inmatning',result_html(row,history,at+timedelta(minutes=3)))
         obs['baseline_type']='detection'
         self.assertNotIn('Referens före',result_html(row,history,at))
+
+# Run zone and Streamlit regressions in the existing news CI suite.
+from test_zone_v63 import ZoneTests

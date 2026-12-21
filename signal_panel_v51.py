@@ -185,10 +185,9 @@ def render_panel(state,events,source,now=None):
     live=bool(last and timedelta(0)<=now-last<=timedelta(minutes=7) and source.startswith('GitHub'))
     label='Radar aktiv' if live else 'Radarstatus: kontrollera aktualitet'
     status=f'<div style="font-size:13px;color:{GREEN if live else YELLOW};font-weight:650">● {esc(label)}</div>'
-    status+='<div class="radar-top"><div class="radar-tile">'+tile('Telegramnyheter idag',count)+'</div><div class="radar-tile">'+tile('Senaste skanning',last.astimezone(TZ).strftime('%H:%M') if last else '–')+'</div></div>'
+    status+=f'<div class="radar-small">{count} idag · Skannad {last.astimezone(TZ).strftime("%H:%M") if last else "–"}</div>'
     st.markdown(status,unsafe_allow_html=True)
-    st.subheader('Senaste signaler')
-    st.caption('Bekräftade Telegramnyheter · senaste 24 timmarna')
+    st.caption('Telegram · 24 timmar · fördröjda kurser')
     if not rows:
         st.markdown('<div class="radar-empty">Inga bekräftade Telegramnyheter under de senaste 24 timmarna. Nya signaler visas här när Telegram har bekräftat utskicket.</div>',unsafe_allow_html=True)
         return
@@ -198,16 +197,18 @@ def render_panel(state,events,source,now=None):
         trends={}
     from manual_v62 import render_manual
     for row in rows:
+        from zone_ui_v63 import brief, details
+        item=row['item']
+        st.markdown(card_html(row,now) if blocked(item) else brief(row,now),unsafe_allow_html=True)
         render_manual(row,now)
-        st.markdown(card_html(row,now,trends.get(row['item'].get('company'))),unsafe_allow_html=True)
-        if blocked(row['item']):continue
-        v=panel_view(row,now);item=row['item']
-        from reaction_curve_v57 import render_reaction_curve
-        try:
-            render_reaction_curve(item,now)
-        except Exception:
-            st.caption('Reaktionskurvan kunde inte visas. Prognosens siffror finns i kortet ovan.')
+        if blocked(item):continue
+        v=panel_view(row,now)
         with st.expander('Analysdetaljer · '+v['company']):
+            details(row)
+            st.markdown(card_html(row,now,trends.get(item.get('company'))),unsafe_allow_html=True)
+            from reaction_curve_v57 import render_reaction_curve
+            try:render_reaction_curve(item,now)
+            except Exception:st.caption('Reaktionskurvan kunde inte visas.')
             st.caption('Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact')+' · '+v['kind']+' · '+v['confidence'])
             if len(v['risk_rows'])>1:st.write(v['risk_rows'][1][1])
             for k,val in v['market_rows']:st.write(k+': '+val)

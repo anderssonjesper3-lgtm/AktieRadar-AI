@@ -85,7 +85,12 @@ def result_html(row, history, now):
     lines.append('Spread i kronor '+price(q['ask']-q['bid']))
     if q['last'] is not None:
         lines.append('Senaste avslut '+price(q['last']))
-    ref = reference(row, at)
+    from zone_ui_v63 import zone_for
+    from zone_v63 import bind, compare, window, zone_line
+    z=zone_for(row)
+    if z.get('wait') and not z.get('ref') and q.get('manual_ref'):
+        z=bind(z,q['manual_ref'])
+    ref = z.get('ref') or reference(row, at)
     if ref and not blocked(item):
         value, label = q['last'], 'Senaste avslut'
         if value is None:
@@ -105,6 +110,24 @@ def result_html(row, history, now):
         note = reason
     elif not session(now):
         note = 'Utanför handelstid · ingen entrébedömning'
+        if z.get('high') and now<stamp(z['begin']):
+            note='Testzon '+zone_line(z)+' · '+window(z)+' · inför öppning'
+    elif z.get('high'):
+        comparison=compare(z,q['ask'],now)
+        if comparison and compare(z,q['ask'],at):
+            status, remaining=comparison
+            stats=[('Säljkurs',price(q['ask'])),('Till mål',pct(remaining)),('Spread',spread+' %')]
+            lines=['Testzon '+zone_line(z)+' · Mål '+price(z['target']),
+                   'Referens '+price(ref)+(' · manuellt angiven' if q.get('manual_ref') else '')]
+            note=status+' · '+window(z)
+            if remaining<=q['spread']:note+=' · marginal högst spreaden'
+            elif q['spread']>z['cost']:note+=' · spread över kostnadsantagandet'
+        else:
+            note='Zonen har stängt' if now>=stamp(z['end']) else 'Zonens tid · '+window(z)+' · '+zone_line(z)
+    elif z:
+        note='Ingen entrézon · '+z.get('reason','Underlag saknas')
+        if result.get('current') is not None:
+            stats.append(('Entrépoäng',str(result['current'])+'/100'))
     elif result.get('current') is None:
         note = result['status']
         if note.startswith('Ingen fryst entréprognos'):
@@ -134,16 +157,23 @@ def render_manual(row, now):
             bid = left.text_input('Köp (kr)', placeholder='76,30', key=key+'_bid', max_chars=22)
             ask = right.text_input('Sälj (kr)', placeholder='76,40', key=key+'_ask', max_chars=22)
             last = st.text_input('Senaste avslut (valfritt)', key=key+'_last', max_chars=22)
+            from zone_ui_v63 import zone_for
+            z=zone_for(row)
+            extra=''
+            if z.get('wait') and not z.get('ref') and stamp(z['end'])>now:
+                extra=st.text_input('Kurs precis före nyheten (kr)',key=key+'_ref',max_chars=22,
+                                    help='Endast en verifierad tidigare kurs. Vid förhandsnyhet används föregående stängning.')
             submitted = st.form_submit_button('Beräkna')
         history = st.session_state.get(key, [])
         if submitted:
             try:
                 q = quote(bid, ask, last)
+                if extra.strip():q["manual_ref"]=parse_price(extra)
             except ValueError as exc:
                 st.warning(str(exc))
                 return
             from entry_view_v61 import quotes
-            result = check(row, q, now, quotes)
+            result = {} if z.get('wait') or (z and not z.get('ticker')) else check(row, q, now, quotes)
             history = (history + [(now, q, result)])[-2:]
             st.session_state[key] = history
         if not history:

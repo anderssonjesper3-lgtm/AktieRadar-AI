@@ -1,0 +1,105 @@
+"""Small public summary. Audit and model detail are opt-in."""
+from statistics import mean
+from zone_v63 import stamp, excluded, zone_line, window, num
+from news_presentation import price,pct,number,short,local_time
+from guard_v62 import limited
+
+
+def frozen(row):
+    return row['sends'][0][1].get('view') or {}
+
+
+def zone_for(row):
+    item=row['item']
+    z=frozen(row).get('zone63') or {}
+    if z and (excluded(item) or frozen(row).get('side')!='BULL'):
+        return dict(reason=excluded(item) or 'Ingen lång zon')
+    return z
+
+
+def ref_label(z):
+    if not z.get('ref'):return '–'
+    at=z.get('ref_at')
+    when=('stängning '+at[5:]) if z.get('daily') else local_time(at)
+    return price(z['ref'])+' · '+when
+
+
+def potential(view):
+    if (view.get('risk_v49') or {}).get('forecast_hold'):return '–'
+    r=view.get('reaction_v57') or {}
+    if r.get('risk_reference'):return '–'
+    return pct((r.get('total') or {}).get('potential'))
+
+
+def brief(row,now):
+    from signal_panel_v51 import esc, tile, line, GREEN, RED, YELLOW, WHITE, safe_url
+    item=row['item']
+    v=frozen(row)
+    risk=item.get('risk_v49') or v.get('risk_v49') or {}
+    side=v.get('side') or '–'
+    held=risk.get('forecast_hold') or risk.get('level') in ('Hög','Mycket hög')
+    z=zone_for(row)
+    late=bool(z.get('wait') and z.get('end') and stamp(now)>=stamp(z['end']))
+    accent=RED if held or side=='BEAR' else YELLOW if limited(item) or not z.get('high') or late else GREEN
+    score=v.get('score')
+    points=f'{score:g}/100' if number(score) else '–'
+    move='–' if held else pct(z['peak_pct']) if z.get('high') else potential(v)
+    label='Låg prioritet' if limited(item) else 'Risk '+str(risk.get('level','–'))
+    sent=stamp(row['first_sent']).strftime('%H:%M')
+    title=short(item.get('title'),90)
+    heading=f'<div class="radar-head"><strong>{esc(side)} · {sent}</strong><span>{esc(label)}</span></div>'
+    heading+=f'<div class="radar-company">{esc(item.get("company"))}</div><div class="radar-title">{esc(title)}</div>'
+    heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile('Potential vid notis',move,WHITE)+'</div>'
+    if held:heading+=line('⚠ Risk','Prognos spärrad')
+    elif side=='BULL':
+        if late:heading+=line('Entrézon','Tidsfönster stängt')
+        elif z.get('high'):
+            heading+=line('Testzon · '+window(z),zone_line(z))+line('Modellmål',price(z['target']))
+            heading+=f'<div class="radar-small">{esc(z["scope"])} · {z["n"]} fall</div>'
+        else:heading+=line('Entrézon',z.get('reason') or 'Ingen zon vid notis')
+        if z.get('ref'):heading+=line('Referens',ref_label(z))
+    if risk.get('flags'):heading+=line('⚠',short(risk['flags'][0]['label'],58))
+    url=safe_url(item.get('url'))
+    if url:heading+=f'<a class="radar-source" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Originalnyhet ↗</a>'
+    return f'<article class="radar-card" style="--accent:{accent}">{heading}</article>'
+
+
+def details(row):
+    import streamlit as st
+    z=frozen(row).get('zone63') or {}
+    if not z:return
+    if z.get('ref'):st.write('Före nyheten · '+ref_label(z))
+    if z.get('n') is not None:
+        st.write(f"{z.get('scope','Historik')} · {z['n']} fall · {z.get('own',0)} med samma bolag och typ")
+    if z.get('own_n'):
+        t=z.get('own_time')
+        st.caption(f"Egen historik · {z['own_n']} fall · mediantopp {pct(z['own_peak'])}"+
+                   (f" efter {t:g} min" if num(t) else ''))
+    if z.get('wait'):
+        st.caption('Testzon från historiska kvartiler. Övre gränsen begränsas av medianen vid stängning efter antagen kostnad 0,30 %. Målet är historisk mediantopp från jämförelsetiden. Ingen validerad köpsignal.')
+        st.write(f"Jämförelse efter {z['wait']} min · median motrörelse {pct(-z['adverse'])}")
+        if num(z.get('peak_minutes')):st.write(f"Mediantid till topp {z['peak_minutes']:g} min")
+        if num(z.get('pullback')):st.write(f"Rekyl 30 min {pct(-z['pullback'])} · återtog toppen {z['recovered']:.0%}")
+
+
+def results():
+    import streamlit as st
+    from entry_view_v61 import ledger
+    data,_=ledger()
+    rows=list((data.get('zones63') or {}).values())
+    st.subheader('Entrézoner 6.3')
+    if not rows:
+        st.caption('Väntar på första hela handelsdagen med testzoner.')
+        return
+    fills=[r for r in rows if r['entered']]
+    hits=sum(r['hit'] for r in fills)
+    missed=sum(not r['entered'] and r['target_seen'] for r in rows)
+    st.write(f"{len(rows)} zoner · {len(fills)} möjliga entréer · {hits} nådde målet efter entré")
+    st.write(f"Missade måluppgångar {missed}")
+    st.write('Snitt till stängning · zon '+pct(mean(r.get('net',0) for r in rows))+
+             ' · direkt '+pct(mean(r['direct'] for r in rows)))
+    st.caption('Första handlade minutens öppningspris efter Telegram respektive i zonen. Utebliven entré räknas som 0 %. Simulerad kostnad 0,30 %. Minutpriser garanterar inte avslut.')
+    with st.expander('Visa utfall per bolag'):
+        st.dataframe([{'Bolag':r['company'],'Datum':r['sent'][:10],'Zon':zone_line(r['zone']),
+                       'Entré':price(r.get('price')),'Netto':pct(r.get('net')),'Direkt':pct(r['direct']),
+                       'Största nedgång':pct(r.get('worst'))} for r in rows],hide_index=True)

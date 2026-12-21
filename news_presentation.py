@@ -59,7 +59,7 @@ def decision_view(item):
     from forecast_v50 import feature_snapshot
     facts=[short(f,320) for f in (item.get('decision_facts') or [item.get('summary_sv') or item.get('title')]) if f]
     excerpts=[short(e,420) for e in item.get('decision_evidence',[]) if e]
-    return dict(radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
+    return dict(zone63=item.get("zone63"),radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
         side=direction_label(item),score=item.get('news_score'),kind=item.get('news_type') or 'Nyhet',
         signal=item.get('analysis_signal','AVVAKTA'),confidence=item.get('confidence','Ej bedömd'),
         financial_rows=financial_rows(item),facts=facts,excerpts=excerpts,
@@ -230,6 +230,24 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
             detail='Order '+value+short(metrics['currency'],5)+' · '+published
         lines.append(detail)
         if item.get('title'):lines.append(short(item['title'],98))
+    z=item.get('zone63') or {}
+    if followup and observation is not None:
+        lines=[lines[0],f'Poäng {score} · Risk {level}']+[x for x in lines[1:] if x.startswith(('⚠️','Sedan ','Fördröjd','Volym ','Potential kvar'))]
+    if z and not followup and observation is None:
+        from zone_v63 import zone_line,window
+        from zone_ui_v63 import ref_label
+        move='–' if held or reaction['risk_reference'] else pct(z['peak_pct']) if z.get('high') else total if '%' in total else '–'
+        lines=[lines[0],f'Poäng {score} · Potential {move}',f'{detail} · Risk {level}']
+        if held:lines.append('⚠️ Prognos spärrad')
+        elif side=='BULL':
+            if z.get('high'):
+                lines.extend(['Testzon '+zone_line(z)+' · '+window(z),
+                              'Mål '+price(z['target'])+' · '+z['scope']+' n='+str(z['n']),
+                              'Ref '+ref_label(z)])
+            else:
+                lines.append('Entrézon · '+zone_line(z))
+                if z.get('ref'):lines.append('Ref '+ref_label(z))
+        if risk.get('flags'):lines.append('⚠️ '+short(risk['flags'][0].get('label'),48))
     url=item.get('url') or ''
     if url.startswith(('https://','http://')) and len(url)<=1200 and not any(c.isspace() for c in url):
         lines.append(url)

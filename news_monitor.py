@@ -308,6 +308,8 @@ def main():
             entry['item']['segment_policy_v58']=add_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
             if not entry['item']['segment_policy_v58']['allowed']:continue
+            from zone_v63 import attach as attach_zone
+            attach_zone(item)
             message = format_alert(item)
             try:
                 telegram_send(message)
@@ -342,6 +344,8 @@ def main():
             entry['item']['segment_policy_v58']=add_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
             if not ordinary and not extra_watch(item,entry,datetime.now(timezone.utc),seen):continue
+            from zone_v63 import attach as attach_zone
+            attach_zone(item)
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)

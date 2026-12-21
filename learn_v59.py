@@ -149,7 +149,9 @@ def run():
     from segment_v58 import augment_config
     now=datetime.now(timezone.utc)
     config=augment_config(read('news_watchlist.json',{'companies':[]}))
-    journal=ingest(read('evaluation_journal.json',{'schema':1,'records':{}}),read('news_followup_state.json',{}),config)
+    from zone_v63 import audit as zone_audit,training_path
+    state=read('news_followup_state.json',{})
+    journal=ingest(read('evaluation_journal.json',{'schema':1,'records':{}}),state,config)
     existing=read('forecast_cases_v59.json',{'cases':[]}); cases={c['id']:c for c in existing['cases']}
     # Revisit newly discovered past cases; cap provider requests, retry missing data on later runs.
     rows=sorted(journal['records'].values(),key=lambda r:r.get('first_seen') or '',reverse=True)
@@ -157,7 +159,7 @@ def run():
     segments={symbol(c):label(c) for c in config['companies'] if c.get('ticker')}
     for row in rows:
         pub=stamp(row.get('published')); ticker=row.get('ticker')
-        if not pub or not ticker or (row['id'] in cases and cases[row['id']].get('schema')==2) or row.get('superseded_by') or not timedelta(0)<=now-pub<=timedelta(days=55):continue
+        if not pub or not ticker or (row['id'] in cases and cases[row['id']].get('schema')==2 and (cases[row['id']].get('direction')!='Positiv' or 'path63' in cases[row['id']])) or row.get('superseded_by') or not timedelta(0)<=now-pub<=timedelta(days=55):continue
         if row.get('publication_precision')!='exact' or now<anchor(pub).replace(hour=18,minute=0,second=0,microsecond=0):continue
         # Old frozen scans predate segment fields; current verified watchlist is a documented proxy.
         first=row.get('first') or {}
@@ -169,17 +171,23 @@ def run():
     selected=(groups+groups)[offset:offset+min(24,len(groups))]
     for ticker,group in selected:
         try:
-            start=min(stamp(r['published']).date() for r in group)
+            start=min(stamp(r['published']).date() for r in group)-timedelta(days=4)
             frame=yf.Ticker(ticker).history(start=start.isoformat(),end=(now.astimezone(TZ).date()+timedelta(days=1)).isoformat(),interval='5m',auto_adjust=False,raise_errors=True)
             bars=bars_for(frame)
             # Save all distinct captured events for audit; model deduplicates issuer/day.
             for row in sorted(group,key=lambda r:(r.get('alert') or {}).get('at') or r['first_seen']):
                 case=build_case(row,bars,now)
-                if case:cases[case['id']]=case
+                if case:
+                    stored=cases.setdefault(case['id'],case)
+                    if stored.get('schema')!=2:stored=cases[case['id']]=case
+                    from guard_v62 import blocked
+                    stored['path63']=None if blocked({'title':row.get('title')}) else training_path(stored,bars,now)
         except Exception as e:print('Price unavailable',ticker,type(e).__name__)
     values=list(cases.values())
     write('forecast_cases_v59.json',dict(version='5.9',cases=values,offset=(offset+len(selected))%max(1,len(groups))))
     from entry_v61 import collect
+    from functools import lru_cache
+    @lru_cache(maxsize=64)
     def minutes(ticker):
         frame=yf.Ticker(ticker).history(period='5d',interval='1m',auto_adjust=False,timeout=8,raise_errors=True)
         return bars_for(frame)
@@ -190,6 +198,7 @@ def run():
     report['paper_at']=now.isoformat()
     from review_v62 import review
     report['review62']=review(journal['records'].values(),prior.get('review62',{}),now,minutes)
+    report['zones63']=zone_audit(state,prior.get('zones63',{}),now,minutes)
     write('forecast_audit_v59.json',report)
     write('consensus_v59.json',consensus(config,now,yf))
     print('5.9 collected',len(values),'cases; frozen forecasts evaluated',audit(values)['evaluated'])

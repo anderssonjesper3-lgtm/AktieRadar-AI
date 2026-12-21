@@ -266,9 +266,12 @@ def main():
     previous_state = load_state()
     from market_context import attach_context
     attach_context(result['items'], previous_state, config)
+    from radar_v64 import second_pass,assess,candidate
     from catalyst_v62 import enrich,evaluate
     for item in result['items']:
-        try:enrich(item)
+        try:
+            enrich(item)
+            second_pass(item)
         except Exception as exc:print('6.2 facts unavailable',type(exc).__name__,flush=True)
     for item in result['items']:
         if item.get('id') not in previous_state:
@@ -276,16 +279,22 @@ def main():
             add_individual(item)
         add_reaction(item)
         add_policy(item)
-        if item.get('id') not in previous_state: add59(item)
+        now=datetime.now(timezone.utc)
+        if item.get('id') not in previous_state or fresh_for_alert(item,now,45):add59(item)
         try:
-            item['radar62']=evaluate(item,datetime.now(timezone.utc),concrete_trigger(item))
-        except Exception as exc:print('6.2 unavailable',type(exc).__name__,flush=True)
+            item['radar62']=evaluate(item,now,concrete_trigger(item))
+            old=not item.get('basis64') and not blocked(item) and (
+                item['radar62']['live'] or (item['segment_policy_v58']['allowed'] and
+                (item.get('analysis_signal')=='VAKTA' or yellow_candidate(item,{'first_seen':now.isoformat()},now,set()))))
+            item['radar64']=assess(item,now,old)
+        except Exception as exc:print('6.4 unavailable',type(exc).__name__,flush=True)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     if args.send:
         for item in result['items']:
             if blocked(item):continue
-            if not add_policy(item)['allowed']:
+            # All positive alerts use one final decision below. Keep BEAR unchanged.
+            if item.get('direction')!='Negativ' or not add_policy(item)['allowed']:
                 continue
             signal = item.get('analysis_signal')
             if signal not in ('VAKTA', 'BEAR – VAKTA') or not item.get('detected_at'):
@@ -329,12 +338,17 @@ def main():
             entry = followup.get(item['id'])
             now = datetime.now(timezone.utc)
             if blocked(item):continue
-            ordinary=add_policy(item)['allowed'] and yellow_candidate(item, entry, now, seen)
-            if not ordinary and not extra_watch(item,entry,now,seen):continue
+            bull=item.get('direction')=='Positiv'
+            if bull:
+                if not candidate(item,entry,now,seen,news_event_key(item)):continue
+            elif not (add_policy(item)['allowed'] and yellow_candidate(item,entry,now,seen)):continue
             add_forecast(item,phase='alert')
-            if not ordinary:
-                item['watch62']=True
-                entry['item']['watch62']=True
+            if bull:
+                now=datetime.now(timezone.utc)
+                item['radar64']=assess(item,now,item['radar64']['legacy'])
+                if not candidate(item,entry,now,seen,news_event_key(item)):continue
+                entry['item']['radar64']=item['radar64']
+            ordinary=not bull or item['radar64']['route']=='Stark'
             entry['item']['forecast_v50']=dict(item['forecast_v50'])
             entry['item']['forecast_v54']=dict(item['forecast_v54'])
             if item.get('forecast_v55'):entry['item']['forecast_v55']=dict(item['forecast_v55'])
@@ -343,9 +357,9 @@ def main():
             if item.get('reaction_v57'):entry['item']['reaction_v57']=dict(item['reaction_v57'])
             entry['item']['segment_policy_v58']=add_policy(item)
             if item.get('report_v58'):entry['item']['report_v58']=dict(item['report_v58'])
-            if not ordinary and not extra_watch(item,entry,datetime.now(timezone.utc),seen):continue
             from zone_v63 import attach as attach_zone
             attach_zone(item)
+            if bull and not candidate(item,entry,datetime.now(timezone.utc),seen,news_event_key(item)):continue
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)
@@ -354,7 +368,7 @@ def main():
                 continue
             confirmed = datetime.now(timezone.utc).isoformat()
             entry['pre_alert_sent'] = confirmed
-            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='EXPLOSIV NYHET' if not ordinary else 'FÖRHANDSVAKTA', policy='news-first-v43',
+            entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='EXPLOSIV NYHET' if not ordinary else 'STARK 6.4' if bull else 'FÖRHANDSVAKTA', policy='news-first-v43',
                                               view=decision_view(item), text=message)
             seen.add('yellow:' + news_event_key(item))
             persist_seen()
@@ -418,6 +432,8 @@ def main():
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
+                assessed_v64=sum(bool(i.get('radar64')) for i in result['items']),
+                selected_v64=sum((i.get('radar64') or {}).get('route') in ('Stark','Explosiv') for i in result['items']),
                 selected_v58=sum(bool((i.get('segment_policy_v58') or {}).get('allowed')) for i in result['items']),
                 classified_v47=sum(bool(i.get('classifier_v47')) for i in result['items']),
                 unclassified=sum(i.get('news_score') is None for i in result['items']),

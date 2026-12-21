@@ -203,6 +203,8 @@ def run():
     from review_v62 import review
     report['review62']=review(journal['records'].values(),prior.get('review62',{}),now,minutes)
     report['zones63']=zone_audit(state,prior.get('zones63',{}),now,minutes)
+    from audit_v64 import collect as audit64
+    report['audit64']=audit64(journal['records'].values(),prior.get('audit64',{}),now,minutes)
     write('forecast_audit_v59.json',report)
     write('consensus_v59.json',consensus(config,now,yf))
     print('5.9 collected',len(values),'cases; frozen forecasts evaluated',audit(values)['evaluated'])

@@ -104,15 +104,23 @@ def brief(row,now):
     z=zone_for(row)
     late=bool(z.get('wait') and z.get('end') and stamp(now)>=stamp(z['end']))
     accent=RED if held or side=='BEAR' else YELLOW if limited(item) or not z.get('high') or late else GREEN
-    score=v.get('score')
+    radar=(v.get('radar64') or {}) if side=='BULL' else {}
+    score=radar.get('score',v.get('score'))
+    if radar:
+        side_label='Explosiv · bevaka' if radar['route']=='Explosiv' else 'Stark'
+        if radar['route']=='Explosiv' and not held:accent=YELLOW
+    else:side_label=side
     points=f'{score:g}/100' if number(score) else '–'
     move='–' if held else pct(z['peak_pct']) if z.get('high') else potential(v)
     label='Låg prioritet' if limited(item) else 'Risk '+str(risk.get('level','–'))
     sent=stamp(row['first_sent']).strftime('%H:%M')
     title=short(item.get('title'),90)
-    heading=f'<div class="radar-head"><strong>{esc(side)} · {sent}</strong><span>{esc(label)}</span></div>'
+    heading=f'<div class="radar-head"><strong>{esc(side_label)} · {sent}</strong><span>{esc(label)}</span></div>'
     heading+=f'<div class="radar-company">{esc(item.get("company"))}</div><div class="radar-title">{esc(title)}</div>'
     heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile('Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis',move,WHITE)+'</div>'
+    if radar:
+        entry=radar.get('entry')
+        heading+=line('Explosivitet · Entré',str(radar['burst'])+' / 100 · '+(str(entry)+' / 100' if number(entry) else '–'))
     for name,value in entry_lines(row,now):heading+=line(name,value)
     if held:heading+=line('⚠ Risk','Prognos spärrad')
     if z.get('high'):
@@ -126,6 +134,10 @@ def brief(row,now):
 def details(row):
     import streamlit as st
     if frozen(row).get('side')=='BEAR':return {}
+    r=frozen(row).get('radar64') or {}
+    if r:
+        st.caption('6.4 · Grundpoäng '+str(frozen(row).get('score'))+' · viktad poäng '+str(r['score']))
+        for reason,n in r['penalties'].items():st.caption(f'{reason} −{n}')
     z=frozen(row).get('zone63') or {}
     if not z:return
 

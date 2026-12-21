@@ -59,7 +59,7 @@ def decision_view(item):
     from forecast_v50 import feature_snapshot
     facts=[short(f,320) for f in (item.get('decision_facts') or [item.get('summary_sv') or item.get('title')]) if f]
     excerpts=[short(e,420) for e in item.get('decision_evidence',[]) if e]
-    return dict(zone63=item.get("zone63"),radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
+    return dict(radar64=item.get("radar64"),zone63=item.get("zone63"),radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
         side=direction_label(item),score=item.get('news_score'),kind=item.get('news_type') or 'Nyhet',
         signal=item.get('analysis_signal','AVVAKTA'),confidence=item.get('confidence','Ej bedömd'),
         financial_rows=financial_rows(item),facts=facts,excerpts=excerpts,
@@ -241,6 +241,12 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         if z.get('reason')!=MISSING_RISK or held or side!='BULL':
             detail+=f' · Risk {level}'
         lines=[lines[0],f'Poäng {score} · {metric} {move}',detail]
+        r=item.get('radar64') or {}
+        if side=='BULL' and r.get('route') in ('Stark','Explosiv'):
+            badge='🚀 EXPLOSIV · BEVAKA' if r['route']=='Explosiv' else '🟢 STARK'
+            lines=[company+' · '+badge,
+                   f"Poäng {r['score']}/100 · Explosivitet {r['burst']} · Entré {points(r.get('entry'))}",
+                   f'{metric} {move} · Risk {level}',detail.split(' · Risk ')[0]]
         if held:lines.append('⚠️ Prognos spärrad')
         elif side=='BULL':
             if z.get('high'):

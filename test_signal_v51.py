@@ -107,3 +107,4 @@ class ManualTests(unittest.TestCase):
 
 # Run zone and Streamlit regressions in the existing news CI suite.
 from test_zone_v63 import ZoneTests
+from test_radar_v64 import RadarTests

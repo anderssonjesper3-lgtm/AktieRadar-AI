@@ -87,10 +87,10 @@ class ReactionTests(unittest.TestCase):
         i=dict(self.item,reaction_v57=forecast(self.item,self.now,data=self.data()))
         self.assertIn('+3,0',reaction_details(i,self.now)['total'])
         message=format_alert(i)
-        self.assertIn('KURSPROGNOS 5.7',message)
-        self.assertIn('Total kurspotential: +3,0',message)
-        self.assertIn('Uthållighet',message)
-        self.assertIn('KURSPROGNOS 5.6',message)
+        self.assertLess(len(message),300)
+        self.assertIn('Potential idag +3,0',message)
+        self.assertNotIn('Uthållighet',message)
+        self.assertNotIn('KURSPROGNOS 5.6',message)
         self.assertLessEqual(len(message.encode('utf-16-le'))//2,3900)
     def test_merge_and_preserve(self):
         from news_followup import preserve_forecast

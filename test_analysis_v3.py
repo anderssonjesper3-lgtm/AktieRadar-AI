@@ -307,16 +307,35 @@ class PresentationTests(unittest.TestCase):
         from news_presentation import format_alert,decision_view
         item=self.item()
         v=decision_view(item);message=format_alert(item)
-        self.assertIn('BULL – VAKTA | Testbolag',message)
+        self.assertIn('Testbolag · BULL · VAKTA',message)
         self.assertIn('80/100',message)
         self.assertIn('04/12 16:50',message)
-        for label,value in v['financial_rows']:
-            self.assertIn(label+': '+value,message)
+        self.assertIn('Order 71 MSEK',message)
         self.assertIn(item['title'],message)
         self.assertNotIn(v['excerpts'][0],message)
-        self.assertIn(v['impact'],message)
-        self.assertIn(v['risk'],message)
-        self.assertIn('inte köporder',message)
+        self.assertNotIn(v['impact'],message)
+        self.assertNotIn(v['risk'],message)
+        self.assertIn('Bolagsrisk Ej bedömd',message)
+
+    def test_compact_telegram(self):
+        import json
+        from aktieradar_telegram import telegram_payload
+        from news_presentation import format_alert
+        item=dict(self.item(),news_score=53,radar62=dict(burst=42,entry=None),
+                  title='Ny order '+'x'*2000,reaction_v57=dict(version='5.7',direction='Positiv'))
+        payload=telegram_payload('test',format_alert(item,pre_alert=True))
+        self.assertIn('Nyhet 53/100 · Explosivitet 42 · Entré –',payload['text'])
+        self.assertIn('Potential idag –',payload['text'])
+        self.assertLess(len(payload['text']),280)
+        self.assertNotIn('https://',payload['text'])
+        self.assertEqual(json.loads(payload['reply_markup'])['inline_keyboard'][0][0]['url'],item['url'])
+        item['reaction_v57']['total']={'potential':1.3}
+        self.assertIn('LÅG PRIORITET',format_alert(item))
+        item['risk_v49']=dict(level='Hög',forecast_hold=True,flags=[dict(label='Finansiering')])
+        text=format_alert(item)
+        self.assertIn('⚠️ Finansiering',text)
+        self.assertIn('Prognos spärrad',text)
+        self.assertNotIn('+1,3',text)
 
     def test_bear_message_and_delayed_momentum(self):
         from news_presentation import format_alert
@@ -325,11 +344,11 @@ class PresentationTests(unittest.TestCase):
         item['economic_case']='Risk för lägre intäkter.'
         obs=dict(change_pct=-2.2,relative_volume=2.1,bar_end='2026-12-04T15:55:00+00:00')
         message=format_alert(item,obs)
-        self.assertIn('BEAR – MOMENTUM VAKTA',message)
+        self.assertIn('BEAR · MOMENTUM',message)
         self.assertIn('65/100',message)
-        self.assertIn('-2.20 %',message)
+        self.assertIn('-2,20 %',message)
         self.assertIn('Fördröjd kursdata',message)
-        self.assertIn('Risk för lägre intäkter.',message)
+        self.assertIn('Volym 2,1×',message)
 
     def test_momentum_candidates_symmetry_and_missing_values(self):
         from news_presentation import momentum_candidate
@@ -495,8 +514,8 @@ class YellowAlertTests(unittest.TestCase):
         before=dict(obs,bar_end=(self.now-timedelta(minutes=1)).isoformat())
         self.assertIsNone(momentum_update_candidate(self.item,dict(entry,observations={'20':before}),now,set()))
         message=format_alert(self.item,obs,followup=True)
-        self.assertTrue(message.startswith('📊 BULL – MOMENTUM UPPFÖLJNING'))
-        self.assertIn('inte en ny köpsignal',message)
+        self.assertTrue(message.startswith('📊 PowerCell · BULL · UPPFÖLJNING'))
+        self.assertNotIn('VAKTA',message)
 
     def test_no_stale_or_incomplete_alerts(self):
         from datetime import timedelta
@@ -517,13 +536,13 @@ class YellowAlertTests(unittest.TestCase):
         self.assertFalse(yellow_candidate(self.item,self.entry,self.now,{'direction:'+event}))
         self.assertFalse(yellow_candidate(self.item,dict(self.entry,pre_alert_sent=self.now.isoformat()),self.now,set()))
         self.assertFalse(yellow_candidate(self.item,dict(self.entry,directional_alert_sent=self.now.isoformat()),self.now,set()))
-        self.assertTrue(format_alert(self.item,pre_alert=True).startswith('🟡 BULL – FÖRHANDSVAKTA'))
-        self.assertTrue(format_alert(dict(self.item,direction='Negativ'),pre_alert=True).startswith('🟡 BEAR – FÖRHANDSVAKTA'))
+        self.assertTrue(format_alert(self.item,pre_alert=True).startswith('🟡 PowerCell · BULL · BEVAKA'))
+        self.assertTrue(format_alert(dict(self.item,direction='Negativ'),pre_alert=True).startswith('🟡 PowerCell · BEAR · BEVAKA'))
         obs=dict(status='OK',change_pct=6.22,relative_volume=1.63,reaction='Positiv reaktion',bar_end=(self.now+timedelta(minutes=33)).isoformat())
         self.assertIsNotNone(momentum_candidate(self.item,{'35':obs},self.now+timedelta(minutes=40)))
         self.assertIsNotNone(momentum_candidate(dict(self.item,news_score=52),{'35':obs},self.now+timedelta(minutes=40)))
-        self.assertTrue(format_alert(self.item,obs).startswith('🟢 BULL – MOMENTUM VAKTA'))
-        self.assertTrue(format_alert(dict(self.item,news_score=72)).startswith('🟢 BULL – VAKTA'))
+        self.assertTrue(format_alert(self.item,obs).startswith('🟢 PowerCell · BULL · MOMENTUM'))
+        self.assertTrue(format_alert(dict(self.item,news_score=72)).startswith('🟢 PowerCell · BULL · VAKTA'))
 
     def test_preserve_both_alert_snapshots_during_merge(self):
         from news_followup import advance

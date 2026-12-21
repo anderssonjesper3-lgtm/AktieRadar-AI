@@ -171,84 +171,70 @@ def compact_view(item,observation=None,manual_price=None,manual_reference=None,n
                 potential={},impact_short=short(v['impact'],220),risk_short=short(v['risk'],180))
 
 def format_alert(item,observation=None,*,pre_alert=False,followup=False):
-    v=compact_view(item,observation)
-    side=v['side']
+    """Short news notification. Detailed research stays in the app."""
+    from guard_v62 import blocked, limited
+    company=short(item.get('company'),48)
+    if blocked(item):
+        return f'⚠️ {company} · RÄTTELSE\nFinansiering · Avvakta'
+    side=direction_label(item)
     emoji={'BULL':'🟢','BEAR':'🔴'}.get(side,'🟡')
-    mode='MOMENTUM VAKTA' if observation is not None else 'VAKTA'
-    if followup:emoji,mode='📊','MOMENTUM UPPFÖLJNING'
-    if pre_alert:emoji,mode='🟡','FÖRHANDSVAKTA'
-    if pre_alert and item.get('watch62'):emoji,mode='🚀','EXPLOSIV NYHET · BEVAKA'
-    from guard_v62 import limited, trade_risk
-    if limited(item) and not followup:
-        emoji,mode='🟡','LÅG PRIORITET'
-    score=str(v['score'])+'/100' if number(v['score']) else 'Ej bedömd'
-    lines=[f"{emoji} {side} – {mode} | {v['company']}",
-           f"Nyhet: {score} · Bolagsrisk: {v['risk_rows'][0][1]}",
-           f"{v['kind']} · {v['confidence']} underlag · {local_time(item.get('published'),item.get('publication_precision')=='exact')}",
-           short(v['title'],180),'',
-           'PROGNOS 5.0 · 60 MIN',v['forecast_status']]
-    from segment_v58 import rows as segment_rows
-    profile_rows=segment_rows(item)
-    history=v['history_v55']
-    individual=v['individual_v56'];main=individual['main']
-    reaction=v['reaction_details']
-    lines=lines[:-2]+['KURSPROGNOS 5.7 · intradag',reaction['status'] or 'Preliminärt underlag',
-        ('Total kurspotential · historisk referens: ' if reaction['risk_reference'] else 'Total kurspotential: ')+reaction['total'],
-        'Kvar vid observation: '+reaction['remaining'],
-        reaction['risk_label']+': '+reaction['risk']]
-    if profile_rows:lines[3:3]=[k+': '+value for k,value in profile_rows]
-    from forecast_v59 import lines as lines59
-    extra=lines59(item.get('forecast_update_v59') if observation is not None and item.get('forecast_update_v59') else item.get('forecast_v59'))
-    if observation is None and (item.get('forecast_v59') or {}).get('first60'):
-        from first_alert_v60 import lines as first_lines
-        extra=first_lines(item['forecast_v59'])+[row for row in extra if row[0] in ('Rapportförväntan','Bolagshistorik')]
-    if extra:lines[3:3]=[k+': '+value for k,value in extra]
-    if item.get('radar62') and side=='BULL' and not followup:
-        from catalyst_v62 import lines as catalyst_lines
-        lines[3:3]=[k+': '+value for k,value in catalyst_lines(item['radar62'])]
-    lines.insert(2, 'Affärsrisk: '+trade_risk(item))
-    lines.extend(k+': '+value for k,value in reaction['rows'])
-    if reaction['retrospective']:lines.append('5.7 räknad i efterhand med tidigare utfall.')
-    lines+=['Uthållighet: ≥2 % vid stängning och ≥halva toppen kvar. Ej livevaliderad.','',
-            'KURSPROGNOS 5.6 · individuell uppskattning',individual['status']]
-    if main:
-        lines.append(f"Huvudhorisont {main['label']}: {main['value']} · intervall {main['interval']} · n_eff={main['effective_n']}")
-        lines.append(f"{main['quality']} · samma nyhetstyp n={main['same_type_n']} · invägt: {main['used_text']}")
-        if individual.get('conflict'):lines.append('Modellens uppskattning går emot nyhetens signalriktning.')
-        for h in individual['rows']:
-            lines.append(f"{h['label']}: {h['value']} · intervall {h['interval']} · n={h['n']}"+(' · momentum' if h['phase']=='momentum' else ''))
-        lines.append('Modell från historiska jämförelser; ej livevaliderad. Dagar: nästa handelsdags öppning; minuter: nästa 5-minutersstapel.')
-    if individual.get('momentum_status'):lines.append(individual['momentum_status'])
-    if individual.get('retrospective'):lines.append('Individuell uppskattning beräknad i efterhand.')
-    lines+=['','HISTORISK REFERENS 5.5 · median vid periodslut']
-    best=history['best']
-    if best:lines.append(f"Trolig historisk nivå: {best['close_text']} · {best['label']} (n={best['n']}, ej validerad)")
-    else:lines.append(history['status'])
-    for h in (history['rows'] if not main else [h for h in history['rows'] if h['horizon']==main['horizon']]):
-        lines.append(f"{h['label']}: {h['close_text']} · {h['direction_text']} i signalriktning · n={h['n']}" + (' · bred referens' if h.get('scope')=='broad_reference' else ''))
-        if h['market_median'] is not None:lines.append(f"  Indexjusterat {h['market_text']} · max {h['max_text']} · motrörelse {h['adverse_text']}")
-        lines.append(f"  Intervall {h['interval']} · slut ≥2 % i signalriktning {h['hit2_text']}")
-    if history['rows']:
-        if history.get('retrospective'):lines.append('Historisk referens beräknad i efterhand; utfall före publicering.')
-        if any(h.get('scope')=='broad_reference' for h in history['rows']):lines.append('Bred referens: olika nyhetstyper, ej specifik prognos.')
-        if any('ej poängkalibrerad' in h['method'] for h in history['rows']):lines.append('Ej poängkalibrerat där poänghistorik saknas.')
-        lines+=['Historisk jämförelse, ej validerad. Dagar: nästa handelsdags öppning; minuter: nästa 5-minutersstapel efter upptäckt.']
-    if not history['rows'] and not item.get('forecast_v54'):lines += [v['forecast_status']]+[k+': '+value for k,value in v['forecast_rows']]
-    for h in v['multi_horizon']:
-        if h.get('source') in ('5.3','5.0 reserv') and 'potential' in h:
-            lines.append(f"{h['label']} separat modell: {h['potential']} max · slut {h['close']} · {h['status']}")
-    lines += ['','MARKNAD']+[k+': '+value for k,value in v['market_rows']]
-    financial=[(k,value) for k,value in v['financial_rows'] if not k.startswith('Valutakurs')]
-    if financial:lines+=['','EKONOMI']+[k+': '+value for k,value in financial]
-    if v['impact_short']:lines+=['','Påverkan: '+v['impact_short']]
-    if len(v['risk_rows'])>1:lines+=['Riskflaggor: '+v['risk_rows'][1][1]]
-    if v['risk_short'] and v['risk_short']!=v['impact_short']:lines+=['Risk: '+v['risk_short']]
-    if followup:lines+=['Uppföljning – inte en ny köpsignal.']
-    lines+=['','Entréproxy, inte köporder. Kontrollera livekurs/spread.',v['url']]
-    message='\n'.join(lines)
-    if len(message.encode('utf-16-le'))//2>3900:
-        message=message[:3000].rstrip()+'…\n\n'+v['url']
-    return message
+    mode='VAKTA' if observation is None else 'MOMENTUM'
+    risk=item.get('risk_v49') or {}
+    held=risk.get('forecast_hold') or risk.get('level') in ('Hög','Mycket hög')
+    if pre_alert:
+        emoji,mode=('🚀','EXPLOSIV') if item.get('watch62') else ('🟡','BEVAKA')
+    if limited(item):emoji,mode='🟡','LÅG PRIORITET'
+    if held:emoji,mode='⚠️','HÖG RISK'
+    if followup:emoji,mode='📊','UPPFÖLJNING'
+    lines=[f'{emoji} {company} · {side} · {mode}']
+    radar=item.get('radar62') or {}
+    def points(x):
+        return f'{x:g}' if number(x) else '–'
+    score=points(item.get('news_score'))
+    if score!='–':score+='/100'
+    scores='Nyhet '+score
+    if side=='BULL':
+        entry=(item.get('forecast_v59') or {}).get('first60') or {}
+        priority=radar.get('entry')
+        if not number(priority):priority=entry.get('priority')
+        scores+=' · Explosivitet '+points(radar.get('burst'))+' · Entré '+points(None if held or entry.get('hold') else priority)
+    lines.append(scores)
+    level=risk.get('level') or 'Ej bedömd'
+    lines.append('Bolagsrisk '+level)
+    if risk.get('flags'):
+        lines.append('⚠️ '+short(risk['flags'][0].get('label'),54))
+    if followup and limited(item):lines.append('⚠️ Låg intradagsprioritet')
+    reaction=reaction_details(item,datetime.now(timezone.utc),observation)
+    if held or reaction['risk_reference']:
+        lines.append('⚠️ Prognos spärrad')
+    elif observation is None:
+        total=reaction['total']
+        lines.append('Potential idag '+(total if '%' in total else '–'))
+    else:
+        obs=observation
+        change=obs.get('change_pct')
+        label='Sedan upptäckt' if obs.get('baseline_type')=='detection' else 'Sedan nyhet'
+        if number(change):lines.append(label+f' {change:+.2f} %'.replace('.',','))
+        quote=local_time(obs.get('bar_end'))
+        if number(obs.get('close')):quote+=' · '+price(round(obs['close'],4))
+        lines.append('Fördröjd kursdata · '+quote)
+        if number(obs.get('relative_volume')):lines.append('Volym '+sv_number(obs['relative_volume'])+'×')
+        if reaction['has_remaining']:lines.append('Potential kvar '+reaction['remaining'])
+    if not followup:
+        published=local_time(item.get('published'),item.get('publication_precision')=='exact')
+        detail=short(item.get('news_type') or 'Nyhet',32)+' · '+published
+        metrics=item.get('decision_metrics') or {}
+        if item.get('news_type')=='Order' and number(metrics.get('amount')) and metrics.get('currency'):
+            amount=metrics['amount']
+            value=sv_number(amount/1e6)+' M' if amount>=1e6 else sv_number(amount,0)+' '
+            detail='Order '+value+short(metrics['currency'],5)+' · '+published
+        lines.append(detail)
+        if item.get('title'):lines.append(short(item['title'],98))
+    url=item.get('url') or ''
+    if url.startswith(('https://','http://')) and len(url)<=1200 and not any(c.isspace() for c in url):
+        lines.append(url)
+    return '\n'.join(lines)
+
 
 def momentum_candidate(item, observations, now, *, allow_strong=False):
     score=item.get('news_score')

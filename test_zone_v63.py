@@ -53,6 +53,30 @@ class ZoneTests(unittest.TestCase):
         self.assertTrue(ref_before(pub-120*MIN,[dict(bar(0),t=friday)],5))
         self.assertFalse(ref_before(pub-120*MIN,[dict(bar(0),t=friday-timedelta(days=1))],5))
 
+    def test_delayed_display(self):
+        from unittest.mock import patch
+        from zone_ui_v63 import quote_line
+        def alert(bars,**changes):
+            data=dict(item,**changes)
+            with patch('zone_v63.datetime') as clock, patch('zone_v63.history',return_value=cases), \
+                 patch('news_followup.quotes',return_value=[]) as fetch, patch('learn_v59.bars_for',return_value=bars):
+                clock.now.return_value=now
+                attach(data)
+                fetch.assert_called_once_with('EX.ST','5m')
+            return data
+        for changes in ({},{'risk_v49':{'level':'Otillräckligt underlag'}},{'risk_v49':{'forecast_hold':True}}):
+            data=alert([bar(-25,90),bar(-20),bar(-4,120),bar(0,200)],**changes)
+            z=decision_view(data)['zone63']
+            self.assertNotIn('ref',z)
+            self.assertNotIn('high',z)
+            self.assertEqual(z['quote_before']['ref'],100)
+            self.assertIn('09:45',quote_line(z)[1])
+            self.assertIn('Fördröjd kurs',format_alert(data))
+            self.assertIn('09:45',format_alert(data))
+        self.assertIn('high',alert([bar(-5)])['zone63'])
+        self.assertIn('Kurs saknas',format_alert(alert([bar(-30),bar(-1)])))
+        self.assertTrue(alert([bar(-25)])['zone63']['quote_before'])
+
     def test_dedup_and_cutoff(self):
         data=cases[:5]+[cases[0],dict(case(8),available_at=pub.isoformat()),dict(case(9),phase='pre')]
         self.assertEqual(build(item,now,data,ref)['n'],5)

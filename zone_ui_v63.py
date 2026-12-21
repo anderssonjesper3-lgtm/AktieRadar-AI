@@ -29,6 +29,14 @@ def ref_label(z):
     return price(z['ref'])+' · '+when
 
 
+def quote_line(z):
+    quote=z.get('quote_before',z)
+    if quote.get('ref'):
+        return ('Före nyheten' if quote.get('daily') else 'Fördröjd kurs',ref_label(quote))
+    if 'quote_before' in z:return ('Före nyheten','Kurs saknas')
+    return None
+
+
 def potential(view):
     if (view.get('risk_v49') or {}).get('forecast_hold'):return '–'
     r=view.get('reaction_v57') or {}
@@ -62,7 +70,8 @@ def brief(row,now):
             heading+=line('Testzon · '+window(z),zone_line(z))+line('Modellmål',price(z['target']))
             heading+=f'<div class="radar-small">{esc(z["scope"])} · {z["n"]} fall</div>'
         else:heading+=line('Entrézon',z.get('reason') or 'Ingen zon vid notis')
-        if z.get('ref'):heading+=line('Före nyheten',ref_label(z))
+    quote=quote_line(v.get('zone63') or {})
+    if quote:heading+=line(*quote)
     if risk.get('flags'):heading+=line('⚠',short(risk['flags'][0]['label'],58))
     url=safe_url(item.get('url'))
     if url:heading+=f'<a class="radar-source" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Originalnyhet ↗</a>'

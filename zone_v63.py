@@ -33,7 +33,7 @@ def excluded(item):
     return ''
 
 
-def ref_before(pub, bars, interval=1):
+def ref_before(pub, bars, interval=1, *, max_age=5):
     """Only completed, traded bars. Never use a partial release bar."""
     start = anchor(pub)
     prior = start.date()-timedelta(days=1)
@@ -49,7 +49,7 @@ def ref_before(pub, bars, interval=1):
         if start>pub or start.time()==time(9):
             if t.date()!=prior or end.time()<time(17,15):
                 continue
-        elif t.date()!=pub.date() or pub-end>5*MIN:
+        elif t.date()!=pub.date() or pub-end>max_age*MIN:
             continue
         return dict(ref=round(b['close'],6),ref_at=end.isoformat())
     return {}
@@ -206,9 +206,11 @@ def attach(item):
         now=datetime.now(TZ)
         z=build(item,now)
         item['zone63']=z
-        if not z.get('ticker'):return
-        pub=stamp(item['published'])
+        pub=stamp(item.get('published'))
         ticker=symbol(item)
+        if not ticker or not pub or pub>now or item.get('publication_precision')!='exact':return
+        # The display quote is independent of entry eligibility and manual inputs.
+        z['quote_before']={}
         ref=previous_close(pub,ticker) if anchor(pub)>pub or pub.time()==time(9) else {}
         if not ref:
             from threading import Thread
@@ -218,12 +220,19 @@ def attach(item):
                 try:
                     from news_followup import quotes
                     from learn_v59 import bars_for
-                    result=ref_before(pub,bars_for(quotes(ticker,'5m')),5)
+                    result=ref_before(pub,bars_for(quotes(ticker,'5m')),5,max_age=20)
                 except Exception:result={}
                 queue.put(result)
             Thread(target=load,daemon=True).start()
             ref=queue.get(timeout=1.5)
-        if ref:item['zone63']=bind(dict(z,**ref),ref['ref'])
+        if ref:
+            z['quote_before']=ref
+            # Keep the same five-minute cutoff as the training data.
+            if z.get('ticker') and (ref.get('daily') or anchor(pub)>pub or pub.time()==time(9)
+                                    or pub-stamp(ref['ref_at'])<=5*MIN):
+                item['zone63']=bind(dict(z,**ref),ref['ref'])
+            elif z.get('wait'):
+                z['reason']='För gammal referenskurs'
     except Exception as exc:
         item.setdefault('zone63',dict(reason='Underlag saknas'))
         print('6.3',type(exc).__name__)

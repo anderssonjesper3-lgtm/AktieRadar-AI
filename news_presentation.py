@@ -235,7 +235,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         lines=[lines[0],f'Poäng {score} · Risk {level}']+[x for x in lines[1:] if x.startswith(('⚠️','Sedan ','Fördröjd','Volym ','Potential kvar'))]
     if z and not followup and observation is None:
         from zone_v63 import zone_line,window,MISSING_RISK
-        from zone_ui_v63 import ref_label
+        from zone_ui_v63 import quote_line
         move='–' if held or reaction['risk_reference'] else pct(z['peak_pct']) if z.get('high') else total if '%' in total else '–'
         metric='Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential'
         if z.get('reason')!=MISSING_RISK or held or side!='BULL':
@@ -245,11 +245,11 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         elif side=='BULL':
             if z.get('high'):
                 lines.extend(['Testzon '+zone_line(z)+' · '+window(z),
-                              'Mål '+price(z['target'])+' · '+z['scope']+' n='+str(z['n']),
-                              'Ref '+ref_label(z)])
+                              'Mål '+price(z['target'])+' · '+z['scope']+' n='+str(z['n'])])
             else:
                 lines.append('Ingen entrézon · '+zone_line(z))
-                if z.get('ref'):lines.append('Före nyheten '+ref_label(z))
+        quote=quote_line(z)
+        if quote:lines.append(' · '.join(quote))
         if risk.get('flags'):lines.append('⚠️ '+short(risk['flags'][0].get('label'),48))
     url=item.get('url') or ''
     if url.startswith(('https://','http://')) and len(url)<=1200 and not any(c.isspace() for c in url):

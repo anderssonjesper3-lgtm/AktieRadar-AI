@@ -277,6 +277,7 @@ def main():
         except Exception as exc:print('6.4 unavailable',type(exc).__name__,flush=True)
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
+    result.setdefault('timing',{})['ready_after']=round((datetime.now(timezone.utc)-started).total_seconds(),2)
     if args.send:
         for item in result['items']:
             if blocked(item):continue
@@ -418,12 +419,15 @@ def main():
     from reaction_v57 import backfill_existing as backfill57
     try:backfill57(followup,datetime.now(timezone.utc),latest_observation)
     except Exception as exc:print('Reaction 5.7 backfill unavailable:',type(exc).__name__,flush=True)
+    if args.send:
+        from alert_minutes import collect
+        collect(followup,datetime.now(timezone.utc))
     save_state(followup)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
                 assessed_v64=sum(bool(i.get('radar64')) for i in result['items']),
                 selected_v64=sum((i.get('radar64') or {}).get('route') in ('Stark','Explosiv') for i in result['items']),
-                routing_version='6.4.1',selected_v58=sum(bool((i.get('segment_policy_v58') or {}).get('allowed')) for i in result['items']),
+                routing_version='6.4.1',timing=result['timing'],selected_v58=sum(bool((i.get('segment_policy_v58') or {}).get('allowed')) for i in result['items']),
                 classified_v47=sum(bool(i.get('classifier_v47')) for i in result['items']),
                 unclassified=sum(i.get('news_score') is None for i in result['items']),
                 diagnostics=[{k:d[k] for k in ('feed','status','raw_items','matched','warnings','error','recent_items') if k in d} for d in result['diagnostics']]))

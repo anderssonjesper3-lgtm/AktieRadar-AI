@@ -385,7 +385,9 @@ def same_news_event(a,b):
     if _event_minute(a) and _event_minute(a)==_event_minute(b) and _swedish(a)!=_swedish(b):
         if re.search(r'\b(?:orders?|ordrar)\b',a.get('title',''),re.I) and re.search(r'\b(?:orders?|ordrar)\b',b.get('title',''),re.I):
             def order_tokens(x):
-                return _event_tokens(x,re.sub(r'\b(?:befintlig|existing)\b',' ',x.get('title',''),flags=re.I))
+                title=re.sub(r'\b(?:befintlig|existing)\b',' ',x.get('title',''),flags=re.I)
+                title=re.sub(r'(?<=msek)\s+inom\s+(?=[^\W\d_])',' ',title,flags=re.I)
+                return _event_tokens(x,title)
             if order_tokens(a)==order_tokens(b) and len(order_tokens(a).split())>=5:
                 return True
     if not _event_day(a) or _event_day(a)!=_event_day(b) or _event_tokens(a)!=_event_tokens(b):
@@ -506,11 +508,29 @@ def ted_awards(companies, now):
     raise RuntimeError('TED pagination limit reached')
 
 
+def load_sources(items,companies,fetch,profile_fetch):
+    """Overlap independent reads. Keep one serial profile worker and original analysis order."""
+    from concurrent.futures import ThreadPoolExecutor
+    from company_context import company_profile
+    from article_context import read_article
+    names=dict.fromkeys(i['company'] for i in items)
+    if fetch is not None:
+        return {},{name:profile_fetch(companies[name]) if profile_fetch else {'status':'not requested'} for name in names}
+    urls=dict.fromkeys(i['url'] for i in items if i.get('source')!='TED')
+    with ThreadPoolExecutor(max_workers=4) as articles, ThreadPoolExecutor(max_workers=1) as profiles:
+        jobs={url:articles.submit(read_article,url) for url in urls}
+        info={name:profiles.submit(profile_fetch or company_profile,companies[name]) for name in names}
+        return {url:f.result() for url,f in jobs.items()},{name:f.result() for name,f in info.items()}
+
+
 def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=None, on_match=None):
     eligible = [c for c in config['companies'] if c.get('segment_verified') is True
                 and c.get('segment') in ('Large Cap','OMXS30','Mid Cap','Small Cap','First North')]
+    from time import monotonic
+    start=monotonic()
     matches, failures, diagnostics = scan_detailed(
         {'companies': eligible, 'shared_feeds': config.get('shared_feeds', [])}, now=now, fetch=fetch, max_age_hours=max_age_hours, on_match=on_match)
+    feeds_done=monotonic()
     if fetch is None:
         try:
             ted = ted_awards(eligible, now or datetime.now(timezone.utc))
@@ -530,12 +550,14 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
         key = item['id']
         if key not in unique:
             unique[key] = dict(item, **assess_impact(item))
-    from company_context import company_profile, order_comparison
+    from company_context import order_comparison
     companies = {c['name']: c for c in eligible}
-    profiles = {}
+    source_start=monotonic()
+    articles,profiles=load_sources(unique.values(),companies,fetch,profile_fetch)
+    source_end=monotonic()
     from article_context import read_article, article_facts, swedish_summary
     for item in unique.values():
-        article = {'status':'ok','text':item['procurement_text']} if item.get('source') == 'TED' else read_article(item['url']) if fetch is None else {'status':'not requested'}
+        article = {'status':'ok','text':item['procurement_text']} if item.get('source') == 'TED' else articles[item['url']] if fetch is None else {'status':'not requested'}
         if fetch is None and item.get('source') != 'TED' and (article['status'] != 'ok' or not article.get('text')):
             for variant in item.get('variants', []):
                 if not variant.get('url') or variant['url'] == item['url']:
@@ -563,9 +585,6 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
         item['analysis_scope'] = 'Hämtad artikeltext – fullständighet ej verifierad' if article['status'] == 'ok' and item['article_text'] else 'Begränsad analys – endast rubrik'
         item['article_chars'] = len(item['article_text'])
         name = item['company']
-        if name not in profiles:
-            # Synthetic news tests never require external financial requests.
-            profiles[name] = (profile_fetch or company_profile)(companies[name]) if fetch is None or profile_fetch else {'status':'not requested'}
         from market_context import fx_snapshot
         profile = dict(profiles[name])
         if fetch is None:
@@ -616,7 +635,9 @@ def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=
     _apply_order_context_scores(merged)
     return dict(items=sorted(merged, key=lambda x: x['published'], reverse=True),
                 eligible_count=len(eligible), failures=failures, diagnostics=diagnostics,
-                duplicates=len(matches)-len(merged), quote_count=0)
+                duplicates=len(matches)-len(merged), quote_count=0,
+                timing=dict(feeds=round(feeds_done-start,2),ted_dedup=round(source_start-feeds_done,2),
+                            sources=round(source_end-source_start,2),analysis=round(monotonic()-source_end,2)))
 
 def _apply_order_context_scores(items):
     """Bounded bonus for separately verified positive orders in the preceding 24h.

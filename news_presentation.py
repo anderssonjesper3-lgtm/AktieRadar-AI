@@ -220,7 +220,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         if number(obs.get('close')):quote+=' · '+price(round(obs['close'],4))
         lines.append('Fördröjd kursdata · '+quote)
         if number(obs.get('relative_volume')):lines.append('Volym '+sv_number(obs['relative_volume'])+'×')
-        if reaction['has_remaining']:lines.append('Potential kvar '+reaction['remaining'])
+        if reaction['has_remaining']:lines.append('Potential kvar från fördröjd kurs · '+reaction['remaining'])
     if not followup:
         published=local_time(item.get('published'),item.get('publication_precision')=='exact')
         detail=short(item.get('news_type') or 'Nyhet',32)+' · '+published
@@ -247,14 +247,14 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
             badge='🚀 EXPLOSIV · BEVAKA' if r['route']=='Explosiv' else '🟢 STARK'
             lines=[company+' · '+badge,
                    f"Poäng {r['score']}/100 · Explosivitet {r['burst']} · Entré {points(r.get('entry'))}",
-                   f'{metric} {move} · Risk {level}',detail.split(' · Risk ')[0]]
+                   'Kvar från aktuell kurs · Okänt',f'{detail.split(" · Risk ")[0]} · Risk {level}']
         if held:lines.append('⚠️ Prognos spärrad')
         elif side=='BULL':
             if z.get('high'):
                 lines.extend(['Testzon '+zone_line(z)+' · '+window(z),
                               'Mål '+price(z['target'])+' · '+z['scope']+' n='+str(z['n'])])
             else:
-                lines.append('Ingen entrézon · '+zone_line(z))
+                lines.append('Ingen entrézon · '+('För liten marginal' if zone_line(z)=='Ingen marginal' else zone_line(z)))
         quote=quote_line(z)
         if quote:lines.append(' · '.join(quote))
         if risk.get('flags'):lines.append('⚠️ '+short(risk['flags'][0].get('label'),48))

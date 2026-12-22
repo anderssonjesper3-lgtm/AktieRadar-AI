@@ -38,7 +38,7 @@ def entry_block(row,now):
         block+=line('Kurs kl. '+v['asof'].strftime('%H:%M'),display(v['price'])+' · '+str(v['age'])+' min gammal')
     if 'base' in v:
         block+=line('Modellstart kl. '+v['base_at'].strftime('%H:%M'),display(v['base'])+' · sedan dess '+pct(v['move']))
-        block+=line('Kvar till modellens nivå',pct(v['remaining'])+' · '+display(v['target']))
+        block+=line('Avstånd till modellmål',pct(v['remaining'])+' · '+display(v['target']))
     status='Kurskälla otillgänglig' if error else v['status']
     if status.startswith('Ingen fryst entréprognos'):
         return section('AUTOMATISK ENTRÉ', '<div class="radar-small">Entrépoäng saknas för den här nyheten.</div>')

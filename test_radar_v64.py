@@ -126,3 +126,32 @@ class RadarTests(unittest.TestCase):
         view=decision_view(order())
         view['radar64']=dict(view['radar64'],route='Explosiv',entry=None)
         self.assertIsNone(reprice(view,[],now)['original'])
+
+    def test_white_pearl(self):
+        from news_ai_pilot import deduplicate_news
+        sv=order(title='White Pearl Technology Group erhåller ny order om cirka 211 MSEK inom AI Factory',
+                 company='White Pearl Technology',url='https://mfn.se/a/example/sv',zone63={'reason':'Ingen marginal'})
+        en=dict(sv,id='en',title='White Pearl Technology Group receives new AI Factory order worth approximately SEK 211 million',url='https://mfn.se/a/example/en')
+        merged,=deduplicate_news([en,sv])
+        self.assertEqual(merged['title'],sv['title'])
+        for word,new in [('211','212'),('Factory','Hardware')]:
+            self.assertEqual(len(deduplicate_news([sv,dict(en,title=en['title'].replace(word,new))])),2)
+        msg=format_alert(sv,pre_alert=True)
+        self.assertIn('Kvar från aktuell kurs · Okänt',msg)
+        self.assertNotIn('Historisk mediantopp',msg)
+
+    def test_minute_boundaries(self):
+        from alert_minutes import trace
+        path=trace(now,now+1.75*MIN,[bar(-1,90),bar(0,100),bar(1,110),bar(2,120),bar(3,130)])
+        self.assertEqual([x['price'] for x in path.values()],[90,100,110,120])
+        self.assertEqual(trace(now,now+MIN,[bar(0,100)]),{})
+
+    def test_fetch_once(self):
+        from news_ai_pilot import load_sources
+        from unittest.mock import patch
+        items=[dict(company='Test',url='one')]*2+[dict(company='Test',source='TED')]
+        with patch('article_context.read_article',return_value={'text':'x'}) as fetch:
+            articles,profiles=load_sources(items,{'Test':{}},None,lambda c:dict(id=1))
+            self.assertEqual(articles['one']['text'],'x')
+            self.assertEqual(profiles['Test']['id'],1)
+            fetch.assert_called_once_with('one')

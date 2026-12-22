@@ -69,7 +69,7 @@ def entry_lines(row,now):
     else:
         reason=z.get('reason') or 'Ingen zon vid notis'
         if z.get('wait') and stamp(now)>=stamp(z['end']):reason='Tidsfönster stängt'
-        lines.append(('Inget entréspann',reason))
+        lines.append(('Inget entréspann','För liten marginal' if reason=='Ingen marginal' else reason))
     return lines
 
 
@@ -118,7 +118,21 @@ def brief(row,now):
     title=short(item.get('title'),90)
     heading=f'<div class="radar-head"><strong>{esc(side_label)} · {sent}</strong><span>{esc(label)}</span></div>'
     heading+=f'<div class="radar-company">{esc(item.get("company"))}</div><div class="radar-title">{esc(title)}</div>'
-    heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile('Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis',move,WHITE)+'</div>'
+    metric='Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis'
+    if radar:
+        from signal_data_v51 import observed
+        from reaction_v57 import view
+        obs=observed(row.get('entry') or {},now)
+        metric,move='Kvar från aktuell kurs','Okänt'
+        if obs and not held and item.get('direction')=='Positiv':
+            updated=view(item,now,obs)
+            remaining=(updated.get('remaining') or {}).get('potential')
+            at=stamp(updated.get('quote_asof'))
+            if num(remaining) and at and at==stamp(obs.get('bar_end')) and number(obs.get('close')):
+                metric='Kvar från '+at.strftime('%H:%M')+' · fördröjd'
+                move=pct(remaining)
+                heading+=line('Kurs kl. '+at.strftime('%H:%M'),price(round(obs['close'],4)))
+    heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile(metric,move,WHITE)+'</div>'
     if radar:
         entry=radar.get('entry')
         heading+=line('Explosivitet · Entré',str(radar['burst'])+' / 100 · '+(str(entry)+' / 100' if number(entry) else '–'))
@@ -137,6 +151,15 @@ def details(row):
     if frozen(row).get('side')=='BEAR':return {}
     r=frozen(row).get('radar64') or {}
     if r:
+        total=(frozen(row).get('reaction_v57') or {}).get('total') or {}
+        if number(total.get('potential')):
+            st.caption('Historisk mediantopp från nyhetsreferensen · '+pct(total['potential'])+
+                       ' · '+str(total.get('n','–'))+' jämförelsefall. Siffran säger inget om hur mycket som återstår från dagens kurs.')
+        trace=(row.get('entry') or {}).get('alert_minutes') or {}
+        for k,name in [('before','Före nyheten'),('complete','Sista hela minut före Telegram'),('during','Telegramminutens slut'),('next','Följande minuts slut')]:
+            if k in trace:
+                obs=trace[k]
+                st.caption(name+' · '+local_time(obs['end'])+' · '+price(round(obs['price'],4)))
         st.caption('6.4 · Grundpoäng '+str(frozen(row).get('score'))+' · viktad poäng '+str(r['score']))
         for reason,n in r['penalties'].items():st.caption(f'{reason} −{n}')
     z=frozen(row).get('zone63') or {}

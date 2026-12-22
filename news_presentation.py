@@ -259,6 +259,12 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         quote=quote_line(z)
         if quote:lines.append(' · '.join(quote))
         if risk.get('flags'):lines.append('⚠️ '+short(risk['flags'][0].get('label'),48))
+    if followup and observation and item.get('radar64') and side=='BULL' and not held and not reaction['risk_reference']:
+        from day_v65 import telegram
+        try:forecast_lines=telegram(item,observation,datetime.now(timezone.utc))
+        except (ValueError,TypeError,KeyError,ArithmeticError):forecast_lines=[]
+        lines=[s for s in lines if not s.startswith('Potential kvar')]
+        lines.extend(forecast_lines or ['Potential kvar från fördröjd kurs · Okänd'])
     url=item.get('url') or ''
     if url.startswith(('https://','http://')) and len(url)<=1200 and not any(c.isspace() for c in url):
         lines.append(url)

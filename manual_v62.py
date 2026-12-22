@@ -153,17 +153,20 @@ def render_manual(row, now):
     now = stamp(now)
     identity = item.get('event_key') or item.get('id') or item.get('title')
     key = f"manual62_{identity}_{row['first_sent'].isoformat()}"
+    from day_ui_v65 import render
+    v=row['sends'][0][1].get('view') or {}
+    day=bool(v.get('radar64') and v.get('side')=='BULL')
     with st.expander('Manuell kurs · ' + item.get('company', 'Avanza')):
         history = st.session_state.get(key, [])
         with st.form(key + '_form', clear_on_submit=True):
             left, right = st.columns(2)
-            bid = left.text_input('Köp (kr)', placeholder='76,30', key=key+'_bid', max_chars=22)
+            bid = left.text_input('Köp (valfritt)' if day else 'Köp (kr)', placeholder='76,30', key=key+'_bid', max_chars=22)
             ask = right.text_input('Sälj (kr)', placeholder='76,40', key=key+'_ask', max_chars=22)
             last = st.text_input('Senaste avslut (valfritt)', key=key+'_last', max_chars=22)
             from zone_ui_v63 import zone_for
             z=zone_for(row)
             extra=''
-            if z.get('wait') and not z.get('ref') and stamp(z['end'])>now:
+            if (z.get('wait') and not z.get('ref') and stamp(z['end'])>now) or (day and not (z.get('ref') or (z.get('quote_before') or {}).get('ref') or reference(row,now))):
                 saved=history[-1][1].get('manual_ref') if history else None
                 extra=st.text_input('Kurs precis före nyheten (kr)',key=key+'_ref',max_chars=22,
                                     placeholder='Behåll '+price(saved) if saved else 'Ange tidigare kurs',
@@ -171,19 +174,28 @@ def render_manual(row, now):
             submitted = st.form_submit_button('Beräkna')
         if submitted:
             try:
-                q = quote(bid, ask, last)
+                if day and not bid.strip():
+                    q=dict(ask=parse_price(ask),spread=None,last=parse_price(last) if last.strip() else None)
+                else:q = quote(bid, ask, last)
                 if extra.strip():q["manual_ref"]=parse_price(extra)
-                elif history and z.get('wait') and not z.get('ref'):
+                elif history and (day or z.get('wait')) and not z.get('ref'):
                     q['manual_ref']=history[-1][1].get('manual_ref')
             except ValueError as exc:
                 st.warning(str(exc))
+                render(row,[],now)
                 return
             from entry_view_v61 import quotes
-            result = {} if z.get('wait') or (z and not z.get('ticker')) else check(row, q, now, quotes)
+            result = {} if day or z.get('wait') or (z and not z.get('ticker')) else check(row, q, now, quotes)
             history = (history + [(now, q, result)])[-2:]
             st.session_state[key] = history
         if not history:
-            st.caption('Fyll i bästa köp och sälj från Avanza. Bara i din session.')
-            return
-    st.markdown(result_html(row, history, now), unsafe_allow_html=True)
+            st.caption('Ange säljkurs från Avanza. Den används i tre minuter. Köpbud ger även spread.' if day else 'Fyll i bästa köp och sälj från Avanza. Bara i din session.')
+    if day:
+        render(row,history,now)
+    if not history:return
+    if day and history[-1][1].get('spread') is not None and 0<=now-history[-1][0]<timedelta(minutes=3):
+        q=history[-1][1]
+        st.caption('Manuell spread '+sv_number(q['spread'])+' % · '+history[-1][0].strftime('%H:%M:%S'))
+    elif not day:
+        st.markdown(result_html(row, history, now), unsafe_allow_html=True)
     st.button('Rensa resultat', key=key+'_reset', on_click=st.session_state.pop, args=(key, None))

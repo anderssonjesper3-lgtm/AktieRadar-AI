@@ -88,7 +88,8 @@ def build_case(event,bars,now,interval=1):
     peak=total.pop('peak')
     total['peak_minutes']=int((peak-a).total_seconds()/60) if total['favorable']>0 else None
     checkpoints=[]
-    for minute in SLOTS:
+    extra=[]
+    for minute in sorted(set(SLOTS).union(range(30,510,15))):
         target=a+timedelta(minutes=minute)
         early=[b for b in post if b['t']+timedelta(minutes=interval)<=target]
         late=[b for b in post if b['t']>=target]
@@ -98,11 +99,11 @@ def build_case(event,bars,now,interval=1):
         rest=movement(late,price,sign)
         rest.pop('peak')
         rest['elapsed']=minute;rest['reaction']=100*sign*(price/baseline-1)
-        checkpoints.append(rest)
+        (checkpoints if minute in SLOTS else extra).append(rest)
     return dict(company=event.get('company'),segment=event.get('segment'),ticker=event.get('ticker'),
         score=event['score'],direction=direction,kind=event.get('kind'),published=pub.isoformat(),
         anchor=a.isoformat(),available_at=available.isoformat(),phase='pre' if pre else 'intraday',
-        total=total,checkpoints=checkpoints,interval=interval,source=event.get('source','reconstructed'))
+        total=total,checkpoints=checkpoints,day65=extra,interval=interval,source=event.get('source','reconstructed'))
 
 def family(kind):
     # Reuse the current 5.x families, but remain usable independently in tests.

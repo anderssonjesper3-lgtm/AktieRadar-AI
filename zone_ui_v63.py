@@ -120,22 +120,10 @@ def brief(row,now):
     heading+=f'<div class="radar-company">{esc(item.get("company"))}</div><div class="radar-title">{esc(title)}</div>'
     metric='Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis'
     if radar:
-        from signal_data_v51 import observed
-        from reaction_v57 import view
-        obs=observed(row.get('entry') or {},now)
-        metric,move='Potential kvar från aktuell kurs','Okänd'
-        if obs and not held and item.get('direction')=='Positiv':
-            updated=view(item,now,obs)
-            remaining=(updated.get('remaining') or {}).get('potential')
-            at=stamp(updated.get('quote_asof'))
-            if num(remaining) and at and at==stamp(obs.get('bar_end')) and number(obs.get('close')):
-                metric='Potential kvar från '+at.strftime('%H:%M')+' · fördröjd'
-                move=pct(remaining)
-                heading+=line('Kurs kl. '+at.strftime('%H:%M'),price(round(obs['close'],4)))
+        metric,move='Entré vid notis',(str(radar['entry'])+'/100' if number(radar.get('entry')) else '–')
     heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile(metric,move,WHITE)+'</div>'
     if radar:
-        entry=radar.get('entry')
-        heading+=line('Explosivitet · Entré',str(radar['burst'])+' / 100 · '+(str(entry)+' / 100' if number(entry) else '–'))
+        heading+=line('Explosivitet',str(radar['burst'])+' / 100')
     for name,value in entry_lines(row,now):heading+=line(name,value)
     if held:heading+=line('⚠ Risk','Prognos spärrad')
     if z.get('high'):

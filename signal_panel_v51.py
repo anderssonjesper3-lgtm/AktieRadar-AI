@@ -215,9 +215,10 @@ def render_panel(state,events,source,now=None):
         with st.expander('Analysdetaljer · '+v['company']):
             details(row)
             st.markdown(card_html(row,now,trends.get(item.get('company'))),unsafe_allow_html=True)
-            from reaction_curve_v57 import render_reaction_curve
-            try:render_reaction_curve(item,now)
-            except Exception:st.caption('Reaktionskurvan kunde inte visas.')
+            if not v.get('radar64'):
+                from reaction_curve_v57 import render_reaction_curve
+                try:render_reaction_curve(item,now)
+                except Exception:st.caption('Reaktionskurvan kunde inte visas.')
             st.caption('Publicerad: '+local_time(item.get('published'),item.get('publication_precision')=='exact')+' · '+v['kind']+' · '+v['confidence'])
             if len(v['risk_rows'])>1:st.write(v['risk_rows'][1][1])
             for k,val in v['market_rows']:st.write(k+': '+val)

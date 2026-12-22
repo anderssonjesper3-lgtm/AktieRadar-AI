@@ -170,3 +170,87 @@ class RadarTests(unittest.TestCase):
             self.assertEqual(articles['one']['text'],'x')
             self.assertEqual(profiles['Test']['id'],1)
             fetch.assert_called_once_with('one')
+
+
+def day_cases():
+    cases=[]
+    for j in range(7):
+        a=now-(j+1)*7*1440*MIN
+        cases.append(dict(company='Peer'+str(j),direction='Positiv',kind='Order',segment='Mid Cap',
+                          phase='intraday',published=a.isoformat(),anchor=a.isoformat(),
+                          available_at=(a+480*MIN).isoformat(),score=85,
+                          checkpoints=[dict(elapsed=30,reaction=1,favorable=3,adverse=2,close=-1),
+                                       dict(elapsed=60,reaction=2,favorable=1,adverse=1,close=-2)]))
+    return cases
+
+
+def day_demo():
+    from test_radar_v64 import now,MIN,order,day_cases,decision_view
+    from manual_v62 import render_manual
+    from unittest.mock import patch
+    i=order(zone63={'ref':100})
+    row=dict(item=i,first_sent=now,sends=[(now,dict(view=decision_view(i)))])
+    with patch('day_v65.inputs',return_value=(day_cases(),{})):
+        render_manual(row,now+30*MIN)
+
+
+class DayTests(unittest.TestCase):
+    def predict(self,cases,**changes):
+        from day_v65 import forecast
+        args=dict(item=order(),now=now+30*MIN,at=now+30*MIN,price=101,base=100,data=(cases,{}))
+        args.update(changes)
+        return forecast(**args)
+
+    def test_outcomes(self):
+        from day_ui_v65 import svg
+        from xml.etree import ElementTree
+        m=self.predict(day_cases())
+        self.assertEqual((m['close'][1],m['peak'],m['down']),(-1,3,-2))
+        self.assertAlmostEqual(m['path'][0][1][1],100/101)
+        ElementTree.fromstring(svg(dict(m,actual=[(now,100)])))
+        self.assertIn('reason',self.predict(day_cases(),price=115))
+
+    def test_leakage_and_duplicates(self):
+        cases=day_cases()[:4]
+        self.assertIn('reason',self.predict(cases+cases))
+        self.assertIn('reason',self.predict(cases+[dict(day_cases()[5],available_at=now.isoformat())]))
+        self.assertIn('reason',self.predict([dict(c,phase='pre') for c in day_cases()]))
+
+    def test_guards(self):
+        for args in [dict(at=now+31*MIN),dict(at=now+27*MIN,manual=True),dict(price=0),dict(base=None),
+                     dict(item=order(risk_v49={'level':'Hög'})),dict(at=now+9*MIN),
+                     dict(now=now+61*MIN),dict(now=now+450*MIN)]:
+            self.assertIn('reason',self.predict(day_cases(),**args))
+
+    def test_manual_expiry(self):
+        from day_ui_v65 import calculate
+        from unittest.mock import patch
+        i=order(zone63={'ref':100},ticker='A')
+        row=dict(item=i,sends=[(now,dict(view=decision_view(i)))])
+        at=now+30*MIN
+        with patch('day_v65.inputs',return_value=(day_cases(),{})):
+            def calc(n):
+                return calculate(row,at+n*MIN,[(at,dict(ask=101),{})],lambda _: [bar(27,102),bar(34,150)])
+            self.assertEqual(calc(0)['price'],101)
+            self.assertTrue(calc(2)['manual'])
+            self.assertEqual(calc(3)['price'],102)
+            self.assertFalse(calc(3)['manual'])
+
+    def test_followup(self):
+        from day_v65 import telegram
+        from unittest.mock import patch
+        at=now+30*MIN
+        obs=dict(bar_end=at.isoformat(),checked_at=at.isoformat(),close=101,baseline_close=100,
+                 status='OK',baseline_type='publication')
+        with patch('day_v65.inputs',return_value=(day_cases(),{})):
+            lines=telegram(order(),obs,at)
+            self.assertIn('Stängning 99,99 kr',lines[1])
+            self.assertEqual(telegram(order(),dict(obs,baseline_type='detection'),at),[])
+
+    def test_streamlit_day(self):
+        from streamlit.testing.v1 import AppTest
+        app=AppTest.from_function(day_demo,default_timeout=15).run()
+        app.text_input[1].set_value('101')
+        app.button[0].click().run()
+        self.assertFalse(app.exception)
+        self.assertIn('99,99 kr',str([m.value for m in app.markdown]))

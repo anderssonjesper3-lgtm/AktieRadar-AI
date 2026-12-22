@@ -221,6 +221,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         lines.append('Fördröjd kursdata · '+quote)
         if number(obs.get('relative_volume')):lines.append('Volym '+sv_number(obs['relative_volume'])+'×')
         if reaction['has_remaining']:lines.append('Potential kvar från fördröjd kurs · '+reaction['remaining'])
+        elif item.get('radar64') and side=='BULL':lines.append('Potential kvar från fördröjd kurs · Okänd')
     if not followup:
         published=local_time(item.get('published'),item.get('publication_precision')=='exact')
         detail=short(item.get('news_type') or 'Nyhet',32)+' · '+published
@@ -233,7 +234,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
         if item.get('title'):lines.append(short(item['title'],98))
     z=item.get('zone63') or {}
     if followup and observation is not None:
-        lines=[lines[0],f'Poäng {score} · Risk {level}']+[x for x in lines[1:] if x.startswith(('⚠️','Sedan ','Fördröjd','Volym ','Potential kvar'))]
+        lines=[lines[0],f'Poäng {score} · Bolagsrisk {level}']+[x for x in lines[1:] if x.startswith(('⚠️','Sedan ','Fördröjd','Volym ','Potential kvar'))]
     if z and not followup and observation is None:
         from zone_v63 import zone_line,window,MISSING_RISK
         from zone_ui_v63 import quote_line
@@ -247,7 +248,7 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
             badge='🚀 EXPLOSIV · BEVAKA' if r['route']=='Explosiv' else '🟢 STARK'
             lines=[company+' · '+badge,
                    f"Poäng {r['score']}/100 · Explosivitet {r['burst']} · Entré {points(r.get('entry'))}",
-                   'Kvar från aktuell kurs · Okänt',f'{detail.split(" · Risk ")[0]} · Risk {level}']
+                   'Potential kvar från aktuell kurs · Okänd',f'{detail.split(" · Risk ")[0]} · Bolagsrisk {level}']
         if held:lines.append('⚠️ Prognos spärrad')
         elif side=='BULL':
             if z.get('high'):

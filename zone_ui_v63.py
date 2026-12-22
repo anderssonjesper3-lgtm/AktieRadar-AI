@@ -123,13 +123,13 @@ def brief(row,now):
         from signal_data_v51 import observed
         from reaction_v57 import view
         obs=observed(row.get('entry') or {},now)
-        metric,move='Kvar från aktuell kurs','Okänt'
+        metric,move='Potential kvar från aktuell kurs','Okänd'
         if obs and not held and item.get('direction')=='Positiv':
             updated=view(item,now,obs)
             remaining=(updated.get('remaining') or {}).get('potential')
             at=stamp(updated.get('quote_asof'))
             if num(remaining) and at and at==stamp(obs.get('bar_end')) and number(obs.get('close')):
-                metric='Kvar från '+at.strftime('%H:%M')+' · fördröjd'
+                metric='Potential kvar från '+at.strftime('%H:%M')+' · fördröjd'
                 move=pct(remaining)
                 heading+=line('Kurs kl. '+at.strftime('%H:%M'),price(round(obs['close'],4)))
     heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile(metric,move,WHITE)+'</div>'

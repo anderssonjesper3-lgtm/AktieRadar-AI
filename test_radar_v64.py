@@ -137,8 +137,11 @@ class RadarTests(unittest.TestCase):
         for word,new in [('211','212'),('Factory','Hardware')]:
             self.assertEqual(len(deduplicate_news([sv,dict(en,title=en['title'].replace(word,new))])),2)
         msg=format_alert(sv,pre_alert=True)
-        self.assertIn('Kvar från aktuell kurs · Okänt',msg)
+        self.assertIn('Potential kvar från aktuell kurs · Okänd',msg)
         self.assertNotIn('Historisk mediantopp',msg)
+        follow=format_alert(sv,dict(bar_end=now.isoformat(),close=10.32,change_pct=13.16),followup=True)
+        self.assertIn('Sedan nyhet +13,16 %',follow)
+        self.assertIn('Potential kvar från fördröjd kurs · Okänd',follow)
 
     def test_minute_boundaries(self):
         from alert_minutes import trace

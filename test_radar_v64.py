@@ -144,7 +144,19 @@ class RadarTests(unittest.TestCase):
         from alert_minutes import trace
         path=trace(now,now+1.75*MIN,[bar(-1,90),bar(0,100),bar(1,110),bar(2,120),bar(3,130)])
         self.assertEqual([x['price'] for x in path.values()],[90,100,110,120])
-        self.assertEqual(trace(now,now+MIN,[bar(0,100)]),{})
+        self.assertEqual(list(trace(now,now+MIN,[bar(0,100)])),['complete'])
+        self.assertEqual(trace(now,now+MIN,[bar(-10,90),bar(0,100)])['before']['price'],90)
+
+    def test_deferred_ted(self):
+        from news_ai_pilot import run_news_only
+        from unittest.mock import patch
+        with patch('news_ai_pilot.scan_detailed',return_value=([],[],[])) as scan, patch('news_ai_pilot.ted_awards',return_value=[]) as ted:
+            run_news_only({'companies':[]},scope='press')
+            ted.assert_not_called()
+            result=run_news_only({'companies':[]},scope='ted')
+            scan.assert_called_once()
+            ted.assert_called_once()
+            self.assertEqual(result['diagnostics'][0]['feed'],'TED')
 
     def test_fetch_once(self):
         from news_ai_pilot import load_sources

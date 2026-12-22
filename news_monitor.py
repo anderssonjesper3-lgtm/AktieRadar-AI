@@ -247,34 +247,36 @@ def main():
             item['forecast_v50']={'version':'5.0','status':'Prognosunderlag saknas'}
             print('Forecast 5.0 unavailable:',type(exc).__name__,flush=True)
     # Only send assessed directional alerts; retain all items for research.
-    result = run_news_only(config, on_match=None)
+    result = run_news_only(config, on_match=None, scope='press')
     from news_followup import advance, load_state, save_state, stamp
     previous_state = load_state()
     from market_context import attach_context
-    attach_context(result['items'], previous_state, config)
     from radar_v64 import second_pass,assess,candidate
     from catalyst_v62 import enrich,evaluate
-    for item in result['items']:
-        try:
-            enrich(item)
-            second_pass(item)
-        except Exception as exc:print('6.2 facts unavailable',type(exc).__name__,flush=True)
-    for item in result['items']:
-        if item.get('id') not in previous_state:
-            add_history(item)
-            add_individual(item)
-        add_reaction(item)
-        reference_policy(item)
-        now=datetime.now(timezone.utc)
-        if item.get('id') not in previous_state or fresh_for_alert(item,now,45):add59(item)
-        try:
-            item['radar62']=evaluate(item,now,concrete_trigger(item))
-            item['radar64']=assess(item,now)
-            if not item.get('basis64') and not blocked(item):
-                item['radar64']['legacy']=bool(item['radar62']['live'] or (
-                    item['segment_policy_v58']['allowed'] and
-                    (item.get('analysis_signal')=='VAKTA' or yellow_candidate(item,{'first_seen':now.isoformat()},now,set()))))
-        except Exception as exc:print('6.4 unavailable',type(exc).__name__,flush=True)
+    def prepare(items):
+        attach_context(items, previous_state, config)
+        for item in items:
+            try:
+                enrich(item)
+                second_pass(item)
+            except Exception as exc:print('6.2 facts unavailable',type(exc).__name__,flush=True)
+        for item in items:
+            if item.get('id') not in previous_state:
+                add_history(item)
+                add_individual(item)
+            add_reaction(item)
+            reference_policy(item)
+            now=datetime.now(timezone.utc)
+            if item.get('id') not in previous_state or fresh_for_alert(item,now,45):add59(item)
+            try:
+                item['radar62']=evaluate(item,now,concrete_trigger(item))
+                item['radar64']=assess(item,now)
+                if not item.get('basis64') and not blocked(item):
+                    item['radar64']['legacy']=bool(item['radar62']['live'] or (
+                        item['segment_policy_v58']['allowed'] and
+                        (item.get('analysis_signal')=='VAKTA' or yellow_candidate(item,{'first_seen':now.isoformat()},now,set()))))
+            except Exception as exc:print('6.4 unavailable',type(exc).__name__,flush=True)
+    prepare(result['items'])
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     result.setdefault('timing',{})['ready_after']=round((datetime.now(timezone.utc)-started).total_seconds(),2)
@@ -364,7 +366,14 @@ def main():
                         detected_at=item.get('detected_at'), published=str(item['published']),
                         direction=item.get('direction'), score=current_score(item)))
             save_state(followup)
-    followup = advance(followup, [], config, datetime.now(timezone.utc))
+    # TED has date-only timestamps and cannot qualify for immediate alerts.
+    ted_started=datetime.now(timezone.utc)
+    ted=run_news_only(config,on_match=None,scope='ted')
+    if ted['items']:prepare(ted['items'])
+    for k in ('items','diagnostics','failures'):result[k].extend(ted[k])
+    result['duplicates']+=ted['duplicates']
+    result['timing']['deferred_ted']=round((datetime.now(timezone.utc)-ted_started).total_seconds(),2)
+    followup = advance(followup, ted['items'], config, datetime.now(timezone.utc))
     # Dynamic forecast is calculated only with a newly available, timestamped observation.
     from potential_v48 import latest_observation
     for entry in followup.values():

@@ -83,7 +83,7 @@ async def run_news_pilot(config, now=None, fetch=None, quote=None, max_age_hours
     eligible = [c for c in config['companies']
                 if c.get('segment') in ('Large Cap','OMXS30','Mid Cap', 'Small Cap', 'First North')
                 and c.get('segment_verified') is True]
-    matches, failures, diagnostics = scan_detailed(
+    matches, failures, diagnostics = ([],[],[]) if scope=='ted' else scan_detailed(
         {'companies': eligible, 'shared_feeds': config.get('shared_feeds', [])}, now=now, fetch=fetch, max_age_hours=max_age_hours)
     companies = {c['name']: c for c in eligible}
     candidates = {}
@@ -523,15 +523,15 @@ def load_sources(items,companies,fetch,profile_fetch):
         return {url:f.result() for url,f in jobs.items()},{name:f.result() for name,f in info.items()}
 
 
-def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=None, on_match=None):
+def run_news_only(config, now=None, fetch=None, max_age_hours=24, profile_fetch=None, on_match=None, scope='all'):
     eligible = [c for c in config['companies'] if c.get('segment_verified') is True
                 and c.get('segment') in ('Large Cap','OMXS30','Mid Cap','Small Cap','First North')]
     from time import monotonic
     start=monotonic()
-    matches, failures, diagnostics = scan_detailed(
+    matches, failures, diagnostics = ([],[],[]) if scope=='ted' else scan_detailed(
         {'companies': eligible, 'shared_feeds': config.get('shared_feeds', [])}, now=now, fetch=fetch, max_age_hours=max_age_hours, on_match=on_match)
     feeds_done=monotonic()
-    if fetch is None:
+    if fetch is None and scope!='press':
         try:
             ted = ted_awards(eligible, now or datetime.now(timezone.utc))
             matches.extend(ted)

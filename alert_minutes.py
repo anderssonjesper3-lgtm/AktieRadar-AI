@@ -9,10 +9,9 @@ def trace(pub,sent,bars):
     start=sent.replace(second=0,microsecond=0)
     by_time={b['t']:b for b in bars if session(b['t']) and b['t'].date()==pub.date()
              and b['volume']>0 and b['t']+MIN<=start+2*MIN}
-    prior=[t for t in by_time if pub-6*MIN<=t and t+MIN<=pub]
-    if not prior:return {}
-    t=max(prior)
-    return {k:dict(end=(u+MIN).isoformat(),price=by_time[u]['close'],high=by_time[u]['high'])
+    prior=[t for t in by_time if pub-21*MIN<=t and t+MIN<=pub]
+    t=max(prior,default=None)
+    return {k:dict(end=(u+MIN).isoformat(),opening=by_time[u].get('open'),price=by_time[u]['close'],high=by_time[u]['high'])
             for k,u in [('before',t),('complete',start-MIN),('during',start),('next',start+MIN)]
             if u in by_time}
 
@@ -26,10 +25,12 @@ def collect(state,now):
         pub=stamp(i.get('published'))
         if not sent or not pub or not session(pub) or not pub<=sent or not 20*MIN<=now-sent<=180*MIN:continue
         if not symbol(i) or i.get('publication_precision')!='exact':continue
-        if e.get('minute_attempts',0)>=3:continue
-        e['minute_attempts']=e.get('minute_attempts',0)+1
+        if e.get('minute_attempts_v2',0)>=3:continue
+        e['minute_attempts_v2']=e.get('minute_attempts_v2',0)+1
         try:
-            path=trace(pub,sent,bars_for(quotes(symbol(i),'1m')))
-            if len(path)>1:e['alert_minutes']=path
+            bars=bars_for(quotes(symbol(i),'1m'))
+            path=trace(pub,sent,bars)
+            e['minute_info']={'bars':len(bars),'checkpoints':len(path)}
+            if any(k!='before' for k in path):e['alert_minutes']=path
         except Exception as exc:print('Minute check unavailable',type(exc).__name__)
         break

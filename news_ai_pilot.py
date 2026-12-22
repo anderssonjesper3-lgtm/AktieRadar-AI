@@ -83,7 +83,7 @@ async def run_news_pilot(config, now=None, fetch=None, quote=None, max_age_hours
     eligible = [c for c in config['companies']
                 if c.get('segment') in ('Large Cap','OMXS30','Mid Cap', 'Small Cap', 'First North')
                 and c.get('segment_verified') is True]
-    matches, failures, diagnostics = ([],[],[]) if scope=='ted' else scan_detailed(
+    matches, failures, diagnostics = scan_detailed(
         {'companies': eligible, 'shared_feeds': config.get('shared_feeds', [])}, now=now, fetch=fetch, max_age_hours=max_age_hours)
     companies = {c['name']: c for c in eligible}
     candidates = {}

@@ -97,7 +97,7 @@ def render(row,history,now):
         for u,vs in m['path']:
             st.write(u.strftime('%H:%M')+' · '+formatted(m,vs[1]))
         st.caption('Stängningsspann '+pct(m['close'][0])+' till '+pct(m['close'][2])+' · typisk nedgång till lägsta '+pct(m['down']))
-        st.caption('Stängning uppskattas från sista registrerade minutavslut. Linjer mellan mätpunkterna är illustrativa. En kort topp kan vara svår att handla på.')
+        st.caption('Testmodell. Har hittills inte slagit oförändrad kurs i det första historiska testet. Stängning uppskattas från sista registrerade minutavslut. Linjer mellan mätpunkterna är illustrativa. En kort topp kan vara svår att handla på.')
 
 def audit():
     import streamlit as st
@@ -108,7 +108,7 @@ def audit():
     for minute in (30,60,120):
         r=replay(cases,minute)
         row={'Minuter efter start':minute,'Prognoser / möjliga':str(r['n'])+' / '+str(r['eligible'])}
-        if r['n']:row.update(dict(zip(('Stängning','Oförändrat','Topp'),[round(x,2) for x in r['errors']])))
+        if r['n']:row.update(dict(zip(('Stängning','Oförändrat','Topp'),[f"{x:.2f}".replace(".",",") for x in r['errors']])))
         rows.append(row)
     st.table(rows)
     st.caption('Positiva nyheter med minutdata inom ±5 minuter. Tid från publicering eller öppning. Bara äldre avslutade fall används. Samma nyhet kan förekomma vid flera tider. Urvalet avser historiska nyheter, även sådana utan Telegram. Resultaten mäter prognosfel före kostnader, inte handelsresultat.')

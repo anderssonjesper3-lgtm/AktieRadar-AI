@@ -435,6 +435,12 @@ def main():
         from alert_minutes import collect
         collect(followup,datetime.now(timezone.utc))
     save_state(followup)
+    if args.send:
+        try:
+            from archive_v67 import collect as archive_signals
+            archive_signals(followup,datetime.now(timezone.utc))
+        except Exception as exc:
+            print('Signal archive unavailable',type(exc).__name__,flush=True)
     record(dict(event='scan_finished', scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
                 assessed_v64=sum(bool(i.get('radar64')) for i in result['items']),

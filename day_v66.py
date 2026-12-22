@@ -148,7 +148,7 @@ def initial(item,now,data):
     t['size66']=ratio(item)
     m=predict(t,cases,t['anchor'])
     if not m:return None
-    return {k:v for k,v in m.items() if k!='path'}
+    return dict(m, path=[[u.isoformat(), values] for u, values in m['path']], start=t['anchor'].isoformat())
 
 def attach(item,now):
     """No network. A forecast failure must never block the original notification."""

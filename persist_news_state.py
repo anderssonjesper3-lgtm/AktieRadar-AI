@@ -94,6 +94,21 @@ def merge_file(name,base,local,remote):
         return merge_followup(base,local,remote)
     if name == FILES[1]:
         return sorted(set(local) | set(remote))
+    if name.startswith('signal_cards_'):
+        merged=dict(remote)
+        for key,card in local.items():
+            prior=remote.get(key)
+            if not prior:
+                merged[key]=card
+                continue
+            best=max((prior,card),key=lambda c:(bool(c.get('complete')),len(c.get('series',[])),c.get('tries',0)))
+            result=dict(prior,**best)
+            for field in ('mid','first','ref'):
+                if prior.get(field) or card.get(field):
+                    result[field]=prior.get(field) or card.get(field)
+            result['alerts']=max((prior['alerts'],card['alerts']),key=len)
+            merged[key]=result
+        return merged
     return merge_latency(local,remote)
 
 def git(*args, check=True):
@@ -105,7 +120,7 @@ def read_commit(ref,name):
         # Distinguish an absent file from other git errors.
         exists=git('ls-tree',ref,'--',name)
         if not exists.stdout.strip():
-            return {} if name==FILES[0] else []
+            return {} if name==FILES[0] or name.startswith('signal_cards_') else []
         raise RuntimeError(proc.stderr)
     return json.loads(proc.stdout)
 
@@ -115,7 +130,9 @@ def main():
     backup.mkdir(parents=True,exist_ok=True)
     local={}
     base={}
-    for name in FILES:
+    books=[p.name for p in Path('.').glob('signal_cards_????-??.json')
+           if git('status','--porcelain','--',p.name).stdout.strip()]
+    for name in (*FILES,*books):
         path=Path(name)
         if path.exists():
             (backup/name).write_bytes(path.read_bytes())

@@ -13,17 +13,17 @@ st.set_page_config(page_title='AktieRadar AI', page_icon='📈', layout='wide')
 def load_signal_ui(release):
     from importlib import import_module, reload
     import sys
-    for name in ('day_v65','day_ui_v65','manual_v62','zone_ui_v63','signal_panel_v51'):
+    for name in ('day_v65','day_v66','day_ui_v65','manual_v62','zone_ui_v63','signal_panel_v51'):
         if name in sys.modules:
             reload(sys.modules[name])
         else:
             import_module(name)
     return True
 
-load_signal_ui('6.5.2')
+load_signal_ui('6.6')
 from signal_panel_v51 import render_panel, STYLE
 st.markdown(STYLE,unsafe_allow_html=True)
-st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">AktieRadar 6.5.2 · Telegram</div></div></div>""",unsafe_allow_html=True)
+st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">AktieRadar 6.6 · Telegram</div></div></div>""",unsafe_allow_html=True)
 
 # The production monitor is the single source of analysis. Streamlit never
 # runs a competing assessment when displaying confirmed notifications.
@@ -51,8 +51,8 @@ def production_snapshot():
         raise ValueError('Invalid snapshot schema')
     return state,events
 
-mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Prognostest 6.5','Utvärdering 6.4','Simulerade affärer','Filtertest 6.2','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
-if mode=='Prognostest 6.5':
+mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Prognostest 6.6','Utvärdering 6.4','Simulerade affärer','Filtertest 6.2','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'])
+if mode=='Prognostest 6.6':
     from day_ui_v65 import audit
     audit()
     st.stop()

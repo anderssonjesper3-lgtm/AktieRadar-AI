@@ -15,7 +15,10 @@ def collect(journal,config,now,fetch,history=None,limit=35):
         pub=stamp(r.get('published')); first=r.get('first') or {}
         company=r.get('company');c=companies.get(company) or {}
         if not pub or not timedelta(0)<=now-pub<=timedelta(days=7) or first.get('direction') not in ('Positiv','Negativ') or not isinstance(first.get('news_score'),(int,float)) or first['news_score']<50:continue
-        if not c or (company,pub) in existing:continue
+        previous=existing.get((company,pub))
+        size=(first.get('features_v50') or {}).get('amount_revenue')
+        if previous and size is not None:previous['size66']=size
+        if not c or (previous and previous.get('minutes66')):continue
         a=anchor(pub)
         if a.date()>=now.astimezone(TZ).date() and now.astimezone(TZ).hour<18:continue
         ticker=r.get('ticker') or str(c.get('ticker','')).replace(' ','-')+'.ST'
@@ -28,7 +31,13 @@ def collect(journal,config,now,fetch,history=None,limit=35):
         event=dict(company=company,ticker=ticker,segment=c.get('segment'),published=pub.isoformat(),
                    direction=first['direction'],score=first['news_score'],kind=first.get('news_type'),source='journal_completed_session')
         case=build_case(event,cache[key],now)
-        if case:existing[(company,pub)]=case;added+=1
+        if case and not previous:
+            existing[(company,pub)]=dict(case,size66=size)
+            added+=1
+        elif (case and previous and previous.get('direction')==case['direction']
+              and previous.get('ticker')==case['ticker']
+              and abs(previous['total']['close']-case['total']['close'])<.01):
+            previous['minutes66']=case['minutes66']
     # Retain rolling two-year study; outcome history grows without affecting app scanning.
     cases=[c for c in existing.values() if stamp(c.get('published')) and now-stamp(c['published'])<=timedelta(days=730)]
     cases.sort(key=lambda c:(c['published'],c['company']))

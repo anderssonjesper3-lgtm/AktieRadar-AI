@@ -100,7 +100,11 @@ def build_case(event,bars,now,interval=1):
         rest.pop('peak')
         rest['elapsed']=minute;rest['reaction']=100*sign*(price/baseline-1)
         (checkpoints if minute in SLOTS else extra).append(rest)
-    return dict(company=event.get('company'),segment=event.get('segment'),ticker=event.get('ticker'),
+    # Traded minute closes from the same reference. No forward filling over gaps.
+    from math import ceil
+    minutes66=[[ceil((b['t']-a).total_seconds()/60+interval),round(100*sign*(b['close']/baseline-1),5)]
+               for b in post if interval==1 and b['t']+timedelta(minutes=interval)<=dayend]
+    return dict(minutes66=minutes66,size66=event.get('size66'),company=event.get('company'),segment=event.get('segment'),ticker=event.get('ticker'),
         score=event['score'],direction=direction,kind=event.get('kind'),published=pub.isoformat(),
         anchor=a.isoformat(),available_at=available.isoformat(),phase='pre' if pre else 'intraday',
         total=total,checkpoints=checkpoints,day65=extra,interval=interval,source=event.get('source','reconstructed'))

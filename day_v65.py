@@ -103,7 +103,7 @@ def estimate(t,cases,at,reaction,allow_broad=False):
     return dict(n=len(pool),broad=broad,scope=scope,close=close,peak=stats('favorable')[1],down=-stats('adverse')[1],
                 path=curve+[(end(at),close)],up=sum(w for c,y,w in pool if y['close']>0)/sum(w for c,y,w in pool))
 
-def forecast(item,now,at,price,base,manual=False,data=None,allow_broad=False):
+def forecast(item,now,at,price,base,manual=False,data=None,allow_broad=False,series66=None):
     now,at=stamp(now),stamp(at)
     def missing(reason):return dict(reason=reason)
     if not now or not regular(now) or not time(9)<=now.time()<time(17,30):
@@ -119,7 +119,13 @@ def forecast(item,now,at,price,base,manual=False,data=None,allow_broad=False):
     if at<t['anchor']+(1 if allow_broad else 10)*MIN:return missing('Inväntar kurs efter nyheten')
     if now>end(now)-15*MIN:return missing('Mindre än 15 min kvar')
     change=100*(price/base-1)
-    model=estimate(t,cases,at,change,allow_broad)
+    if series66 is None:
+        model=estimate(t,cases,at,change,allow_broad)
+    else:
+        from day_v66 import predict,ratio
+        t['size66']=ratio(item)
+        path=[((u-t['anchor'])/MIN,100*(v/base-1)) for u,v in series66 if t['anchor']<u<=at and num(v) and v>0]
+        model=predict(t,cases,at,change,path)
     if not model:return missing('För få jämförbara fall')
     return dict(model,at=at,price=price,base=base,manual=manual,change=change)
 
@@ -132,9 +138,9 @@ def telegram(item,obs,now):
     if obs.get('status')!='OK' or obs.get('baseline_type')!='publication':return []
     checked=stamp(obs.get('checked_at')); at=stamp(obs.get('bar_end'))
     if not at or not checked or not at<=checked<=now:return []
-    m=forecast(item,now,at,obs.get('close'),obs.get('baseline_close'))
+    m=forecast(item,now,at,obs.get('close'),obs.get('baseline_close'),allow_broad=True,series66=[])
     if m.get('reason'):return []
-    return ['6.5 test · från kl. '+at.strftime('%H:%M')+' · '+str(m['n'])+' fall',
+    return [('6.6 grov uppskattning' if m['broad'] else '6.6 test')+' · från kl. '+at.strftime('%H:%M')+' · '+str(m['n'])+' fall',
             'Stängning '+formatted(m,m['close'][1]),'Återstående topp '+formatted(m,m['peak'])]
 
 def replay(cases,minute,allow_broad=True):

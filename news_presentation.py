@@ -59,7 +59,7 @@ def decision_view(item):
     from forecast_v50 import feature_snapshot
     facts=[short(f,320) for f in (item.get('decision_facts') or [item.get('summary_sv') or item.get('title')]) if f]
     excerpts=[short(e,420) for e in item.get('decision_evidence',[]) if e]
-    return dict(radar64=item.get("radar64"),zone63=item.get("zone63"),radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
+    return dict(day66=item.get("day66"),radar64=item.get("radar64"),zone63=item.get("zone63"),radar62=item.get('radar62'),features_v50=feature_snapshot(item),company=item.get('company','Okänt bolag'),title=short(item.get('title'),300),
         side=direction_label(item),score=item.get('news_score'),kind=item.get('news_type') or 'Nyhet',
         signal=item.get('analysis_signal','AVVAKTA'),confidence=item.get('confidence','Ej bedömd'),
         financial_rows=financial_rows(item),facts=facts,excerpts=excerpts,
@@ -249,6 +249,11 @@ def format_alert(item,observation=None,*,pre_alert=False,followup=False):
             lines=[company+' · '+badge,
                    f"Poäng {r['score']}/100 · Explosivitet {r['burst']} · Entré {points(r.get('entry'))}",
                    'Potential kvar från aktuell kurs · Okänd',f'{detail.split(" · Risk ")[0]} · Bolagsrisk {level}']
+        initial=item.get('day66')
+        if initial and not held and side=='BULL' and not reaction['risk_reference'] and initial['n']>=3:
+            lines=[s for s in lines if not s.startswith('Kvar från') and not s.startswith('Potential kvar')]
+            lines.insert(2,'6.6 test från före nyheten · '+str(initial['n'])+' fall'+(' · grov' if initial['broad'] else ''))
+            lines.insert(3,'Stängning '+pct(initial['close'][1])+' · Dagstopp '+pct(initial['peak']))
         if held:lines.append('⚠️ Prognos spärrad')
         elif side=='BULL':
             if z.get('high'):

@@ -53,8 +53,18 @@ def calculate(row,now,history,fetch):
         at,q,_=history[-1]
         value=q['ask']
         ref=q.get('manual_ref') or ref
-    history_data()
-    m=forecast(item,now,at,value,ref,manual,allow_broad=True)
+    from day_v66 import initial
+    data=history_data()
+    # Use the news features frozen at publication whenever the alert has them.
+    item=dict(item,news_score=v.get('score') if num(v.get('score')) else item.get('news_score'),
+              news_type=v.get('kind') or item.get('news_type'))
+    if num((v.get('features_v50') or {}).get('amount_revenue')):
+        item['decision_metrics']={'annual_revenue_pct':v['features_v50']['amount_revenue']}
+    m=forecast(item,now,at,value,ref,manual,allow_broad=True,series66=path)
+    m['initial']=v.get('day66') or initial(item,now,data)
+    m['replayed']=not bool(v.get('day66'))
+    m['start']=start
+    m['reference']=ref
     m['actual']=[(t,p) for t,p in path if at and t<=at]
     if value and at:m.update(at=at,price=value,manual=manual)
     return m
@@ -92,17 +102,53 @@ def svg(m):
 def summary_html(m):
     from html import escape
     source='Manuell säljkurs' if m.get('manual') else 'Fördröjd kurs'
-    top='<section class="day65"><div class="day65-title">Dagsprognos · test</div>'
+    top='<section class="day65"><div class="day65-title">Dagsprognos 6.6 · test</div>'
     if m.get('reason'):
+        info=m.get('initial')
+        if info and info['n']>=3:
+            top+='<div class="day65-from">Från före nyheten · '+str(info['n'])+' fall</div>'
+            top+='<b>Stängning '+pct(info['close'][1])+' · Dagstopp '+pct(info['peak'])+'</b>'
         return top+'<div class="day65-note">'+escape(m['reason'])+'</div></section>'
     def tile(label,change):
         amount,move=formatted(m,change).split(' · ')
         return ('<div><div class="day65-label">'+label+'</div><strong>'+move+'</strong><b>'+amount+'</b></div>')
-    text='Grov uppskattning' if m['broad'] else 'Närmare jämförelse'
+    text='Grov uppskattning' if m['broad'] else 'Viktad historik'
     if m['n']==1:text='Enstaka jämförelse'
     top+='<div class="day65-from">'+source+' '+m['at'].strftime('%H:%M')+' · '+price(round(m['price'],4))+'</div>'
     top+='<div class="day65-grid">'+tile('Stängning',m['close'][1])+tile('Möjlig topp',m['peak'])+'</div>'
+    if m.get('dip',{}).get('n',0)>=3:
+        dip=m['dip']
+        top+='<div class="day65-from">Rekyl ≥2 % i '+str(dip['n'])+' av '+str(dip['sample'])+' förlopp · '+str(dip['recovered'])+' återtog toppen</div>'
     return top+'<div class="day65-note">'+text+' · '+str(m['n'])+' fall</div></section>'
+
+def profile(st,m):
+    info=m.get('initial')
+    if not info:return
+    with st.expander('Första topp, rekyl och återhämtning'):
+        st.markdown('**Från före nyheten** · '+str(info['n'])+' fall')
+        if m['replayed']:st.caption('Beräknad i efterhand med tidigare avslutade handelsdagar.')
+        st.write('Dagstopp '+pct(info['peak'])+' · Stängning '+pct(info['close'][1]))
+        st.caption('Samma bolag '+str(info['own'])+' · jämförbar orderstorlek '+str(info['size_n']))
+        for label,model,origin,base in [('Från nyheten eller öppningen',info,m['start'],m['reference']),
+                                        ('Från kursens tidpunkt',m,m.get('at'),m.get('price'))]:
+            d=model.get('dip') or {}
+            if not d.get('sample'):continue
+            st.markdown('**'+label+'**')
+            st.write(f"Rekyl ≥2 % i {d['n']} av {d['sample']} förlopp")
+            if d['n']<3:
+                st.caption('För få rekyler för typiska tider och nivåer.')
+                continue
+            def level(key):
+                when=origin+d[key+'_min']*MIN
+                value=formatted({'price':base},d[key]) if num(base) and base>0 else pct(d[key])
+                return when.strftime('%H:%M')+' · '+value
+            st.write('Tidig topp '+level('high'))
+            st.write('Rekylbotten '+level('low'))
+            st.write('Typisk rekyl '+pct(d['draw'])+f" · {d['recovered']} av {d['n']} återtog toppen")
+            st.caption(f"Minutserier i {d['dense']} av {d['sample']} fall. Övriga har glesare mätpunkter.")
+        st.caption('Historiska medianer för förlopp med rekyl. Topp under minut 1–30, därefter lägsta observerade kurs under minut 31–120. Återhämtning kräver en senare observation minst på den tidiga toppen. Tider och nivåer är separata medianer.')
+        if not (m.get('dip') or {}).get('sample'):
+            st.caption('Ingen separat rekylstudie från aktuell kurs. Historiken ovan gäller från nyheten.')
 
 def render(row,history,now):
     import streamlit as st
@@ -114,11 +160,13 @@ def render(row,history,now):
         row['day65']=m
     else:
         st.markdown(summary_html(m),unsafe_allow_html=True)
+    profile(st,m)
     if m.get('reason'):return
     if m['n']<3:
         st.caption('Mycket få fall. Kurvan och spridningen utelämnas.')
         return
     with st.expander('Prognoskurva och osäkerhet'):
+        st.caption(f"{m['near']} av {m['n']} liknar bolaget, segmentet eller nyhetstypen. Kursförlopp jämförda i {m['shape_n']} fall.")
         if m['broad']:
             st.caption('Bred historik med andra kursreaktioner och nyhetstyper. Stor osäkerhet.')
         st.caption(m['scope']+' · före kostnader')
@@ -127,19 +175,29 @@ def render(row,history,now):
         for u,vs in m['path']:
             st.write(u.strftime('%H:%M')+' · '+formatted(m,vs[1]))
         st.caption('Stängningsspann '+pct(m['close'][0])+' till '+pct(m['close'][2])+' · typisk nedgång till lägsta '+pct(m['down']))
-        st.caption('Testmodell. Har hittills inte slagit oförändrad kurs i det första historiska testet. Stängning uppskattas från sista registrerade minutavslut. Linjer mellan mätpunkterna är illustrativa. En kort topp kan vara svår att handla på.')
+        st.caption('Testmodell. Jämför prognosfelen med oförändrad kurs i Prognostest 6.6. Stängning uppskattas från sista registrerade minutavslut. Linjer mellan mätpunkterna är illustrativa. En kort topp kan vara svår att handla på.')
 
 def audit():
     import streamlit as st
-    st.header('6.5 · Historiskt test')
+    from day_v66 import compare
+    st.header('6.6 · Historiskt test')
     cases,_=history_data()
-    st.write('Prognosfel i procentenheter. Lägre är bättre. Jämförelsen antar oförändrad kurs till stängning.')
+    st.write('Genomsnittligt absolut fel i procentenheter. Lägre är bättre. Samma nyheter jämförs på varje rad.')
     rows=[]
-    for minute in (30,60,120):
-        r=replay(cases,minute)
-        row={'Minuter efter start':minute,'Prognoser / möjliga':str(r['n'])+' / '+str(r['eligible'])}
-        row['Breda']=r['broad']
-        if r['n']:row.update(dict(zip(('Stängning','Oförändrat','Topp'),[f"{x:.2f}".replace(".",",") for x in r['errors']])))
-        rows.append(row)
-    st.table(rows)
-    st.caption('Positiva nyheter med minutdata inom ±5 minuter. Tid från publicering eller öppning. Bara äldre avslutade fall används. Samma nyhet kan förekomma vid flera tider. Urvalet avser historiska nyheter, även sådana utan Telegram. Resultaten mäter prognosfel före kostnader, inte handelsresultat.')
+    for minute in (0,30,60,120):
+        r=compare(cases,minute)
+        rows.append((str(minute)+' min' if minute else 'Nyhet',r))
+    def table(labels,indices):
+        data=[]
+        for name,r in rows:
+            row={'Start':name,'Par':r['n']}
+            if r['n']:
+                row.update({label:f"{r['errors'][i]:.2f}".replace('.',',') for label,i in zip(labels,indices)})
+            data.append(row)
+        st.table(data)
+    st.subheader('Stängning')
+    table(('6.5','6.6','Oförändrat'),(0,1,2))
+    st.subheader('Högsta kurs')
+    table(('6.5','6.6'),(3,4))
+    st.caption('6.6 gav prognos i '+', '.join(f"{r['coverage']}/{r['eligible']} ({name})" for name,r in rows)+'.')
+    st.caption('Nyhet = tidigare historisk modell vid publicering. Övriga rader jämför med 6.5.2 från observerad kurs inom ±5 minuter. Bara tidigare avslutade fall används. Samma nyhet kan förekomma vid flera tider. Urvalet inkluderar positiva nyheter utan Telegram. Testet visar prognosfel, inte handelsresultat.')

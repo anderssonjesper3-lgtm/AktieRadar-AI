@@ -278,3 +278,66 @@ class DayTests(unittest.TestCase):
         from day_v65 import replay
         self.assertEqual(replay(day_cases(),30)['n'],6)
         self.assertEqual(replay(day_cases(),30)['broad'],4)
+
+    def test_66_always_broad_and_unique(self):
+        from day_v66 import peers,target
+        t=target(order(),now,{})
+        cs=day_cases()
+        cs[0]['company']=t['company']
+        cs.append(dict(cs[1],company='Other',segment='Small Cap',kind='Rapport'))
+        pool,info=peers(t,cs+cs,now+30*MIN,1)
+        self.assertEqual((info['n'],info['near'],info['own']),(8,7,1))
+        self.assertAlmostEqual(sum(w for c,y,w in pool),1)
+        self.assertLessEqual(max(w for c,y,w in pool),.200001)
+        self.assertGreater(min(w for c,y,w in pool),0)
+        self.assertFalse(peers(t,[dict(c,available_at=now.isoformat()) for c in cs],now+30*MIN,1)[0])
+
+    def test_66_path_cutoff(self):
+        from day_v66 import peers,target
+        t=dict(target(order(),now,{}),size66=12)
+        cs=[dict(c,minutes66=[[5,1],[15,2],[60,8]],size66=12) for c in day_cases()]
+        def weights():
+            pool,m=peers(t,cs,now+30*MIN,1,[(5,1),(15,2),(60,7)])
+            self.assertEqual((m['size_n'],m['shape_n']),(7,7))
+            return {c['company']:w for c,y,w in pool}
+        first=weights()
+        cs[1]['minutes66'][-1][1]=999
+        self.assertEqual(first,weights())
+        cs[1]['minutes66'][0][1]=15
+        self.assertLess(weights()['Peer1'],first['Peer1'])
+
+    def test_66_pullback_sequence(self):
+        from day_v66 import episode,pullbacks
+        path=[[1,1],[3,4],[12,10],[45,3],[120,6],[150,10]]
+        self.assertIsNone(episode(path[:4]))
+        e=episode(path)
+        self.assertEqual((e['peak'][0],e['low'][0],e['reclaim']),(12,45,150))
+        self.assertAlmostEqual(e['draw'],100*(103/110-1))
+        cs=day_cases()
+        pool=[(dict(c,minutes66=path if j<2 else path[:-1]),{'close':5},1) for j,c in enumerate(cs)]
+        d=pullbacks(pool)
+        self.assertEqual((d['n'],d['sample'],d['recovered']),(7,7,2))
+
+    def test_66_freeze_and_guard(self):
+        from day_v66 import initial
+        cs=[dict(c,total=dict(close=1,adverse=2,favorable=3)) for c in day_cases()]
+        item=order(zone63={'ref':100,'reason':'Ingen marginal'})
+        item['day66']=initial(item,now,(cs,{}))
+        self.assertEqual(decision_view(item)['day66']['n'],7)
+        self.assertIn('Stängning +1,0 %',format_alert(item,pre_alert=True))
+        self.assertIsNone(initial(dict(item,risk_v49={'level':'Hög'}),now,(cs,{})))
+
+    def test_66_minute_capture(self):
+        from reaction_collect_v57 import collect
+        first=dict(news_score=80,direction='Positiv',news_type='Order',features_v50={'amount_revenue':8})
+        record=dict(company='A',publication_precision='exact',published=now.isoformat(),first=first)
+        config=dict(companies=[dict(name='A',ticker='A',segment_verified=True,segment='Mid Cap')])
+        def source(*args):return [bar(-1),bar(0,101),bar(4,110),bar(15,107),bar(448,103)]
+        def run(history=None):
+            return collect({'records':{'a':record}},config,now+500*MIN,source,history)
+        h=run()
+        c=h['cases'][0]
+        self.assertEqual(c['size66'],8)
+        self.assertEqual(c['minutes66'],[[1,1],[5,10],[16,7],[449,3]])
+        c.pop('minutes66')
+        self.assertEqual(len(run(h)['cases'][0]['minutes66']),4)

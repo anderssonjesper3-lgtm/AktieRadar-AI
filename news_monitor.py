@@ -350,6 +350,9 @@ def main():
             from zone_v63 import attach as attach_zone
             attach_zone(item)
             if bull and not candidate(item,entry,datetime.now(timezone.utc),seen,news_event_key(item)):continue
+            if bull:
+                from day_v66 import attach
+                attach(item,datetime.now(timezone.utc))
             message = format_alert(item, pre_alert=True)
             try:
                 telegram_send(message)

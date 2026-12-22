@@ -31,13 +31,44 @@ def distribution(pairs):
     values=[(v,w) for c,v,w in pairs]
     return tuple(quantile(values,p) for p in (.25,.5,.75))
 
-def estimate(t,cases,at,reaction):
+def broader(t,cases,at,reaction):
+    """App-only reference. One time-matched observation per issuer/session.
+    Select by information observable at that time, never by subsequent returns.
+    """
+    from reaction_v57 import weight
+    elapsed=(at-t['anchor'])/MIN
+    remaining=(end(at)-at)/MIN
+    peers={}
+    for c in sorted(cases,key=lambda c:str(c.get('published',''))):
+        a,p,known=map(stamp,(c.get('anchor'),c.get('published'),c.get('available_at')))
+        if (not regular(a) or not p or not known or not p<=a<known<t['pub']
+                or known<end(a) or c.get('direction')!='Positiv' or c.get('phase')!=t['phase']
+                or not c.get('company') or not num(c.get('score'))):continue
+        key=(c['company'],a.date())
+        if key in peers:continue
+        choices=[]
+        for x in points(c):
+            if not all(num(x.get(k)) for k in ('elapsed','reaction','favorable','close','adverse')):continue
+            left=(end(a)-a)/MIN-x['elapsed']
+            if (left<10 or x['elapsed']<=0 or x['reaction']<=-100 or x['close']<=-100
+                    or x['adverse']<0 or x['favorable']<max(0,x['close'])):continue
+            # Keep opening and late-day horizons separate, with softer cutoffs.
+            if abs(left-remaining)>max(45,remaining*.8) or abs(x['elapsed']-elapsed)>max(10,elapsed*.5):continue
+            distance=abs(x['elapsed']-elapsed)/max(10,elapsed*.3)+abs(left-remaining)/max(30,remaining*.4)
+            choices.append((distance,x))
+        if not choices:continue
+        distance,x=min(choices,key=lambda v:v[0])
+        w=weight(t,c)**.5/((1+distance)*(1+abs(x['reaction']-reaction)/4))
+        if w>0:peers[key]=(dict(c,original=c),x,w)
+    return list(peers.values())
+
+def estimate(t,cases,at,reaction,allow_broad=False):
     """Match time since release, trading time left, and observed price change.
     choose also filters future labels and duplicates, weights score, sector list and news family.
     """
     elapsed=(at-t['anchor'])/MIN
     remaining=(end(at)-at)/MIN
-    if elapsed<10 or remaining<15 or not regular(at):return None
+    if elapsed<(1 if allow_broad else 10) or remaining<15 or not regular(at):return None
     usable=[]
     for c in cases:
         a=stamp(c.get('anchor'))
@@ -51,6 +82,10 @@ def estimate(t,cases,at,reaction):
             samples.append(x)
         if samples:usable.append(dict(c,checkpoints=samples,original=c))
     pool,scope=choose(t,usable,dict(elapsed=elapsed,reaction=reaction))
+    broad=not pool and allow_broad
+    if broad:
+        pool=broader(t,cases,at,reaction)
+        scope='Bred historik'
     if not pool:return None
     def stats(key):return distribution([(c,y[key],w) for c,y,w in pool])
     curve=[]
@@ -65,10 +100,10 @@ def estimate(t,cases,at,reaction):
             vals.append((c,100*((100+x['reaction'])/(100+y['reaction'])-1),w))
         if sufficient(vals):curve.append((at+horizon*MIN,distribution(vals)))
     close=stats('close')
-    return dict(n=len(pool),scope=scope,close=close,peak=stats('favorable')[1],down=-stats('adverse')[1],
+    return dict(n=len(pool),broad=broad,scope=scope,close=close,peak=stats('favorable')[1],down=-stats('adverse')[1],
                 path=curve+[(end(at),close)],up=sum(w for c,y,w in pool if y['close']>0)/sum(w for c,y,w in pool))
 
-def forecast(item,now,at,price,base,manual=False,data=None):
+def forecast(item,now,at,price,base,manual=False,data=None,allow_broad=False):
     now,at=stamp(now),stamp(at)
     def missing(reason):return dict(reason=reason)
     if not now or not regular(now) or not time(9)<=now.time()<time(17,30):
@@ -81,10 +116,10 @@ def forecast(item,now,at,price,base,manual=False,data=None):
     if not at or at.date()!=now.date() or not 0<=(now-at)/MIN<(3 if manual else 30) or not num(price) or price<=0:
         return missing('Ange aktuell kurs')
     if not num(base) or base<=0:return missing('Referens före nyheten saknas')
-    if at<t['anchor']+10*MIN:return missing('Inväntar kurs minst 10 min efter nyheten')
+    if at<t['anchor']+(1 if allow_broad else 10)*MIN:return missing('Inväntar kurs efter nyheten')
     if now>end(now)-15*MIN:return missing('Mindre än 15 min kvar')
     change=100*(price/base-1)
-    model=estimate(t,cases,at,change)
+    model=estimate(t,cases,at,change,allow_broad)
     if not model:return missing('För få jämförbara fall')
     return dict(model,at=at,price=price,base=base,manual=manual,change=change)
 
@@ -102,9 +137,9 @@ def telegram(item,obs,now):
     return ['6.5 test · från kl. '+at.strftime('%H:%M')+' · '+str(m['n'])+' fall',
             'Stängning '+formatted(m,m['close'][1]),'Återstående topp '+formatted(m,m['peak'])]
 
-def replay(cases,minute):
+def replay(cases,minute,allow_broad=True):
     """One historical observation per issuer and day. Only previously available labels."""
-    rows=[]; seen=set(); eligible=0
+    rows=[]; seen=set(); eligible=0; broad=0
     for c in sorted(cases,key=lambda c:c.get('published','')):
         a=stamp(c.get('anchor')); p=stamp(c.get('published'))
         if not regular(a) or not p or c.get('direction')!='Positiv' or not num(c.get('score')):continue
@@ -117,6 +152,7 @@ def replay(cases,minute):
         at=a+x['elapsed']*MIN
         if at>end(at)-15*MIN:continue
         seen.add(key);eligible+=1
-        m=estimate(dict(c,anchor=a,pub=p),cases,at,x['reaction'])
+        m=estimate(dict(c,anchor=a,pub=p),cases,at,x['reaction'],allow_broad)
+        if m and m['broad']:broad+=1
         if m:rows.append((abs(x['close']-m['close'][1]),abs(x['close']),abs(x['favorable']-m['peak'])))
-    return dict(eligible=eligible,n=len(rows),errors=[mean(v) for v in zip(*rows)])
+    return dict(eligible=eligible,broad=broad,n=len(rows),errors=[mean(v) for v in zip(*rows)])

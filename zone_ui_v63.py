@@ -121,10 +121,17 @@ def brief(row,now):
     metric='Historisk mediantopp' if side=='BULL' and not z.get('high') and move!='–' else 'Potential vid notis'
     if radar:
         metric,move='Entré vid notis',(str(radar['entry'])+'/100' if number(radar.get('entry')) else '–')
-    heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile(metric,move,WHITE)+'</div>'
-    if radar:
+    if radar and row.get('day65'):
+        from day_ui_v65 import summary_html
+        heading+=summary_html(row['day65'])
+        heading+=line('Poäng',points+' · Entré '+move)
         heading+=line('Explosivitet',str(radar['burst'])+' / 100')
-    for name,value in entry_lines(row,now):heading+=line(name,value)
+    else:
+        heading+='<div class="radar-grid">'+tile('Poäng',points,WHITE)+tile(metric,move,WHITE)+'</div>'
+        if radar:heading+=line('Explosivitet',str(radar['burst'])+' / 100')
+    for name,value in entry_lines(row,now):
+        if row.get('day65') and name in ('Mitt i spannet','Modellmål'):continue
+        heading+=line(name,value)
     if held:heading+=line('⚠ Risk','Prognos spärrad')
     if z.get('high'):
         heading+=f'<div class="radar-small">{esc(z["scope"])} · {z["n"]} fall</div>'

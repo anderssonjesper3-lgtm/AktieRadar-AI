@@ -68,6 +68,15 @@ STYLE="""<style>
 .stApp [data-testid="stCaptionContainer"] p{color:#D8E6F4!important;font-size:15px;line-height:1.5}
 .stApp .radar-card .radar-label,.stApp .radar-card .radar-section-title,.stApp .radar-card .radar-small,.stApp .radar-card .radar-line span,.stApp .radar-head,.stApp .radar-sub{color:#D8E6F4;font-size:14px}
 .stApp .radar-line,.stApp .radar-title,.stApp .radar-assessment{font-size:16px;flex-wrap:wrap;row-gap:3px}
+.day65{background:#0A182A;border:1px solid #477085;border-radius:14px;padding:15px;margin:12px 0 15px;color:#F5FAFF;line-height:1.35;font-variant-numeric:tabular-nums}
+.day65-title{font-size:20px;font-weight:750;color:#96F1E4}
+.day65-from{font-size:16px;margin:4px 0 12px;color:#E0ECF9}
+.day65-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px}
+.day65-grid>div{background:#192F48;padding:10px;border-radius:10px;overflow-wrap:anywhere}
+.day65-label{font-size:16px;color:#D2E4F6}
+.day65-grid strong{display:block;color:#fff;font-size:clamp(23px,6.6vw,32px);font-weight:780;letter-spacing:-.6px}
+.day65-grid b{color:#C1E8FF;font-size:19px}
+.day65-note{font-size:16px;font-weight:650;color:#FFDA8A;margin-top:10px}
 .manual-result{background:#142A41;border:1px solid #7192B3;border-left:5px solid #5EEAD4;border-radius:14px;color:#F8FAFC;padding:16px;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
 .manual-result .manual-title{font-size:18px;font-weight:750;color:#92F6E5}
 .manual-result .manual-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(114px,1fr));gap:10px;margin:12px 0}
@@ -208,8 +217,11 @@ def render_panel(state,events,source,now=None):
         from entry_view_v61 import quotes
         item=row['item']
         if not blocked(item):refresh_reference(row,now,quotes)
-        st.markdown(card_html(row,now) if blocked(item) else brief(row,now),unsafe_allow_html=True)
+        # Reserve the top of the card before handling the form in this same rerun.
+        card=st.empty()
+        row['inline65']=True
         render_manual(row,now)
+        card.markdown(card_html(row,now) if blocked(item) else brief(row,now),unsafe_allow_html=True)
         if blocked(item):continue
         v=panel_view(row,now)
         with st.expander('Analysdetaljer · '+v['company']):

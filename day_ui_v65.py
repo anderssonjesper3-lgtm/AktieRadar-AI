@@ -1,6 +1,19 @@
 """Private quote overrides and historical estimates. No sending or shared writes."""
 from datetime import time
 from day_v65 import MIN,forecast,formatted,regular,replay,inputs
+from reaction_v57 import HISTORY
+from functools import lru_cache
+
+@lru_cache(maxsize=1)
+def _load(revision):
+    inputs.cache_clear()
+    return inputs()
+
+def history_data():
+    try:revision=HISTORY.stat().st_mtime_ns
+    except OSError:revision=None
+    return _load(revision)
+
 from reaction_v57 import stamp,num,anchor
 from news_presentation import pct,price
 from zone_v63 import ref_before,symbol,excluded
@@ -40,7 +53,8 @@ def calculate(row,now,history,fetch):
         at,q,_=history[-1]
         value=q['ask']
         ref=q.get('manual_ref') or ref
-    m=forecast(item,now,at,value,ref,manual)
+    history_data()
+    m=forecast(item,now,at,value,ref,manual,allow_broad=True)
     m['actual']=[(t,p) for t,p in path if at and t<=at]
     if value and at:m.update(at=at,price=value,manual=manual)
     return m
@@ -75,23 +89,39 @@ def svg(m):
     out+=label(max(50,min(420,x(t))),202,t.strftime('%H:%M'),'middle')+label(506,202,'17:30','end')
     return out+'</svg>'
 
+def summary_html(m):
+    from html import escape
+    source='Manuell säljkurs' if m.get('manual') else 'Fördröjd kurs'
+    top='<section class="day65"><div class="day65-title">Dagsprognos · test</div>'
+    if m.get('reason'):
+        return top+'<div class="day65-note">'+escape(m['reason'])+'</div></section>'
+    def tile(label,change):
+        amount,move=formatted(m,change).split(' · ')
+        return ('<div><div class="day65-label">'+label+'</div><strong>'+move+'</strong><b>'+amount+'</b></div>')
+    text='Grov uppskattning' if m['broad'] else 'Närmare jämförelse'
+    if m['n']==1:text='Enstaka jämförelse'
+    top+='<div class="day65-from">'+source+' '+m['at'].strftime('%H:%M')+' · '+price(round(m['price'],4))+'</div>'
+    top+='<div class="day65-grid">'+tile('Stängning',m['close'][1])+tile('Möjlig topp',m['peak'])+'</div>'
+    return top+'<div class="day65-note">'+text+' · '+str(m['n'])+' fall</div></section>'
+
 def render(row,history,now):
     import streamlit as st
     from entry_view_v61 import quotes
     v=row['sends'][0][1].get('view') or {}
     if not v.get('radar64') or v.get('side')!='BULL':return
     m=calculate(row,now,history,quotes)
-    source='Manuell säljkurs' if m.get('manual') else 'Fördröjd'
-    title='**6.5 · Dagsprognos · test**'
-    if m.get('at'):
-        title+='  \n'+source+' '+m['at'].strftime('%H:%M')+' · '+price(round(m['price'],4))
-    st.markdown(title)
-    if m.get('reason'):
-        st.caption('Stängning och återstående topp saknas · '+m['reason'])
+    if row.get('inline65'):
+        row['day65']=m
+    else:
+        st.markdown(summary_html(m),unsafe_allow_html=True)
+    if m.get('reason'):return
+    if m['n']<3:
+        st.caption('Mycket få fall. Kurvan och spridningen utelämnas.')
         return
-    st.markdown('**Stängning** · '+formatted(m,m['close'][1])+'  \n**Återstående topp** · '+formatted(m,m['peak']))
-    st.caption(f"{m['n']} jämförelsefall · {m['scope']} · före kostnader")
     with st.expander('Prognoskurva och osäkerhet'):
+        if m['broad']:
+            st.caption('Bred historik med andra kursreaktioner och nyhetstyper. Stor osäkerhet.')
+        st.caption(m['scope']+' · före kostnader')
         st.image(svg(m),use_container_width=True)
         st.caption('Turkos = observerade kurser. Vit punkt = startkurs. Streckad = median. Skuggning = mittersta 50 % av jämförelserna.')
         for u,vs in m['path']:
@@ -102,12 +132,13 @@ def render(row,history,now):
 def audit():
     import streamlit as st
     st.header('6.5 · Historiskt test')
-    cases,_=inputs()
+    cases,_=history_data()
     st.write('Prognosfel i procentenheter. Lägre är bättre. Jämförelsen antar oförändrad kurs till stängning.')
     rows=[]
     for minute in (30,60,120):
         r=replay(cases,minute)
         row={'Minuter efter start':minute,'Prognoser / möjliga':str(r['n'])+' / '+str(r['eligible'])}
+        row['Breda']=r['broad']
         if r['n']:row.update(dict(zip(('Stängning','Oförändrat','Topp'),[f"{x:.2f}".replace(".",",") for x in r['errors']])))
         rows.append(row)
     st.table(rows)

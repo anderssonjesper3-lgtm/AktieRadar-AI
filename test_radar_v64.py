@@ -254,3 +254,27 @@ class DayTests(unittest.TestCase):
         app.button[0].click().run()
         self.assertFalse(app.exception)
         self.assertIn('99,99 kr',str([m.value for m in app.markdown]))
+
+    def test_broad_reference(self):
+        from day_v65 import forecast
+        from day_ui_v65 import summary_html
+        at=now+30*MIN
+        cases=day_cases()
+        def predict(data):
+            return forecast(order(),at,at,113,100,data=(data,{}),allow_broad=True)
+        m=predict(cases+cases)
+        self.assertTrue(m['broad'])
+        self.assertEqual(m['n'],7)
+        self.assertEqual(m['close'][1],-1)
+        self.assertIn('Grov uppskattning',summary_html(m))
+        self.assertIn('111,87 kr',summary_html(m))
+        self.assertIn('reason',predict([dict(c,available_at=now.isoformat()) for c in cases]))
+        self.assertIn('reason',predict([dict(c,direction='Negativ') for c in cases]))
+        self.assertIn('reason',predict([]))
+        self.assertIn('reason',forecast(order(),at+31*MIN,at,113,100,data=(cases,{}),allow_broad=True))
+        self.assertFalse(self.predict(cases)['broad'])
+
+    def test_broad_replay(self):
+        from day_v65 import replay
+        self.assertEqual(replay(day_cases(),30)['n'],6)
+        self.assertEqual(replay(day_cases(),30)['broad'],4)

@@ -166,11 +166,28 @@ def render(row,history,now):
     else:
         st.markdown(summary_html(m),unsafe_allow_html=True)
     profile(st,m)
-    if m.get('reason'):return
-    if m['n']<3:
-        st.caption('Mycket få fall. Kurvan och spridningen utelämnas.')
-        return
+    item=row['item']
+    identity=item.get('event_key') or item.get('id') or item.get('title')
+    key='curve66_'+repr((item.get('company'),identity,row['first_sent'].isoformat()))
+    reason=m.get('reason')
+    if not reason and m['n']<3:
+        reason='Färre än tre jämförbara fall'
     with st.expander('Prognoskurva och osäkerhet'):
+        if reason:
+            st.caption('Ingen ny kurva · '+reason)
+            previous=st.session_state.get(key)
+            if not previous or reason not in (
+                'Ange aktuell kurs','Mindre än 15 min kvar','Utanför aktuell handelsdag',
+                'För få jämförbara fall','Färre än tre jämförbara fall',
+                'Referens före nyheten saknas','Inväntar kurs efter nyheten'):
+                return
+            # Keep the live summary and risk checks independent of this snapshot.
+            m=previous
+            source='manuell säljkurs' if m.get('manual') else 'fördröjd kurs'
+            st.warning('Historisk prognos · '+source+' från '+m['at'].strftime('%d/%m kl. %H:%M')+
+                       '. Kurvan uppdateras inte.')
+        else:
+            st.session_state[key]=m
         st.caption(f"{m['near']} av {m['n']} liknar bolaget, segmentet eller nyhetstypen. Kursförlopp jämförda i {m['shape_n']} fall.")
         if m['broad']:
             st.caption('Bred historik med andra kursreaktioner och nyhetstyper. Stor osäkerhet.')

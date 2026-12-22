@@ -129,8 +129,8 @@ def profile(st,m):
         if m['replayed']:st.caption('Beräknad i efterhand med tidigare avslutade handelsdagar.')
         st.write('Dagstopp '+pct(info['peak'])+' · Stängning '+pct(info['close'][1]))
         st.caption('Samma bolag '+str(info['own'])+' · jämförbar orderstorlek '+str(info['size_n']))
-        for label,model,origin,base in [('Från nyheten eller öppningen',info,m['start'],m['reference']),
-                                        ('Från kursens tidpunkt',m,m.get('at'),m.get('price'))]:
+        for label,model,base in [('Historik från nyhet eller öppning',info,m['reference']),
+                                 ('Historik från kursens tidpunkt',m,m.get('price'))]:
             d=model.get('dip') or {}
             if not d.get('sample'):continue
             st.markdown('**'+label+'**')
@@ -139,14 +139,19 @@ def profile(st,m):
                 st.caption('För få rekyler för typiska tider och nivåer.')
                 continue
             def level(key):
-                when=origin+d[key+'_min']*MIN
-                value=formatted({'price':base},d[key]) if num(base) and base>0 else pct(d[key])
-                return when.strftime('%H:%M')+' · '+value
+                minutes=round(d[key+'_min'])
+                value=pct(d[key])
+                if num(base) and base>0:
+                    level_price=base*(1+d[key]/100)
+                    value+=' · ca '+price(round(level_price,2 if level_price>=1 else 4))
+                return f'efter ca {minutes} min · '+value
+            st.caption('Medianer för fallen med rekyl · historisk jämförelse')
             st.write('Tidig topp '+level('high'))
-            st.write('Rekylbotten '+level('low'))
+            st.write('Lägsta mätpunkt '+level('low'))
             st.write('Typisk rekyl '+pct(d['draw'])+f" · {d['recovered']} av {d['n']} återtog toppen")
-            st.caption(f"Minutserier i {d['dense']} av {d['sample']} fall. Övriga har glesare mätpunkter.")
-        st.caption('Historiska medianer för förlopp med rekyl. Topp under minut 1–30, därefter lägsta observerade kurs under minut 31–120. Återhämtning kräver en senare observation minst på den tidiga toppen. Tider och nivåer är separata medianer.')
+            if d['dense']<d['sample']:
+                st.caption(f"{d['sample']-d['dense']} av {d['sample']} förlopp har glesa mätpunkter. Rörelser däremellan kan ha missats.")
+        st.caption('Topp under minut 1–30, därefter lägsta observerade kurs under minut 31–120. Återhämtning kräver en senare observation minst på den tidiga toppen. Tider och nivåer är separata medianer.')
         if not (m.get('dip') or {}).get('sample'):
             st.caption('Ingen separat rekylstudie från aktuell kurs. Historiken ovan gäller från nyheten.')
 
@@ -174,7 +179,7 @@ def render(row,history,now):
         st.caption('Turkos = observerade kurser. Vit punkt = startkurs. Streckad = median. Skuggning = mittersta 50 % av jämförelserna.')
         for u,vs in m['path']:
             st.write(u.strftime('%H:%M')+' · '+formatted(m,vs[1]))
-        st.caption('Stängningsspann '+pct(m['close'][0])+' till '+pct(m['close'][2])+' · typisk nedgång till lägsta '+pct(m['down']))
+        st.caption('Mittersta 50 % vid stängning '+pct(m['close'][0])+' till '+pct(m['close'][2])+' · typisk nedgång till lägsta '+pct(m['down']))
         st.caption('Testmodell. Jämför prognosfelen med oförändrad kurs i Prognostest 6.6. Stängning uppskattas från sista registrerade minutavslut. Linjer mellan mätpunkterna är illustrativa. En kort topp kan vara svår att handla på.')
 
 def audit():

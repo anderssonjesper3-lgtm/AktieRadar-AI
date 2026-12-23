@@ -75,6 +75,10 @@ def update(c,g,now,cases):
     if not c['ref']:c['ref']=x['baseline_close']
     c['samples']=[[u.isoformat(),b['close']] for u,b in sorted(obs.items())]
     c['quote']=[t.isoformat(),x['close'],x.get('relative_volume')]
+    for u,b in sorted(obs.items()):
+        if pct(b['close'],c['ref'])>=5 and not c.get('observed_rise'):
+            c['observed_rise']={'quote':u.isoformat(),'checked':stamp(b['checked_at']).isoformat(),
+                                'move':pct(b['close'],c['ref']),'price':b['close']}
     if x.get('opening_price'):c['open']=x['opening_price']
     start=stamp(c['start'])
     if (c.get('first') and not c['replay'] and t>stamp(c['at']) and now-t<30*MIN and
@@ -183,7 +187,7 @@ def merge(local,remote):
         old=remote[k]
         kept=dict(min((old,c),key=lambda x:stamp(x['at'])))
         for x in (old,c):
-            for name in ('ref','sent','open'):
+            for name in ('ref','sent','open','observed_rise'):
                 if x.get(name) and not kept.get(name):kept[name]=x[name]
             if x.get('out') and x['at']==kept['at']:
                 kept.update(out=x['out'],line=x['line'])

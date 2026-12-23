@@ -83,6 +83,10 @@ def card(st,c,rows):
     st.caption(c['kind']+' · '+str(c['segment'] or 'Okänt segment')+
                (' · Telegram '+when(c['sent']) if c.get('sent') else ' · Inget Telegram')+
                (' · Efterberäkning' if c['replay'] else ' · Sparad '+when(c['at'])))
+    rise=c.get('observed_rise')
+    if rise:
+        st.info('Uppmätt '+fmt(rise['move'])+' från referenskursen kl. '+when(rise['quote'])+
+                ' · registrerat '+when(rise['checked'])+'. Detta är en kursobservation, inte en tidig signal.')
     if c['replay']:st.caption('Beslutet återskapades i efterhand och räknas inte i framåttestet.')
     if c['restricted']:st.warning('Endast bevakning. Ingen entrésignal. Eventuell kurva är ett scenario baserat på positiva jämförelsefall.')
     for warning in c['warnings'][:3]:st.caption('⚠ '+warning)
@@ -231,11 +235,16 @@ def render(history=False):
     else:
         now=stamp(datetime.now(timezone.utc))
         a=[c for c in rows if now-stamp(c['published'])<=timedelta(days=7)]
-        mode=st.radio('Visa',['Idag','Trend','Senaste veckan'],horizontal=True)
+        mode=st.radio('Visa',['Idag','Uppmätt ≥5 %','Trend','Senaste veckan'],horizontal=True)
         if mode=='Idag':a=[c for c in a if stamp(c['start']).date()==now.date() or stamp(c['published']).date()==now.date()]
-        if mode=='Trend':a=[c for c in a if (c.get('trend') or c['route'] in SELECT or c.get('sent')) and sum(regular(stamp(c['start'])+timedelta(days=i)) for i in range((now.date()-stamp(c['start']).date()).days+1))<=3]
-        elif not st.checkbox('Visa även bortsorterade'):a=[c for c in a if c['route']!='Övrig']
-        a.sort(key=lambda c:(c['route'] in SELECT,c['move']),reverse=True)
+        if mode=='Uppmätt ≥5 %':
+            a=[c for c in a if c.get('observed_rise') and stamp(c['observed_rise']['quote']).date()==now.date()]
+            st.caption('Dagens första sparade observation på minst +5 % per nyhet, även vid riskspärr. Flera nyheter kan avse samma rörelse.')
+        elif mode=='Trend':a=[c for c in a if (c.get('trend') or c['route'] in SELECT or c.get('sent')) and sum(regular(stamp(c['start'])+timedelta(days=i)) for i in range((now.date()-stamp(c['start']).date()).days+1))<=3]
+        elif not st.checkbox('Visa även bortsorterade'):
+            a=[c for c in a if c['route']!='Övrig' or c.get('observed_rise')]
+        if mode=='Uppmätt ≥5 %':a.sort(key=lambda c:c['observed_rise']['move'],reverse=True)
+        else:a.sort(key=lambda c:(c['route'] in SELECT,bool(c.get('observed_rise')),c['move']),reverse=True)
     query=st.text_input('Sök bolag eller rubrik',key='history68' if history else 'live68').strip().casefold()
     a=[c for c in a if query in (c['company']+' '+' '.join(c['sources'])).casefold()]
     if not history and mode=='Trend':
@@ -247,7 +256,7 @@ def render(history=False):
     if not history and not query:
         for x in a[:6]:
             st.caption(('🟠 ' if x['route']=='Explosiv' else '🟢 ' if x['route']=='Stark' else '◽ ')+
-                       x['company']+' · '+str(x['move'])+' p · '+x['kind']+' · Risk '+x['risk'])
+                       x['company']+' · '+str(x['move'])+' p · '+x['kind']+' · Risk '+x['risk']+(' · uppmätt '+fmt(x['observed_rise']['move']) if x.get('observed_rise') else ''))
     def label(j):
         c=a[j]
         return f"{c['company']} · {c['move']} p · {when(c['published'])} · {c['kind']}"

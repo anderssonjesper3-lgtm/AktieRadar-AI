@@ -112,3 +112,16 @@ class ShadowTests(TestCase):
         self.assertIsNone(next_session(trend,bs[:7]))
         self.assertEqual(next_session(trend,bs+[["2026-12-22",100,170,99,150,345]]),
                          dict(n=27,median=0,low=0,high=0))
+
+    def test_late_move_does_not_change_decision(self):
+        from shadow_v68 import update
+        e=event('Notice of shareholder meeting')
+        c=assess([e],T,CASES)
+        e['observations']={'20':dict(bar_end=(T+20*MIN).isoformat(),checked_at=(T+23*MIN).isoformat(),
+                baseline_type='publication',status='OK',baseline_close=100,close=107)}
+        update(c,[e],T+21*MIN,CASES)
+        self.assertNotIn('observed_rise',c)
+        update(c,[e],T+23*MIN,CASES)
+        self.assertEqual(c['observed_rise']['move'],7)
+        self.assertEqual(c['route'],'Övrig')
+        self.assertIsNone(c['first'])

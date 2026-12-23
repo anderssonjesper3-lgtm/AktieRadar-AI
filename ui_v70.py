@@ -58,9 +58,8 @@ def render():
     paths=sorted(ROOT.glob(FILE+'????-??-??.json'),reverse=True)
     if not paths:
         st.info('Väntar på första prognosen med tillräcklig historik.');return
-    path=st.selectbox('Handelsdag',paths,format_func=lambda x:x.stem[-10:])
-    day=path.stem[-10:]
-    book=read(path)
+    day=st.selectbox('Handelsdag',[x.stem[-10:] for x in paths],key='pattern70_day')
+    book=read(ROOT/('pattern70_'+day+'.json'))
     data=read(ROOT/(PREFIX+day+'.json'))
     keys=sorted(book,key=lambda k:(book[k]['restricted'],book[k]['company'],k))
     st.caption(f"{len(keys)} nyheter · {sum(len(c['versions']) for c in book.values())} sparade prognoser")

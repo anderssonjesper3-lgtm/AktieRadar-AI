@@ -181,7 +181,7 @@ def render():
     paths=sorted(ROOT.glob(PREFIX+'????-??-??.json'),reverse=True)
     if not paths:
         st.info('Väntar på första intradagskörningen med kursdata.');return
-    path=st.selectbox('Handelsdag',paths,format_func=lambda p:p.stem[-10:])
+    path=st.selectbox('Handelsdag',paths,format_func=lambda p:p.stem[-10:],key='intraday69_day')
     items=list(read(path).values())
     if not items:return
     if path.stem[-10:]!=str(now.date()):st.warning('Du visar en tidigare handelsdag.')

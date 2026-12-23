@@ -6,6 +6,7 @@ import json
 from datetime import datetime,timezone,timedelta
 from news_presentation import pct as fmt,price
 from shadow_v68 import SELECT, PREFIX, pct, stamp, MIN, end
+from day_v65 import regular
 from radar_v68 import preview, WEIGHTS
 
 GOLD='#FBD46E'

@@ -20,10 +20,10 @@ def load_signal_ui(release):
             import_module(name)
     return True
 
-load_signal_ui('6.8-live')
+load_signal_ui('6.9-live')
 from signal_panel_v51 import render_panel, STYLE
 st.markdown(STYLE,unsafe_allow_html=True)
-st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">AktieRadar 6.8 · Telegram</div></div></div>""",unsafe_allow_html=True)
+st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">AktieRadar 6.9 · Intradag</div></div></div>""",unsafe_allow_html=True)
 
 # The production monitor is the single source of analysis. Streamlit never
 # runs a competing assessment when displaying confirmed notifications.
@@ -57,10 +57,15 @@ def open_archive():
 def open_live():
     st.session_state['radar_mode']='Telegram-signaler'
 
-mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Bevakning 6.8','Historikkort','Historik 6.8','Prognostest 6.6','Utvärdering 6.4','Simulerade affärer','Filtertest 6.2','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'],key='radar_mode')
+mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Intradag 6.9','Bevakning 6.8','Historikkort','Historik 6.8','Prognostest 6.6','Utvärdering 6.4','Simulerade affärer','Filtertest 6.2','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'],key='radar_mode')
 def open68(view):
     st.session_state['radar_mode']=view
 
+if mode=='Intradag 6.9':
+    st.button('← Telegram-signaler',on_click=open_live)
+    from ui_v69 import render
+    st.fragment(run_every=60)(render)()
+    st.stop()
 if mode in ('Bevakning 6.8','Historik 6.8'):
     st.button('← Telegram-signaler',on_click=open_live)
     if mode=='Bevakning 6.8':
@@ -71,12 +76,14 @@ if mode in ('Bevakning 6.8','Historik 6.8'):
     shadow_view(mode=='Historik 6.8')
     st.stop()
 if mode=='Historikkort':
+    st.button('Intradag · sparade lägen och utfall',on_click=open68,args=('Intradag 6.9',))
     st.button('Missade uppgångar och jämförelse',on_click=open68,args=('Historik 6.8',))
     st.button('← Telegram-signaler',on_click=open_live)
     from archive_ui_v67 import render as render_archive
     render_archive()
     st.stop()
 if mode=='Telegram-signaler':
+    st.button('📈 Intradag 6.9 · köp- och säljlägen',type='primary',on_click=open68,args=('Intradag 6.9',))
     left68,right68=st.columns(2)
     left68.button('🔎 Bevakning 6.8',on_click=open68,args=('Bevakning 6.8',))
     right68.button('📚 Historikkort',on_click=open_archive)
@@ -126,6 +133,8 @@ if mode=='Telegram-signaler':
             production_snapshot.clear()
             from entry_view_v61 import quotes
             quotes.clear()
+        from ui_v69 import summary
+        summary()
         render_panel(*dashboard_data())
     refresh_signals()
     st.stop()

@@ -462,7 +462,15 @@ def main():
         except Exception as exc:
             shadow_status={'error':type(exc).__name__}
             print('6.8 unavailable',shadow_status,flush=True)
-    record(dict(event='scan_finished', shadow68=shadow_status, telegram68=delivery68, scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
+    day69=None
+    if args.send:
+        try:
+            from monitor_v69 import run as monitor_intraday
+            day69=monitor_intraday(telegram_send)
+        except Exception as exc:
+            day69={'error':type(exc).__name__}
+            print('6.9 unavailable',day69,flush=True)
+    record(dict(event='scan_finished', intraday69=day69, shadow68=shadow_status, telegram68=delivery68, scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
                 assessed_v64=sum(bool(i.get('radar64')) for i in result['items']),
                 selected_v64=sum((i.get('radar64') or {}).get('route') in ('Stark','Explosiv') for i in result['items']),

@@ -62,6 +62,11 @@ def bilingual(group):
 def update(c,g,now,cases):
     sent=[stamp(e.get(k)) for e in g for k in ('pre_alert_sent','directional_alert_sent')]
     if any(sent):c['sent']=min(t for t in sent if t).isoformat()
+    for e in g:
+        snap=e.get('pre_alert_snapshot') or {}
+        if snap.get('policy')=='news-first-v68':
+            c['sent68']=snap['sent_at']
+            c['telegram68']=snap['text']
     obs={}
     for e in g:
         for x in e.get('observations',{}).values():
@@ -102,7 +107,7 @@ def outcomes(c,bars,now):
                last=(post[-1]['t']+MIN).isoformat(),n=len(post))
         if c['phase']=='pre' and post[0]['t']==start:o['open']=post[0]['open']
         # Never backdate a shadow decision. Historical simulations stay separate.
-        for key,ts in [('old',c.get('sent')),('new',c['seen'] if c['replay'] else c['at'])]:
+        for key,ts in [('old',c.get('sent')),('new',c.get('sent68') or (c['seen'] if c['replay'] else c['at']))]:
             if not ts:continue
             fill=bar_after(post,max(start,stamp(ts)+3*MIN))
             if not fill:continue
@@ -142,7 +147,9 @@ def collect(state,now,directory=Path('.'),fetch=download,limit=3):
         book=books[path]
         try:
             if key not in book:
-                book[key]=assess(g,now,cases)
+                original=next(((e.get('pre_alert_snapshot') or {}).get('view',{}).get('signal68')
+                               for e in g if (e.get('pre_alert_snapshot') or {}).get('policy')=='news-first-v68'),None)
+                book[key]=dict(original) if original else assess(g,now,cases)
             c=book[key]
             update(c,g,now,cases)
             last=stamp(c.get('attempt'))
@@ -187,7 +194,7 @@ def merge(local,remote):
         old=remote[k]
         kept=dict(min((old,c),key=lambda x:stamp(x['at'])))
         for x in (old,c):
-            for name in ('ref','sent','open','observed_rise'):
+            for name in ('ref','sent','open','observed_rise','sent68','telegram68'):
                 if x.get(name) and not kept.get(name):kept[name]=x[name]
             if x.get('out') and x['at']==kept['at']:
                 kept.update(out=x['out'],line=x['line'])

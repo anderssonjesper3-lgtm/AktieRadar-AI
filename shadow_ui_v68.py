@@ -75,7 +75,7 @@ def card(st,c,rows):
     score=lambda v: str(v)+'/100' if v is not None else '–'
     badge='Explosiv bevakning' if route=='Explosiv' else route
     html=(f'<article class="radar-card" style="--accent:{color}"><div class="radar-head">'
-          f'<strong>{badge} · {when(c["published"])}</strong><span>6.8 · Test</span></div>'
+          f'<strong>{badge} · {when(c["published"])}</strong><span>6.8</span></div>'
           '<div class="radar-company">'+escape(c['company'])+'</div><div class="radar-title">'+
           escape(c['title'])+'</div><div class="radar-grid">'+tile('Nyhet',score(c['news']),MINT)+
           tile('Rörelsepotential',score(c['move']),GOLD)+tile('Entré vid analys',score(c['entry']),LILAC)+
@@ -169,7 +169,8 @@ def card(st,c,rows):
         st.caption('Historik · %d liknande, %d egna. Vid färre än tre används 45 som försiktig grundnivå.'%tuple(c['history']))
         for title in c['sources']:st.write(title)
     if route in SELECT:
-        with st.expander('Telegramförslag · skickas inte'):st.text(preview(c))
+        with st.expander('Skickat Telegram 6.8' if c.get('sent68') else 'Förhandsvisning 6.8'):
+            st.text(c.get('telegram68') or preview(c))
     if safe_url(c.get('url')):st.link_button('Originalnyhet ↗',c['url'])
 
 def compare(st,rows):
@@ -181,8 +182,8 @@ def compare(st,rows):
     complete=[c for c in sample if c.get('out')]
     st.write(f'{len(sample)} händelser · {len(complete)} med dagsutfall')
     metrics=[]
-    for name,key in [('Telegram','old'),('6.8 test','new')]:
-        def selected(c):return bool(c.get('sent')) if key=='old' else c['route'] in SELECT
+    for name,key in [('Tidigare motor','old'),('6.8 urval','new')]:
+        def selected(c):return bool(c.get('sent') and not c.get('sent68')) if key=='old' else c['route'] in SELECT
         chosen=[c for c in sample if selected(c)]
         data=[c['out'][key] for c in complete if selected(c) and key in c['out']]
         net=[pct(d['close'],d['price'])-cost for d in data]
@@ -217,7 +218,7 @@ def compare(st,rows):
 def render(history=False):
     import streamlit as st
     st.subheader('Historik · hela urvalet' if history else 'Bevakning 6.8')
-    st.caption('Parallellt test · Telegram fortsätter som tidigare. Rörelsepoäng anger styrka, inte sannolikhet.')
+    st.caption('Telegram 6.8 aktivt · En notis per nyhet. Rörelsepoäng anger styrka, inte sannolikhet.')
     paths=books()
     if not paths:
         st.info('Väntar på första produktionskörningen för 6.8.')
@@ -253,7 +254,7 @@ def render(history=False):
     if not a:
         st.info('Inga matchande kort. Dagsutfall hämtas efter kl. 18 när kursunderlag finns.')
         return
-    st.caption(f'{len(a)} kort · {sum(c["route"] in SELECT for c in a)} valda i testet')
+    st.caption(f'{len(a)} kort · {sum(c["route"] in SELECT for c in a)} valda av 6.8')
     if not history and not query:
         for x in a[:6]:
             st.caption(('🟠 ' if x['route']=='Explosiv' else '🟢 ' if x['route']=='Stark' else '◽ ')+

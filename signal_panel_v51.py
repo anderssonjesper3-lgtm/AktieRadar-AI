@@ -216,6 +216,15 @@ def render_panel(state,events,source,now=None):
         from zone_ui_v63 import brief, details, refresh_reference
         from entry_view_v61 import quotes
         item=row['item']
+        snap=row['sends'][0][1]
+        decision=(snap.get('view') or {}).get('signal68')
+        if decision:
+            from shadow_ui_v68 import card as render68,books,load
+            try:history=load(books()[:2])
+            except (OSError,ValueError):history=[]
+            saved=next((x for x in history if x.get('sent68')==snap['sent_at'] and x['company']==decision['company']),None)
+            render68(st,saved or dict(decision,sent=snap['sent_at'],sent68=snap['sent_at'],telegram68=snap['text']),history)
+            continue
         if not blocked(item):refresh_reference(row,now,quotes)
         # Reserve the top of the card before handling the form in this same rerun.
         card=st.empty()

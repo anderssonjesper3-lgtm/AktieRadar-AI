@@ -280,7 +280,11 @@ def main():
     followup = advance(previous_state, result['items'], config, datetime.now(timezone.utc), collect=False)
     save_state(followup)
     result.setdefault('timing',{})['ready_after']=round((datetime.now(timezone.utc)-started).total_seconds(),2)
+    delivery68=None
     if args.send:
+        from live_v68 import identities, sent
+        aliases68=identities(followup,datetime.now(timezone.utc))
+        seen.update(aliases68[id(e)] for e in followup.values() if sent(e) and id(e) in aliases68)
         for item in result['items']:
             if blocked(item):continue
             # All positive alerts use one final decision below. Keep BEAR unchanged.
@@ -292,6 +296,7 @@ def main():
             if not fresh_for_alert(item, datetime.now(timezone.utc), 45):
                 continue
             entry = followup.get(item['id'])
+            if aliases68.get(id(entry)) in seen:continue
             direction_key = 'direction:' + news_event_key(item)
             if not entry or entry.get('superseded_by') or entry.get('directional_alert_sent') or entry.get('pre_alert_sent') or direction_key in seen:
                 continue
@@ -315,6 +320,7 @@ def main():
             except Exception as exc:
                 print('Directional alert failed:', type(exc).__name__, flush=True)
                 continue
+            if id(entry) in aliases68:seen.add(aliases68[id(entry)])
             seen.add(direction_key)
             persist_seen()
             entry['directional_alert_sent'] = datetime.now(timezone.utc).isoformat()
@@ -328,6 +334,7 @@ def main():
             entry = followup.get(item['id'])
             now = datetime.now(timezone.utc)
             if blocked(item):continue
+            if aliases68.get(id(entry)) in seen:continue
             bull=item.get('direction')=='Positiv'
             if bull:
                 if not candidate(item,entry,now,seen,news_event_key(item)):continue
@@ -363,12 +370,18 @@ def main():
             entry['pre_alert_sent'] = confirmed
             entry['pre_alert_snapshot'] = dict(sent_at=confirmed, mode='EXPLOSIV NYHET' if not ordinary else 'STARK 6.4' if bull else 'FÖRHANDSVAKTA', policy='news-first-v64' if bull else 'news-first-v43',
                                               view=decision_view(item), text=message)
+            if id(entry) in aliases68:seen.add(aliases68[id(entry)])
             seen.add('yellow:' + news_event_key(item))
             persist_seen()
             record(dict(event='yellow_telegram_confirmed', id=item['id'], confirmed=confirmed,
                         detected_at=item.get('detected_at'), published=str(item['published']),
                         direction=item.get('direction'), score=current_score(item)))
             save_state(followup)
+        from live_v68 import dispatch
+        def persist68():
+            persist_seen()
+            save_state(followup)
+        delivery68=dispatch(followup,started,seen,telegram_send,persist68,record)
     # TED has date-only timestamps and cannot qualify for immediate alerts.
     ted_started=datetime.now(timezone.utc)
     ted=run_news_only(config,on_match=None,scope='ted')
@@ -449,7 +462,7 @@ def main():
         except Exception as exc:
             shadow_status={'error':type(exc).__name__}
             print('6.8 unavailable',shadow_status,flush=True)
-    record(dict(event='scan_finished', shadow68=shadow_status, scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
+    record(dict(event='scan_finished', shadow68=shadow_status, telegram68=delivery68, scan_started=started.isoformat(), run_id=os.getenv('RADAR_RUN_ID'), seconds=(datetime.now(timezone.utc)-started).total_seconds(), sources=len(result['diagnostics']), failures=len(result['failures']),
                 eligible_count=result['eligible_count'], duplicates=result['duplicates'],
                 assessed_v64=sum(bool(i.get('radar64')) for i in result['items']),
                 selected_v64=sum((i.get('radar64') or {}).get('route') in ('Stark','Explosiv') for i in result['items']),

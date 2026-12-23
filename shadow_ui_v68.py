@@ -52,7 +52,7 @@ def chart_bars(ticker,interval):
     from learn_v59 import bars_for
     import yfinance as yf
     frame=yf.Ticker(ticker).history(period='1d' if interval==1 else '5d',
-        interval=str(interval)+'m',auto_adjust=False,timeout=4)
+        interval=str(interval)+'m',auto_adjust=False,prepost=True,timeout=4)
     return bars_for(frame)
 
 def chart_data(c,series=None):
@@ -74,16 +74,17 @@ def chart_data(c,series=None):
             if u and start<u<=until and p and p>0:points[u]=p
     ticker=c.get('ticker') or (series.get('meta') or {}).get('ticker')
     if ticker and start<=now and now-start<6*timedelta(days=1):
-        for interval in (1,5):
+        for interval in (1,5,15):
             if ref and points and until-max(points)<=20*MIN:break
             if interval==1 and now.date()!=start.date():continue
             try:bars=chart_bars(ticker,interval)
             except Exception:continue
             if not ref:
-                ref=ref_before(stamp(c['published']),bars,interval,max_age=10).get('ref')
+                regular_bars=[b for b in bars if b['t'].hour>=9 and b['t']+interval*MIN<=end(b['t'])]
+                ref=ref_before(stamp(c['published']),regular_bars,interval,max_age=10).get('ref')
             for b in bars:
                 u=b['t']+interval*MIN
-                if start<=b['t'] and u<=until and b['volume']>0 and b['close']>0:
+                if b['t'].second==0 and b['t'].minute%interval==0 and start<=b['t'] and u<=until and b['volume']>0 and b['close']>0:
                     points.setdefault(u,b['close'])
     return dict(c,ref=ref,line=[[u.isoformat(),points[u]] for u in sorted(points)],samples=[])
 
@@ -94,7 +95,7 @@ def quote_note(fig,c,axis_time=None):
         return
     t,p=rows[-1]
     last=stamp(t)
-    st.caption('Senaste avslut i grafen '+when(t)+' · '+price(round(p,4))+' · fördröjda kurser (1 eller 5 min)')
+    st.caption('Senaste avslut i grafen '+when(t)+' · '+price(round(p,4))+' · fördröjda kurser (1, 5 eller 15 min)')
     if min(datetime.now(last.tzinfo),end(last))-last>20*MIN:
         st.warning('Kursserien är ofullständig. Det saknas avslut för de senaste 20 minuterna av mätperioden.')
     if not c.get('ref'):

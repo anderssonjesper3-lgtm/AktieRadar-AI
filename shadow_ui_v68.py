@@ -44,6 +44,65 @@ def match(c,mode,threshold):
     if mode=='Alla signaler':return c.get('sent') or c['route'] in SELECT
     return True
 
+import streamlit as st
+from monitor_v69 import read, ROOT, PREFIX as DAY_PREFIX
+
+@st.cache_data(ttl=90,show_spinner=False,max_entries=100)
+def chart_bars(ticker,interval):
+    from learn_v59 import bars_for
+    import yfinance as yf
+    frame=yf.Ticker(ticker).history(period='1d' if interval==1 else '5d',
+        interval=str(interval)+'m',auto_adjust=False,timeout=4)
+    return bars_for(frame)
+
+def chart_data(c,series=None):
+    """Display only. Do not write quotes to forecasts, scoring or alerts."""
+    from zone_v63 import ref_before
+    start=stamp(c['start'])
+    now=datetime.now(start.tzinfo)
+    stop=end(start)
+    until=min(now,stop)
+    if series is None:
+        candidates=read(ROOT/(DAY_PREFIX+str(start.date())+'.json')).values()
+        series=next((v for v in candidates if all(v['meta'].get(k)==c.get(k)
+                    for k in ('ticker','published','company','title'))),{})
+    ref=c.get('ref') or (series.get('meta') or {}).get('ref')
+    points={}
+    for rows in (c.get('samples'),c.get('line'),series.get('line')):
+        for t,p in rows or []:
+            u=stamp(t)
+            if u and start<u<=until and p and p>0:points[u]=p
+    ticker=c.get('ticker') or (series.get('meta') or {}).get('ticker')
+    if ticker and start<=now and now-start<6*timedelta(days=1):
+        for interval in (1,5):
+            if ref and points and until-max(points)<=20*MIN:break
+            if interval==1 and now.date()!=start.date():continue
+            try:bars=chart_bars(ticker,interval)
+            except Exception:continue
+            if not ref:
+                ref=ref_before(stamp(c['published']),bars,interval,max_age=10).get('ref')
+            for b in bars:
+                u=b['t']+interval*MIN
+                if start<=b['t'] and u<=until and b['volume']>0 and b['close']>0:
+                    points.setdefault(u,b['close'])
+    return dict(c,ref=ref,line=[[u.isoformat(),points[u]] for u in sorted(points)],samples=[])
+
+def quote_note(fig,c,axis_time=None):
+    rows=c['line']
+    if not rows:
+        st.caption('Inga bekräftade avslut efter nyheten ännu.')
+        return
+    t,p=rows[-1]
+    last=stamp(t)
+    st.caption('Senaste avslut i grafen '+when(t)+' · '+price(round(p,4))+' · fördröjda kurser (1 eller 5 min)')
+    if min(datetime.now(last.tzinfo),end(last))-last>20*MIN:
+        st.warning('Kursserien är ofullständig. Det saknas avslut för de senaste 20 minuterna av mätperioden.')
+    if not c.get('ref'):
+        st.caption('Referenskurs saknas. Läs faktisk kurs i kronor till vänster och prognos i procent till höger.')
+        fig.add_scatter(name='Kurs (kr)',x=[axis_time(stamp(t)) if axis_time else stamp(t).strftime('%Y-%m-%d %H:%M:%S') for t,p in rows],
+            y=[p for t,p in rows],yaxis='y2',mode='lines+markers',line=dict(color=MINT),marker=dict(size=4))
+        fig.update_layout(yaxis2=dict(overlaying='y',side='left',ticksuffix=' kr',showgrid=False))
+
 def graph(c):
     import plotly.graph_objects as go
     fig=go.Figure()
@@ -91,6 +150,7 @@ def card(st,c,rows):
     if c['replay']:st.caption('Beslutet återskapades i efterhand och räknas inte i framåttestet.')
     if c['restricted']:st.warning('Endast bevakning. Ingen entrésignal. Eventuell kurva är ett scenario baserat på positiva jämförelsefall.')
     for warning in c['warnings'][:3]:st.caption('⚠ '+warning)
+    c=chart_data(c)
     m=c.get('first');o=c.get('out') or {};ref=c.get('ref')
     if m or o:
         st.markdown('**Från nyhet till stängning**')
@@ -110,9 +170,10 @@ def card(st,c,rows):
                        (' · typisk rekyl '+fmt(dip['draw']) if 'draw' in dip else ''))
     else:st.caption('Ingen tillräckligt underbyggd prognos för den här händelsen.')
     fig=graph(c)
+    quote_note(fig,c)
     if fig.data:
         st.plotly_chart(fig,config={'displayModeBar':False,'scrollZoom':False})
-        st.caption('Alla kurvor i procent från samma referens. Streckade linjer förbinder medianer. Turkos visar observerade avslut.')
+        if ref:st.caption('Alla kurvor i procent från samma referens. Streckade linjer förbinder medianer. Turkos visar observerade avslut.')
     if o:
         st.caption('Sista minutavslut '+when(o['last'])+' · '+str(o['n'])+' handlade minuter'+
                    (' · Från öppning till topp '+fmt(pct(o['high'],o['open'])) if o.get('open') else ''))

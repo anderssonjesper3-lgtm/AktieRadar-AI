@@ -13,14 +13,14 @@ st.set_page_config(page_title='AktieRadar AI', page_icon='📈', layout='wide')
 def load_signal_ui(release):
     from importlib import import_module, reload
     import sys
-    for name in ('day_v65','day_v66','day_ui_v65','manual_v62','zone_ui_v63','signal_panel_v51','ui_v69','ui_v70'):
+    for name in ('day_v65','day_v66','day_ui_v65','manual_v62','zone_ui_v63','signal_panel_v51','ui_v69','shadow_ui_v68','ui_v70'):
         if name in sys.modules:
             reload(sys.modules[name])
         else:
             import_module(name)
     return True
 
-load_signal_ui('7.0.1-live')
+load_signal_ui('7.0.2-quotes')
 from signal_panel_v51 import render_panel, STYLE
 st.markdown(STYLE,unsafe_allow_html=True)
 st.markdown("""<div class="radar-brand"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173A43"/><path d="M6 25 H14 L20 11 L27 36 L34 21 H42" stroke="#26D9C7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="radar-brand-name">AKTIERADAR AI</div><div class="radar-sub">AktieRadar 7.0 · Dagsprognos</div></div></div>""",unsafe_allow_html=True)

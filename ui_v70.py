@@ -19,9 +19,9 @@ def chart(card,series,s):
         return [(v['t'],base or 0)]+[(r[0],level(base,r[i]) if base else r[i]) for r in v['path']]
     trace('',path(s,1),'rgba(0,0,0,0)',showlegend=False)
     trace('',path(s,3),'rgba(0,0,0,0)',fill='tonexty',fillcolor='rgba(252,212,105,.14)',showlegend=False)
-    if s!=original:trace('Första',path(original,2),'#C4B5FD','dot')
+    if s!=original and (ref or bool(original['base'])==bool(s['base'])):trace('Första',path(original,2),'#C4B5FD','dot')
     trace('Prognos',path(s,2),GOLD,'dash')
-    line=[(minute(stamp(t)),p) for t,p in series.get('line',[]) if ref]
+    line=[(minute(stamp(t)),p) for t,p in series.get('line',[]) if ref or s['base']]
     before=[v for v in line if v[0]<=s['t']]
     after=[v for v in line if v[0]>s['t']]
     if before:trace('Kurs',before,MINT)
@@ -31,7 +31,7 @@ def chart(card,series,s):
     fig.update_layout(height=315,paper_bgcolor='#111F32',plot_bgcolor='#111F32',
         font=dict(color='#E3ECF6',size=11),margin=dict(l=4,r=4,t=14,b=0),separators=', ',
         legend=dict(orientation='h',y=-.15),xaxis=dict(tickvals=ticks,ticktext=list(map(label,ticks))),
-        yaxis=dict(side='right',gridcolor='#2B3C52',nticks=5,ticksuffix='' if ref else ' %'))
+        yaxis=dict(side='right',gridcolor='#2B3C52',nticks=5,ticksuffix='' if ref or s['base'] else ' %'))
     return fig
 
 def comparison(book):
@@ -64,7 +64,10 @@ def render():
     keys=sorted(book,key=lambda k:(book[k]['restricted'],book[k]['company'],k))
     st.caption(f"{len(keys)} nyheter · {sum(len(c['versions']) for c in book.values())} sparade prognoser")
     key=st.selectbox('Nyhet',keys,format_func=lambda k:book[k]['company']+' · '+clock(book[k]['published'])+' · '+book[k]['kind'],key='event70'+day)
-    card=book[key];series=data.get(key,{})
+    from shadow_ui_v68 import chart_data,quote_note,PREFIX as MONTH
+    source=read(ROOT/(MONTH+day[:7]+'.json')).get(key,{})
+    card=chart_data(dict(source,**book[key]),data.get(key,{}))
+    series=card
     st.subheader(card['company'])
     st.write(card['title'])
     st.caption(f"Publicerad {stamp(card['published']):%d/%m %H:%M} · Nyhetspoäng {card['news']} · {card['kind']}")
@@ -90,8 +93,10 @@ def render():
     for col,name,k in zip(cols,['Botten','Stängning','Topp'],['bottom','close','peak']):
         col.metric(name,value(s[k]))
         if ref:col.caption(pct(s[k]))
-    st.plotly_chart(chart(card,series,s),config={'displayModeBar':False,'scrollZoom':False},key='chart70'+key)
-    st.caption('Gul streckad linje visar vald prognos. Lila visar första prognosen vid jämförelse. Skuggning visar de mittersta 50 % av jämförelserna. Blått visar senare minutavslut.')
+    fig=chart(card,series,s)
+    quote_note(fig,dict(card,ref=ref),minute)
+    st.plotly_chart(fig,config={'displayModeBar':False,'scrollZoom':False},key='chart70'+key)
+    st.caption('Gul streckad linje visar vald prognos. Lila visar första prognosen vid jämförelse. Skuggning visar de mittersta 50 % av jämförelserna. Blått visar senare avslut.')
     if s!=first and card.get('ref'):
         initial=level(card['ref'],first['close'])
         st.write('Stängningsprognos från **'+money(initial)+'** till **'+value(s['close'])+'**')

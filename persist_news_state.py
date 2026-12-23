@@ -94,6 +94,9 @@ def merge_file(name,base,local,remote):
         return merge_followup(base,local,remote)
     if name == FILES[1]:
         return sorted(set(local) | set(remote))
+    if name.startswith('pattern70_'):
+        from monitor_v70 import merge
+        return merge(local,remote)
     if name.startswith('intraday69_'):
         from monitor_v69 import merge
         return merge(local,remote)
@@ -126,7 +129,7 @@ def read_commit(ref,name):
         # Distinguish an absent file from other git errors.
         exists=git('ls-tree',ref,'--',name)
         if not exists.stdout.strip():
-            return {} if name==FILES[0] or name.startswith(('signal_cards_','shadow68_','intraday69_')) else []
+            return {} if name==FILES[0] or name.startswith(('signal_cards_','shadow68_','intraday69_','pattern70_')) else []
         raise RuntimeError(proc.stderr)
     return json.loads(proc.stdout)
 
@@ -138,7 +141,7 @@ def main():
     base={}
     books=[p.name for prefix in ('signal_cards_', 'shadow68_') for p in Path('.').glob(prefix+'????-??.json')
            if git('status','--porcelain','--',p.name).stdout.strip()]
-    books.extend(p.name for p in Path('.').glob('intraday69_????-??-??.json')
+    books.extend(p.name for prefix in ('intraday69_','pattern70_') for p in Path('.').glob(prefix+'????-??-??.json')
                  if git('status','--porcelain','--',p.name).stdout.strip())
     for name in (*FILES,*books):
         path=Path(name)

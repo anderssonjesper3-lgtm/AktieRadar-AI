@@ -1,1031 +1,4 @@
 {
-  "NEWS:d1237e8d62d114e09e7cd243": {
-    "first_seen": "2026-12-18T18:03:02.162706+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Infant Bacterial Therapeutics",
-      "title": "IBT offentliggör utfallet i företrädesemissionen",
-      "description": "",
-      "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-offentliggor-utfallet-i-foretradesemissionen",
-      "published": "2026-12-18 18:00:00+00:00",
-      "segment": "Small Cap",
-      "omxs30": false,
-      "segment_verified": true,
-      "publication_precision": "exact",
-      "id": "NEWS:d1237e8d62d114e09e7cd243",
-      "detected_at": "2026-12-19T17:56:35.941247+00:00",
-      "variants": [
-        {
-          "id": "NEWS:d1237e8d62d114e09e7cd243",
-          "title": "IBT offentliggör utfallet i företrädesemissionen",
-          "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-offentliggor-utfallet-i-foretradesemissionen",
-          "published": "2026-12-18 18:00:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:075a3da5f3d2453bd4ee3069fcde4272",
-      "direction": "Osäker",
-      "importance": "Medel",
-      "economic_case": "Kapitaltillskott kan minska finansieringsrisken. Överteckning kan indikera efterfrågan.",
-      "risk": "Nya aktier kan späda ut befintliga ägare. Bedöm rabatt, utspädning och kapitalbehov.",
-      "article_status": "encoding error",
-      "article_text": "",
-      "article_facts": {},
-      "summary_sv": "IBT offentliggör utfallet i företrädesemissionen",
-      "analysis_scope": "Begränsad analys – endast rubrik",
-      "article_chars": 0,
-      "company_profile": {
-        "totalRevenue": null,
-        "marketCap": 909320832,
-        "operatingMargins": 0.0,
-        "totalCash": 82133000,
-        "totalDebt": 0,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Infant Bacterial Therapeutics AB (publ)",
-        "status": "incomplete",
-        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
-        "symbol": "IBT-B.ST",
-        "_fx_rates": {
-          "SEK": {
-            "rate": 1.0,
-            "date": "2026-12-18",
-            "source": "SEK"
-          },
-          "USD": {
-            "rate": 10.649930000305176,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close USDSEK=X"
-          },
-          "EUR": {
-            "rate": 11.365500450134277,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close EURSEK=X"
-          },
-          "GBP": {
-            "rate": 13.58689022064209,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close GBPSEK=X"
-          },
-          "NOK": {
-            "rate": 1.0491700172424316,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close NOKSEK=X"
-          },
-          "DKK": {
-            "rate": 1.5203700065612793,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close DKKSEK=X"
-          }
-        }
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "analysis_version": "4.3",
-      "news_type": "Emission / kapitalanskaffning",
-      "news_score": 65,
-      "confidence": "Låg",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "IBT offentliggör utfallet i företrädesemissionen"
-      ],
-      "decision_missing": [
-        "Originaltext inte tillräckligt tillgänglig; endast preliminär rubrikbedömning.",
-        "Utspädning och emissionsrabatt behöver kontrolleras."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Rubrik / begränsad text",
-      "potential_label": "Intressant – följ kursreaktion",
-      "score_components": {},
-      "base_news_score": 65,
-      "catalyst_bonus": 0,
-      "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 65,
-      "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": 65,
-      "market_context": {
-        "version": "4.3",
-        "status": "aktivt underlag",
-        "adjustment": 0,
-        "candidate_score": 65,
-        "returns": {
-          "1": 0.87,
-          "5": 1.31,
-          "20": -2.25
-        },
-        "prior_count_30d": 14,
-        "prior_count_90d": 19,
-        "similar_events": [],
-        "notes": [],
-        "history_start": "2026-09-21",
-        "price_asof": "2026-12-17",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
-        "research": {
-          "novelty": "Ej fastställt",
-          "features": {
-            "record_order": false,
-            "expansion": false,
-            "recurring": false,
-            "previously_announced": false,
-            "monthly_billing": false,
-            "prompt_delivery": false,
-            "available": false,
-            "uncertain": false,
-            "guidance_down": false,
-            "financing_risk": false
-          },
-          "acceleration": {},
-          "related_3d_count": 0,
-          "related_3d": [],
-          "cash_timing": "Ej fastställt",
-          "health": {
-            "operatingMargins": 0.0,
-            "totalCash": 82133000,
-            "totalDebt": 0,
-            "prior_risk_titles": []
-          },
-          "daily_risk": {
-            "asof": "2026-12-17",
-            "sessions": 20,
-            "atr14_pct": 4.71,
-            "median_turnover_sek": 418661,
-            "zero_volume_days": 0
-          },
-          "expectation": {
-            "label": "Ingen tydlig avvikelse",
-            "asof": "2026-12-17",
-            "volume_1d_ratio": 0.28,
-            "volume_5d_ratio": 0.68,
-            "return_1d": 0.87,
-            "return_5d": 1.31,
-            "normal_daily_abs_return": 2.25,
-            "unusual_price": false,
-            "unusual_volume": false,
-            "baseline_sessions": 20,
-            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
-          },
-          "reaction": {
-            "n": 0,
-            "label": "Otillräcklig historik"
-          }
-        },
-        "applied_adjustment": 0
-      },
-      "segment_engine_version": "5.8",
-      "engine_version": "5.0",
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Hög",
-        "flags": [
-          {
-            "code": "financing",
-            "label": "Tidigare emissionsbesked – status/villkor måste verifieras",
-            "severity": 3
-          },
-          {
-            "code": "liquidity",
-            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
-            "severity": 2
-          }
-        ],
-        "financing": {
-          "status": "Nyligt emissionsbesked; aktuell status okänd",
-          "title": "Sebastian Jahreskog bekräftar att han tecknar sin andel av IBT:s nyemission",
-          "url": "https://mfn.se/a/infant-bacterial-therapeutics/sebastian-jahreskog-bekraftar-att-han-tecknar-sin-andel-av-ibt-s-nyemission",
-          "date": "2026-12-10",
-          "unresolved": true
-        },
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "update",
-        "at": "2026-12-21T09:08:07.563315+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60,
-        "quote_asof": "2026-12-21T10:00:00+01:00"
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-18T18:03:01.894452+00:00",
-        "direction": "Osäker",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "Small Cap",
-        "threshold": 75,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns",
-          "Ingen entydig riktning",
-          "Otillräcklig verifierad artikelanalys"
-        ],
-        "mode": "Selektiv",
-        "reference": {}
-      },
-      "first_detected_at": "2026-12-18T18:01:46.702716+00:00",
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T18:03:01.894444+00:00",
-        "direction": "Osäker",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-18T18:03:02.153599+00:00",
-        "direction": "Osäker",
-        "segment": "Small Cap",
-        "ticker": "IBT-B.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_backfill_v55": {
-        "version": "5.5",
-        "at": "2026-12-20T17:56:46.125070+00:00",
-        "direction": "Osäker",
-        "horizons": {},
-        "status": "Ingen entydig riktning eller publiceringstid"
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-18T18:03:01.894431+00:00",
-        "direction": "Osäker",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "ticker": "IBT B",
-      "forecast_update_v59": {
-        "version": "5.9",
-        "at": "2026-12-21T09:08:07.563240+00:00",
-        "direction": "Osäker",
-        "segment": "Small Cap",
-        "ticker": "IBT-B.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_update_v56": {
-        "version": "5.6",
-        "at": "2026-12-21T09:08:07.563263+00:00",
-        "direction": "Osäker",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "reaction_update_v57": {
-        "version": "5.7",
-        "at": "2026-12-21T09:08:07.563268+00:00",
-        "direction": "Osäker",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "forecast_v54": {
-        "version": "5.4",
-        "at": "2026-12-21T09:08:07.563274+00:00",
-        "phase": "update",
-        "direction": "Osäker",
-        "quote_asof": "2026-12-21T10:00:00+01:00",
-        "horizons": {
-          "60m": {
-            "status": "Avstår – hög risk",
-            "cases": 5
-          },
-          "1d": {
-            "status": "Avstår – hög risk",
-            "cases": 1
-          },
-          "3d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "5d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "10d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          }
-        }
-      }
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-21T09:15:00+01:00",
-        "age_minutes": 5.0,
-        "baseline_close": 67.5,
-        "opening_price": null,
-        "close": 69.0,
-        "interval_minutes": 15,
-        "change_pct": 2.22,
-        "relative_volume": 0.7,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T08:22:33.965171+00:00",
-        "target_at": "2026-12-21T08:20:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "För gammal kursdata",
-        "age_minutes": 20.0,
-        "checked_at": "2026-12-22T07:57:49.531400+00:00",
-        "target_at": "2026-12-21T08:35:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-21T09:50:00+01:00",
-        "age_minutes": 0.0,
-        "baseline_close": 67.5,
-        "opening_price": null,
-        "close": 69.5999984741211,
-        "interval_minutes": 5,
-        "change_pct": 3.11,
-        "relative_volume": 0.0,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T08:52:34.968569+00:00",
-        "target_at": "2026-12-21T08:50:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-21T10:00:00+01:00",
-        "age_minutes": 5.0,
-        "baseline_close": 67.5,
-        "opening_price": null,
-        "close": 69.5999984741211,
-        "interval_minutes": 15,
-        "change_pct": 3.11,
-        "relative_volume": 0.0,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T09:08:00.334182+00:00",
-        "target_at": "2026-12-21T09:05:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 20.0,
-        "checked_at": "2026-12-22T07:57:49.531400+00:00",
-        "target_at": "2026-12-21T09:20:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    },
-    "evaluation_first": {
-      "features_v50": {
-        "company": "Infant Bacterial Therapeutics",
-        "kind": "Emission / kapitalanskaffning",
-        "direction": "Osäker",
-        "score": 65.0,
-        "amount_revenue": null,
-        "amount_cap": null,
-        "market_cap_log": 8.958717140629805,
-        "turnover_log": 5.62186250645209,
-        "atr": 4.71,
-        "margin": 0.0,
-        "ret1": 0.87,
-        "ret5": 1.31,
-        "ret20": -2.25,
-        "volume1": 0.28,
-        "risk": 5,
-        "financing": 1,
-        "novelty": 1,
-        "strategic": 0,
-        "commercial": 0
-      },
-      "news_score": 65,
-      "direction": "Osäker",
-      "analysis_version": "5.0",
-      "news_type": "Emission / kapitalanskaffning",
-      "confidence": "Låg",
-      "analysis_signal": "AVVAKTA",
-      "article_status": "encoding error",
-      "review_v47": null,
-      "potential_v48": null,
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Hög",
-        "flags": [
-          {
-            "code": "financing",
-            "label": "Tidigare emissionsbesked – status/villkor måste verifieras",
-            "severity": 3
-          },
-          {
-            "code": "liquidity",
-            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
-            "severity": 2
-          }
-        ],
-        "financing": {
-          "status": "Nyligt emissionsbesked; aktuell status okänd",
-          "title": "Sebastian Jahreskog bekräftar att han tecknar sin andel av IBT:s nyemission",
-          "url": "https://mfn.se/a/infant-bacterial-therapeutics/sebastian-jahreskog-bekraftar-att-han-tecknar-sin-andel-av-ibt-s-nyemission",
-          "date": "2026-12-10",
-          "unresolved": true
-        },
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "initial",
-        "at": "2026-12-18T18:03:01.563485+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-18T18:03:01.894431+00:00",
-        "direction": "Osäker",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T18:03:01.894444+00:00",
-        "direction": "Osäker",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-18T18:03:01.894452+00:00",
-        "direction": "Osäker",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "at": "2026-12-18T18:03:02.162706+00:00",
-      "source": "first_scan"
-    },
-    "forecast_update_v50": {
-      "version": "5.0",
-      "phase": "update",
-      "at": "2026-12-21T09:08:07.563315+00:00",
-      "status": "Otillräckligt historiskt underlag",
-      "horizon_minutes": 60,
-      "quote_asof": "2026-12-21T10:00:00+01:00"
-    }
-  },
-  "NEWS:f171a738d8853e2160dc68d1": {
-    "first_seen": "2026-12-18T18:03:02.162706+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Infant Bacterial Therapeutics",
-      "title": "IBT announces the outcome of its rights issue",
-      "description": "",
-      "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-announces-the-outcome-of-its-rights-issue",
-      "published": "2026-12-18 18:00:00+00:00",
-      "segment": "Small Cap",
-      "omxs30": false,
-      "segment_verified": true,
-      "publication_precision": "exact",
-      "id": "NEWS:f171a738d8853e2160dc68d1",
-      "detected_at": "2026-12-19T17:56:35.949197+00:00",
-      "variants": [
-        {
-          "id": "NEWS:f171a738d8853e2160dc68d1",
-          "title": "IBT announces the outcome of its rights issue",
-          "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-announces-the-outcome-of-its-rights-issue",
-          "published": "2026-12-18 18:00:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:28a2fd9d3e3eb5e32a8b9c7da645ac4c",
-      "direction": "Blandad",
-      "importance": "Medel",
-      "economic_case": "Kapitaltillskott kan minska finansieringsrisken. Överteckning kan indikera efterfrågan.",
-      "risk": "Nya aktier kan späda ut befintliga ägare. Bedöm rabatt, utspädning och kapitalbehov.",
-      "article_status": "ok",
-      "article_text": "IBT announces the outcome of its rights issue 2026-12-18 19:00:00 NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, IN OR INTO THE UNITED STATES, AUSTRALIA, CANADA, NEW ZEALAND, HONG KONG, JAPAN, SWITZERLAND, SINGAPORE, SOUTH AFRICA, SOUTH KOREA, RUSSIA, BELARUS OR ANY OTHER JURISDICTION WHERE RELEASE, PUBLICATION OR DISTRIBUTION WOULD BE UNLAWFUL OR WOULD REQUIRE REGISTRATION OR ANY OTHER MEASURE IN ADDITION TO THOSE REQUIRED UNDER SWEDISH LAW. PLEASE REFER TO THE SECTION “IMPORTANT INFORMATION” AT THE END OF THIS PRESS RELEASE. The Board of Directors of Infant Bacterial Therapeutics AB (publ) (“IBT” or the “Company”) today announces the outcome of the Company’s rights issue of up to approximately SEK 154 million (the “Rights Issue”), for which the subscription period ended on 17 December 2026. Subscriptions through the exercise of subscription rights and applications for subscription without subscription rights together correspond to approximately 84.9 per cent of the shares offered. Through the Rights Issue, IBT will receive approximately SEK 130.5 million before deduction of transaction costs, which are estimated to amount to approximately SEK 4.5 million. The net proceeds are therefore expected to amount to approximately SEK 126.0 million. On 24 November 2026, the Board of Directors of IBT resolved, based on the authorisation from the annual general meeting held on 7 May 2026, on a new issue of up to 75,547 class A shares and up to 2,169,689 class B shares with preferential rights for existing shareholders, at a subscription price of SEK 68.50 per new share, irrespective of share class. The outcome shows that 1,683,158 shares, corresponding to approximately 75.0 per cent of the shares offered, have been subscribed for through the exercise of subscription rights. In addition, applications to subscribe for 222,099 shares without subscription rights have been received, corresponding to approximately 9.9 per cent of the shares offered. By share class, subscriptions and applications together correspond to 100 per cent of the class A shares offered and approximately 84.3 per cent of the class B shares offered. In the Rights Issue, 222,099 shares will be allotted without subscription rights. Allotment is made in accordance with the principles set out in the information document published by the Company on 2 December 2026 (the “ Information Document ”). The Information Document has been prepared in accordance with Annex IX to Regulation (EU) 2017/1129 (the “ Prospectus Regulation ”). Settlement notes to those allotted shares without subscription rights are expected to be sent on or around 21 December 2026. Subscribed and allotted shares shall be paid for in cash in accordance with the instructions on the settlement note, but no later than 23 December 2026. Nominee-registered shareholders will receive notification of allotment in accordance with the procedures of their respective nominees. The last day of trading in paid subscribed shares (BTA) of class B on Nasdaq Stockholm is expected to be 23 December 2026. Following registration with the Swedish Companies Registration Office, BTAs will be converted into shares without special notification. Delivery of the new shares is expected to take place on or around 4 January 2027. Trading in the new class B shares on Nasdaq Stockholm is expected to commence on or around the same date, provided that registration with the Swedish Companies Registration Office has taken place. Through the Rights Issue, the Company’s share capital will increase by approximately SEK 519,272, from approximately SEK 3,671,595 to approximately SEK 4,190,867. The total number of shares will increase by 1,905,257 shares (of which 75,547 are class A shares and 1,829,710 are class B shares), from 13,471,420 shares to 15,376,677 shares (of which 528,830 are class A shares and 14,847,847 are class B shares). The total number of votes will increase by 2,585,180, from 17,550,967 to 20,136,147. “We are pleased with the subscription rate in our rights issue and grateful for the clear show of support from our shareholders despite a volatile market. We chose to proceed without guarantee commitments, as they would have provided only a modest increase in net proceeds at a high cost. This allowed us to complete this important capital raise in a cost-effective way for our shareholders. Together with all our dedicated employees and with the support of the Board of Directors, we continue to work to create long-term value for our shareholders. We are now well positioned for the next step towards marketing authorisation for IBP-9414,” says Staffan Strömberg, CEO of IBT. Exemption from the mandatory bid obligation As previously communicated in the Company’s press release on 24 November 2026, Annwall & Rothschild Investments AB (“ A&R ”), which is a related party to the Chairman of the Board, Peter Rothschild, held shares corresponding to approximately 29.9 per cent of the votes in the Company prior to the Rights Issue. Following the Rights Issue, A&R’s share of votes will amount to approximately 30.4 per cent of the votes in the Company. The Swedish Securities Council (Sw. Aktiemarknadsnämnden) has, in its statement AMN 2026:64, granted A&R an exemption from the mandatory bid obligation that would otherwise have arisen. Should A&R in the future acquire additional shares in IBT and thereby increase its share of votes in the Company, a mandatory bid obligation will arise again. The Swedish Securities Council’s complete statement (AMN 2026:64) will, following its publication, be available on the Swedish Securities Council’s website. Advisers In connection with the Rights Issue, the Company has engaged DNB Carnegie Investment Bank AB (publ) as Sole Global Coordinator and Sole Bookrunner and Advokatfirman Vinge KB as legal adviser. For further information, please contact Staffan Strömberg, CEO Phone: +46 76 219 37 38 Email: info@ibtherapeutics.com The information was submitted for publication, through the agency of the contact person set out above, on 18 December 2026 at 19:00 CET. About IBT IBT is a Swedish pharmaceutical company developing drugs that influence the infant microbiome to prevent or treat rare diseases affecting premature infants. The lead candidate IBP-9414 contains Lactobacillus reuteri, a human bacterial strain naturally present in breast milk, and aims to become the world’s first approved Live Bacterial Product, a pharmaceutical to reduce the risk of mortality in preterm infants. Important information The release, publication or distribution of this press release may in certain jurisdictions be subject to restrictions. Recipients of this press release in jurisdictions where this press release has been published or distributed should inform themselves of and comply with such restrictions. The recipient of this press release is responsible for using this press release and the information herein in accordance with applicable rules in each jurisdiction. The information in this press release does not contain or constitute an offer to acquire, subscribe for or otherwise trade in shares or other securities in IBT. No action has been taken, or will be taken, to permit an offer to the public in any jurisdiction other than Sweden. This press release does not constitute a recommendation concerning any investor’s decision regarding the Rights Issue. Each investor or prospective investor should conduct their own investigation, analysis and evaluation of the business and data described in this press release and publicly available information. The price and value of securities may decrease as well as increase. Past performance is not an indicator of future results. This press release is not a prospectus as defined in the Prospectus Regulation and has not been approved by any regulatory authority in any jurisdiction. This press release neither identifies nor purports to identify risks (direct or indirect) that may be associated with an investment in shares or other securities in IBT. No prospectus will be prepared in connection with the Rights Issue. IBT has prepared and published the Information Document in accordance with Article 1.4 db and Article 1.5 ba of the Prospectus Regulation in the form prescribed by Annex IX to the Prospectus Regulation. The information in this press release is only intended to describe the outcome of the Rights Issue and does not purport to be complete or exhaustive. No representation is made as to the accuracy or completeness of the information in this press release. The information in this press release may not be released, published, copied, reproduced or distributed, directly or indirectly, in whole or in part, in or into the United States, Australia, Canada, New Zealand, Hong Kong, Japan, Switzerland, Singapore, South Africa, South Korea, Russia, Belarus or any other jurisdiction where such action would be unlawful, would be subject to legal restrictions or would require additional registration or other measures in addition to those required under Swedish law. Actions in violation of these restrictions may constitute a violation of applicable securities laws. No shares or other securities in IBT have been registered, and no shares or other securities will be registered, under the United States Securities Act of 1933, as amended (the “ Securities Act ”), or the securities legislation of any state or other jurisdiction of the United States, and no shares or other securities may be offered, sold or otherwise transferred, directly or indirectly, in or into the United States, except pursuant to an applicable exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and in compliance with the securities legislation of the relevant state or other jurisdiction of the United States. Within the European Economic Area (the “ EEA ”), no public offering of shares or other securities (“ Securities ”) is made in countries other than Sweden. In other EU member states, such an offering of Securities may only be made in accordance with the Prospectus Regulation. In other EEA member states that have implemented the Prospectus Regulation in their national legislation, an offering of Securities may only be made in accordance with an applicable exemption under the Prospectus Regulation and/or in accordance with an applicable exemption under a relevant national implementation measure. In other EEA member states that have not implemented the Prospectus Regulation in their national legislation, an offering of Securities may only be made in accordance with an applicable exemption under national law. In the United Kingdom, this document and any other materials in relation to the Securities described herein are only being distributed to, and are only directed at, and any investment or investment activity to which this document relates is available only to, and will be engaged in only with, “qualified investors” (within the meaning of the United Kingdom version of the Prospectus Regulation, which forms part of UK law by virtue of the European Union (Withdrawal) Act 2018) who are (i) persons having professional experience in matters relating to investments who fall within the definition of “investment professionals” in Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (the “ Order ”); (ii) high net worth entities etc. falling within Article 49(2)(a) to (d) of the Order; or (iii) such other persons to whom such investments or investment activities may lawfully be made available under the Order (all such persons together being referred to as “relevant persons”). In the United Kingdom, any investment or investment activity to which this communication relates is available only to, and will be engaged in only with, relevant persons. Persons who are not relevant persons should not take any action on the basis of this press release and should not act on or rely on it. In Switzerland, this document and any other materials relating to the Securities described herein are provided exclusively to the Company’s shareholders in Switzerland who are personally known to the Company, numbering fewer than 500 investors, in reliance on the exemption under Article 36(1)(b) of the Swiss Financial Services Act (FinSA). No other person in Switzerland may exercise subscription rights or subscribe for new shares. This information has not been reviewed or approved by a Swiss review body pursuant to Article 51 of FinSA and has not been and will not be published or otherwise made available to the public in Switzerland. In Australia, this document and any other materials relating to the Securities described herein are provided only to persons to whom an offer of the Securities may be made without a prospectus or other disclosure document under section 708 of the Australian Corporations Act 2001 (Cth) (the “ Corporations Act ”). In particular: (1) no offer is made and no applications will be accepted in respect of the issue, sale or acquisition of securities (including an offer or invitation received by a person in Australia); and (2) neither this document nor any other material or advertisement relating to the Rights Issue will be distributed or published in Australia, unless, in respect of (1) or (2), (i) the minimum aggregate consideration payable by each offeree or subscriber is at least AUD 500,000 (or its equivalent in another currency, in either case disregarding money lent by the offeror or its associates) or the offer otherwise does not require disclosure to investors under Part 6D.2 or Chapter 7 of the Corporations Act, (ii) the offer or distribution of this document is not made to a “retail client” within the meaning of section 761G of the Corporations Act, and (iii) such action complies with all applicable laws, regulations and directives in relation to the offer and the distribution of this document and does not require any document to be lodged with, or registered by, the Australian Securities & Investments Commission (“ ASIC ”) or any other regulatory authority in Australia. Accordingly, this document is not, and is not intended to be, a prospectus or other disclosure document under the Corporations Act that is required to be lodged with ASIC. This document therefore does not contain, and is not required to contain, all the information that would be included in a prospectus or other disclosure document under the Corporations Act. Securities issued in the Rights Issue may not be offered for sale (or transferred, assigned or otherwise alienated) to any person located or resident in Australia for at least 12 months after the issue of such securities, except in circumstances where the person is a person to whom a disclosure document or product disclosure statement is not required to be given under Chapter 6D or Chapter 7 of the Corporations Act. DNB Carnegie Investment Bank AB (publ) is acting exclusively for the Company and no one else in connection with the Rights Issue, the contents of this press release and other matters described in this press release. DNB Carnegie Investment Bank AB (publ) will not regard any other person as its client in relation to the Rights Issue, the contents of this press release and other matters described in this press release and will not be responsible to anyone (including subscribers) other than the Company for providing the protections afforded to its clients or for providing advice to any other person in connection with the Rights Issue, the contents of this press release or any other matters referred to in this press release. DNB Carnegie Investment Bank AB (publ) and its affiliates may have engaged in transactions with, and provided various commercial banking, investment banking, financial advisory transactions and services in the ordinary course of business to, the Company and/or its affiliates for which they would have received customary fees and commissions. DNB Carnegie Investment Bank AB (publ) and its respective affiliates may provide such services to the Company and/or its affiliates in the future. Please note that an investment in the Company is subject to regulation under the Swedish Screening of Foreign Direct Investments Act (Sw. lagen (2023:560) om granskning av utländska direktinvesteringar), which requires investors, under certain conditions, to notify their investment and obtain approval from the Swedish Inspectorate of Strategic Products (ISP). Investors should assess for themselves whether a notification obligation applies before making any investment decision. Forward-looking statements This press release contains forward-looking statements that reflect the Company’s intentions, assessments or expectations regarding the Company’s future results, financial position, liquidity, development, prospects, expected growth, strategies and opportunities, as well as the markets in which the Company operates. Forward-looking statements are statements that do not relate to historical facts and can be identified by the fact that they contain expressions such as “believes”, “expects”, “anticipates”, “intends”, “estimates”, “will”, “may”, “assumes”, “should”, “could” and, in each case, negatives thereof, or similar expressions. The forward-looking statements in this press release are based on various assumptions, which in several cases are based on further assumptions. Although the Company believes that the assumptions reflected in these forward-looking statements are reasonable, there can be no assurance that they will materialise or that they are correct. Since these assumptions are based on assumptions or estimates and are subject to risks and uncertainties, the actual results or outcome may, for many different reasons, differ materially from those set out in the forward-looking statements. Such risks, uncertainties, contingencies and other material factors may cause the actual course of events to differ materially from the expectations expressed or implied in this press release through the forward-looking statements. The Company does not guarantee that the assumptions underlying the forward-looking statements in this press release are correct and assumes no responsibility for the future accuracy of the opinions expressed in this press release or any obligation to update or revise statements in this press release to reflect subsequent events. Readers of this press release should not place undue reliance on the forward-looking statements in this press release. The information, opinions and forward-looking statements expressed or implied herein are provided only as of the date of this press release and are subject to change without notice. Neither the Company nor anyone else undertakes to review, update, confirm or publicly announce any revision of any forward-looking statement to reflect events that occur or circumstances that arise in relation to the content of this press release, unless required by law or Nasdaq Stockholm’s Rule Book for Issuers. Attachments IBT announces the outcome of its rights issue Källa MFN",
-      "article_facts": {
-        "excerpts": [
-          "The Board of Directors of Infant Bacterial Therapeutics AB (publ) (“IBT” or the “Company”) today announces the outcome of the Company’s rights issue of up to approximately SEK 154 million (the “Rights Issue”), for which the subscription period ended on 17 December 2026.",
-          "Subscriptions through the exercise of subscription rights and applications for subscription without subscription rights together correspond to approximately 84.9 per cent of the shares offered.",
-          "Through the Rights Issue, IBT will receive approximately SEK 130.5 million before deduction of transaction costs, which are estimated to amount to approximately SEK 4.5 million.",
-          "The net proceeds are therefore expected to amount to approximately SEK 126.0 million."
-        ],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "IBT announces the outcome of its rights issue",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 19133,
-      "company_profile": {
-        "totalRevenue": null,
-        "marketCap": 909320832,
-        "operatingMargins": 0.0,
-        "totalCash": 82133000,
-        "totalDebt": 0,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Infant Bacterial Therapeutics AB (publ)",
-        "status": "incomplete",
-        "source": "https://finance.yahoo.com/quote/IBT-B.ST/",
-        "symbol": "IBT-B.ST",
-        "_fx_rates": {
-          "SEK": {
-            "rate": 1.0,
-            "date": "2026-12-18",
-            "source": "SEK"
-          },
-          "USD": {
-            "rate": 10.649930000305176,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close USDSEK=X"
-          },
-          "EUR": {
-            "rate": 11.365500450134277,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close EURSEK=X"
-          },
-          "GBP": {
-            "rate": 13.58689022064209,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close GBPSEK=X"
-          },
-          "NOK": {
-            "rate": 1.0491700172424316,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close NOKSEK=X"
-          },
-          "DKK": {
-            "rate": 1.5203700065612793,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close DKKSEK=X"
-          }
-        }
-      },
-      "order_comparison": null,
-      "analysis_evidence": [
-        "The Board of Directors of Infant Bacterial Therapeutics AB (publ) (“IBT” or the “Company”) today announces the outcome of the Company’s rights issue of up to approximately SEK 154 million (the “Rights Issue”), for which the subscription period ended on 17 December 2026.",
-        "Through the Rights Issue, IBT will receive approximately SEK 130.5 million before deduction of transaction costs, which are estimated to amount to approximately SEK 4.5 million.",
-        "The net proceeds are therefore expected to amount to approximately SEK 126.0 million.",
-        "On 24 November 2026, the Board of Directors of IBT resolved, based on the authorisation from the annual general meeting held on 7 May 2026, on a new issue of up to 75,547 class A shares and up to 2,169,689 class B shares with preferential rights for existing shareholders, at a subscription price of SEK 68.50 per new share, irrespective of share class.",
-        "Delivery of the new shares is expected to take place on or around 4 January 2027.",
-        "Through the Rights Issue, the Company’s share capital will increase by approximately SEK 519,272, from approximately SEK 3,671,595 to approximately SEK 4,190,867.",
-        "We are now well positioned for the next step towards marketing authorisation for IBP-9414,” says Staffan Strömberg, CEO of IBT.",
-        "In the United Kingdom, this document and any other materials in relation to the Securities described herein are only being distributed to, and are only directed at, and any investment or investment activity to which this document relates is available only to, and will be engaged in only with, “qualified investors” (within the meaning of the United Kingdom version of the Prospectus Regulation, which forms part of UK law by virtue of the European Union (Withdrawal) Act 2018) who are (i) persons having professional experience in matters relating to investments who fall within the definition of “investment professionals” in Article 19(5) of the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 (the “ Order ”); (ii) high net worth entities etc.",
-        "falling within Article 49(2)(a) to (d) of the Order; or (iii) such other persons to whom such investments or investment activities may lawfully be made available under the Order (all such persons together being referred to as “relevant persons”).",
-        "lagen (2023:560) om granskning av utländska direktinvesteringar), which requires investors, under certain conditions, to notify their investment and obtain approval from the Swedish Inspectorate of Strategic Products (ISP)."
-      ],
-      "contract_evidence": [],
-      "analysis_version": "4.3",
-      "economic_evidence": [
-        "Delivery of the new shares is expected to take place on or around 4 January 2027."
-      ],
-      "news_type": "Emission / kapitalanskaffning",
-      "news_score": 65,
-      "confidence": "Medel",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "IBT announces the outcome of its rights issue"
-      ],
-      "decision_missing": [
-        "Utspädning och emissionsrabatt behöver kontrolleras."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [
-        "Subscriptions through the exercise of subscription rights and applications for subscription without subscription rights together correspond to approximately 84.9 per cent of the shares offered."
-      ],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Intressant – följ kursreaktion",
-      "score_components": {},
-      "base_news_score": 65,
-      "catalyst_bonus": 0,
-      "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 65,
-      "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": 65,
-      "market_context": {
-        "version": "4.3",
-        "status": "aktivt underlag",
-        "adjustment": 0,
-        "candidate_score": 65,
-        "returns": {
-          "1": 0.87,
-          "5": 1.31,
-          "20": -2.25
-        },
-        "prior_count_30d": 14,
-        "prior_count_90d": 19,
-        "similar_events": [],
-        "notes": [],
-        "history_start": "2026-09-21",
-        "price_asof": "2026-12-17",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
-        "research": {
-          "novelty": "Ej fastställt",
-          "features": {
-            "record_order": false,
-            "expansion": false,
-            "recurring": false,
-            "previously_announced": false,
-            "monthly_billing": false,
-            "prompt_delivery": false,
-            "available": false,
-            "uncertain": false,
-            "guidance_down": false,
-            "financing_risk": false
-          },
-          "acceleration": {},
-          "related_3d_count": 0,
-          "related_3d": [],
-          "cash_timing": "Ej fastställt",
-          "health": {
-            "operatingMargins": 0.0,
-            "totalCash": 82133000,
-            "totalDebt": 0,
-            "prior_risk_titles": []
-          },
-          "daily_risk": {
-            "asof": "2026-12-17",
-            "sessions": 20,
-            "atr14_pct": 4.71,
-            "median_turnover_sek": 418661,
-            "zero_volume_days": 0
-          },
-          "expectation": {
-            "label": "Ingen tydlig avvikelse",
-            "asof": "2026-12-17",
-            "volume_1d_ratio": 0.28,
-            "volume_5d_ratio": 0.68,
-            "return_1d": 0.87,
-            "return_5d": 1.31,
-            "normal_daily_abs_return": 2.25,
-            "unusual_price": false,
-            "unusual_volume": false,
-            "baseline_sessions": 20,
-            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
-          },
-          "reaction": {
-            "n": 0,
-            "label": "Otillräcklig historik"
-          }
-        },
-        "applied_adjustment": 0
-      },
-      "segment_engine_version": "5.8",
-      "engine_version": "5.0",
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Hög",
-        "flags": [
-          {
-            "code": "financing",
-            "label": "Tidigare emissionsbesked – status/villkor måste verifieras",
-            "severity": 3
-          },
-          {
-            "code": "liquidity",
-            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
-            "severity": 2
-          }
-        ],
-        "financing": {
-          "status": "Nyligt emissionsbesked; aktuell status okänd",
-          "title": "Sebastian Jahreskog bekräftar att han tecknar sin andel av IBT:s nyemission",
-          "url": "https://mfn.se/a/infant-bacterial-therapeutics/sebastian-jahreskog-bekraftar-att-han-tecknar-sin-andel-av-ibt-s-nyemission",
-          "date": "2026-12-10",
-          "unresolved": true
-        },
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "update",
-        "at": "2026-12-21T09:08:07.563424+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60,
-        "quote_asof": "2026-12-21T10:00:00+01:00"
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-18T18:03:02.153658+00:00",
-        "direction": "Blandad",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "Small Cap",
-        "threshold": 75,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns",
-          "Ingen entydig riktning"
-        ],
-        "mode": "Selektiv",
-        "reference": {}
-      },
-      "first_detected_at": "2026-12-18T18:01:46.716199+00:00",
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T18:03:02.153650+00:00",
-        "direction": "Blandad",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-18T18:03:02.153675+00:00",
-        "direction": "Blandad",
-        "segment": "Small Cap",
-        "ticker": "IBT-B.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_backfill_v55": {
-        "version": "5.5",
-        "at": "2026-12-20T17:56:46.125070+00:00",
-        "direction": "Blandad",
-        "horizons": {},
-        "status": "Ingen entydig riktning eller publiceringstid"
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-18T18:03:02.153638+00:00",
-        "direction": "Blandad",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "ticker": "IBT B",
-      "forecast_update_v59": {
-        "version": "5.9",
-        "at": "2026-12-21T09:08:07.563351+00:00",
-        "direction": "Blandad",
-        "segment": "Small Cap",
-        "ticker": "IBT-B.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_update_v56": {
-        "version": "5.6",
-        "at": "2026-12-21T09:08:07.563372+00:00",
-        "direction": "Blandad",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "reaction_update_v57": {
-        "version": "5.7",
-        "at": "2026-12-21T09:08:07.563376+00:00",
-        "direction": "Blandad",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "forecast_v54": {
-        "version": "5.4",
-        "at": "2026-12-21T09:08:07.563383+00:00",
-        "phase": "update",
-        "direction": "Blandad",
-        "quote_asof": "2026-12-21T10:00:00+01:00",
-        "horizons": {
-          "60m": {
-            "status": "Avstår – hög risk",
-            "cases": 5
-          },
-          "1d": {
-            "status": "Avstår – hög risk",
-            "cases": 1
-          },
-          "3d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "5d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "10d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          }
-        }
-      }
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-21T09:15:00+01:00",
-        "age_minutes": 5.0,
-        "baseline_close": 67.5,
-        "opening_price": null,
-        "close": 69.0,
-        "interval_minutes": 15,
-        "change_pct": 2.22,
-        "relative_volume": 0.7,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T08:22:33.965171+00:00",
-        "target_at": "2026-12-21T08:20:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "För gammal kursdata",
-        "age_minutes": 20.0,
-        "checked_at": "2026-12-22T07:57:49.531400+00:00",
-        "target_at": "2026-12-21T08:35:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-21T09:50:00+01:00",
-        "age_minutes": 0.0,
-        "baseline_close": 67.5,
-        "opening_price": null,
-        "close": 69.5999984741211,
-        "interval_minutes": 5,
-        "change_pct": 3.11,
-        "relative_volume": 0.0,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T08:52:34.968569+00:00",
-        "target_at": "2026-12-21T08:50:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-21T10:00:00+01:00",
-        "age_minutes": 5.0,
-        "baseline_close": 67.5,
-        "opening_price": null,
-        "close": 69.5999984741211,
-        "interval_minutes": 15,
-        "change_pct": 3.11,
-        "relative_volume": 0.0,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T09:08:00.334182+00:00",
-        "target_at": "2026-12-21T09:05:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "För gammal kursdata",
-        "age_minutes": 20.0,
-        "checked_at": "2026-12-22T07:57:49.531400+00:00",
-        "target_at": "2026-12-21T09:20:00+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    },
-    "evaluation_first": {
-      "features_v50": {
-        "company": "Infant Bacterial Therapeutics",
-        "kind": "Emission / kapitalanskaffning",
-        "direction": "Blandad",
-        "score": 65.0,
-        "amount_revenue": null,
-        "amount_cap": null,
-        "market_cap_log": 8.958717140629805,
-        "turnover_log": 5.62186250645209,
-        "atr": 4.71,
-        "margin": 0.0,
-        "ret1": 0.87,
-        "ret5": 1.31,
-        "ret20": -2.25,
-        "volume1": 0.28,
-        "risk": 5,
-        "financing": 1,
-        "novelty": 1,
-        "strategic": 0,
-        "commercial": 0
-      },
-      "news_score": 65,
-      "direction": "Blandad",
-      "analysis_version": "5.0",
-      "news_type": "Emission / kapitalanskaffning",
-      "confidence": "Medel",
-      "analysis_signal": "AVVAKTA",
-      "article_status": "ok",
-      "review_v47": null,
-      "potential_v48": null,
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Hög",
-        "flags": [
-          {
-            "code": "financing",
-            "label": "Tidigare emissionsbesked – status/villkor måste verifieras",
-            "severity": 3
-          },
-          {
-            "code": "liquidity",
-            "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
-            "severity": 2
-          }
-        ],
-        "financing": {
-          "status": "Nyligt emissionsbesked; aktuell status okänd",
-          "title": "Sebastian Jahreskog bekräftar att han tecknar sin andel av IBT:s nyemission",
-          "url": "https://mfn.se/a/infant-bacterial-therapeutics/sebastian-jahreskog-bekraftar-att-han-tecknar-sin-andel-av-ibt-s-nyemission",
-          "date": "2026-12-10",
-          "unresolved": true
-        },
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "initial",
-        "at": "2026-12-18T18:03:01.571417+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-18T18:03:02.153638+00:00",
-        "direction": "Blandad",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T18:03:02.153650+00:00",
-        "direction": "Blandad",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-18T18:03:02.153658+00:00",
-        "direction": "Blandad",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "at": "2026-12-18T18:03:02.162706+00:00",
-      "source": "first_scan"
-    },
-    "forecast_update_v50": {
-      "version": "5.0",
-      "phase": "update",
-      "at": "2026-12-21T09:08:07.563424+00:00",
-      "status": "Otillräckligt historiskt underlag",
-      "horizon_minutes": 60,
-      "quote_asof": "2026-12-21T10:00:00+01:00"
-    }
-  },
   "NEWS:f21128a4fc3a4f38fab8e8c5": {
     "first_seen": "2026-12-18T23:22:57.982601+00:00",
     "item": {
@@ -275138,7 +274111,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -275604,7 +274577,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -276076,7 +275049,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -276632,7 +275605,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -277176,7 +276149,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -277729,7 +276702,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -278309,7 +277282,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -278915,7 +277888,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -279165,7 +278138,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:a7640a9febeaee4496199eb0",
-      "detected_at": "2026-12-25T18:01:29.048700+00:00",
+      "detected_at": "2026-12-25T18:06:35.321573+00:00",
       "variants": [
         {
           "id": "NEWS:a7640a9febeaee4496199eb0",
@@ -279474,7 +278447,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-25T18:01:31.531973+00:00"
+        "at": "2026-12-25T18:06:37.847469+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -279534,7 +278507,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -279550,35 +278523,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -279787,7 +278760,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:35b50af830f170a8af82918e",
-      "detected_at": "2026-12-25T18:01:29.055717+00:00",
+      "detected_at": "2026-12-25T18:06:35.330152+00:00",
       "variants": [
         {
           "id": "NEWS:35b50af830f170a8af82918e",
@@ -280098,7 +279071,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-25T18:01:31.536704+00:00"
+        "at": "2026-12-25T18:06:37.852852+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -280159,7 +279132,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T18:01:44.144468+00:00",
+        "at": "2026-12-25T18:06:50.507633+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -280175,35 +279148,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T18:01:43.875385+00:00",
+        "checked_at": "2026-12-25T18:06:50.139683+00:00",
         "target_at": "2026-12-25T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true

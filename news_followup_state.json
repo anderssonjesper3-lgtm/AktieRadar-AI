@@ -1,526 +1,4 @@
 {
-  "NEWS:5e8a58d7ccee0ee0e30f3e2a": {
-    "first_seen": "2026-12-18T14:17:54.084091+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Teneo AI",
-      "title": "Teneo 10 moves from pilot to production on ServiceNow, handling hundreds of thousands of calls for a Fortune 500 customer",
-      "description": "",
-      "url": "https://mfn.se/a/teneo-ai/teneo-10-moves-from-pilot-to-production-on-servicenow-handling-hundreds-of-thousands-of-calls-for-a-fortune-500-customer-1",
-      "published": "2026-12-18 14:13:00+00:00",
-      "segment": "First North",
-      "omxs30": false,
-      "segment_verified": true,
-      "publication_precision": "exact",
-      "id": "NEWS:5e8a58d7ccee0ee0e30f3e2a",
-      "detected_at": "2026-12-19T14:11:43.752230+00:00",
-      "variants": [
-        {
-          "id": "NEWS:5e8a58d7ccee0ee0e30f3e2a",
-          "title": "Teneo 10 moves from pilot to production on ServiceNow, handling hundreds of thousands of calls for a Fortune 500 customer",
-          "url": "https://mfn.se/a/teneo-ai/teneo-10-moves-from-pilot-to-production-on-servicenow-handling-hundreds-of-thousands-of-calls-for-a-fortune-500-customer-1",
-          "published": "2026-12-18 14:13:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:22856e9c64cd6565d3258942cba50188",
-      "direction": "Oklar",
-      "importance": "Ej bedömd",
-      "economic_case": "Ingen säker händelsetyp identifierad automatiskt.",
-      "risk": "Läs originalet. Nyheten kan vara viktig även om reglerna inte känner igen den.",
-      "article_status": "ok",
-      "article_text": "Teneo 10 moves from pilot to production on ServiceNow, handling hundreds of thousands of calls for a Fortune 500 customer 2026-12-18 15:13:00 Teneo.ai today announces that Teneo 10, the next generation of its voice AI platform for enterprise contact centers, has moved from pilot to full production in a large and complex deployment on top of ServiceNow. For an existing customer, a global Fortune 500 enterprise, Teneo 10 now handles hundreds of thousands of calls using the full set of new Teneo 10 capabilities. Teneo 10 is priced per minute handled, with no licence fee. From pilot to production at scale The deployment runs on top of ServiceNow for a leading global enterprise in a regulated industry, ranked on the Fortune 500, and now handles hundreds of thousands of calls. Voice agents understand what the caller says, take action in back-end systems and resolve the request from start to finish. The call does not have to be passed to a human agent. Teneo 10 scales automatically to meet peaks, with no extra capacity planning and no change in service levels. This is the same performance and scalability that has been the hallmark of every previous Teneo release. Go-live with the customer was brought forward ahead of the original plan. A pricing model built for real-world volumes Teneo 10 has no licence fee. Customers pay per minute of conversation the platform handles. In practice, this means: No upfront commitment: customers can start small and grow without a large licence investment. Cost follows value: spending rises and falls with actual usage, so peaks such as an overnight surge never mean paying for capacity that sits idle the rest of the year. Predictable business case: the cost per automated minute can be compared directly with the cost of a call handled by a human agent, which makes the return on investment transparent from day one. Teneo 10 capabilities, now proven in production Teneo with Claude: an integrated build loop where voice agents are designed, tested and improved in one workflow. This shortens the path from idea to production. Cost, security, scale and operations: the platform is built to run very high call volumes in regulated environments, with full control over operations, security and spend. Any LLM: Teneo works with any large language model. At runtime, the LLM interprets what the caller says and formulates the answers, so customers keep the freedom to choose and change models. Deploy where you need to: Teneo 10 runs in the EU, US or fully on-premise, with no loss of functionality. This meets the data residency and compliance needs of banks, insurers and telecom operators. On the roadmap: Conversation Log Mining, which turns existing call data into automation opportunities, and a Use Case Engine for identifying and prioritising new use cases. \"Voice AI has been stuck in pilot mode for too long. Taking Teneo 10 from pilot to production in a large and complex ServiceNow deployment shows that the technology works at scale: hundreds of thousands of calls for one customer, and a volume jump overnight that the platform simply absorbed. With pay-per-minute pricing, our customers pay only when they get value, and they never have to plan for peaks they cannot predict or tokens they can´t budget\", says Per Ottosson, CEO, Teneo.ai. Note that this press release does not impact Q4 revenues but proves that Teneo 10 delivers value over other models today. For more information, please contact Per Ottosson, CEO, Teneo.ai Email: per.ottosson@teneo.ai About Teneo.ai Teneo.ai builds voice AI and automation for enterprise contact centers, with a focus on banks, insurers, telecom operators and other regulated industries. The Teneo platform lets organisations automate customer calls at scale, with full control over security, operations and cost. Teneo.ai is listed on Nasdaq First North Growth Market in Stockholm with short name TENEO. Redeye is the Company's Certified Adviser. Learn more at www.teneo.ai/investors. Attachments Teneo 10 moves from pilot to production on ServiceNow, handling hundreds of thousands of calls for a Fortune 500 customer Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Teneo 10 moves from pilot to production on ServiceNow, handling hundreds of thousands of calls for a Fortune 500 customer",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 4128,
-      "company_profile": {
-        "totalRevenue": 41759000,
-        "marketCap": 45882192,
-        "operatingMargins": -3.4991698,
-        "totalCash": 25800000,
-        "totalDebt": 0,
-        "industry": "Software - Infrastructure",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Teneo AI AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/TENEO.ST/",
-        "symbol": "TENEO.ST",
-        "_fx_rates": {
-          "SEK": {
-            "rate": 1.0,
-            "date": "2026-12-18",
-            "source": "SEK"
-          },
-          "USD": {
-            "rate": 10.649930000305176,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close USDSEK=X"
-          },
-          "EUR": {
-            "rate": 11.365500450134277,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close EURSEK=X"
-          },
-          "GBP": {
-            "rate": 13.58689022064209,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close GBPSEK=X"
-          },
-          "NOK": {
-            "rate": 1.0491700172424316,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close NOKSEK=X"
-          },
-          "DKK": {
-            "rate": 1.5203700065612793,
-            "date": "2026-12-17",
-            "source": "Yahoo Finance daily close DKKSEK=X"
-          }
-        }
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [
-        "Cost follows value: spending rises and falls with actual usage, so peaks such as an overnight surge never mean paying for capacity that sits idle the rest of the year."
-      ],
-      "analysis_version": "4.3",
-      "news_type": "Ej klassificerad",
-      "news_score": null,
-      "confidence": "Låg",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [],
-      "decision_missing": [
-        "Händelsetyp behöver manuell granskning."
-      ],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Manuell granskning",
-      "score_components": {},
-      "base_news_score": null,
-      "catalyst_bonus": 0,
-      "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": null,
-      "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": null,
-      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
-      "v47_review": "Ej klassificerad efter reservanalys – manuell granskning",
-      "market_context": {
-        "version": "4.3",
-        "status": "aktivt underlag",
-        "adjustment": 0,
-        "candidate_score": null,
-        "returns": {
-          "1": -7.14,
-          "5": 2.97,
-          "20": -25.18
-        },
-        "prior_count_30d": 0,
-        "prior_count_90d": 0,
-        "similar_events": [],
-        "notes": [],
-        "history_start": null,
-        "price_asof": "2026-12-17",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
-        "research": {
-          "novelty": "Återkommande affär",
-          "features": {
-            "record_order": false,
-            "expansion": false,
-            "recurring": true,
-            "previously_announced": false,
-            "monthly_billing": false,
-            "prompt_delivery": false,
-            "available": false,
-            "uncertain": false,
-            "guidance_down": false,
-            "financing_risk": false
-          },
-          "acceleration": {},
-          "related_3d_count": 0,
-          "related_3d": [],
-          "cash_timing": "Ej fastställt",
-          "health": {
-            "operatingMargins": -3.4991698,
-            "totalCash": 25800000,
-            "totalDebt": 0,
-            "prior_risk_titles": []
-          },
-          "daily_risk": {
-            "asof": "2026-12-17",
-            "sessions": 20,
-            "atr14_pct": 19.09,
-            "median_turnover_sek": 96088,
-            "zero_volume_days": 0
-          },
-          "expectation": {
-            "label": "Ingen tydlig avvikelse",
-            "asof": "2026-12-17",
-            "volume_1d_ratio": 0.62,
-            "volume_5d_ratio": 0.53,
-            "return_1d": -7.14,
-            "return_5d": 2.97,
-            "normal_daily_abs_return": 4.07,
-            "unusual_price": false,
-            "unusual_volume": false,
-            "baseline_sessions": 20,
-            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
-          },
-          "reaction": {
-            "n": 0,
-            "label": "Otillräcklig historik"
-          }
-        },
-        "applied_adjustment": null
-      },
-      "segment_engine_version": "5.8",
-      "engine_version": "5.0",
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Mycket hög",
-        "flags": [
-          {
-            "code": "liquidity",
-            "label": "Mycket låg normal dagsomsättning (<100 tkr, proxy)",
-            "severity": 3
-          },
-          {
-            "code": "loss",
-            "label": "Rapporterad rörelsemarginal under −100 %",
-            "severity": 2
-          },
-          {
-            "code": "volatility",
-            "label": "Extrem normal dagsrörelse (ATR14 ≥15 %)",
-            "severity": 2
-          }
-        ],
-        "financing": {},
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "update",
-        "at": "2026-12-18T15:43:15.243886+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60,
-        "quote_asof": "2026-12-18T16:35:00+01:00"
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-18T14:17:53.876318+00:00",
-        "direction": "Oklar",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "First North",
-        "threshold": 80,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns",
-          "Ingen entydig riktning",
-          "Otillräcklig verifierad artikelanalys"
-        ],
-        "mode": "Mycket selektiv",
-        "reference": {}
-      },
-      "first_detected_at": "2026-12-18T14:16:48.923605+00:00",
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T14:17:53.876306+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "forecast_update_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T15:43:15.243504+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "reaction_update_v57": {
-        "version": "5.7",
-        "at": "2026-12-20T14:11:46.568429+00:00",
-        "direction": "Oklar",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": true,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-18T14:17:54.072885+00:00",
-        "direction": "Oklar",
-        "segment": "First North",
-        "ticker": "TENEO.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_update_v59": {
-        "version": "5.9",
-        "at": "2026-12-18T15:43:15.243432+00:00",
-        "direction": "Oklar",
-        "segment": "First North",
-        "ticker": "TENEO.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_backfill_v55": {
-        "version": "5.5",
-        "at": "2026-12-20T14:11:46.566442+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Ingen entydig riktning eller publiceringstid"
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-18T14:17:53.876287+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "forecast_v54": {
-        "version": "5.4",
-        "at": "2026-12-18T15:43:15.243526+00:00",
-        "phase": "update",
-        "direction": "Oklar",
-        "quote_asof": "2026-12-18T16:35:00+01:00",
-        "horizons": {
-          "60m": {
-            "status": "Avstår – hög risk",
-            "cases": 1
-          },
-          "1d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "3d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "5d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          },
-          "10d": {
-            "status": "Avstår – hög risk",
-            "cases": 0
-          }
-        }
-      }
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-18T15:35:00+01:00",
-        "age_minutes": 2.9,
-        "baseline_close": 0.010499999858438969,
-        "opening_price": null,
-        "close": 0.013199999928474426,
-        "interval_minutes": 5,
-        "change_pct": 25.71,
-        "relative_volume": 151.48,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-18T14:42:29.095030+00:00",
-        "target_at": "2026-12-18T14:37:54.084091+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-18T15:50:00+01:00",
-        "age_minutes": 2.9,
-        "baseline_close": 0.010499999858438969,
-        "opening_price": null,
-        "close": 0.017899999395012856,
-        "interval_minutes": 5,
-        "change_pct": 70.48,
-        "relative_volume": 82.27,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-18T14:57:37.074992+00:00",
-        "target_at": "2026-12-18T14:52:54.084091+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-18T16:05:00+01:00",
-        "age_minutes": 2.9,
-        "baseline_close": 0.010499999858438969,
-        "opening_price": null,
-        "close": 0.017799999564886093,
-        "interval_minutes": 5,
-        "change_pct": 69.52,
-        "relative_volume": 13.56,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-18T15:12:40.070755+00:00",
-        "target_at": "2026-12-18T15:07:54.084091+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-18T16:20:00+01:00",
-        "age_minutes": 2.9,
-        "baseline_close": 0.010499999858438969,
-        "opening_price": null,
-        "close": 0.018400000408291817,
-        "interval_minutes": 5,
-        "change_pct": 75.24,
-        "relative_volume": 26.55,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-18T15:24:43.990410+00:00",
-        "target_at": "2026-12-18T15:22:54.084091+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-18T16:35:00+01:00",
-        "age_minutes": 2.9,
-        "baseline_close": 0.010499999858438969,
-        "opening_price": null,
-        "close": 0.017899999395012856,
-        "interval_minutes": 5,
-        "change_pct": 70.48,
-        "relative_volume": 790.78,
-        "momentum": "Positivt",
-        "reaction": "Positiv reaktion",
-        "checked_at": "2026-12-18T15:42:59.682634+00:00",
-        "target_at": "2026-12-18T15:37:54.084091+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    },
-    "evaluation_first": {
-      "features_v50": {
-        "company": "Teneo AI",
-        "kind": "Ej klassificerad",
-        "direction": "Oklar",
-        "score": null,
-        "amount_revenue": null,
-        "amount_cap": null,
-        "market_cap_log": 7.597661844867329,
-        "turnover_log": 4.982669153962075,
-        "atr": 19.09,
-        "margin": -3.4991698,
-        "ret1": -7.14,
-        "ret5": 2.97,
-        "ret20": -25.18,
-        "volume1": 0.62,
-        "risk": 7,
-        "financing": 0,
-        "novelty": 1,
-        "strategic": 0,
-        "commercial": 1
-      },
-      "news_score": null,
-      "direction": "Oklar",
-      "analysis_version": "5.0",
-      "news_type": "Ej klassificerad",
-      "confidence": "Låg",
-      "analysis_signal": "AVVAKTA",
-      "article_status": "ok",
-      "review_v47": "Reservanalys: ingen entydig händelse eller ekonomisk riktning verifierad",
-      "potential_v48": null,
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Mycket hög",
-        "flags": [
-          {
-            "code": "liquidity",
-            "label": "Mycket låg normal dagsomsättning (<100 tkr, proxy)",
-            "severity": 3
-          },
-          {
-            "code": "loss",
-            "label": "Rapporterad rörelsemarginal under −100 %",
-            "severity": 2
-          },
-          {
-            "code": "volatility",
-            "label": "Extrem normal dagsrörelse (ATR14 ≥15 %)",
-            "severity": 2
-          }
-        ],
-        "financing": {},
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "initial",
-        "at": "2026-12-18T14:17:53.642495+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-18T14:17:53.876287+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-18T14:17:53.876306+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-18T14:17:53.876318+00:00",
-        "direction": "Oklar",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": true
-      },
-      "at": "2026-12-18T14:17:54.084091+00:00",
-      "source": "first_scan"
-    },
-    "forecast_update_v50": {
-      "version": "5.0",
-      "phase": "update",
-      "at": "2026-12-18T15:43:15.243886+00:00",
-      "status": "Otillräckligt historiskt underlag",
-      "horizon_minutes": 60,
-      "quote_asof": "2026-12-18T16:35:00+01:00"
-    }
-  },
   "NEWS:bafd63e29de6da8a35922ce0": {
     "first_seen": "2026-12-18T14:32:26.676889+00:00",
     "item": {
@@ -282250,7 +281728,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -282759,7 +282237,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -283294,7 +282772,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -283835,7 +283313,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -284354,7 +283832,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -284886,7 +284364,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -285434,7 +284912,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -286011,7 +285489,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -286597,7 +286075,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -287094,7 +286572,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -287560,7 +287038,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -288032,7 +287510,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -288588,7 +288066,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -289132,7 +288610,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -289685,7 +289163,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -290265,7 +289743,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -290871,7 +290349,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -291121,7 +290599,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:a7640a9febeaee4496199eb0",
-      "detected_at": "2026-12-25T14:16:40.844699+00:00",
+      "detected_at": "2026-12-25T14:21:40.232060+00:00",
       "variants": [
         {
           "id": "NEWS:a7640a9febeaee4496199eb0",
@@ -291430,7 +290908,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-25T14:16:43.568812+00:00"
+        "at": "2026-12-25T14:21:43.035040+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -291490,7 +290968,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -291506,35 +290984,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -291743,7 +291221,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:35b50af830f170a8af82918e",
-      "detected_at": "2026-12-25T14:16:40.853694+00:00",
+      "detected_at": "2026-12-25T14:21:40.244026+00:00",
       "variants": [
         {
           "id": "NEWS:35b50af830f170a8af82918e",
@@ -292054,7 +291532,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-25T14:16:43.574289+00:00"
+        "at": "2026-12-25T14:21:43.042254+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -292115,7 +291593,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-25T14:16:54.935168+00:00",
+        "at": "2026-12-25T14:21:55.921952+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -292131,35 +291609,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-25T14:16:54.520618+00:00",
+        "checked_at": "2026-12-25T14:21:55.627306+00:00",
         "target_at": "2026-12-25T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true

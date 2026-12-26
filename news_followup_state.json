@@ -273442,7 +273442,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -273986,7 +273986,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -274539,7 +274539,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -275119,7 +275119,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -275725,7 +275725,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -275975,7 +275975,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:a7640a9febeaee4496199eb0",
-      "detected_at": "2026-12-26T03:01:59.814726+00:00",
+      "detected_at": "2026-12-26T03:06:39.504901+00:00",
       "variants": [
         {
           "id": "NEWS:a7640a9febeaee4496199eb0",
@@ -276006,16 +276006,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 14526,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 95044000,
+        "marketCap": 236703152,
+        "operatingMargins": -0.83991,
+        "totalCash": 6596000,
+        "totalDebt": 81810000,
+        "industry": "Aerospace & Defense",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "OXE Marine AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/OXE.ST/",
         "symbol": "OXE.ST",
         "_fx_rates": {
@@ -276087,7 +276087,8 @@
       "decision_metrics": {
         "amount": 28000000.0,
         "currency": "SEK",
-        "amount_label": "Angiven emissionslikvid"
+        "amount_label": "Angiven emissionslikvid",
+        "market_cap_pct": 11.83
       },
       "decision_evidence": [
         "Through the Directed Share Issues, the Company has successfully raised SEK 28.0 million, prior to issue costs, through the issuance of a total of 140,000,000 new shares."
@@ -276139,6 +276140,9 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
+            "operatingMargins": -0.83991,
+            "totalCash": 6596000,
+            "totalDebt": 81810000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -276185,6 +276189,11 @@
             "code": "liquidity",
             "label": "Mycket låg normal dagsomsättning (<100 tkr, proxy)",
             "severity": 3
+          },
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
           },
           {
             "code": "volatility",
@@ -276240,7 +276249,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 11,
+        "burst": 19,
         "entry": null,
         "routes": [],
         "live": false,
@@ -276257,6 +276266,10 @@
         ],
         "tags": [
           [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
             "Låg likviditet · högre risk",
             4
           ],
@@ -276271,14 +276284,14 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-26T03:02:02.662177+00:00"
+        "at": "2026-12-26T03:06:42.189653+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 30,
-        "score": 24,
+        "score": 26,
         "entry": null,
-        "burst": 19,
+        "burst": 27,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -276296,7 +276309,7 @@
         "parts": [
           65,
           40,
-          19,
+          27,
           35,
           40,
           20
@@ -276331,7 +276344,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -276347,35 +276360,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -276584,7 +276597,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:35b50af830f170a8af82918e",
-      "detected_at": "2026-12-26T03:01:59.822277+00:00",
+      "detected_at": "2026-12-26T03:06:39.516888+00:00",
       "variants": [
         {
           "id": "NEWS:35b50af830f170a8af82918e",
@@ -276615,16 +276628,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 13897,
       "company_profile": {
-        "totalRevenue": null,
-        "marketCap": null,
-        "operatingMargins": null,
-        "totalCash": null,
-        "totalDebt": null,
-        "industry": null,
-        "financialCurrency": null,
-        "currency": null,
-        "longName": null,
-        "status": "incomplete",
+        "totalRevenue": 95044000,
+        "marketCap": 236703152,
+        "operatingMargins": -0.83991,
+        "totalCash": 6596000,
+        "totalDebt": 81810000,
+        "industry": "Aerospace & Defense",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "OXE Marine AB (publ)",
+        "status": "ok",
         "source": "https://finance.yahoo.com/quote/OXE.ST/",
         "symbol": "OXE.ST",
         "_fx_rates": {
@@ -276695,7 +276708,8 @@
       "decision_metrics": {
         "amount": 28000000.0,
         "currency": "SEK",
-        "amount_label": "Angiven emissionslikvid"
+        "amount_label": "Angiven emissionslikvid",
+        "market_cap_pct": 11.83
       },
       "decision_evidence": [
         "OXE Marine AB (publ) (”OXE Marine” eller ”Bolaget”) meddelar idag utfallet i de riktade nyemissionerna av aktier som föreslogs av styrelsen den 1 december 2026 och som beslutades av den extra bolagsstämman den 18 december 2026 (de ”Riktade Nyemissionerna”)."
@@ -276747,6 +276761,9 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
+            "operatingMargins": -0.83991,
+            "totalCash": 6596000,
+            "totalDebt": 81810000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -276793,6 +276810,11 @@
             "code": "liquidity",
             "label": "Mycket låg normal dagsomsättning (<100 tkr, proxy)",
             "severity": 3
+          },
+          {
+            "code": "loss",
+            "label": "Negativ rapporterad rörelsemarginal",
+            "severity": 1
           },
           {
             "code": "volatility",
@@ -276850,7 +276872,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 11,
+        "burst": 19,
         "entry": null,
         "routes": [],
         "live": false,
@@ -276868,6 +276890,10 @@
         ],
         "tags": [
           [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
             "Låg likviditet · högre risk",
             4
           ],
@@ -276882,14 +276908,14 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-26T03:02:02.666668+00:00"
+        "at": "2026-12-26T03:06:42.196132+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 30,
-        "score": 24,
+        "score": 26,
         "entry": null,
-        "burst": 19,
+        "burst": 27,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -276908,7 +276934,7 @@
         "parts": [
           65,
           40,
-          19,
+          27,
           35,
           40,
           20
@@ -276943,7 +276969,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-26T03:02:03.805602+00:00",
+        "at": "2026-12-26T03:06:43.195678+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -276959,35 +276985,35 @@
     "observations": {
       "20": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T08:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "35": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T08:35:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "50": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T08:50:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T09:05:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "80": {
         "status": "Väntar på stapel efter nyheten",
-        "checked_at": "2026-12-26T03:02:03.591243+00:00",
+        "checked_at": "2026-12-26T03:06:42.937312+00:00",
         "target_at": "2026-12-25T09:20:00+00:00",
         "baseline_type": "publication",
         "reconstructed": true

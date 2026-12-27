@@ -276105,7 +276105,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ceb1026d795de6178c4e05d7",
-      "detected_at": "2026-12-27T11:26:40.095549+00:00",
+      "detected_at": "2026-12-27T11:31:58.513367+00:00",
       "variants": [
         {
           "id": "NEWS:ceb1026d795de6178c4e05d7",
@@ -276131,16 +276131,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3853,
       "company_profile": {
-        "totalRevenue": 724710016,
-        "marketCap": 570030528,
-        "operatingMargins": 0.12125,
-        "totalCash": 53180000,
-        "totalDebt": 792864000,
-        "industry": "Leisure",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Actic Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ATIC.ST/",
         "symbol": "ATIC.ST",
         "_fx_rates": {
@@ -276240,9 +276240,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.12125,
-            "totalCash": 53180000,
-            "totalDebt": 792864000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -276329,7 +276326,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 12,
+        "burst": 4,
         "entry": null,
         "routes": [],
         "live": false,
@@ -276347,24 +276344,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-27T11:26:42.438687+00:00"
+        "at": "2026-12-27T11:32:01.089207+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 21,
+        "score": 19,
         "entry": null,
-        "burst": 8,
+        "burst": 0,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -276379,7 +276372,7 @@
         "parts": [
           0,
           40,
-          8,
+          0,
           35,
           40,
           20
@@ -276414,7 +276407,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-27T11:26:43.427140+00:00",
+        "at": "2026-12-27T11:32:01.975006+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"

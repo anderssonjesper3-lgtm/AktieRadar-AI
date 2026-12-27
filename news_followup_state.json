@@ -277224,7 +277224,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ceb1026d795de6178c4e05d7",
-      "detected_at": "2026-12-27T08:41:44.876065+00:00",
+      "detected_at": "2026-12-27T08:46:43.887122+00:00",
       "variants": [
         {
           "id": "NEWS:ceb1026d795de6178c4e05d7",
@@ -277446,22 +277446,6 @@
         "mode": "Selektiv",
         "reference": {}
       },
-      "ticker": "ATIC",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-27T08:01:55.247730+00:00",
-        "direction": "Oklar",
-        "segment": "Small Cap",
-        "ticker": "ATIC.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0,
-        "first60": {
-          "reasons": [],
-          "hold": false
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 12,
@@ -277471,6 +277455,7 @@
         "shadow": false,
         "reasons": [
           "Ingen entydig positiv riktning",
+          "Osäker eller äldre publicering",
           "Artikelunderlag otillräckligt"
         ],
         "old": [
@@ -277491,7 +277476,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-27T08:41:47.997507+00:00"
+        "at": "2026-12-27T08:46:46.249119+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -277503,7 +277488,9 @@
         "legacy": false,
         "reasons": [
           "Ingen entydig positiv riktning",
+          "Osäker eller äldre publicering",
           "Artikelunderlag otillräckligt",
+          "Tid, segment eller analys saknas",
           "Ingen positiv grundsignal ≥50",
           "Ofullständig artikel"
         ],
@@ -277529,9 +277516,24 @@
         "status": "Ingen entydig riktning/nyhetstid",
         "retrospective": false
       },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-27T08:01:55.247730+00:00",
+        "direction": "Oklar",
+        "segment": "Small Cap",
+        "ticker": "ATIC.ST",
+        "kind": "Strategi",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-27T08:41:48.807055+00:00",
+        "at": "2026-12-27T08:46:46.931310+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"

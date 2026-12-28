@@ -271430,7 +271430,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ceb1026d795de6178c4e05d7",
-      "detected_at": "2026-12-28T05:46:33.210873+00:00",
+      "detected_at": "2026-12-28T05:51:44.096587+00:00",
       "variants": [
         {
           "id": "NEWS:ceb1026d795de6178c4e05d7",
@@ -271682,7 +271682,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T05:46:35.672390+00:00"
+        "at": "2026-12-28T05:51:46.602020+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -271739,7 +271739,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T05:46:39.037604+00:00",
+        "at": "2026-12-28T05:51:48.725185+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -271925,7 +271925,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:df1e6da295f894ed03ff4a02",
-      "detected_at": "2026-12-28T05:46:32.517657+00:00",
+      "detected_at": "2026-12-28T05:51:44.000846+00:00",
       "variants": [
         {
           "id": "NEWS:df1e6da295f894ed03ff4a02",
@@ -272185,22 +272185,6 @@
           "peak_minutes": 100.0
         }
       },
-      "ticker": "SHB-A",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T05:06:46.708704+00:00",
-        "direction": "Oklar",
-        "segment": "OMXS30",
-        "ticker": "SHB-A.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0,
-        "first60": {
-          "reasons": [],
-          "hold": false
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 0,
@@ -272210,6 +272194,7 @@
         "shadow": false,
         "reasons": [
           "Ingen entydig positiv riktning",
+          "Osäker eller äldre publicering",
           "Artikelunderlag otillräckligt"
         ],
         "old": [
@@ -272221,7 +272206,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T05:46:35.667091+00:00"
+        "at": "2026-12-28T05:51:46.596282+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -272233,7 +272218,9 @@
         "legacy": false,
         "reasons": [
           "Ingen entydig positiv riktning",
+          "Osäker eller äldre publicering",
           "Artikelunderlag otillräckligt",
+          "Tid, segment eller analys saknas",
           "Ingen positiv grundsignal ≥50",
           "Ofullständig artikel"
         ],
@@ -272259,9 +272246,24 @@
         "status": "Ingen entydig riktning/nyhetstid",
         "retrospective": false
       },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T05:06:46.708704+00:00",
+        "direction": "Oklar",
+        "segment": "OMXS30",
+        "ticker": "SHB-A.ST",
+        "kind": "Strategi",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T05:46:39.037604+00:00",
+        "at": "2026-12-28T05:51:48.725185+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"

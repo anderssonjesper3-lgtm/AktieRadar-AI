@@ -249691,7 +249691,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ceb1026d795de6178c4e05d7",
-      "detected_at": "2026-12-28T07:11:47.941556+00:00",
+      "detected_at": "2026-12-28T07:16:32.756227+00:00",
       "variants": [
         {
           "id": "NEWS:ceb1026d795de6178c4e05d7",
@@ -249943,7 +249943,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.338572+00:00"
+        "at": "2026-12-28T07:16:38.492270+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -250000,7 +250000,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -250186,7 +250186,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:df1e6da295f894ed03ff4a02",
-      "detected_at": "2026-12-28T07:11:47.470072+00:00",
+      "detected_at": "2026-12-28T07:16:32.329969+00:00",
       "variants": [
         {
           "id": "NEWS:df1e6da295f894ed03ff4a02",
@@ -250467,7 +250467,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.338161+00:00"
+        "at": "2026-12-28T07:16:38.492053+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -250524,7 +250524,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -250695,7 +250695,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:028a8530817b96edadcdc20e",
-      "detected_at": "2026-12-28T07:11:47.413493+00:00",
+      "detected_at": "2026-12-28T07:16:32.305551+00:00",
       "variants": [
         {
           "id": "NEWS:028a8530817b96edadcdc20e",
@@ -250950,59 +250950,16 @@
         "mode": "Selektiv",
         "reference": {}
       },
-      "ticker": "PRIC B",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.516251+00:00",
-        "direction": "Positiv",
-        "segment": "Small Cap",
-        "ticker": "PRIC-B.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Bygger historik för entréprognosen",
-        "n": 3,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "effective_n": 3.0,
-        "own_n": 0,
-        "same_kind_n": 0,
-        "companies": 3,
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "range": {
-            "n": 23,
-            "move": 3.4,
-            "wait": 0
-          },
-          "model": {
-            "n": 17,
-            "scope": "Segmentviktad bred referens",
-            "early": 3.32,
-            "max": 2.98,
-            "max_low": 0.32,
-            "max_high": 9.28,
-            "close": -0.21,
-            "adverse": 3.42,
-            "sustained": 33,
-            "reversal": 17
-          },
-          "wait": 5,
-          "entry_at": "2026-12-28T09:05:00+01:00",
-          "priority": 40,
-          "profile": "Risk för tillbakagång",
-          "source": "historik"
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 39,
-        "entry": 40,
+        "entry": null,
         "routes": [],
         "live": false,
         "shadow": false,
-        "reasons": [],
+        "reasons": [
+          "Osäker eller äldre publicering"
+        ],
         "old": [
           "Under segmentets poänggräns",
           "Otillräcklig jämförbar segmenthistorik",
@@ -251017,31 +250974,32 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.319245+00:00"
+        "at": "2026-12-28T07:16:38.489560+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 54,
-        "entry": 40,
+        "score": 44,
+        "entry": null,
         "burst": 39,
         "route": "App",
         "legacy": false,
         "reasons": [
-          "Under gränsen för stark eller explosiv signal"
+          "Osäker eller äldre publicering",
+          "Tid, segment eller analys saknas"
         ],
         "penalties": {},
         "parts": [
           52,
           39,
           39,
-          74,
-          83,
+          35,
+          40,
           65
         ],
         "evidence": [],
         "watch": null,
-        "remaining": 2.98
+        "remaining": null
       },
       "first_detected_at": "2026-12-28T06:31:33.788455+00:00",
       "forecast_v56": {
@@ -251238,6 +251196,50 @@
         },
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.516251+00:00",
+        "direction": "Positiv",
+        "segment": "Small Cap",
+        "ticker": "PRIC-B.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Bygger historik för entréprognosen",
+        "n": 3,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "effective_n": 3.0,
+        "own_n": 0,
+        "same_kind_n": 0,
+        "companies": 3,
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "range": {
+            "n": 23,
+            "move": 3.4,
+            "wait": 0
+          },
+          "model": {
+            "n": 17,
+            "scope": "Segmentviktad bred referens",
+            "early": 3.32,
+            "max": 2.98,
+            "max_low": 0.32,
+            "max_high": 9.28,
+            "close": -0.21,
+            "adverse": 3.42,
+            "sustained": 33,
+            "reversal": 17
+          },
+          "wait": 5,
+          "entry_at": "2026-12-28T09:05:00+01:00",
+          "priority": 40,
+          "profile": "Risk för tillbakagång",
+          "source": "historik"
+        }
       },
       "forecast_v55": {
         "version": "5.5",
@@ -252795,7 +252797,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b72c2a54541287a63ab9285d",
-      "detected_at": "2026-12-28T07:11:47.580982+00:00",
+      "detected_at": "2026-12-28T07:16:32.249282+00:00",
       "variants": [
         {
           "id": "NEWS:b72c2a54541287a63ab9285d",
@@ -253053,59 +253055,16 @@
         "mode": "Selektiv",
         "reference": {}
       },
-      "ticker": "PRIC B",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.588691+00:00",
-        "direction": "Positiv",
-        "segment": "Small Cap",
-        "ticker": "PRIC-B.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Bygger historik för entréprognosen",
-        "n": 3,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "effective_n": 3.0,
-        "own_n": 0,
-        "same_kind_n": 0,
-        "companies": 3,
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "range": {
-            "n": 23,
-            "move": 3.4,
-            "wait": 0
-          },
-          "model": {
-            "n": 17,
-            "scope": "Segmentviktad bred referens",
-            "early": 3.32,
-            "max": 2.98,
-            "max_low": 0.32,
-            "max_high": 9.28,
-            "close": -0.21,
-            "adverse": 3.42,
-            "sustained": 33,
-            "reversal": 17
-          },
-          "wait": 5,
-          "entry_at": "2026-12-28T09:05:00+01:00",
-          "priority": 40,
-          "profile": "Risk för tillbakagång",
-          "source": "historik"
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 39,
-        "entry": 40,
+        "entry": null,
         "routes": [],
         "live": false,
         "shadow": false,
-        "reasons": [],
+        "reasons": [
+          "Osäker eller äldre publicering"
+        ],
         "old": [
           "Under segmentets poänggräns",
           "Otillräcklig jämförbar segmenthistorik",
@@ -253120,31 +253079,32 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.324549+00:00"
+        "at": "2026-12-28T07:16:38.488268+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 54,
-        "entry": 40,
+        "score": 44,
+        "entry": null,
         "burst": 39,
         "route": "App",
         "legacy": false,
         "reasons": [
-          "Under gränsen för stark eller explosiv signal"
+          "Osäker eller äldre publicering",
+          "Tid, segment eller analys saknas"
         ],
         "penalties": {},
         "parts": [
           52,
           39,
           39,
-          74,
-          83,
+          35,
+          40,
           65
         ],
         "evidence": [],
         "watch": null,
-        "remaining": 2.98
+        "remaining": null
       },
       "first_detected_at": "2026-12-28T06:31:33.869179+00:00",
       "forecast_v56": {
@@ -253341,6 +253301,50 @@
         },
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.588691+00:00",
+        "direction": "Positiv",
+        "segment": "Small Cap",
+        "ticker": "PRIC-B.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Bygger historik för entréprognosen",
+        "n": 3,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "effective_n": 3.0,
+        "own_n": 0,
+        "same_kind_n": 0,
+        "companies": 3,
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "range": {
+            "n": 23,
+            "move": 3.4,
+            "wait": 0
+          },
+          "model": {
+            "n": 17,
+            "scope": "Segmentviktad bred referens",
+            "early": 3.32,
+            "max": 2.98,
+            "max_low": 0.32,
+            "max_high": 9.28,
+            "close": -0.21,
+            "adverse": 3.42,
+            "sustained": 33,
+            "reversal": 17
+          },
+          "wait": 5,
+          "entry_at": "2026-12-28T09:05:00+01:00",
+          "priority": 40,
+          "profile": "Risk för tillbakagång",
+          "source": "historik"
+        }
       },
       "forecast_v55": {
         "version": "5.5",
@@ -254022,7 +254026,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:0a1119d75a288cc44ddcb5df",
-      "detected_at": "2026-12-28T07:11:47.899373+00:00",
+      "detected_at": "2026-12-28T07:16:32.733998+00:00",
       "variants": [
         {
           "id": "NEWS:0a1119d75a288cc44ddcb5df",
@@ -254293,63 +254297,16 @@
         "mode": "Mycket selektiv",
         "reference": {}
       },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.636715+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Bygger historik för entréprognosen",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 3.9,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "range": {
-            "n": 45,
-            "move": 6.32,
-            "wait": 0
-          },
-          "model": {
-            "n": 8,
-            "scope": "Samma segment",
-            "early": 3.21,
-            "max": 3.1,
-            "max_low": 0.0,
-            "max_high": 12.32,
-            "close": 2.57,
-            "adverse": 3.42,
-            "sustained": 51,
-            "reversal": 4
-          },
-          "wait": 5,
-          "entry_at": "2026-12-28T09:05:00+01:00",
-          "priority": 63,
-          "profile": "Uthållig rörelse",
-          "source": "historik"
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 63,
-        "entry": 63,
+        "entry": null,
         "routes": [],
         "live": false,
         "shadow": false,
-        "reasons": [],
+        "reasons": [
+          "Osäker eller äldre publicering"
+        ],
         "old": [
           "Under segmentets poänggräns"
         ],
@@ -254380,31 +254337,32 @@
           "Order / årsomsättning 1.07 %"
         ],
         "special": null,
-        "at": "2026-12-28T07:11:57.328663+00:00"
+        "at": "2026-12-28T07:16:38.490227+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 59,
-        "entry": 48,
+        "score": 47,
+        "entry": null,
         "burst": 59,
         "route": "App",
         "legacy": false,
         "reasons": [
-          "Under gränsen för stark eller explosiv signal"
+          "Osäker eller äldre publicering",
+          "Tid, segment eller analys saknas"
         ],
         "penalties": {},
         "parts": [
           50,
           56,
           59,
-          78,
-          96,
+          35,
+          40,
           20
         ],
         "evidence": [],
         "watch": null,
-        "remaining": 3.1
+        "remaining": null
       },
       "first_detected_at": "2026-12-28T06:31:34.478503+00:00",
       "forecast_v56": {
@@ -254601,6 +254559,54 @@
         },
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.636715+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Bygger historik för entréprognosen",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 3.9,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "range": {
+            "n": 45,
+            "move": 6.32,
+            "wait": 0
+          },
+          "model": {
+            "n": 8,
+            "scope": "Samma segment",
+            "early": 3.21,
+            "max": 3.1,
+            "max_low": 0.0,
+            "max_high": 12.32,
+            "close": 2.57,
+            "adverse": 3.42,
+            "sustained": 51,
+            "reversal": 4
+          },
+          "wait": 5,
+          "entry_at": "2026-12-28T09:05:00+01:00",
+          "priority": 63,
+          "profile": "Uthållig rörelse",
+          "source": "historik"
+        }
       },
       "forecast_v55": {
         "version": "5.5",
@@ -255308,7 +255314,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e19d6ea817a0c81b8b073cf",
-      "detected_at": "2026-12-28T07:11:47.911077+00:00",
+      "detected_at": "2026-12-28T07:16:32.740164+00:00",
       "variants": [
         {
           "id": "NEWS:1e19d6ea817a0c81b8b073cf",
@@ -255604,108 +255610,18 @@
         "mode": "Mycket selektiv",
         "reference": {}
       },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.684424+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 4.3,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "result": {
-          "max": 3.13,
-          "adverse": 4.31,
-          "close": 1.57,
-          "peak_minutes": 300.0,
-          "max_low": 1.06,
-          "max_high": 16.61,
-          "close_low": -13.0,
-          "close_high": 2.77,
-          "hit2": 73.3,
-          "sustained": 19.7,
-          "reversal": 14.6,
-          "priority": 50
-        },
-        "curve": [
-          {
-            "minute": 0,
-            "low": 0,
-            "mid": 0,
-            "high": 0,
-            "n": 6
-          },
-          {
-            "minute": 15,
-            "low": -1.42,
-            "mid": -0.63,
-            "high": 2.17,
-            "n": 5
-          },
-          {
-            "minute": 30,
-            "low": -1.6,
-            "mid": -0.31,
-            "high": 1.81,
-            "n": 6
-          },
-          {
-            "minute": 60,
-            "low": -2.05,
-            "mid": -0.63,
-            "high": 1.81,
-            "n": 5
-          }
-        ],
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "model": {
-            "max": 3.13,
-            "adverse": 4.31,
-            "close": 1.57,
-            "peak_minutes": 300.0,
-            "max_low": 1.06,
-            "max_high": 16.61,
-            "close_low": -13.0,
-            "close_high": 2.77,
-            "hit2": 73.3,
-            "sustained": 19.7,
-            "reversal": 14.6,
-            "priority": 50,
-            "n": 6,
-            "scope": "tidsstämplade signaler"
-          },
-          "wait": 0,
-          "entry_at": "2026-12-28T09:00:00+01:00",
-          "priority": 50,
-          "profile": "Uthållig rörelse",
-          "source": "signal"
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 80,
-        "entry": 50,
+        "entry": null,
         "routes": [
           "Explosiv nyhet"
         ],
         "live": false,
-        "shadow": true,
-        "reasons": [],
+        "shadow": false,
+        "reasons": [
+          "Osäker eller äldre publicering"
+        ],
         "old": [
           "Under segmentets poänggräns"
         ],
@@ -255740,31 +255656,32 @@
           "Order / årsomsättning 1.19 %"
         ],
         "special": null,
-        "at": "2026-12-28T07:11:57.332372+00:00"
+        "at": "2026-12-28T07:16:38.490652+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 62,
-        "entry": 35,
+        "score": 49,
+        "entry": null,
         "burst": 76,
         "route": "App",
         "legacy": false,
         "reasons": [
-          "Under gränsen för stark eller explosiv signal"
+          "Osäker eller äldre publicering",
+          "Tid, segment eller analys saknas"
         ],
         "penalties": {},
         "parts": [
           58,
           51,
           76,
-          78,
-          85,
+          35,
+          40,
           20
         ],
         "evidence": [],
         "watch": null,
-        "remaining": 3.13
+        "remaining": null
       },
       "first_detected_at": "2026-12-28T06:31:34.484761+00:00",
       "forecast_v56": {
@@ -255981,6 +255898,97 @@
         },
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.684424+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 4.3,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "result": {
+          "max": 3.13,
+          "adverse": 4.31,
+          "close": 1.57,
+          "peak_minutes": 300.0,
+          "max_low": 1.06,
+          "max_high": 16.61,
+          "close_low": -13.0,
+          "close_high": 2.77,
+          "hit2": 73.3,
+          "sustained": 19.7,
+          "reversal": 14.6,
+          "priority": 50
+        },
+        "curve": [
+          {
+            "minute": 0,
+            "low": 0,
+            "mid": 0,
+            "high": 0,
+            "n": 6
+          },
+          {
+            "minute": 15,
+            "low": -1.42,
+            "mid": -0.63,
+            "high": 2.17,
+            "n": 5
+          },
+          {
+            "minute": 30,
+            "low": -1.6,
+            "mid": -0.31,
+            "high": 1.81,
+            "n": 6
+          },
+          {
+            "minute": 60,
+            "low": -2.05,
+            "mid": -0.63,
+            "high": 1.81,
+            "n": 5
+          }
+        ],
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "model": {
+            "max": 3.13,
+            "adverse": 4.31,
+            "close": 1.57,
+            "peak_minutes": 300.0,
+            "max_low": 1.06,
+            "max_high": 16.61,
+            "close_low": -13.0,
+            "close_high": 2.77,
+            "hit2": 73.3,
+            "sustained": 19.7,
+            "reversal": 14.6,
+            "priority": 50,
+            "n": 6,
+            "scope": "tidsstämplade signaler"
+          },
+          "wait": 0,
+          "entry_at": "2026-12-28T09:00:00+01:00",
+          "priority": 50,
+          "profile": "Uthållig rörelse",
+          "source": "signal"
+        }
       },
       "forecast_v55": {
         "version": "5.5",
@@ -257750,7 +257758,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:3e6efb73e1f6b31d592870e2",
-      "detected_at": "2026-12-28T07:11:47.922799+00:00",
+      "detected_at": "2026-12-28T07:16:32.746147+00:00",
       "variants": [
         {
           "id": "NEWS:3e6efb73e1f6b31d592870e2",
@@ -258036,106 +258044,16 @@
         "mode": "Mycket selektiv",
         "reference": {}
       },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.730662+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 4.2,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "result": {
-          "max": 3.13,
-          "adverse": 4.31,
-          "close": 1.57,
-          "peak_minutes": 300.0,
-          "max_low": 1.06,
-          "max_high": 16.61,
-          "close_low": -13.0,
-          "close_high": 2.77,
-          "hit2": 74.4,
-          "sustained": 19.4,
-          "reversal": 14.9,
-          "priority": 50
-        },
-        "curve": [
-          {
-            "minute": 0,
-            "low": 0,
-            "mid": 0,
-            "high": 0,
-            "n": 6
-          },
-          {
-            "minute": 15,
-            "low": -1.42,
-            "mid": -0.63,
-            "high": 2.17,
-            "n": 5
-          },
-          {
-            "minute": 30,
-            "low": -1.6,
-            "mid": -0.31,
-            "high": 1.81,
-            "n": 6
-          },
-          {
-            "minute": 60,
-            "low": -2.05,
-            "mid": -0.63,
-            "high": 1.81,
-            "n": 5
-          }
-        ],
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "model": {
-            "max": 3.13,
-            "adverse": 4.31,
-            "close": 1.57,
-            "peak_minutes": 300.0,
-            "max_low": 1.06,
-            "max_high": 16.61,
-            "close_low": -13.0,
-            "close_high": 2.77,
-            "hit2": 74.4,
-            "sustained": 19.4,
-            "reversal": 14.9,
-            "priority": 50,
-            "n": 6,
-            "scope": "tidsstämplade signaler"
-          },
-          "wait": 0,
-          "entry_at": "2026-12-28T09:00:00+01:00",
-          "priority": 50,
-          "profile": "Uthållig rörelse",
-          "source": "signal"
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 66,
-        "entry": 50,
+        "entry": null,
         "routes": [],
         "live": false,
         "shadow": false,
-        "reasons": [],
+        "reasons": [
+          "Osäker eller äldre publicering"
+        ],
         "old": [
           "Under segmentets poänggräns"
         ],
@@ -258166,31 +258084,32 @@
           "Order / årsomsättning 1.05 %"
         ],
         "special": null,
-        "at": "2026-12-28T07:11:57.334225+00:00"
+        "at": "2026-12-28T07:16:38.491084+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 59,
-        "entry": 35,
+        "score": 48,
+        "entry": null,
         "burst": 62,
         "route": "App",
         "legacy": false,
         "reasons": [
-          "Under gränsen för stark eller explosiv signal"
+          "Osäker eller äldre publicering",
+          "Tid, segment eller analys saknas"
         ],
         "penalties": {},
         "parts": [
           55,
           53,
           62,
-          78,
-          85,
+          35,
+          40,
           20
         ],
         "evidence": [],
         "watch": null,
-        "remaining": 3.13
+        "remaining": null
       },
       "first_detected_at": "2026-12-28T06:31:34.490907+00:00",
       "forecast_v56": {
@@ -258407,6 +258326,97 @@
         },
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.730662+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 4.2,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "result": {
+          "max": 3.13,
+          "adverse": 4.31,
+          "close": 1.57,
+          "peak_minutes": 300.0,
+          "max_low": 1.06,
+          "max_high": 16.61,
+          "close_low": -13.0,
+          "close_high": 2.77,
+          "hit2": 74.4,
+          "sustained": 19.4,
+          "reversal": 14.9,
+          "priority": 50
+        },
+        "curve": [
+          {
+            "minute": 0,
+            "low": 0,
+            "mid": 0,
+            "high": 0,
+            "n": 6
+          },
+          {
+            "minute": 15,
+            "low": -1.42,
+            "mid": -0.63,
+            "high": 2.17,
+            "n": 5
+          },
+          {
+            "minute": 30,
+            "low": -1.6,
+            "mid": -0.31,
+            "high": 1.81,
+            "n": 6
+          },
+          {
+            "minute": 60,
+            "low": -2.05,
+            "mid": -0.63,
+            "high": 1.81,
+            "n": 5
+          }
+        ],
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "model": {
+            "max": 3.13,
+            "adverse": 4.31,
+            "close": 1.57,
+            "peak_minutes": 300.0,
+            "max_low": 1.06,
+            "max_high": 16.61,
+            "close_low": -13.0,
+            "close_high": 2.77,
+            "hit2": 74.4,
+            "sustained": 19.4,
+            "reversal": 14.9,
+            "priority": 50,
+            "n": 6,
+            "scope": "tidsstämplade signaler"
+          },
+          "wait": 0,
+          "entry_at": "2026-12-28T09:00:00+01:00",
+          "priority": 50,
+          "profile": "Uthållig rörelse",
+          "source": "signal"
+        }
       },
       "forecast_v55": {
         "version": "5.5",
@@ -259177,7 +259187,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
-      "detected_at": "2026-12-28T07:11:47.933967+00:00",
+      "detected_at": "2026-12-28T07:16:32.752172+00:00",
       "variants": [
         {
           "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
@@ -259471,108 +259481,18 @@
         "mode": "Mycket selektiv",
         "reference": {}
       },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.776725+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 4.3,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "result": {
-          "max": 3.13,
-          "adverse": 4.31,
-          "close": 1.57,
-          "peak_minutes": 300.0,
-          "max_low": 1.06,
-          "max_high": 16.61,
-          "close_low": -13.0,
-          "close_high": 2.77,
-          "hit2": 73.3,
-          "sustained": 19.7,
-          "reversal": 14.6,
-          "priority": 50
-        },
-        "curve": [
-          {
-            "minute": 0,
-            "low": 0,
-            "mid": 0,
-            "high": 0,
-            "n": 6
-          },
-          {
-            "minute": 15,
-            "low": -1.42,
-            "mid": -0.63,
-            "high": 2.17,
-            "n": 5
-          },
-          {
-            "minute": 30,
-            "low": -1.6,
-            "mid": -0.31,
-            "high": 1.81,
-            "n": 6
-          },
-          {
-            "minute": 60,
-            "low": -2.05,
-            "mid": -0.63,
-            "high": 1.81,
-            "n": 5
-          }
-        ],
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "model": {
-            "max": 3.13,
-            "adverse": 4.31,
-            "close": 1.57,
-            "peak_minutes": 300.0,
-            "max_low": 1.06,
-            "max_high": 16.61,
-            "close_low": -13.0,
-            "close_high": 2.77,
-            "hit2": 73.3,
-            "sustained": 19.7,
-            "reversal": 14.6,
-            "priority": 50,
-            "n": 6,
-            "scope": "tidsstämplade signaler"
-          },
-          "wait": 0,
-          "entry_at": "2026-12-28T09:00:00+01:00",
-          "priority": 50,
-          "profile": "Uthållig rörelse",
-          "source": "signal"
-        }
-      },
       "radar62": {
         "version": "6.2",
         "burst": 80,
-        "entry": 50,
+        "entry": null,
         "routes": [
           "Explosiv nyhet"
         ],
         "live": false,
-        "shadow": true,
-        "reasons": [],
+        "shadow": false,
+        "reasons": [
+          "Osäker eller äldre publicering"
+        ],
         "old": [
           "Under segmentets poänggräns"
         ],
@@ -259607,31 +259527,32 @@
           "Order / årsomsättning 1.22 %"
         ],
         "special": null,
-        "at": "2026-12-28T07:11:57.336000+00:00"
+        "at": "2026-12-28T07:16:38.491475+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 62,
-        "entry": 35,
+        "score": 49,
+        "entry": null,
         "burst": 76,
         "route": "App",
         "legacy": false,
         "reasons": [
-          "Under gränsen för stark eller explosiv signal"
+          "Osäker eller äldre publicering",
+          "Tid, segment eller analys saknas"
         ],
         "penalties": {},
         "parts": [
           58,
           51,
           76,
-          78,
-          85,
+          35,
+          40,
           20
         ],
         "evidence": [],
         "watch": null,
-        "remaining": 3.13
+        "remaining": null
       },
       "first_detected_at": "2026-12-28T06:31:34.496807+00:00",
       "forecast_v56": {
@@ -259828,6 +259749,97 @@
         },
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.776725+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 4.3,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "result": {
+          "max": 3.13,
+          "adverse": 4.31,
+          "close": 1.57,
+          "peak_minutes": 300.0,
+          "max_low": 1.06,
+          "max_high": 16.61,
+          "close_low": -13.0,
+          "close_high": 2.77,
+          "hit2": 73.3,
+          "sustained": 19.7,
+          "reversal": 14.6,
+          "priority": 50
+        },
+        "curve": [
+          {
+            "minute": 0,
+            "low": 0,
+            "mid": 0,
+            "high": 0,
+            "n": 6
+          },
+          {
+            "minute": 15,
+            "low": -1.42,
+            "mid": -0.63,
+            "high": 2.17,
+            "n": 5
+          },
+          {
+            "minute": 30,
+            "low": -1.6,
+            "mid": -0.31,
+            "high": 1.81,
+            "n": 6
+          },
+          {
+            "minute": 60,
+            "low": -2.05,
+            "mid": -0.63,
+            "high": 1.81,
+            "n": 5
+          }
+        ],
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "model": {
+            "max": 3.13,
+            "adverse": 4.31,
+            "close": 1.57,
+            "peak_minutes": 300.0,
+            "max_low": 1.06,
+            "max_high": 16.61,
+            "close_low": -13.0,
+            "close_high": 2.77,
+            "hit2": 73.3,
+            "sustained": 19.7,
+            "reversal": 14.6,
+            "priority": 50,
+            "n": 6,
+            "scope": "tidsstämplade signaler"
+          },
+          "wait": 0,
+          "entry_at": "2026-12-28T09:00:00+01:00",
+          "priority": 50,
+          "profile": "Uthållig rörelse",
+          "source": "signal"
+        }
       },
       "forecast_v55": {
         "version": "5.5",
@@ -260584,7 +260596,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:69625e2837d3d1545a218b00",
-      "detected_at": "2026-12-28T07:11:47.893100+00:00",
+      "detected_at": "2026-12-28T07:16:32.730806+00:00",
       "variants": [
         {
           "id": "NEWS:69625e2837d3d1545a218b00",
@@ -260889,7 +260901,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.318355+00:00"
+        "at": "2026-12-28T07:16:38.487767+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -260929,7 +260941,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -261100,7 +261112,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e6acc8e9357f49c930f9fa3",
-      "detected_at": "2026-12-28T07:11:47.569272+00:00",
+      "detected_at": "2026-12-28T07:16:32.243465+00:00",
       "variants": [
         {
           "id": "NEWS:1e6acc8e9357f49c930f9fa3",
@@ -261354,7 +261366,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.316836+00:00"
+        "at": "2026-12-28T07:16:38.486763+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -261392,7 +261404,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -261557,7 +261569,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:8b7778b12eddda26f33e17ad",
-      "detected_at": "2026-12-28T07:11:47.391213+00:00",
+      "detected_at": "2026-12-28T07:16:32.293674+00:00",
       "variants": [
         {
           "id": "NEWS:8b7778b12eddda26f33e17ad",
@@ -261811,7 +261823,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.316475+00:00"
+        "at": "2026-12-28T07:16:38.486970+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -261849,7 +261861,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -262014,7 +262026,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d9b74ecc1359269e0be8ef0d",
-      "detected_at": "2026-12-28T07:11:47.520719+00:00",
+      "detected_at": "2026-12-28T07:16:32.217930+00:00",
       "variants": [
         {
           "id": "NEWS:d9b74ecc1359269e0be8ef0d",
@@ -262269,7 +262281,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.276737+00:00"
+        "at": "2026-12-28T07:16:38.462267+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -262309,7 +262321,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -262480,7 +262492,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ae72e2f0ceffd6c474eaa507",
-      "detected_at": "2026-12-28T07:11:47.552946+00:00",
+      "detected_at": "2026-12-28T07:16:32.235050+00:00",
       "variants": [
         {
           "id": "NEWS:ae72e2f0ceffd6c474eaa507",
@@ -262788,7 +262800,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.278096+00:00"
+        "at": "2026-12-28T07:16:38.463112+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -262828,7 +262840,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263001,7 +263013,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f78ab5bf8aefdac89cb5e3ae",
-      "detected_at": "2026-12-28T07:11:47.344154+00:00",
+      "detected_at": "2026-12-28T07:16:32.285214+00:00",
       "variants": [
         {
           "id": "NEWS:f78ab5bf8aefdac89cb5e3ae",
@@ -263310,7 +263322,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.267824+00:00"
+        "at": "2026-12-28T07:16:38.463917+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -263350,7 +263362,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263523,7 +263535,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:9d23f24b0f7febd433dc4a00",
-      "detected_at": "2026-12-28T07:11:47.379252+00:00",
+      "detected_at": "2026-12-28T07:16:32.287529+00:00",
       "variants": [
         {
           "id": "NEWS:9d23f24b0f7febd433dc4a00",
@@ -263776,7 +263788,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.276446+00:00"
+        "at": "2026-12-28T07:16:38.464113+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -263816,7 +263828,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263987,7 +263999,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b19bc46a6e3b39015f8e7ec0",
-      "detected_at": "2026-12-28T07:11:47.772071+00:00",
+      "detected_at": "2026-12-28T07:16:32.666165+00:00",
       "variants": [
         {
           "id": "NEWS:b19bc46a6e3b39015f8e7ec0",
@@ -264289,7 +264301,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.278835+00:00"
+        "at": "2026-12-28T07:16:38.464461+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -264327,7 +264339,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -264493,7 +264505,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:04b359e6d2e26bb3de20a83f",
-      "detected_at": "2026-12-28T07:11:47.783886+00:00",
+      "detected_at": "2026-12-28T07:16:32.672501+00:00",
       "variants": [
         {
           "id": "NEWS:04b359e6d2e26bb3de20a83f",
@@ -264799,7 +264811,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.279849+00:00"
+        "at": "2026-12-28T07:16:38.464999+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -264839,7 +264851,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -265010,7 +265022,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7982968d2750dea6892f8b15",
-      "detected_at": "2026-12-28T07:11:47.796233+00:00",
+      "detected_at": "2026-12-28T07:16:32.678982+00:00",
       "variants": [
         {
           "id": "NEWS:7982968d2750dea6892f8b15",
@@ -265464,7 +265476,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.281170+00:00"
+        "at": "2026-12-28T07:16:38.465771+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -266405,7 +266417,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:19dfed5c3fbc324d01a30ad0",
-      "detected_at": "2026-12-28T07:11:47.807509+00:00",
+      "detected_at": "2026-12-28T07:16:32.685174+00:00",
       "variants": [
         {
           "id": "NEWS:19dfed5c3fbc324d01a30ad0",
@@ -266869,7 +266881,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.313183+00:00"
+        "at": "2026-12-28T07:16:38.484961+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -267814,7 +267826,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c0a256a7d70e0c7631bb1163",
-      "detected_at": "2026-12-28T07:11:47.815380+00:00",
+      "detected_at": "2026-12-28T07:16:32.689480+00:00",
       "variants": [
         {
           "id": "NEWS:c0a256a7d70e0c7631bb1163",
@@ -268106,7 +268118,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.314745+00:00"
+        "at": "2026-12-28T07:16:38.485808+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -268148,7 +268160,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -268357,7 +268369,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f602ce8a829412964bd430e4",
-      "detected_at": "2026-12-28T07:11:47.844545+00:00",
+      "detected_at": "2026-12-28T07:16:32.705235+00:00",
       "variants": [
         {
           "id": "NEWS:f602ce8a829412964bd430e4",
@@ -268661,7 +268673,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.315450+00:00"
+        "at": "2026-12-28T07:16:38.486216+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -268699,7 +268711,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -268864,7 +268876,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ccd6cbeda4b75096a5c6ad94",
-      "detected_at": "2026-12-28T07:11:47.856587+00:00",
+      "detected_at": "2026-12-28T07:16:32.711804+00:00",
       "variants": [
         {
           "id": "NEWS:ccd6cbeda4b75096a5c6ad94",
@@ -269161,7 +269173,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T07:11:57.316153+00:00"
+        "at": "2026-12-28T07:16:38.486600+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -269199,7 +269211,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T07:11:59.063581+00:00",
+        "at": "2026-12-28T07:16:43.765988+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -269346,6 +269358,514 @@
         "risk_reference": false
       },
       "at": "2026-12-28T07:01:54.147750+00:00",
+      "source": "first_scan"
+    }
+  },
+  "NEWS:3c6d3ffb5c0ef6788e409b2f": {
+    "first_seen": "2026-12-28T07:16:38.492483+00:00",
+    "item": {
+      "kind": "NYHET-VAKTA",
+      "category": "BOLAGSNYHET – GRANSKA",
+      "company": "Lagercrantz",
+      "title": "Lagercrantz förvärvar Niebling Technische Bürsten",
+      "description": "",
+      "url": "https://mfn.se/a/lagercrantz-group/lagercrantz-forvarvar-niebling-technische-bursten",
+      "published": "2026-12-28 07:15:00+00:00",
+      "segment": "Large Cap",
+      "omxs30": false,
+      "segment_verified": true,
+      "publication_precision": "exact",
+      "id": "NEWS:3c6d3ffb5c0ef6788e409b2f",
+      "detected_at": "2026-12-28T07:16:32.653547+00:00",
+      "variants": [
+        {
+          "id": "NEWS:3c6d3ffb5c0ef6788e409b2f",
+          "title": "Lagercrantz förvärvar Niebling Technische Bürsten",
+          "url": "https://mfn.se/a/lagercrantz-group/lagercrantz-forvarvar-niebling-technische-bursten",
+          "published": "2026-12-28 07:15:00+00:00",
+          "publication_precision": "exact"
+        },
+        {
+          "id": "NEWS:df0b8f35db2fdf4a276bd608",
+          "title": "Lagercrantz acquires Niebling Technische Bürsten",
+          "url": "https://mfn.se/a/lagercrantz-group/lagercrantz-acquires-niebling-technische-bursten",
+          "published": "2026-12-28 07:15:00+00:00",
+          "publication_precision": "exact"
+        }
+      ],
+      "variant_count": 2,
+      "event_key": "event:29664c052e1c092aacc69aae51894243",
+      "direction": "Blandad",
+      "importance": "Medel",
+      "economic_case": "Strategiskt förvärv kan ändra bolagets intäkter och risk.",
+      "risk": "Kontrollera pris, finansiering och lönsamhet.",
+      "article_status": "ok",
+      "article_text": "Lagercrantz förvärvar Niebling Technische Bürsten 2026-12-28 08:15:00 Lagercrantz har den 23 december förvärvat 100% av aktierna i Niebling Technische Bürsten GmbH, en ledande tysk tillverkare av tekniska borstar med säte i Burgbernheim, Bayern. Niebling utvecklar och tillverkar såväl standardiserade som kundanpassade tekniska borstar för ett brett spektrum av applikationer inom industri- och försvarssektorn, med Tyskland som huvudsaklig marknad. Niebling har en årlig omsättning om cirka 17 MEUR med god lönsamhet. Läs mer på www.niebling-buersten.de ”Niebling blir ett utmärkt tillskott till division Niche Products som stärker vårt borstkluster tillsammans med våra tidigare bolag SIB och Sajas Group. Vi ser fram emot att stödja bolagets fortsatta tillväxt”, säger Magnus Nilsson, divisionschef Niche Products på Lagercrantz. ”Vi är glada över att bli en del av Lagercrantz, en långsiktig ägare som delar vårt fokus på kundvärde och entreprenörskap. Därmed inleder Niebling en spännande ny fas som kommer att gynna både Niebling och våra kunder”, säger Stefan Weber, VD för Niebling Technische Bürsten. ”Det är glädjande att välkomna ytterligare ett marknadsledande nischbolag till Lagercrantz i Tyskland. Vi vill fortsätta att växa i regionen genom att förvärva välskötta, marknadsledande bolag som utvecklas vidare inom ramen för vår decentraliserade modell”, säger Lars Nottehed, VD för Lagercrantz i Tyskland. Niebling kommer att ingå i division Niche Products från och med december 2026. Förvärvet förväntas bidra marginellt positivt till Lagercrantz Groups resultat per aktie på årsbasis. Stockholm, den 28 december 2026 Lagercrantz Group AB (publ) Denna information lämnades för offentliggörande 2026-12-28 kl 08:15 CET. Kontakter För ytterligare information kontakta: Jörgen Wigh, VD och koncernchef, Lagercrantz Group AB, tfn +46 8 700 6670 Magnus Nilsson, Divisionschef Niche Products, Lagercrantz Group, +46 709 611 586 Lars Nottehed, VD, Lagercrantz Germany, +49 172 1810 911 eller besök vår webbplats: http://www.lagercrantz.com Om oss Lagercrantz Group är en teknikkoncern som förvärvar och utvecklar nisch-verksamheter med världsledande och värdeskapande teknik, antingen med egna produkter eller med produkter från ledande leverantörer. Inom koncernen finns omkring 90 bolag, vart och ett orienterat mot en specifik delmarknad, en nisch. Gemensamt för bolagen är att värdeskapandet är stort, med hög grad av kundanpassning, support, service och andra tjänster. Lagercrantz är verksamt i nio länder i Nordeuropa, USA, Kina och Indien. Koncernen har omkring 4 000 anställda och omsätter 11,6 miljarder SEK. Bolagets aktie är listad på Nasdaq Stockholm sedan 2001. www.lagercrantz.com Bifogade filer Förvärv Niebling Källa MFN",
+      "article_facts": {
+        "excerpts": [
+          "Lagercrantz förvärvar Niebling Technische Bürsten 2026-12-28 08:15:00 Lagercrantz har den 23 december förvärvat 100% av aktierna i Niebling Technische Bürsten GmbH, en ledande tysk tillverkare av tekniska borstar med säte i Burgbernheim, Bayern."
+        ],
+        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
+      },
+      "summary_sv": "Lagercrantz förvärvar Niebling Technische Bürsten",
+      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
+      "article_chars": 2747,
+      "company_profile": {
+        "totalRevenue": 11576000512,
+        "marketCap": 49444683776,
+        "operatingMargins": 0.1567,
+        "totalCash": 419000000,
+        "totalDebt": 5608999936,
+        "industry": "Conglomerates",
+        "financialCurrency": "SEK",
+        "currency": "SEK",
+        "longName": "Lagercrantz Group AB (publ)",
+        "status": "ok",
+        "source": "https://finance.yahoo.com/quote/LAGR-B.ST/",
+        "symbol": "LAGR-B.ST",
+        "_fx_rates": {
+          "SEK": {
+            "rate": 1.0,
+            "date": "2026-12-28",
+            "source": "SEK"
+          },
+          "USD": {
+            "rate": 10.509900093078613,
+            "date": "2026-12-24",
+            "source": "Yahoo Finance daily close USDSEK=X"
+          },
+          "EUR": {
+            "rate": 11.217780113220215,
+            "date": "2026-12-24",
+            "source": "Yahoo Finance daily close EURSEK=X"
+          },
+          "GBP": {
+            "rate": 13.39900016784668,
+            "date": "2026-12-24",
+            "source": "Yahoo Finance daily close GBPSEK=X"
+          },
+          "NOK": {
+            "rate": 1.0551799535751343,
+            "date": "2026-12-24",
+            "source": "Yahoo Finance daily close NOKSEK=X"
+          },
+          "DKK": {
+            "rate": 1.5005799531936646,
+            "date": "2026-12-24",
+            "source": "Yahoo Finance daily close DKKSEK=X"
+          }
+        }
+      },
+      "order_comparison": null,
+      "analysis_evidence": [
+        "Niebling har en årlig omsättning om cirka 17 MEUR med god lönsamhet.",
+        "Koncernen har omkring 4 000 anställda och omsätter 11,6 miljarder SEK."
+      ],
+      "contract_evidence": [],
+      "analysis_version": "4.3",
+      "economic_evidence": [
+        "Niebling har en årlig omsättning om cirka 17 MEUR med god lönsamhet."
+      ],
+      "news_type": "Förvärv",
+      "news_score": 60,
+      "confidence": "Medel",
+      "surprise": "Ny information; tidigare förväntningar ej verifierade",
+      "analysis_signal": "AVVAKTA",
+      "decision_facts": [
+        "Lagercrantz förvärvar Niebling Technische Bürsten"
+      ],
+      "decision_missing": [],
+      "decision_metrics": {},
+      "decision_evidence": [
+        "Lagercrantz förvärvar Niebling Technische Bürsten 2026-12-28 08:15:00 Lagercrantz har den 23 december förvärvat 100% av aktierna i Niebling Technische Bürsten GmbH, en ledande tysk tillverkare av tekniska borstar med säte i Burgbernheim, Bayern."
+      ],
+      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
+      "decision_basis": "Hämtad artikeltext",
+      "potential_label": "Intressant – följ kursreaktion",
+      "score_components": {},
+      "base_news_score": 60,
+      "catalyst_bonus": 0,
+      "catalyst_components": {},
+      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
+      "v42_news_score": 60,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 60,
+      "market_context": {
+        "version": "4.3",
+        "status": "aktivt underlag",
+        "adjustment": 0,
+        "candidate_score": 60,
+        "returns": {
+          "1": 0.76,
+          "5": 4.08,
+          "20": 9.2
+        },
+        "prior_count_30d": 2,
+        "prior_count_90d": 5,
+        "similar_events": [],
+        "notes": [],
+        "history_start": "2026-10-01",
+        "price_asof": "2026-12-23",
+        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
+        "research": {
+          "novelty": "Ej fastställt",
+          "features": {
+            "record_order": false,
+            "expansion": false,
+            "recurring": false,
+            "previously_announced": false,
+            "monthly_billing": false,
+            "prompt_delivery": false,
+            "available": false,
+            "uncertain": false,
+            "guidance_down": false,
+            "financing_risk": false
+          },
+          "acceleration": {},
+          "related_3d_count": 0,
+          "related_3d": [],
+          "cash_timing": "Ej fastställt",
+          "health": {
+            "operatingMargins": 0.1567,
+            "totalCash": 419000000,
+            "totalDebt": 5608999936,
+            "prior_risk_titles": []
+          },
+          "daily_risk": {
+            "asof": "2026-12-23",
+            "sessions": 20,
+            "atr14_pct": 1.99,
+            "median_turnover_sek": 48530036,
+            "zero_volume_days": 0
+          },
+          "expectation": {
+            "label": "Ingen tydlig avvikelse",
+            "asof": "2026-12-23",
+            "volume_1d_ratio": 1.8,
+            "volume_5d_ratio": 1.91,
+            "return_1d": 0.76,
+            "return_5d": 4.08,
+            "normal_daily_abs_return": 0.98,
+            "unusual_price": false,
+            "unusual_volume": false,
+            "baseline_sessions": 20,
+            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
+          },
+          "reaction": {
+            "n": 0,
+            "label": "Otillräcklig historik"
+          }
+        },
+        "prior_deduction": 0,
+        "run_deduction": 0,
+        "applied_adjustment": 0
+      },
+      "segment_engine_version": "5.8",
+      "engine_version": "5.0",
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-28T07:16:38.193064+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "facts62": {
+        "special": null,
+        "tags": [],
+        "notes": [],
+        "flags": []
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T07:16:38.306774+00:00",
+        "direction": "Blandad",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-28T07:16:38.306787+00:00",
+        "direction": "Blandad",
+        "horizons": {},
+        "status": "Ingen entydig riktning/nyhetstid",
+        "retrospective": false
+      },
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T07:16:38.306794+00:00",
+        "direction": "Blandad",
+        "status": "Ingen entydig riktning eller nyhetstid",
+        "retrospective": false,
+        "total": null,
+        "remaining": null,
+        "risk_reference": false
+      },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "Large Cap",
+        "threshold": 50,
+        "allowed": false,
+        "reasons": [
+          "Ingen entydig riktning"
+        ],
+        "mode": "Storbolagsprofil",
+        "reference": {
+          "n": 12,
+          "scope": "Samma nyhetstyp och handelstid",
+          "status": "Historisk referens – blandade nyhetsriktningar, ej individuell prognos",
+          "phase": "pre",
+          "windows": {
+            "5": {
+              "n": 12,
+              "max_median": 1.99,
+              "max_p90": 5.55,
+              "close_median": 1.0,
+              "adverse_median": -0.62,
+              "hit2": 0.5,
+              "steady": 0.417
+            },
+            "10": {
+              "n": 12,
+              "max_median": 1.86,
+              "max_p90": 5.45,
+              "close_median": 0.86,
+              "adverse_median": -0.59,
+              "hit2": 0.5,
+              "steady": 0.25
+            },
+            "15": {
+              "n": 12,
+              "max_median": 2.06,
+              "max_p90": 2.65,
+              "close_median": 0.57,
+              "adverse_median": -0.72,
+              "hit2": 0.5,
+              "steady": 0.333
+            },
+            "30": {
+              "n": 12,
+              "max_median": 1.85,
+              "max_p90": 3.13,
+              "close_median": 0.82,
+              "adverse_median": -0.47,
+              "hit2": 0.417,
+              "steady": 0.333
+            }
+          },
+          "peak_minutes": 370.0
+        }
+      },
+      "ticker": "LAGR-B",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T07:16:38.457000+00:00",
+        "direction": "Blandad",
+        "segment": "Large Cap",
+        "ticker": "LAGR-B.ST",
+        "kind": "Förvärv/avyttring",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 36,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning"
+        ],
+        "old": [
+          "Ingen entydig riktning"
+        ],
+        "tags": [],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-28T07:16:38.456994+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 0,
+        "score": 48,
+        "entry": null,
+        "burst": 36,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Ingen positiv grundsignal ≥50"
+        ],
+        "penalties": {},
+        "parts": [
+          60,
+          40,
+          36,
+          35,
+          40,
+          90
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": null
+      },
+      "first_detected_at": "2026-12-28T07:16:32.653547+00:00",
+      "forecast_backfill_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T07:16:43.765988+00:00",
+        "direction": "Blandad",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      }
+    },
+    "observations": {},
+    "evaluation_first": {
+      "features_v50": {
+        "company": "Lagercrantz",
+        "kind": "Förvärv",
+        "direction": "Blandad",
+        "score": 60.0,
+        "amount_revenue": null,
+        "amount_cap": null,
+        "market_cap_log": 10.694119603701385,
+        "turnover_log": 7.686010613478804,
+        "atr": 1.99,
+        "margin": 0.1567,
+        "ret1": 0.76,
+        "ret5": 4.08,
+        "ret20": 9.2,
+        "volume1": 1.8,
+        "risk": 0,
+        "financing": 0,
+        "novelty": 1,
+        "strategic": 0,
+        "commercial": 0
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 0,
+        "score": 48,
+        "entry": null,
+        "burst": 36,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Ingen entydig positiv riktning",
+          "Ingen positiv grundsignal ≥50"
+        ],
+        "penalties": {},
+        "parts": [
+          60,
+          40,
+          36,
+          35,
+          40,
+          90
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": null
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 36,
+        "entry": null,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [
+          "Ingen entydig positiv riktning"
+        ],
+        "old": [
+          "Ingen entydig riktning"
+        ],
+        "tags": [],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-28T07:16:38.456994+00:00"
+      },
+      "news_score": 60,
+      "direction": "Blandad",
+      "analysis_version": "5.0",
+      "news_type": "Förvärv",
+      "confidence": "Medel",
+      "analysis_signal": "AVVAKTA",
+      "article_status": "ok",
+      "review_v47": null,
+      "potential_v48": null,
+      "risk_v49": {
+        "version": "4.9",
+        "level": "Låg identifierad",
+        "flags": [],
+        "financing": {},
+        "data_quality": "Tillgängliga historiska indikatorer",
+        "forecast_hold": false,
+        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
+      },
+      "forecast_v50": {
+        "version": "5.0",
+        "phase": "initial",
+        "at": "2026-12-28T07:16:38.193064+00:00",
+        "status": "Otillräckligt historiskt underlag",
+        "horizon_minutes": 60
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T07:16:38.306774+00:00",
+        "direction": "Blandad",
+        "horizons": {},
+        "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-28T07:16:38.306787+00:00",
+        "direction": "Blandad",
+        "horizons": {},
+        "status": "Ingen entydig riktning/nyhetstid",
+        "retrospective": false
+      },
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T07:16:38.457000+00:00",
+        "direction": "Blandad",
+        "segment": "Large Cap",
+        "ticker": "LAGR-B.ST",
+        "kind": "Förvärv/avyttring",
+        "expectation": null,
+        "status": "Exakt tid, ticker eller riktning saknas",
+        "n": 0,
+        "first60": {
+          "reasons": [],
+          "hold": false
+        }
+      },
+      "segment": "Large Cap",
+      "omxs30": false,
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T07:16:38.306794+00:00",
+        "direction": "Blandad",
+        "status": "Ingen entydig riktning eller nyhetstid",
+        "retrospective": false,
+        "total": null,
+        "remaining": null,
+        "risk_reference": false
+      },
+      "at": "2026-12-28T07:16:38.492483+00:00",
       "source": "first_scan"
     }
   }

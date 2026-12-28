@@ -221632,7 +221632,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -221666,7 +221666,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -221971,7 +221971,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:df1e6da295f894ed03ff4a02",
-      "detected_at": "2026-12-28T09:51:47.690464+00:00",
+      "detected_at": "2026-12-28T09:56:37.367929+00:00",
       "variants": [
         {
           "id": "NEWS:df1e6da295f894ed03ff4a02",
@@ -221997,16 +221997,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3600,
       "company_profile": {
-        "totalRevenue": 54896001024,
-        "marketCap": 318356848640,
-        "operatingMargins": 0.52833,
-        "totalCash": 600396988416,
-        "totalDebt": 1711498985472,
-        "industry": "Banks - Diversified",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Svenska Handelsbanken AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/SHB-A.ST/",
         "symbol": "SHB-A.ST",
         "_fx_rates": {
@@ -222106,9 +222106,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.52833,
-            "totalCash": 600396988416,
-            "totalDebt": 1711498985472,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -222253,7 +222250,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.538181+00:00"
+        "at": "2026-12-28T09:56:50.104455+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -222303,7 +222300,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -222339,7 +222336,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -222633,7 +222630,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:028a8530817b96edadcdc20e",
-      "detected_at": "2026-12-28T09:51:47.657385+00:00",
+      "detected_at": "2026-12-28T09:56:37.332250+00:00",
       "variants": [
         {
           "id": "NEWS:028a8530817b96edadcdc20e",
@@ -222662,16 +222659,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3448,
       "company_profile": {
-        "totalRevenue": 2050899968,
-        "marketCap": 972255872,
-        "operatingMargins": 0.05978,
-        "totalCash": 269700000,
-        "totalDebt": 342700000,
-        "industry": "Business Equipment & Supplies",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Pricer AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/PRIC-B.ST/",
         "symbol": "PRIC-B.ST",
         "_fx_rates": {
@@ -222782,9 +222779,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.05978,
-            "totalCash": 269700000,
-            "totalDebt": 342700000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -222891,7 +222885,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 39,
+        "burst": 31,
         "entry": null,
         "routes": [],
         "live": false,
@@ -222905,22 +222899,17 @@
           "Uthållig uppgång ej styrkt av prognos",
           "Konkret händelse saknades i 5.8"
         ],
-        "tags": [
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ]
-        ],
+        "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.535751+00:00"
+        "at": "2026-12-28T09:56:50.101651+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 44,
+        "score": 43,
         "entry": null,
-        "burst": 39,
+        "burst": 31,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -222931,7 +222920,7 @@
         "parts": [
           52,
           39,
-          39,
+          31,
           35,
           40,
           65
@@ -225157,7 +225146,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b72c2a54541287a63ab9285d",
-      "detected_at": "2026-12-28T09:51:47.515940+00:00",
+      "detected_at": "2026-12-28T09:56:37.239381+00:00",
       "variants": [
         {
           "id": "NEWS:b72c2a54541287a63ab9285d",
@@ -225186,16 +225175,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3592,
       "company_profile": {
-        "totalRevenue": 2050899968,
-        "marketCap": 972255872,
-        "operatingMargins": 0.05978,
-        "totalCash": 269700000,
-        "totalDebt": 342700000,
-        "industry": "Business Equipment & Supplies",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Pricer AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/PRIC-B.ST/",
         "symbol": "PRIC-B.ST",
         "_fx_rates": {
@@ -225309,9 +225298,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.05978,
-            "totalCash": 269700000,
-            "totalDebt": 342700000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -225418,7 +225404,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 39,
+        "burst": 31,
         "entry": null,
         "routes": [],
         "live": false,
@@ -225432,22 +225418,17 @@
           "Uthållig uppgång ej styrkt av prognos",
           "Konkret händelse saknades i 5.8"
         ],
-        "tags": [
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ]
-        ],
+        "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.534567+00:00"
+        "at": "2026-12-28T09:56:50.100336+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 44,
+        "score": 43,
         "entry": null,
-        "burst": 39,
+        "burst": 31,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -225458,7 +225439,7 @@
         "parts": [
           52,
           39,
-          39,
+          31,
           35,
           40,
           65
@@ -226808,7 +226789,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:0a1119d75a288cc44ddcb5df",
-      "detected_at": "2026-12-28T09:51:48.284975+00:00",
+      "detected_at": "2026-12-28T09:56:37.868226+00:00",
       "variants": [
         {
           "id": "NEWS:0a1119d75a288cc44ddcb5df",
@@ -226837,16 +226818,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1896,
       "company_profile": {
-        "totalRevenue": 352452992,
-        "marketCap": 590658304,
-        "operatingMargins": 0.101339996,
-        "totalCash": 47064000,
-        "totalDebt": 44663000,
-        "industry": "Specialty Industrial Machinery",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "FlexQube AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/FLEXQ.ST/",
         "symbol": "FLEXQ.ST",
         "_fx_rates": {
@@ -226950,9 +226931,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.101339996,
-            "totalCash": 47064000,
-            "totalDebt": 44663000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -227025,15 +227003,10 @@
           [
             "Belopp i rubriken",
             10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
           ]
         ],
         "notes": [
-          "360 000 USD",
-          "Order / årsomsättning 1.07 %"
+          "360 000 USD"
         ],
         "flags": []
       },
@@ -227082,7 +227055,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 63,
+        "burst": 54,
         "entry": null,
         "routes": [],
         "live": false,
@@ -227103,31 +227076,22 @@
             10
           ],
           [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [
-          "360 000 USD",
-          "Order / årsomsättning 1.07 %"
+          "360 000 USD"
         ],
         "special": null,
-        "at": "2026-12-28T09:51:58.536402+00:00"
+        "at": "2026-12-28T09:56:50.102431+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 47,
+        "score": 45,
         "entry": null,
-        "burst": 59,
+        "burst": 50,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -227138,7 +227102,7 @@
         "parts": [
           50,
           56,
-          59,
+          50,
           35,
           40,
           20
@@ -228522,7 +228486,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e19d6ea817a0c81b8b073cf",
-      "detected_at": "2026-12-28T09:51:48.291029+00:00",
+      "detected_at": "2026-12-28T09:56:37.875150+00:00",
       "variants": [
         {
           "id": "NEWS:1e19d6ea817a0c81b8b073cf",
@@ -228552,16 +228516,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1804,
       "company_profile": {
-        "totalRevenue": 352452992,
-        "marketCap": 590658304,
-        "operatingMargins": 0.101339996,
-        "totalCash": 47064000,
-        "totalDebt": 44663000,
-        "industry": "Specialty Industrial Machinery",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "FlexQube AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/FLEXQ.ST/",
         "symbol": "FLEXQ.ST",
         "_fx_rates": {
@@ -228597,11 +228561,7 @@
           }
         }
       },
-      "order_comparison": {
-        "mentioned_amount_sek": 4200000.0,
-        "revenue_ratio_pct": 1.19,
-        "note": "Belopp nämnt i rubriken jämfört med rapporterad omsättning; inte verifierat ordervärde eller årlig intäkt."
-      },
+      "order_comparison": null,
       "analysis_evidence": [
         "FlexQube erhåller uppföljningsorder om cirka 4,2 MSEK från fordonstillverkare i USA 2026-12-28 07:30:00 Ordern omfattar ytterligare tågtransportlösningar för intern materialhantering och är en fortsättning på kundens investeringar i ett nytt materialtransportsystem baserat på FlexQubes modulära vagnkoncept.",
         "FlexQube offentliggjorde den första ordern inom projektet i juni 2025, värd cirka 8,5 MSEK, följd av en order om cirka 12 MSEK i juni 2026.",
@@ -228611,7 +228571,7 @@
       "analysis_version": "4.3",
       "score_components": {
         "Affärens bindningsgrad": 35,
-        "Ekonomisk storlek": 6,
+        "Ekonomisk storlek": 0,
         "Kundrelation": 5,
         "Strategisk betydelse": 5,
         "Leverans och risk": 7,
@@ -228619,7 +228579,7 @@
       },
       "economic_evidence": [],
       "news_type": "Order",
-      "news_score": 58,
+      "news_score": 52,
       "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
@@ -228627,31 +228587,30 @@
         "Angivet ordervärde: 4,2 miljoner SEK."
       ],
       "decision_missing": [
+        "Jämförbar omsättning i avtalets valuta saknas.",
         "Avtalstid eller intäktsfördelning är inte säkert fastställd."
       ],
       "decision_metrics": {
         "amount": 4200000.0,
         "currency": "SEK",
-        "amount_label": "Angivet ordervärde",
-        "revenue_pct": 1.19,
-        "market_cap_pct": 0.71
+        "amount_label": "Angivet ordervärde"
       },
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
       "potential_label": "Intressant – följ kursreaktion",
-      "base_news_score": 58,
+      "base_news_score": 52,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 58,
+      "v42_news_score": 52,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": 58,
+      "v43_news_only_score": 52,
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": 58,
+        "candidate_score": 52,
         "returns": {
           "1": 2.26,
           "5": 3.26,
@@ -228685,9 +228644,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.101339996,
-            "totalCash": 47064000,
-            "totalDebt": 44663000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -228764,15 +228720,10 @@
           [
             "Belopp i rubriken",
             10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
           ]
         ],
         "notes": [
-          "4 200 000 SEK",
-          "Order / årsomsättning 1.19 %"
+          "4 200 000 SEK"
         ],
         "flags": []
       },
@@ -228821,11 +228772,9 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 80,
+        "burst": 67,
         "entry": null,
-        "routes": [
-          "Explosiv nyhet"
-        ],
+        "routes": [],
         "live": false,
         "shadow": false,
         "reasons": [
@@ -228848,31 +228797,22 @@
             10
           ],
           [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [
-          "4 200 000 SEK",
-          "Order / årsomsättning 1.19 %"
+          "4 200 000 SEK"
         ],
         "special": null,
-        "at": "2026-12-28T09:51:58.536829+00:00"
+        "at": "2026-12-28T09:56:50.102900+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 49,
+        "score": 48,
         "entry": null,
-        "burst": 76,
+        "burst": 63,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -228881,9 +228821,9 @@
         ],
         "penalties": {},
         "parts": [
-          58,
-          51,
-          76,
+          52,
+          54,
+          63,
           35,
           40,
           20
@@ -231412,7 +231352,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:3e6efb73e1f6b31d592870e2",
-      "detected_at": "2026-12-28T09:51:48.297170+00:00",
+      "detected_at": "2026-12-28T09:56:37.882074+00:00",
       "variants": [
         {
           "id": "NEWS:3e6efb73e1f6b31d592870e2",
@@ -231441,16 +231381,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1794,
       "company_profile": {
-        "totalRevenue": 352452992,
-        "marketCap": 590658304,
-        "operatingMargins": 0.101339996,
-        "totalCash": 47064000,
-        "totalDebt": 44663000,
-        "industry": "Specialty Industrial Machinery",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "FlexQube AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/FLEXQ.ST/",
         "symbol": "FLEXQ.ST",
         "_fx_rates": {
@@ -231569,9 +231509,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.101339996,
-            "totalCash": 47064000,
-            "totalDebt": 44663000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -231644,15 +231581,10 @@
           [
             "Belopp i rubriken",
             10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
           ]
         ],
         "notes": [
-          "3 700 000 SEK",
-          "Order / årsomsättning 1.05 %"
+          "3 700 000 SEK"
         ],
         "flags": []
       },
@@ -231701,7 +231633,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 66,
+        "burst": 57,
         "entry": null,
         "routes": [],
         "live": false,
@@ -231722,31 +231654,22 @@
             10
           ],
           [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [
-          "3 700 000 SEK",
-          "Order / årsomsättning 1.05 %"
+          "3 700 000 SEK"
         ],
         "special": null,
-        "at": "2026-12-28T09:51:58.537250+00:00"
+        "at": "2026-12-28T09:56:50.103384+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 48,
+        "score": 46,
         "entry": null,
-        "burst": 62,
+        "burst": 53,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -231757,7 +231680,7 @@
         "parts": [
           55,
           53,
-          62,
+          53,
           35,
           40,
           20
@@ -233287,7 +233210,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
-      "detected_at": "2026-12-28T09:51:48.303389+00:00",
+      "detected_at": "2026-12-28T09:56:37.888901+00:00",
       "variants": [
         {
           "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
@@ -233318,16 +233241,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1926,
       "company_profile": {
-        "totalRevenue": 352452992,
-        "marketCap": 590658304,
-        "operatingMargins": 0.101339996,
-        "totalCash": 47064000,
-        "totalDebt": 44663000,
-        "industry": "Specialty Industrial Machinery",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "FlexQube AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/FLEXQ.ST/",
         "symbol": "FLEXQ.ST",
         "_fx_rates": {
@@ -233374,7 +233297,7 @@
       "analysis_version": "4.3",
       "score_components": {
         "Affärens bindningsgrad": 35,
-        "Ekonomisk storlek": 6,
+        "Ekonomisk storlek": 0,
         "Kundrelation": 5,
         "Strategisk betydelse": 5,
         "Leverans och risk": 7,
@@ -233382,7 +233305,7 @@
       },
       "economic_evidence": [],
       "news_type": "Order",
-      "news_score": 58,
+      "news_score": 52,
       "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
@@ -233390,31 +233313,30 @@
         "Angivet ordervärde: 0,41 miljoner USD."
       ],
       "decision_missing": [
+        "Jämförbar omsättning i avtalets valuta saknas.",
         "Avtalstid eller intäktsfördelning är inte säkert fastställd."
       ],
       "decision_metrics": {
         "amount": 410000.0,
         "currency": "USD",
-        "amount_label": "Angivet ordervärde",
-        "revenue_pct": 1.22,
-        "market_cap_pct": 0.73
+        "amount_label": "Angivet ordervärde"
       },
       "decision_evidence": [],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
       "potential_label": "Intressant – följ kursreaktion",
-      "base_news_score": 58,
+      "base_news_score": 52,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 58,
+      "v42_news_score": 52,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": 58,
+      "v43_news_only_score": 52,
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": 58,
+        "candidate_score": 52,
         "returns": {
           "1": 2.26,
           "5": 3.26,
@@ -233448,9 +233370,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.101339996,
-            "totalCash": 47064000,
-            "totalDebt": 44663000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -233527,15 +233446,10 @@
           [
             "Belopp i rubriken",
             10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
           ]
         ],
         "notes": [
-          "410 000 USD",
-          "Order / årsomsättning 1.22 %"
+          "410 000 USD"
         ],
         "flags": []
       },
@@ -233584,11 +233498,9 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 80,
+        "burst": 67,
         "entry": null,
-        "routes": [
-          "Explosiv nyhet"
-        ],
+        "routes": [],
         "live": false,
         "shadow": false,
         "reasons": [
@@ -233611,31 +233523,22 @@
             10
           ],
           [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [
-          "410 000 USD",
-          "Order / årsomsättning 1.22 %"
+          "410 000 USD"
         ],
         "special": null,
-        "at": "2026-12-28T09:51:58.537638+00:00"
+        "at": "2026-12-28T09:56:50.103817+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 49,
+        "score": 48,
         "entry": null,
-        "burst": 76,
+        "burst": 63,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -233644,9 +233547,9 @@
         ],
         "penalties": {},
         "parts": [
-          58,
-          51,
-          76,
+          52,
+          54,
+          63,
           35,
           40,
           20
@@ -235122,7 +235025,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:69625e2837d3d1545a218b00",
-      "detected_at": "2026-12-28T09:51:48.281729+00:00",
+      "detected_at": "2026-12-28T09:56:37.864543+00:00",
       "variants": [
         {
           "id": "NEWS:69625e2837d3d1545a218b00",
@@ -235150,16 +235053,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1009,
       "company_profile": {
-        "totalRevenue": 457600000,
-        "marketCap": 7034879488,
-        "operatingMargins": 0.88134,
-        "totalCash": 57400000,
-        "totalDebt": 0,
-        "industry": "Asset Management",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Svolder AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/SVOL-B.ST/",
         "symbol": "SVOL-B.ST",
         "_fx_rates": {
@@ -235266,9 +235169,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.88134,
-            "totalCash": 57400000,
-            "totalDebt": 0,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -235413,7 +235313,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.534133+00:00"
+        "at": "2026-12-28T09:56:50.099827+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -235463,7 +235363,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -235499,7 +235399,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -235793,7 +235693,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e6acc8e9357f49c930f9fa3",
-      "detected_at": "2026-12-28T09:51:47.507770+00:00",
+      "detected_at": "2026-12-28T09:56:37.232640+00:00",
       "variants": [
         {
           "id": "NEWS:1e6acc8e9357f49c930f9fa3",
@@ -235824,16 +235724,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2550,
       "company_profile": {
-        "totalRevenue": 2548999936,
-        "marketCap": 8497472512,
-        "operatingMargins": 0.45551,
-        "totalCash": 105500000,
-        "totalDebt": 2183200000,
-        "industry": "Specialty Business Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Karnov Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/KAR.ST/",
         "symbol": "KAR.ST",
         "_fx_rates": {
@@ -235936,9 +235836,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.45551,
-            "totalCash": 105500000,
-            "totalDebt": 2183200000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -236033,7 +235930,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.533182+00:00"
+        "at": "2026-12-28T09:56:50.098743+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -236081,7 +235978,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -236117,7 +236014,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -236405,7 +236302,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:8b7778b12eddda26f33e17ad",
-      "detected_at": "2026-12-28T09:51:47.645460+00:00",
+      "detected_at": "2026-12-28T09:56:37.318958+00:00",
       "variants": [
         {
           "id": "NEWS:8b7778b12eddda26f33e17ad",
@@ -236436,16 +236333,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2453,
       "company_profile": {
-        "totalRevenue": 2548999936,
-        "marketCap": 8497472512,
-        "operatingMargins": 0.45551,
-        "totalCash": 105500000,
-        "totalDebt": 2183200000,
-        "industry": "Specialty Business Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Karnov Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/KAR.ST/",
         "symbol": "KAR.ST",
         "_fx_rates": {
@@ -236548,9 +236445,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.45551,
-            "totalCash": 105500000,
-            "totalDebt": 2183200000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -236645,7 +236539,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.533364+00:00"
+        "at": "2026-12-28T09:56:50.098953+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -236693,7 +236587,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -236729,7 +236623,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237017,7 +236911,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d9b74ecc1359269e0be8ef0d",
-      "detected_at": "2026-12-28T09:51:47.477108+00:00",
+      "detected_at": "2026-12-28T09:56:37.195816+00:00",
       "variants": [
         {
           "id": "NEWS:d9b74ecc1359269e0be8ef0d",
@@ -237043,16 +236937,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 410,
       "company_profile": {
-        "totalRevenue": 5597000192,
-        "marketCap": 1887998592,
-        "operatingMargins": 0.04699,
-        "totalCash": 30000000,
-        "totalDebt": 3539000064,
-        "industry": "Furnishings, Fixtures & Appliances",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Nobia AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/NOBI.ST/",
         "symbol": "NOBI.ST",
         "_fx_rates": {
@@ -237155,9 +237049,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.04699,
-            "totalCash": 30000000,
-            "totalDebt": 3539000064,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -237258,7 +237149,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.526996+00:00"
+        "at": "2026-12-28T09:56:50.093351+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -237308,7 +237199,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -237344,7 +237235,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237638,7 +237529,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ae72e2f0ceffd6c474eaa507",
-      "detected_at": "2026-12-28T09:51:47.494004+00:00",
+      "detected_at": "2026-12-28T09:56:37.222721+00:00",
       "variants": [
         {
           "id": "NEWS:ae72e2f0ceffd6c474eaa507",
@@ -237666,16 +237557,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 6138,
       "company_profile": {
-        "totalRevenue": 1196744960,
-        "marketCap": 33617623040,
-        "operatingMargins": 0.31681,
-        "totalCash": 2226568960,
-        "totalDebt": 87258000,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "BioArctic AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/BIOA-B.ST/",
         "symbol": "BIOA-B.ST",
         "_fx_rates": {
@@ -237783,9 +237674,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.31681,
-            "totalCash": 2226568960,
-            "totalDebt": 87258000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -237930,7 +237818,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.527684+00:00"
+        "at": "2026-12-28T09:56:50.094134+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -237980,7 +237868,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -238018,7 +237906,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -238314,7 +238202,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f78ab5bf8aefdac89cb5e3ae",
-      "detected_at": "2026-12-28T09:51:47.635871+00:00",
+      "detected_at": "2026-12-28T09:56:37.309273+00:00",
       "variants": [
         {
           "id": "NEWS:f78ab5bf8aefdac89cb5e3ae",
@@ -238342,16 +238230,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 6206,
       "company_profile": {
-        "totalRevenue": 1196744960,
-        "marketCap": 33617623040,
-        "operatingMargins": 0.31681,
-        "totalCash": 2226568960,
-        "totalDebt": 87258000,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "BioArctic AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/BIOA-B.ST/",
         "symbol": "BIOA-B.ST",
         "_fx_rates": {
@@ -238460,9 +238348,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.31681,
-            "totalCash": 2226568960,
-            "totalDebt": 87258000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -238607,7 +238492,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.528418+00:00"
+        "at": "2026-12-28T09:56:50.094993+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -238657,7 +238542,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -238695,7 +238580,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -238991,7 +238876,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:9d23f24b0f7febd433dc4a00",
-      "detected_at": "2026-12-28T09:51:47.638159+00:00",
+      "detected_at": "2026-12-28T09:56:37.311940+00:00",
       "variants": [
         {
           "id": "NEWS:9d23f24b0f7febd433dc4a00",
@@ -239017,16 +238902,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 401,
       "company_profile": {
-        "totalRevenue": 5597000192,
-        "marketCap": 1887998592,
-        "operatingMargins": 0.04699,
-        "totalCash": 30000000,
-        "totalDebt": 3539000064,
-        "industry": "Furnishings, Fixtures & Appliances",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Nobia AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/NOBI.ST/",
         "symbol": "NOBI.ST",
         "_fx_rates": {
@@ -239127,9 +239012,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.04699,
-            "totalCash": 30000000,
-            "totalDebt": 3539000064,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -239230,7 +239112,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.528582+00:00"
+        "at": "2026-12-28T09:56:50.095199+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -239280,7 +239162,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -239316,7 +239198,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -239610,7 +239492,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b19bc46a6e3b39015f8e7ec0",
-      "detected_at": "2026-12-28T09:51:48.216965+00:00",
+      "detected_at": "2026-12-28T09:56:37.791905+00:00",
       "variants": [
         {
           "id": "NEWS:b19bc46a6e3b39015f8e7ec0",
@@ -239641,16 +239523,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2922,
       "company_profile": {
-        "totalRevenue": 2071159040,
-        "marketCap": 162562359296,
-        "operatingMargins": 0.56966,
-        "totalCash": 656408000,
-        "totalDebt": 109306000,
-        "industry": "Gambling",
-        "financialCurrency": "EUR",
-        "currency": "SEK",
-        "longName": "Evolution AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/EVO.ST/",
         "symbol": "EVO.ST",
         "_fx_rates": {
@@ -239756,9 +239638,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.56966,
-            "totalCash": 656408000,
-            "totalDebt": 109306000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -239898,7 +239777,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.528903+00:00"
+        "at": "2026-12-28T09:56:50.095542+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -239946,7 +239825,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -239982,7 +239861,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -240271,7 +240150,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:04b359e6d2e26bb3de20a83f",
-      "detected_at": "2026-12-28T09:51:48.223106+00:00",
+      "detected_at": "2026-12-28T09:56:37.798892+00:00",
       "variants": [
         {
           "id": "NEWS:04b359e6d2e26bb3de20a83f",
@@ -240302,16 +240181,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2855,
       "company_profile": {
-        "totalRevenue": 2071159040,
-        "marketCap": 162562359296,
-        "operatingMargins": 0.56966,
-        "totalCash": 656408000,
-        "totalDebt": 109306000,
-        "industry": "Gambling",
-        "financialCurrency": "EUR",
-        "currency": "SEK",
-        "longName": "Evolution AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/EVO.ST/",
         "symbol": "EVO.ST",
         "_fx_rates": {
@@ -240416,9 +240295,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.56966,
-            "totalCash": 656408000,
-            "totalDebt": 109306000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -240563,7 +240439,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.529411+00:00"
+        "at": "2026-12-28T09:56:50.096122+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -240613,7 +240489,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -240649,7 +240525,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -240943,7 +240819,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7982968d2750dea6892f8b15",
-      "detected_at": "2026-12-28T09:51:48.229515+00:00",
+      "detected_at": "2026-12-28T09:56:37.806171+00:00",
       "variants": [
         {
           "id": "NEWS:7982968d2750dea6892f8b15",
@@ -240956,7 +240832,7 @@
       "variant_count": 1,
       "event_key": "event:b69dca09b607118df0c9386f48486f7b",
       "direction": "Positiv",
-      "importance": "Hög",
+      "importance": "Medel",
       "economic_case": "Affären kan ge framtida intäkter. Storlek, löptid och kundrelation avgör betydelsen.",
       "risk": "Ordervärde är inte vinst eller garanterad årsintäkt. Kontrollera marginal och leveransvillkor. Leverans ligger längre fram i tiden.",
       "article_status": "ok",
@@ -240973,16 +240849,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2323,
       "company_profile": {
-        "totalRevenue": 9297000448,
-        "marketCap": 60540825600,
-        "operatingMargins": 0.29418,
-        "totalCash": 3271000064,
-        "totalDebt": 415000000,
-        "industry": "Specialty Industrial Machinery",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Mycronic AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/MYCR.ST/",
         "symbol": "MYCR.ST",
         "_fx_rates": {
@@ -241030,7 +240906,7 @@
       "analysis_version": "4.3",
       "score_components": {
         "Affärens bindningsgrad": 35,
-        "Ekonomisk storlek": 16,
+        "Ekonomisk storlek": 0,
         "Kundrelation": 10,
         "Strategisk betydelse": 5,
         "Leverans och risk": 5,
@@ -241040,23 +240916,22 @@
         "Mycronic erhåller order på sju SLX-maskritare 2026-12-28 08:00:00 Mycronic AB (publ) har erhållit en order på sju SLX-maskritare från en befintlig kund, för leverans till USA, Europa och Asien."
       ],
       "news_type": "Order",
-      "news_score": 71,
+      "news_score": 55,
       "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "VAKTA",
+      "analysis_signal": "AVVAKTA",
       "decision_facts": [
         "Angivet ordervärde: 47 miljoner USD.",
         "Texten indikerar återkommande kund eller befintligt samarbete."
       ],
       "decision_missing": [
+        "Jämförbar omsättning i avtalets valuta saknas.",
         "Avtalstid eller intäktsfördelning är inte säkert fastställd."
       ],
       "decision_metrics": {
         "amount": 47000000.0,
         "currency": "USD",
-        "amount_label": "Angivet ordervärde",
-        "revenue_pct": 5.31,
-        "market_cap_pct": 0.82
+        "amount_label": "Angivet ordervärde"
       },
       "decision_evidence": [
         "Ordervärdet ligger i intervallet 44-47 MUSD.",
@@ -241064,19 +240939,19 @@
       ],
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Hög betydelse – riktad bevakning",
-      "base_news_score": 71,
+      "potential_label": "Intressant – följ kursreaktion",
+      "base_news_score": 55,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 71,
-      "v42_analysis_signal": "VAKTA",
-      "v43_news_only_score": 71,
+      "v42_news_score": 55,
+      "v42_analysis_signal": "AVVAKTA",
+      "v43_news_only_score": 55,
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": 71,
+        "candidate_score": 55,
         "returns": {
           "1": 1.05,
           "5": 4.06,
@@ -241108,9 +240983,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.29418,
-            "totalCash": 3271000064,
-            "totalDebt": 415000000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -241215,8 +241087,10 @@
         "version": "5.8",
         "segment": "Large Cap",
         "threshold": 50,
-        "allowed": true,
-        "reasons": [],
+        "allowed": false,
+        "reasons": [
+          "Storbolagsorder: ekonomisk betydelse relativt årsomsättningen ej styrkt"
+        ],
         "mode": "Storbolagsprofil",
         "reference": {
           "n": 15,
@@ -241266,17 +241140,17 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 61,
+        "burst": 51,
         "entry": null,
-        "routes": [
-          "Stark nyhet"
-        ],
+        "routes": [],
         "live": false,
         "shadow": false,
         "reasons": [
           "Osäker eller äldre publicering"
         ],
-        "old": [],
+        "old": [
+          "Storbolagsorder: ekonomisk betydelse relativt årsomsättningen ej styrkt"
+        ],
         "tags": [
           [
             "Order",
@@ -241289,27 +241163,29 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.531469+00:00"
+        "at": "2026-12-28T09:56:50.096871+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 42,
+        "score": 35,
         "entry": null,
-        "burst": 61,
+        "burst": 51,
         "route": "App",
-        "legacy": true,
+        "legacy": false,
         "reasons": [
           "Osäker eller äldre publicering",
-          "Tid, segment eller analys saknas"
+          "Tid, segment eller analys saknas",
+          "Liten eller okänd orderandel",
+          "Svag intradagspotential"
         ],
         "penalties": {
           "Svag historik": 15
         },
         "parts": [
-          81,
-          33,
-          61,
+          55,
+          38,
+          51,
           35,
           40,
           90
@@ -242829,7 +242705,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:19dfed5c3fbc324d01a30ad0",
-      "detected_at": "2026-12-28T09:51:48.235590+00:00",
+      "detected_at": "2026-12-28T09:56:37.812964+00:00",
       "variants": [
         {
           "id": "NEWS:19dfed5c3fbc324d01a30ad0",
@@ -242860,16 +242736,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2387,
       "company_profile": {
-        "totalRevenue": 9297000448,
-        "marketCap": 60540825600,
-        "operatingMargins": 0.29418,
-        "totalCash": 3271000064,
-        "totalDebt": 415000000,
-        "industry": "Specialty Industrial Machinery",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Mycronic AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/MYCR.ST/",
         "symbol": "MYCR.ST",
         "_fx_rates": {
@@ -242943,14 +242819,13 @@
         "Texten indikerar återkommande kund eller befintligt samarbete."
       ],
       "decision_missing": [
+        "Jämförbar omsättning i avtalets valuta saknas.",
         "Avtalstid eller intäktsfördelning är inte säkert fastställd."
       ],
       "decision_metrics": {
         "amount": 44.0,
         "currency": "USD",
-        "amount_label": "Angivet ordervärde",
-        "revenue_pct": 0.0,
-        "market_cap_pct": 0.0
+        "amount_label": "Angivet ordervärde"
       },
       "decision_evidence": [
         "The order value is in the range of USD 44-47 million.",
@@ -243002,9 +242877,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.29418,
-            "totalCash": 3271000064,
-            "totalDebt": 415000000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -243185,12 +243057,12 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.532133+00:00"
+        "at": "2026-12-28T09:56:50.097592+00:00"
       },
       "radar64": {
         "version": "6.4.1",
-        "entry_cost": 30,
-        "score": 20,
+        "entry_cost": 15,
+        "score": 36,
         "entry": null,
         "burst": 52,
         "route": "App",
@@ -243202,7 +243074,6 @@
           "Svag intradagspotential"
         ],
         "penalties": {
-          "Liten order": 15,
           "Svag historik": 15
         },
         "parts": [
@@ -244730,7 +244601,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c0a256a7d70e0c7631bb1163",
-      "detected_at": "2026-12-28T09:51:48.239719+00:00",
+      "detected_at": "2026-12-28T09:56:37.817672+00:00",
       "variants": [
         {
           "id": "NEWS:c0a256a7d70e0c7631bb1163",
@@ -244756,16 +244627,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2227,
       "company_profile": {
-        "totalRevenue": 72075504,
-        "marketCap": 33375644,
-        "operatingMargins": -3.1538198,
-        "totalCash": 2962700,
-        "totalDebt": 60331000,
-        "industry": "Asset Management",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Hilbert Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/HILB-B.ST/",
         "symbol": "HILB-B.ST",
         "_fx_rates": {
@@ -244868,9 +244739,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": -3.1538198,
-            "totalCash": 2962700,
-            "totalDebt": 60331000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -244912,11 +244780,6 @@
             "code": "financing",
             "label": "Tidigare emissionsbesked – status/villkor måste verifieras",
             "severity": 3
-          },
-          {
-            "code": "loss",
-            "label": "Rapporterad rörelsemarginal under −100 %",
-            "severity": 2
           },
           {
             "code": "volatility",
@@ -244980,7 +244843,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 27,
+        "burst": 19,
         "entry": null,
         "routes": [],
         "live": false,
@@ -244998,24 +244861,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Finansieringsrisk",
             -20
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.532319+00:00"
+        "at": "2026-12-28T09:56:50.097808+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 45,
+        "score": 44,
         "entry": null,
-        "burst": 27,
+        "burst": 19,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -245032,7 +244891,7 @@
         "parts": [
           65,
           40,
-          27,
+          19,
           35,
           40,
           65
@@ -245060,7 +244919,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -245096,7 +244955,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -245428,7 +245287,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f602ce8a829412964bd430e4",
-      "detected_at": "2026-12-28T09:51:48.256329+00:00",
+      "detected_at": "2026-12-28T09:56:37.835643+00:00",
       "variants": [
         {
           "id": "NEWS:f602ce8a829412964bd430e4",
@@ -245457,16 +245316,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1644,
       "company_profile": {
-        "totalRevenue": 29821999104,
-        "marketCap": 141897170944,
-        "operatingMargins": 0.19009,
-        "totalCash": 1383000064,
-        "totalDebt": 10951999488,
-        "industry": "Conglomerates",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Lifco AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/LIFCO-B.ST/",
         "symbol": "LIFCO-B.ST",
         "_fx_rates": {
@@ -245577,9 +245436,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.19009,
-            "totalCash": 1383000064,
-            "totalDebt": 10951999488,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -245718,7 +245574,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.532663+00:00"
+        "at": "2026-12-28T09:56:50.098187+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -245766,7 +245622,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -245802,7 +245658,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -246090,7 +245946,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ccd6cbeda4b75096a5c6ad94",
-      "detected_at": "2026-12-28T09:51:48.262679+00:00",
+      "detected_at": "2026-12-28T09:56:37.842838+00:00",
       "variants": [
         {
           "id": "NEWS:ccd6cbeda4b75096a5c6ad94",
@@ -246116,16 +245972,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1538,
       "company_profile": {
-        "totalRevenue": 29821999104,
-        "marketCap": 141897170944,
-        "operatingMargins": 0.19009,
-        "totalCash": 1383000064,
-        "totalDebt": 10951999488,
-        "industry": "Conglomerates",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Lifco AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/LIFCO-B.ST/",
         "symbol": "LIFCO-B.ST",
         "_fx_rates": {
@@ -246232,9 +246088,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.19009,
-            "totalCash": 1383000064,
-            "totalDebt": 10951999488,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -246373,7 +246226,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.533039+00:00"
+        "at": "2026-12-28T09:56:50.098582+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -246421,7 +246274,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -246457,7 +246310,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -246745,7 +246598,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:3c6d3ffb5c0ef6788e409b2f",
-      "detected_at": "2026-12-28T09:51:48.204797+00:00",
+      "detected_at": "2026-12-28T09:56:37.777987+00:00",
       "variants": [
         {
           "id": "NEWS:3c6d3ffb5c0ef6788e409b2f",
@@ -246780,16 +246633,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2747,
       "company_profile": {
-        "totalRevenue": 11576000512,
-        "marketCap": 49073541120,
-        "operatingMargins": 0.1567,
-        "totalCash": 419000000,
-        "totalDebt": 5608999936,
-        "industry": "Conglomerates",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Lagercrantz Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/LAGR-B.ST/",
         "symbol": "LAGR-B.ST",
         "_fx_rates": {
@@ -246895,9 +246748,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.1567,
-            "totalCash": 419000000,
-            "totalDebt": 5608999936,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -247036,7 +246886,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.526832+00:00"
+        "at": "2026-12-28T09:56:50.093155+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -247084,7 +246934,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -247120,7 +246970,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -247408,7 +247258,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f8298d2f7bfe12d217fdecd0",
-      "detected_at": "2026-12-28T09:51:48.183672+00:00",
+      "detected_at": "2026-12-28T09:56:37.753831+00:00",
       "variants": [
         {
           "id": "NEWS:f8298d2f7bfe12d217fdecd0",
@@ -247439,16 +247289,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3274,
       "company_profile": {
-        "totalRevenue": 1401122048,
-        "marketCap": 19544651776,
-        "operatingMargins": 0.25488,
-        "totalCash": 510520992,
-        "totalDebt": 10630000,
-        "industry": "Medical Instruments & Supplies",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Bonesupport Holding AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/BONEX.ST/",
         "symbol": "BONEX.ST",
         "_fx_rates": {
@@ -247557,9 +247407,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.25488,
-            "totalCash": 510520992,
-            "totalDebt": 10630000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -247707,7 +247554,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.525642+00:00"
+        "at": "2026-12-28T09:56:50.091785+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -247757,7 +247604,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -247793,7 +247640,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -248087,7 +247934,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ab359deccb258ae63378a344",
-      "detected_at": "2026-12-28T09:51:48.190870+00:00",
+      "detected_at": "2026-12-28T09:56:37.762012+00:00",
       "variants": [
         {
           "id": "NEWS:ab359deccb258ae63378a344",
@@ -248118,16 +247965,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3098,
       "company_profile": {
-        "totalRevenue": 1401122048,
-        "marketCap": 19544651776,
-        "operatingMargins": 0.25488,
-        "totalCash": 510520992,
-        "totalDebt": 10630000,
-        "industry": "Medical Instruments & Supplies",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Bonesupport Holding AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/BONEX.ST/",
         "symbol": "BONEX.ST",
         "_fx_rates": {
@@ -248232,9 +248079,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.25488,
-            "totalCash": 510520992,
-            "totalDebt": 10630000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -248379,7 +248223,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.526432+00:00"
+        "at": "2026-12-28T09:56:50.092713+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -248427,7 +248271,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -248463,7 +248307,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -248753,7 +248597,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c59272596c3a437ec58f0a8b",
-      "detected_at": "2026-12-28T09:51:48.157695+00:00",
+      "detected_at": "2026-12-28T09:56:37.724439+00:00",
       "variants": [
         {
           "id": "NEWS:c59272596c3a437ec58f0a8b",
@@ -248779,16 +248623,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3290,
       "company_profile": {
-        "totalRevenue": 261240000,
-        "marketCap": 1982509824,
-        "operatingMargins": 0.56328,
-        "totalCash": 44033000,
-        "totalDebt": 710000,
-        "industry": "Drug Manufacturers - Specialty & Generic",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Nanexa AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/NANEXA.ST/",
         "symbol": "NANEXA.ST",
         "_fx_rates": {
@@ -248889,9 +248733,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.56328,
-            "totalCash": 44033000,
-            "totalDebt": 710000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -249011,7 +248852,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.523166+00:00"
+        "at": "2026-12-28T09:56:50.089055+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -250422,7 +250263,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:6be30c72b9292cce01a6b007",
-      "detected_at": "2026-12-28T09:51:48.164470+00:00",
+      "detected_at": "2026-12-28T09:56:37.732106+00:00",
       "variants": [
         {
           "id": "NEWS:6be30c72b9292cce01a6b007",
@@ -250448,16 +250289,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1850,
       "company_profile": {
-        "totalRevenue": 45975998464,
-        "marketCap": 48742330368,
-        "operatingMargins": 0.10488,
-        "totalCash": 1954000000,
-        "totalDebt": 5258999808,
-        "industry": "Packaged Foods",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "AAK AB (publ.)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/AAK.ST/",
         "symbol": "AAK.ST",
         "_fx_rates": {
@@ -250563,9 +250404,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.10488,
-            "totalCash": 1954000000,
-            "totalDebt": 5258999808,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -250707,7 +250545,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.524019+00:00"
+        "at": "2026-12-28T09:56:50.090012+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -250755,7 +250593,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -250791,7 +250629,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -251081,7 +250919,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1879ab4dd4a05523fc00f990",
-      "detected_at": "2026-12-28T09:51:48.169533+00:00",
+      "detected_at": "2026-12-28T09:56:37.737863+00:00",
       "variants": [
         {
           "id": "NEWS:1879ab4dd4a05523fc00f990",
@@ -251107,16 +250945,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3295,
       "company_profile": {
-        "totalRevenue": 261240000,
-        "marketCap": 1982509824,
-        "operatingMargins": 0.56328,
-        "totalCash": 44033000,
-        "totalDebt": 710000,
-        "industry": "Drug Manufacturers - Specialty & Generic",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Nanexa AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/NANEXA.ST/",
         "symbol": "NANEXA.ST",
         "_fx_rates": {
@@ -251220,9 +251058,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.56328,
-            "totalCash": 44033000,
-            "totalDebt": 710000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -251323,7 +251158,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.524195+00:00"
+        "at": "2026-12-28T09:56:50.090229+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -251373,7 +251208,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -251409,7 +251244,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -251703,7 +251538,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ee077f8e40e796f3928da5ef",
-      "detected_at": "2026-12-28T09:51:48.176377+00:00",
+      "detected_at": "2026-12-28T09:56:37.745588+00:00",
       "variants": [
         {
           "id": "NEWS:ee077f8e40e796f3928da5ef",
@@ -251729,16 +251564,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1873,
       "company_profile": {
-        "totalRevenue": 45975998464,
-        "marketCap": 48742330368,
-        "operatingMargins": 0.10488,
-        "totalCash": 1954000000,
-        "totalDebt": 5258999808,
-        "industry": "Packaged Foods",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "AAK AB (publ.)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/AAK.ST/",
         "symbol": "AAK.ST",
         "_fx_rates": {
@@ -251841,9 +251676,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.10488,
-            "totalCash": 1954000000,
-            "totalDebt": 5258999808,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -251994,7 +251826,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.524860+00:00"
+        "at": "2026-12-28T09:56:50.090934+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -252042,7 +251874,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -252084,7 +251916,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -252377,7 +252209,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:e5a1dd72fd06c2f7c225d955",
-      "detected_at": "2026-12-28T09:51:47.623053+00:00",
+      "detected_at": "2026-12-28T09:56:37.294372+00:00",
       "variants": [
         {
           "id": "NEWS:e5a1dd72fd06c2f7c225d955",
@@ -252407,16 +252239,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2683,
       "company_profile": {
-        "totalRevenue": 230785007616,
-        "marketCap": 362917396480,
-        "operatingMargins": 0.14302,
-        "totalCash": 58783997952,
-        "totalDebt": 45333999616,
-        "industry": "Communication Equipment",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Telefonaktiebolaget LM Ericsson (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ERIC-B.ST/",
         "symbol": "ERIC-B.ST",
         "_fx_rates": {
@@ -252523,9 +252355,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.14302,
-            "totalCash": 58783997952,
-            "totalDebt": 45333999616,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -252670,7 +252499,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.522480+00:00"
+        "at": "2026-12-28T09:56:50.088334+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -252720,7 +252549,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -252756,7 +252585,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -253050,7 +252879,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f59a9421921258acb7fbdc42",
-      "detected_at": "2026-12-28T09:51:47.625669+00:00",
+      "detected_at": "2026-12-28T09:56:37.297491+00:00",
       "variants": [
         {
           "id": "NEWS:f59a9421921258acb7fbdc42",
@@ -253081,16 +252910,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2176,
       "company_profile": {
-        "totalRevenue": 1019000000,
-        "marketCap": 461173664,
-        "operatingMargins": 0.02915,
-        "totalCash": 133000000,
-        "totalDebt": 33000000,
-        "industry": "Internet Content & Information",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Eniro Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ENRO.ST/",
         "symbol": "ENRO.ST",
         "_fx_rates": {
@@ -253194,9 +253023,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.02915,
-            "totalCash": 133000000,
-            "totalDebt": 33000000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -253280,7 +253106,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 17,
+        "burst": 9,
         "entry": null,
         "routes": [],
         "live": false,
@@ -253294,22 +253120,17 @@
           "Ingen entydig riktning",
           "Under 50 nyhetspoäng"
         ],
-        "tags": [
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ]
-        ],
+        "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.522670+00:00"
+        "at": "2026-12-28T09:56:50.088562+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 31,
+        "score": 29,
         "entry": null,
-        "burst": 17,
+        "burst": 9,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -253322,7 +253143,7 @@
         "parts": [
           15,
           40,
-          17,
+          9,
           35,
           40,
           65
@@ -253350,7 +253171,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -253386,7 +253207,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -253681,7 +253502,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c1632643f605a17b646c096a",
-      "detected_at": "2026-12-28T09:51:47.462473+00:00",
+      "detected_at": "2026-12-28T09:56:37.178649+00:00",
       "variants": [
         {
           "id": "NEWS:c1632643f605a17b646c096a",
@@ -253712,16 +253533,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2836,
       "company_profile": {
-        "totalRevenue": 230785007616,
-        "marketCap": 362917396480,
-        "operatingMargins": 0.14302,
-        "totalCash": 58783997952,
-        "totalDebt": 45333999616,
-        "industry": "Communication Equipment",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Telefonaktiebolaget LM Ericsson (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ERIC-B.ST/",
         "symbol": "ERIC-B.ST",
         "_fx_rates": {
@@ -253826,9 +253647,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.14302,
-            "totalCash": 58783997952,
-            "totalDebt": 45333999616,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -253971,7 +253789,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.521741+00:00"
+        "at": "2026-12-28T09:56:50.087468+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -254020,7 +253838,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -254056,7 +253874,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -254347,7 +254165,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7113ee870aca192c680ab293",
-      "detected_at": "2026-12-28T09:51:47.465115+00:00",
+      "detected_at": "2026-12-28T09:56:37.181877+00:00",
       "variants": [
         {
           "id": "NEWS:7113ee870aca192c680ab293",
@@ -254378,16 +254196,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2210,
       "company_profile": {
-        "totalRevenue": 1019000000,
-        "marketCap": 461173664,
-        "operatingMargins": 0.02915,
-        "totalCash": 133000000,
-        "totalDebt": 33000000,
-        "industry": "Internet Content & Information",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Eniro Group AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ENRO.ST/",
         "symbol": "ENRO.ST",
         "_fx_rates": {
@@ -254493,9 +254311,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.02915,
-            "totalCash": 133000000,
-            "totalDebt": 33000000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -254579,7 +254394,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 14,
+        "burst": 6,
         "entry": null,
         "routes": [],
         "live": false,
@@ -254593,22 +254408,17 @@
           "Ingen entydig riktning",
           "Under 50 nyhetspoäng"
         ],
-        "tags": [
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ]
-        ],
+        "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.521956+00:00"
+        "at": "2026-12-28T09:56:50.087707+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 0,
-        "score": 29,
+        "score": 27,
         "entry": null,
-        "burst": 14,
+        "burst": 6,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -254621,7 +254431,7 @@
         "parts": [
           10,
           40,
-          14,
+          6,
           35,
           40,
           65
@@ -254649,7 +254459,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -254685,7 +254495,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -254980,7 +254790,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:2d4be5fb3ab8b0a6eea3fdbb",
-      "detected_at": "2026-12-28T09:51:48.142720+00:00",
+      "detected_at": "2026-12-28T09:56:37.707372+00:00",
       "variants": [
         {
           "id": "NEWS:2d4be5fb3ab8b0a6eea3fdbb",
@@ -255011,16 +254821,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1743,
       "company_profile": {
-        "totalRevenue": 8812999680,
-        "marketCap": 10814309376,
-        "operatingMargins": 0.055710003,
-        "totalCash": 338000000,
-        "totalDebt": 1040000000,
-        "industry": "Apparel Retail",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Boozt AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/BOOZT.ST/",
         "symbol": "BOOZT.ST",
         "_fx_rates": {
@@ -255126,9 +254936,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.055710003,
-            "totalCash": 338000000,
-            "totalDebt": 1040000000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -255234,7 +255041,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.521122+00:00"
+        "at": "2026-12-28T09:56:50.086778+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -255286,7 +255093,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -255322,7 +255129,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -255623,7 +255430,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:4bdd52a75771f4ea1e18157d",
-      "detected_at": "2026-12-28T09:51:48.148619+00:00",
+      "detected_at": "2026-12-28T09:56:37.714087+00:00",
       "variants": [
         {
           "id": "NEWS:4bdd52a75771f4ea1e18157d",
@@ -255646,16 +255453,16 @@
       "analysis_scope": "Begränsad analys – endast rubrik",
       "article_chars": 0,
       "company_profile": {
-        "totalRevenue": 8812999680,
-        "marketCap": 10814309376,
-        "operatingMargins": 0.055710003,
-        "totalCash": 338000000,
-        "totalDebt": 1040000000,
-        "industry": "Apparel Retail",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Boozt AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/BOOZT.ST/",
         "symbol": "BOOZT.ST",
         "_fx_rates": {
@@ -255754,9 +255561,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.055710003,
-            "totalCash": 338000000,
-            "totalDebt": 1040000000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -255862,7 +255666,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.521280+00:00"
+        "at": "2026-12-28T09:56:50.086954+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -255914,7 +255718,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -255950,7 +255754,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -256251,7 +256055,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:75da166a66a0ed0dff620f40",
-      "detected_at": "2026-12-28T09:51:48.138279+00:00",
+      "detected_at": "2026-12-28T09:56:37.702305+00:00",
       "variants": [
         {
           "id": "NEWS:75da166a66a0ed0dff620f40",
@@ -256282,16 +256086,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3677,
       "company_profile": {
-        "totalRevenue": 178103008,
-        "marketCap": 4456399872,
-        "operatingMargins": 0.1309,
-        "totalCash": 40892000,
-        "totalDebt": 7781000,
-        "industry": "Gambling",
-        "financialCurrency": "EUR",
-        "currency": "SEK",
-        "longName": "Kambi Group plc",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/KAMBI.ST/",
         "symbol": "KAMBI.ST",
         "_fx_rates": {
@@ -256400,9 +256204,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.1309,
-            "totalCash": 40892000,
-            "totalDebt": 7781000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -256500,7 +256301,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.520925+00:00"
+        "at": "2026-12-28T09:56:50.086556+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -256548,7 +256349,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -256584,7 +256385,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -256874,7 +256675,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:95a3ada23e52b6acb6da44a1",
-      "detected_at": "2026-12-28T09:51:48.124440+00:00",
+      "detected_at": "2026-12-28T09:56:37.686506+00:00",
       "variants": [
         {
           "id": "NEWS:95a3ada23e52b6acb6da44a1",
@@ -256905,16 +256706,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3413,
       "company_profile": {
-        "totalRevenue": 72900000,
-        "marketCap": 1454232832,
-        "operatingMargins": -0.24004999,
-        "totalCash": 457900000,
-        "totalDebt": 2382200064,
-        "industry": "Medical Devices",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Episurf Medical AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/EPIS-B.ST/",
         "symbol": "EPIS-B.ST",
         "_fx_rates": {
@@ -257028,9 +256829,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": -0.24004999,
-            "totalCash": 457900000,
-            "totalDebt": 2382200064,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -257066,17 +256864,12 @@
       "engine_version": "5.0",
       "risk_v49": {
         "version": "4.9",
-        "level": "Hög",
+        "level": "Förhöjd",
         "flags": [
           {
             "code": "liquidity",
             "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
             "severity": 2
-          },
-          {
-            "code": "loss",
-            "label": "Negativ rapporterad rörelsemarginal",
-            "severity": 1
           },
           {
             "code": "volatility",
@@ -257086,7 +256879,7 @@
         ],
         "financing": {},
         "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
+        "forecast_hold": false,
         "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
       },
       "forecast_v50": {
@@ -257137,8 +256930,7 @@
         "reasons": [
           "Villkor, negativt besked eller finansieringsrisk",
           "Ingen entydig positiv riktning",
-          "Osäker eller äldre publicering",
-          "Hög risk eller otillräckligt riskunderlag"
+          "Osäker eller äldre publicering"
         ],
         "old": [
           "Under segmentets poänggräns",
@@ -257156,7 +256948,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.520490+00:00"
+        "at": "2026-12-28T09:56:50.086068+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -257170,10 +256962,8 @@
           "Villkor, negativt besked eller finansieringsrisk",
           "Ingen entydig positiv riktning",
           "Osäker eller äldre publicering",
-          "Hög risk eller otillräckligt riskunderlag",
           "Tid, segment eller analys saknas",
-          "Ingen positiv grundsignal ≥50",
-          "Riskspärr"
+          "Ingen positiv grundsignal ≥50"
         ],
         "penalties": {
           "Tidigare kursrusning": 15
@@ -257209,13 +256999,13 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
         "total": null,
         "remaining": null,
-        "risk_reference": true
+        "risk_reference": false
       },
       "forecast_v59": {
         "version": "5.9",
@@ -257247,7 +257037,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -257570,7 +257360,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ca2a49e9fa4d303c05cab509",
-      "detected_at": "2026-12-28T09:51:48.130766+00:00",
+      "detected_at": "2026-12-28T09:56:37.693667+00:00",
       "variants": [
         {
           "id": "NEWS:ca2a49e9fa4d303c05cab509",
@@ -257601,16 +257391,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3246,
       "company_profile": {
-        "totalRevenue": 72900000,
-        "marketCap": 1454232832,
-        "operatingMargins": -0.24004999,
-        "totalCash": 457900000,
-        "totalDebt": 2382200064,
-        "industry": "Medical Devices",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Episurf Medical AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/EPIS-B.ST/",
         "symbol": "EPIS-B.ST",
         "_fx_rates": {
@@ -257723,9 +257513,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": -0.24004999,
-            "totalCash": 457900000,
-            "totalDebt": 2382200064,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -257761,17 +257548,12 @@
       "engine_version": "5.0",
       "risk_v49": {
         "version": "4.9",
-        "level": "Hög",
+        "level": "Förhöjd",
         "flags": [
           {
             "code": "liquidity",
             "label": "Låg normal dagsomsättning (<500 tkr, proxy)",
             "severity": 2
-          },
-          {
-            "code": "loss",
-            "label": "Negativ rapporterad rörelsemarginal",
-            "severity": 1
           },
           {
             "code": "volatility",
@@ -257781,7 +257563,7 @@
         ],
         "financing": {},
         "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": true,
+        "forecast_hold": false,
         "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
       },
       "forecast_v50": {
@@ -257832,8 +257614,7 @@
         "reasons": [
           "Villkor, negativt besked eller finansieringsrisk",
           "Ingen entydig positiv riktning",
-          "Osäker eller äldre publicering",
-          "Hög risk eller otillräckligt riskunderlag"
+          "Osäker eller äldre publicering"
         ],
         "old": [
           "Under segmentets poänggräns",
@@ -257851,7 +257632,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.520703+00:00"
+        "at": "2026-12-28T09:56:50.086328+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -257865,10 +257646,8 @@
           "Villkor, negativt besked eller finansieringsrisk",
           "Ingen entydig positiv riktning",
           "Osäker eller äldre publicering",
-          "Hög risk eller otillräckligt riskunderlag",
           "Tid, segment eller analys saknas",
-          "Ingen positiv grundsignal ≥50",
-          "Riskspärr"
+          "Ingen positiv grundsignal ≥50"
         ],
         "penalties": {
           "Tidigare kursrusning": 15
@@ -257904,13 +257683,13 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
         "total": null,
         "remaining": null,
-        "risk_reference": true
+        "risk_reference": false
       },
       "forecast_v59": {
         "version": "5.9",
@@ -257942,7 +257721,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -258265,7 +258044,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c81ca77d9e8bd0d182b99587",
-      "detected_at": "2026-12-28T09:51:47.449267+00:00",
+      "detected_at": "2026-12-28T09:56:37.163536+00:00",
       "variants": [
         {
           "id": "NEWS:c81ca77d9e8bd0d182b99587",
@@ -258293,16 +258072,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 5878,
       "company_profile": {
-        "totalRevenue": 61637000,
-        "marketCap": 139870240,
-        "operatingMargins": 0.03949,
-        "totalCash": 30345000,
-        "totalDebt": 0,
-        "industry": "Software - Application",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Safeture AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/SFTR.ST/",
         "symbol": "SFTR.ST",
         "_fx_rates": {
@@ -258408,9 +258187,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.03949,
-            "totalCash": 30345000,
-            "totalDebt": 0,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -258497,7 +258273,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 12,
+        "burst": 4,
         "entry": null,
         "routes": [],
         "live": false,
@@ -258516,24 +258292,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.519961+00:00"
+        "at": "2026-12-28T09:56:50.085454+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 21,
+        "score": 19,
         "entry": null,
-        "burst": 8,
+        "burst": 0,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -258550,7 +258322,7 @@
         "parts": [
           0,
           40,
-          8,
+          0,
           35,
           40,
           20
@@ -258585,7 +258357,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -258601,7 +258373,7 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T08:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -258609,7 +258381,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T08:36:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -258617,14 +258389,14 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T08:51:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:06:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -258632,7 +258404,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -258813,7 +258585,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1870b47b72e37095ea8cd696",
-      "detected_at": "2026-12-28T09:51:47.609520+00:00",
+      "detected_at": "2026-12-28T09:56:37.278611+00:00",
       "variants": [
         {
           "id": "NEWS:1870b47b72e37095ea8cd696",
@@ -258841,16 +258613,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 5811,
       "company_profile": {
-        "totalRevenue": 61637000,
-        "marketCap": 139870240,
-        "operatingMargins": 0.03949,
-        "totalCash": 30345000,
-        "totalDebt": 0,
-        "industry": "Software - Application",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Safeture AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/SFTR.ST/",
         "symbol": "SFTR.ST",
         "_fx_rates": {
@@ -258952,9 +258724,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.03949,
-            "totalCash": 30345000,
-            "totalDebt": 0,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -259041,7 +258810,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 12,
+        "burst": 4,
         "entry": null,
         "routes": [],
         "live": false,
@@ -259060,24 +258829,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.520232+00:00"
+        "at": "2026-12-28T09:56:50.085771+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 21,
+        "score": 19,
         "entry": null,
-        "burst": 8,
+        "burst": 0,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -259094,7 +258859,7 @@
         "parts": [
           0,
           40,
-          8,
+          0,
           35,
           40,
           20
@@ -259129,7 +258894,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -259145,7 +258910,7 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T08:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259153,7 +258918,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T08:36:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259161,14 +258926,14 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T08:51:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:06:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259176,7 +258941,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259357,7 +259122,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7ca8deb9ceacdc4dec18b483",
-      "detected_at": "2026-12-28T09:51:47.438398+00:00",
+      "detected_at": "2026-12-28T09:56:37.151025+00:00",
       "variants": [
         {
           "id": "NEWS:7ca8deb9ceacdc4dec18b483",
@@ -259386,16 +259151,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1619,
       "company_profile": {
-        "totalRevenue": 1728700032,
-        "marketCap": 22566658048,
-        "operatingMargins": 0.18083,
-        "totalCash": 247400000,
-        "totalDebt": 731299968,
-        "industry": "Information Technology Services",
-        "financialCurrency": "EUR",
-        "currency": "SEK",
-        "longName": "Tieto Oyj",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/TIETOS.ST/",
         "symbol": "TIETOS.ST",
         "_fx_rates": {
@@ -259502,9 +259267,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.18083,
-            "totalCash": 247400000,
-            "totalDebt": 731299968,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -259649,7 +259411,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.519822+00:00"
+        "at": "2026-12-28T09:56:50.085296+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -259699,7 +259461,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -259735,7 +259497,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -259849,7 +259611,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 26.9,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:41:52.616851+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -260020,7 +259782,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f34647804341e5d092463fdd",
-      "detected_at": "2026-12-28T09:51:47.601579+00:00",
+      "detected_at": "2026-12-28T09:56:37.268728+00:00",
       "variants": [
         {
           "id": "NEWS:f34647804341e5d092463fdd",
@@ -260051,16 +259813,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 3046,
       "company_profile": {
-        "totalRevenue": 407632992,
-        "marketCap": 175724000,
-        "operatingMargins": 0.04456,
-        "totalCash": 44517000,
-        "totalDebt": 151904992,
-        "industry": "Specialty Business Services",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Drillcon AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/DRIL.ST/",
         "symbol": "DRIL.ST",
         "_fx_rates": {
@@ -260106,7 +259868,7 @@
       "analysis_version": "4.3",
       "score_components": {
         "Affärens bindningsgrad": 35,
-        "Ekonomisk storlek": 6,
+        "Ekonomisk storlek": 0,
         "Kundrelation": 5,
         "Strategisk betydelse": 5,
         "Leverans och risk": 7,
@@ -260114,7 +259876,7 @@
       },
       "economic_evidence": [],
       "news_type": "Order",
-      "news_score": 58,
+      "news_score": 52,
       "confidence": "Medel",
       "surprise": "Ny information; tidigare förväntningar ej verifierade",
       "analysis_signal": "AVVAKTA",
@@ -260122,14 +259884,13 @@
         "Angivet ordervärde: 8 miljoner SEK."
       ],
       "decision_missing": [
+        "Jämförbar omsättning i avtalets valuta saknas.",
         "Avtalstid eller intäktsfördelning är inte säkert fastställd."
       ],
       "decision_metrics": {
         "amount": 8000000.0,
         "currency": "SEK",
-        "amount_label": "Angivet ordervärde",
-        "revenue_pct": 1.96,
-        "market_cap_pct": 4.55
+        "amount_label": "Angivet ordervärde"
       },
       "decision_evidence": [
         "Ordervärdet uppgår till cirka 8 MSEK.",
@@ -260138,18 +259899,18 @@
       "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
       "decision_basis": "Hämtad artikeltext",
       "potential_label": "Intressant – följ kursreaktion",
-      "base_news_score": 58,
+      "base_news_score": 52,
       "catalyst_bonus": 0,
       "catalyst_components": {},
       "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 58,
+      "v42_news_score": 52,
       "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": 58,
+      "v43_news_only_score": 52,
       "market_context": {
         "version": "4.3",
         "status": "aktivt underlag",
         "adjustment": 0,
-        "candidate_score": 58,
+        "candidate_score": 52,
         "returns": {
           "1": -1.07,
           "5": -0.8,
@@ -260181,9 +259942,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.04456,
-            "totalCash": 44517000,
-            "totalDebt": 151904992,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -260293,7 +260051,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 47,
+        "burst": 35,
         "entry": null,
         "routes": [],
         "live": false,
@@ -260309,24 +260067,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.518732+00:00"
+        "at": "2026-12-28T09:56:50.084072+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 44,
+        "score": 39,
         "entry": null,
-        "burst": 43,
+        "burst": 31,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -260337,9 +260091,9 @@
         ],
         "penalties": {},
         "parts": [
-          58,
-          46,
-          43,
+          52,
+          42,
+          31,
           35,
           40,
           20
@@ -260367,7 +260121,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Positiv",
         "status": "Hög risk – endast historisk referens, ej validerad prognos",
         "retrospective": true,
@@ -260377,14 +260131,14 @@
             5.131965039025133,
             37.50000272848417
           ],
-          "adverse": -0.08591466499527911,
+          "adverse": -0.33444759799756696,
           "adverse_p90": -12.500000909494723,
           "expected_close": 3.1250020463631234,
-          "sustained_rate": 0.4581284040307146,
+          "sustained_rate": 0.41587262206178527,
           "hit_first_rate": 1.0,
           "peak_minutes": 0,
           "n": 12,
-          "effective_n": 10.4,
+          "effective_n": 9.4,
           "same_segment_n": 12,
           "profile": "Snabb reaktion",
           "scope": "Samma segment",
@@ -260807,7 +260561,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 21.9,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:51:56.111221+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -261076,7 +260830,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:60f8576834da55bab7e40e89",
-      "detected_at": "2026-12-28T09:51:47.432270+00:00",
+      "detected_at": "2026-12-28T09:56:37.144161+00:00",
       "variants": [
         {
           "id": "NEWS:60f8576834da55bab7e40e89",
@@ -261107,16 +260861,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1516,
       "company_profile": {
-        "totalRevenue": 1728700032,
-        "marketCap": 22566658048,
-        "operatingMargins": 0.18083,
-        "totalCash": 247400000,
-        "totalDebt": 731299968,
-        "industry": "Information Technology Services",
-        "financialCurrency": "EUR",
-        "currency": "SEK",
-        "longName": "Tieto Oyj",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/TIETOS.ST/",
         "symbol": "TIETOS.ST",
         "_fx_rates": {
@@ -261223,9 +260977,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.18083,
-            "totalCash": 247400000,
-            "totalDebt": 731299968,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -261373,7 +261124,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.518292+00:00"
+        "at": "2026-12-28T09:56:50.083665+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -261424,7 +261175,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -261460,7 +261211,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -261557,7 +261308,7 @@
       "65": {
         "status": "För gammal kursdata",
         "age_minutes": 21.9,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:36:56.111221+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -261565,7 +261316,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 36.9,
-        "checked_at": "2026-12-28T09:52:00.410216+00:00",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
         "target_at": "2026-12-28T09:51:56.111221+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -261738,7 +261489,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:baf70e6e5caaddcf3065778a",
-      "detected_at": "2026-12-28T09:51:48.097783+00:00",
+      "detected_at": "2026-12-28T09:56:37.656374+00:00",
       "variants": [
         {
           "id": "NEWS:baf70e6e5caaddcf3065778a",
@@ -261766,16 +261517,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 1811,
       "company_profile": {
-        "totalRevenue": 145004992,
-        "marketCap": 344628576,
-        "operatingMargins": 0.03021,
-        "totalCash": 12399000,
-        "totalDebt": 2165000,
-        "industry": "Communication Equipment",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Waystream Holding AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/WAYS.ST/",
         "symbol": "WAYS.ST",
         "_fx_rates": {
@@ -261881,9 +261632,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.03021,
-            "totalCash": 12399000,
-            "totalDebt": 2165000,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -261971,7 +261719,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 12,
+        "burst": 4,
         "entry": null,
         "routes": [],
         "live": false,
@@ -261989,24 +261737,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.519385+00:00"
+        "at": "2026-12-28T09:56:50.084812+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 21,
+        "score": 19,
         "entry": null,
-        "burst": 8,
+        "burst": 0,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -262021,7 +261765,7 @@
         "parts": [
           0,
           40,
-          8,
+          0,
           35,
           40,
           20
@@ -262049,7 +261793,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -262085,7 +261829,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -262125,8 +261869,7 @@
             "cases": 0
           }
         }
-      },
-      "ticker": "WAYS"
+      }
     },
     "observations": {
       "20": {
@@ -262395,7 +262138,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:93240e013038585332b5197e",
-      "detected_at": "2026-12-28T09:51:47.597440+00:00",
+      "detected_at": "2026-12-28T09:56:37.263952+00:00",
       "variants": [
         {
           "id": "NEWS:93240e013038585332b5197e",
@@ -262426,16 +262169,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2644,
       "company_profile": {
-        "totalRevenue": 138992992256,
-        "marketCap": 197740707840,
-        "operatingMargins": 0.13042,
-        "totalCash": 6558000128,
-        "totalDebt": 39236001792,
-        "industry": "Household & Personal Products",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Essity AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ESSITY-B.ST/",
         "symbol": "ESSITY-B.ST",
         "_fx_rates": {
@@ -262542,9 +262285,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.13042,
-            "totalCash": 6558000128,
-            "totalDebt": 39236001792,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -262686,7 +262426,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.517876+00:00"
+        "at": "2026-12-28T09:56:50.083205+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -262734,7 +262474,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -262770,7 +262510,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263026,7 +262766,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:a1b26c071df05b1eef343f00",
-      "detected_at": "2026-12-28T09:51:47.425393+00:00",
+      "detected_at": "2026-12-28T09:56:37.136612+00:00",
       "variants": [
         {
           "id": "NEWS:a1b26c071df05b1eef343f00",
@@ -263057,16 +262797,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2697,
       "company_profile": {
-        "totalRevenue": 138992992256,
-        "marketCap": 197740707840,
-        "operatingMargins": 0.13042,
-        "totalCash": 6558000128,
-        "totalDebt": 39236001792,
-        "industry": "Household & Personal Products",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Essity AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/ESSITY-B.ST/",
         "symbol": "ESSITY-B.ST",
         "_fx_rates": {
@@ -263176,9 +262916,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": 0.13042,
-            "totalCash": 6558000128,
-            "totalDebt": 39236001792,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -263323,7 +263060,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.517467+00:00"
+        "at": "2026-12-28T09:56:50.082748+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -263373,7 +263110,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:52:01.587618+00:00",
+        "at": "2026-12-28T09:56:52.440538+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -263409,7 +263146,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263669,7 +263406,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:397716b8def430377d9be8d4",
-      "detected_at": "2026-12-28T09:51:48.081872+00:00",
+      "detected_at": "2026-12-28T09:56:37.638667+00:00",
       "variants": [
         {
           "id": "NEWS:397716b8def430377d9be8d4",
@@ -263700,16 +263437,16 @@
       "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
       "article_chars": 2064,
       "company_profile": {
-        "totalRevenue": 64078000,
-        "marketCap": 145797648,
-        "operatingMargins": -0.39126998,
-        "totalCash": 21800000,
-        "totalDebt": 0,
-        "industry": "Software - Application",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Modelon AB (publ)",
-        "status": "ok",
+        "totalRevenue": null,
+        "marketCap": null,
+        "operatingMargins": null,
+        "totalCash": null,
+        "totalDebt": null,
+        "industry": null,
+        "financialCurrency": null,
+        "currency": null,
+        "longName": null,
+        "status": "incomplete",
         "source": "https://finance.yahoo.com/quote/MODEL.ST/",
         "symbol": "MODEL.ST",
         "_fx_rates": {
@@ -263823,9 +263560,6 @@
           "related_3d": [],
           "cash_timing": "Ej fastställt",
           "health": {
-            "operatingMargins": -0.39126998,
-            "totalCash": 21800000,
-            "totalDebt": 0,
             "prior_risk_titles": []
           },
           "daily_risk": {
@@ -263857,11 +263591,6 @@
             "code": "liquidity",
             "label": "Mycket låg normal dagsomsättning (<100 tkr, proxy)",
             "severity": 3
-          },
-          {
-            "code": "loss",
-            "label": "Negativ rapporterad rörelsemarginal",
-            "severity": 1
           }
         ],
         "financing": {},
@@ -263923,7 +263652,7 @@
       },
       "radar62": {
         "version": "6.2",
-        "burst": 12,
+        "burst": 4,
         "entry": null,
         "routes": [],
         "live": false,
@@ -263941,24 +263670,20 @@
         ],
         "tags": [
           [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
             "Låg likviditet · högre risk",
             4
           ]
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:51:58.511130+00:00"
+        "at": "2026-12-28T09:56:50.075935+00:00"
       },
       "radar64": {
         "version": "6.4.1",
         "entry_cost": 15,
-        "score": 21,
+        "score": 19,
         "entry": null,
-        "burst": 8,
+        "burst": 0,
         "route": "App",
         "legacy": false,
         "reasons": [
@@ -263973,7 +263698,7 @@
         "parts": [
           0,
           40,
-          8,
+          0,
           35,
           40,
           20
@@ -263993,7 +263718,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:52:01.586724+00:00",
+        "at": "2026-12-28T09:56:52.439475+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -264006,7 +263731,15 @@
         "status": "Avstår – hög risk"
       }
     },
-    "observations": {},
+    "observations": {
+      "20": {
+        "status": "Väntar på stapel efter nyheten",
+        "checked_at": "2026-12-28T09:56:51.562819+00:00",
+        "target_at": "2026-12-28T09:56:43.524127+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      }
+    },
     "evaluation_first": {
       "features_v50": {
         "company": "Modelon",

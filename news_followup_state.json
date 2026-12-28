@@ -1,584 +1,4 @@
 {
-  "NEWS:31ce095e390be16753d3af52": {
-    "first_seen": "2026-12-21T09:37:40.935962+00:00",
-    "item": {
-      "kind": "NYHET-VAKTA",
-      "category": "BOLAGSNYHET – GRANSKA",
-      "company": "Hansa Biopharma",
-      "title": "Hansa Biopharma: Manufacturing Issues Lead to CRL",
-      "description": "",
-      "url": "https://mfn.se/a/redeye/hansa-biopharma-manufacturing-issues-lead-to-crl",
-      "published": "2026-12-21 09:36:00+00:00",
-      "segment": "Mid Cap",
-      "omxs30": false,
-      "segment_verified": true,
-      "publication_precision": "exact",
-      "id": "NEWS:31ce095e390be16753d3af52",
-      "detected_at": "2026-12-21T13:51:56.154677+00:00",
-      "variants": [
-        {
-          "id": "NEWS:31ce095e390be16753d3af52",
-          "title": "Hansa Biopharma: Manufacturing Issues Lead to CRL",
-          "url": "https://mfn.se/a/redeye/hansa-biopharma-manufacturing-issues-lead-to-crl",
-          "published": "2026-12-21 09:36:00+00:00",
-          "publication_precision": "exact"
-        }
-      ],
-      "variant_count": 1,
-      "event_key": "event:18d027888996629e3f54bba378c7e13e",
-      "direction": "Neutral",
-      "importance": "Låg",
-      "economic_case": "Analyskommentar från tredje part, inte ett nytt bolagsbesked.",
-      "risk": "Underliggande analys kan vara uppdragsfinansierad eller avse redan känd information.",
-      "article_status": "ok",
-      "article_text": "Hansa Biopharma: Manufacturing Issues Lead to CRL 2026-12-21 10:36:00 Redeye’s analyst published a Research Note on Hansa Biopharma. Click here to read the article Make sure to add Hansa Biopharma to your Watchlist at Redeye and our analysts will notify you if anything relevant happens regarding your companie About Redeye Nordic Growth AB This is a press release from Redeye Nordic Growth AB, a equity research firm specializing in Nordic growth companies within Tech and Life Science. Redeye Nordic Growth is a part of the Redeye group, which also offers services within corporate finance advisory and fund management. https://services.redeye.se/ Attachments Hansa Biopharma: Manufacturing Issues Lead to CRL Källa MFN",
-      "article_facts": {
-        "excerpts": [],
-        "note": "Utdrag ur originaltexten; transaktionens riktning och belopp måste framgå uttryckligen."
-      },
-      "summary_sv": "Extern analysnotis. Ingen ny bolagshändelse verifierad.",
-      "analysis_scope": "Hämtad artikeltext – fullständighet ej verifierad",
-      "article_chars": 721,
-      "company_profile": {
-        "totalRevenue": 301641984,
-        "marketCap": 3003986688,
-        "operatingMargins": -1.95307,
-        "totalCash": 1337185024,
-        "totalDebt": 948283008,
-        "industry": "Biotechnology",
-        "financialCurrency": "SEK",
-        "currency": "SEK",
-        "longName": "Hansa Biopharma AB (publ)",
-        "status": "ok",
-        "source": "https://finance.yahoo.com/quote/HNSA.ST/",
-        "symbol": "HNSA.ST",
-        "_fx_rates": {
-          "SEK": {
-            "rate": 1.0,
-            "date": "2026-12-21",
-            "source": "SEK"
-          },
-          "USD": {
-            "rate": 10.542699813842773,
-            "date": "2026-12-18",
-            "source": "Yahoo Finance daily close USDSEK=X"
-          },
-          "EUR": {
-            "rate": 11.312999725341797,
-            "date": "2026-12-18",
-            "source": "Yahoo Finance daily close EURSEK=X"
-          },
-          "GBP": {
-            "rate": 13.485099792480469,
-            "date": "2026-12-18",
-            "source": "Yahoo Finance daily close GBPSEK=X"
-          },
-          "NOK": {
-            "rate": 1.0519399642944336,
-            "date": "2026-12-18",
-            "source": "Yahoo Finance daily close NOKSEK=X"
-          },
-          "DKK": {
-            "rate": 1.5132299661636353,
-            "date": "2026-12-18",
-            "source": "Yahoo Finance daily close DKKSEK=X"
-          }
-        }
-      },
-      "order_comparison": null,
-      "analysis_evidence": [],
-      "contract_evidence": [],
-      "analysis_version": "4.3",
-      "news_type": "Extern analys",
-      "news_score": 20,
-      "confidence": "Hög",
-      "surprise": "Ny information; tidigare förväntningar ej verifierade",
-      "analysis_signal": "AVVAKTA",
-      "decision_facts": [
-        "Extern analysnotis. Ingen ny bolagshändelse verifierad."
-      ],
-      "decision_missing": [],
-      "decision_metrics": {},
-      "decision_evidence": [],
-      "decision_novelty": "Ny information; tidigare förväntningar ej verifierade",
-      "decision_basis": "Hämtad artikeltext",
-      "potential_label": "Begränsad identifierad betydelse",
-      "score_components": {},
-      "base_news_score": 20,
-      "catalyst_bonus": 0,
-      "catalyst_components": {},
-      "ai_status": "Regelbaserad analys 4.3 – utan betald AI",
-      "v42_news_score": 20,
-      "v42_analysis_signal": "AVVAKTA",
-      "v43_news_only_score": 20,
-      "market_context": {
-        "version": "4.3",
-        "status": "aktivt underlag",
-        "adjustment": 0,
-        "candidate_score": 20,
-        "returns": {
-          "1": -1.38,
-          "5": -3.12,
-          "20": -27.2
-        },
-        "prior_count_30d": 8,
-        "prior_count_90d": 8,
-        "similar_events": [],
-        "notes": [],
-        "history_start": "2026-12-02",
-        "price_asof": "2026-12-18",
-        "source": "Historiska dagskurser och radarns arkiverade nyheter; inte analytikerkonsensus.",
-        "research": {
-          "novelty": "Ej fastställt",
-          "features": {
-            "record_order": false,
-            "expansion": false,
-            "recurring": false,
-            "previously_announced": false,
-            "monthly_billing": false,
-            "prompt_delivery": false,
-            "available": false,
-            "uncertain": false,
-            "guidance_down": false,
-            "financing_risk": false
-          },
-          "acceleration": {},
-          "related_3d_count": 0,
-          "related_3d": [],
-          "cash_timing": "Ej fastställt",
-          "health": {
-            "operatingMargins": -1.95307,
-            "totalCash": 1337185024,
-            "totalDebt": 948283008,
-            "prior_risk_titles": []
-          },
-          "daily_risk": {
-            "asof": "2026-12-18",
-            "sessions": 20,
-            "atr14_pct": 9.86,
-            "median_turnover_sek": 42852218,
-            "zero_volume_days": 0
-          },
-          "expectation": {
-            "label": "Ingen tydlig avvikelse",
-            "asof": "2026-12-18",
-            "volume_1d_ratio": 0.91,
-            "volume_5d_ratio": 0.84,
-            "return_1d": -1.38,
-            "return_5d": -3.12,
-            "normal_daily_abs_return": 2.57,
-            "unusual_price": false,
-            "unusual_volume": false,
-            "baseline_sessions": 20,
-            "method": "Testhypotes: 5 avslutade dagar mot föregående 20. Inte belägg för informationsläckage."
-          },
-          "reaction": {
-            "n": 2,
-            "label": "Otillräcklig historik",
-            "median_retention_pct": 89.4,
-            "median_peak_pct": 6.5,
-            "median_last_pct": 6.0
-          }
-        },
-        "applied_adjustment": 0
-      },
-      "segment_engine_version": "5.8",
-      "engine_version": "5.0",
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Förhöjd",
-        "flags": [
-          {
-            "code": "loss",
-            "label": "Rapporterad rörelsemarginal under −100 %",
-            "severity": 2
-          },
-          {
-            "code": "volatility",
-            "label": "Hög volatilitet (ATR14 ≥8 %)",
-            "severity": 1
-          }
-        ],
-        "financing": {},
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": false,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "update",
-        "at": "2026-12-21T11:02:29.972715+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60,
-        "quote_asof": "2026-12-21T11:55:00+01:00"
-      },
-      "facts62": {
-        "special": null,
-        "tags": [],
-        "notes": [],
-        "flags": []
-      },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-21T09:37:40.773025+00:00",
-        "direction": "Neutral",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": false
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "Mid Cap",
-        "threshold": 50,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns",
-          "Ingen entydig riktning"
-        ],
-        "mode": "Ordinarie profil",
-        "reference": {}
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 12,
-        "entry": null,
-        "routes": [],
-        "live": false,
-        "shadow": false,
-        "reasons": [
-          "Ingen entydig positiv riktning",
-          "Osäker eller äldre publicering",
-          "Ej bolagsmeddelande"
-        ],
-        "old": [
-          "Under segmentets poänggräns",
-          "Ingen entydig riktning",
-          "Under 50 nyhetspoäng"
-        ],
-        "tags": [],
-        "notes": [],
-        "special": null,
-        "at": "2026-12-21T13:53:22.122789+00:00"
-      },
-      "first_detected_at": "2026-12-21T09:36:56.955325+00:00",
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-21T09:37:40.773018+00:00",
-        "direction": "Neutral",
-        "horizons": {},
-        "status": "Ingen entydig riktning/nyhetstid",
-        "retrospective": false
-      },
-      "forecast_update_v56": {
-        "version": "5.6",
-        "at": "2026-12-21T11:02:29.972341+00:00",
-        "direction": "Neutral",
-        "horizons": {},
-        "status": "Ingen entydig riktning/nyhetstid",
-        "retrospective": false
-      },
-      "reaction_update_v57": {
-        "version": "5.7",
-        "at": "2026-12-23T09:32:26.710740+00:00",
-        "direction": "Neutral",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": true,
-        "total": null,
-        "remaining": null,
-        "risk_reference": false
-      },
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-21T09:37:40.914258+00:00",
-        "direction": "Neutral",
-        "segment": "Mid Cap",
-        "ticker": "HNSA.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0,
-        "first60": {
-          "reasons": [],
-          "hold": false
-        }
-      },
-      "forecast_update_v59": {
-        "version": "5.9",
-        "at": "2026-12-21T11:02:29.972283+00:00",
-        "direction": "Neutral",
-        "segment": "Mid Cap",
-        "ticker": "HNSA.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0
-      },
-      "forecast_backfill_v55": {
-        "version": "5.5",
-        "at": "2026-12-23T09:32:26.708080+00:00",
-        "direction": "Neutral",
-        "horizons": {},
-        "status": "Ingen entydig riktning eller publiceringstid"
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-21T09:37:40.772994+00:00",
-        "direction": "Neutral",
-        "horizons": {},
-        "status": "Ingen entydig riktning eller publiceringstid"
-      },
-      "forecast_v54": {
-        "version": "5.4",
-        "at": "2026-12-21T11:02:29.972364+00:00",
-        "phase": "update",
-        "direction": "Neutral",
-        "quote_asof": "2026-12-21T11:55:00+01:00",
-        "horizons": {
-          "60m": {
-            "status": "Ingen entydig riktning eller publiceringstid",
-            "cases": 5
-          },
-          "1d": {
-            "status": "Ingen entydig riktning eller publiceringstid",
-            "cases": 1
-          },
-          "3d": {
-            "status": "Ingen entydig riktning eller publiceringstid",
-            "cases": 0
-          },
-          "5d": {
-            "status": "Ingen entydig riktning eller publiceringstid",
-            "cases": 0
-          },
-          "10d": {
-            "status": "Ingen entydig riktning eller publiceringstid",
-            "cases": 0
-          }
-        }
-      }
-    },
-    "observations": {
-      "20": {
-        "status": "OK",
-        "bar_end": "2026-12-21T10:55:00+01:00",
-        "age_minutes": 2.7,
-        "baseline_close": 29.799999237060547,
-        "opening_price": null,
-        "close": 30.399999618530273,
-        "interval_minutes": 5,
-        "change_pct": 2.01,
-        "relative_volume": 0.27,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T10:02:32.689828+00:00",
-        "target_at": "2026-12-21T09:57:40.935962+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "35": {
-        "status": "OK",
-        "bar_end": "2026-12-21T11:10:00+01:00",
-        "age_minutes": 2.7,
-        "baseline_close": 29.799999237060547,
-        "opening_price": null,
-        "close": 29.920000076293945,
-        "interval_minutes": 5,
-        "change_pct": 0.4,
-        "relative_volume": 0.48,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T10:12:45.179520+00:00",
-        "target_at": "2026-12-21T10:12:40.935962+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "50": {
-        "status": "OK",
-        "bar_end": "2026-12-21T11:25:00+01:00",
-        "age_minutes": 2.7,
-        "baseline_close": 29.799999237060547,
-        "opening_price": null,
-        "close": 30.15999984741211,
-        "interval_minutes": 5,
-        "change_pct": 1.21,
-        "relative_volume": 0.14,
-        "momentum": "Negativt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T10:27:41.648322+00:00",
-        "target_at": "2026-12-21T10:27:40.935962+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "65": {
-        "status": "OK",
-        "bar_end": "2026-12-21T11:40:00+01:00",
-        "age_minutes": 2.7,
-        "baseline_close": 29.799999237060547,
-        "opening_price": null,
-        "close": 30.68000030517578,
-        "interval_minutes": 5,
-        "change_pct": 2.95,
-        "relative_volume": 0.84,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T10:42:44.499949+00:00",
-        "target_at": "2026-12-21T10:42:40.935962+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      },
-      "80": {
-        "status": "OK",
-        "bar_end": "2026-12-21T11:55:00+01:00",
-        "age_minutes": 2.7,
-        "baseline_close": 29.799999237060547,
-        "opening_price": null,
-        "close": 30.520000457763672,
-        "interval_minutes": 5,
-        "change_pct": 2.42,
-        "relative_volume": 0.12,
-        "momentum": "Positivt",
-        "reaction": "Ingen tydlig bekräftelse",
-        "checked_at": "2026-12-21T11:02:27.921282+00:00",
-        "target_at": "2026-12-21T10:57:40.935962+00:00",
-        "baseline_type": "publication",
-        "reconstructed": true
-      }
-    },
-    "evaluation_first": {
-      "features_v50": {
-        "company": "Hansa Biopharma",
-        "kind": "Extern analys",
-        "direction": "Neutral",
-        "score": 20.0,
-        "amount_revenue": null,
-        "amount_cap": null,
-        "market_cap_log": 9.472183984985467,
-        "turnover_log": 7.631973305611177,
-        "atr": 9.86,
-        "margin": -1.95307,
-        "ret1": -1.38,
-        "ret5": -3.12,
-        "ret20": -27.2,
-        "volume1": 0.91,
-        "risk": 3,
-        "financing": 0,
-        "novelty": 1,
-        "strategic": 0,
-        "commercial": 0
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 12,
-        "entry": null,
-        "routes": [],
-        "live": false,
-        "shadow": false,
-        "reasons": [
-          "Ingen entydig positiv riktning",
-          "Ej bolagsmeddelande"
-        ],
-        "old": [
-          "Under segmentets poänggräns",
-          "Ingen entydig riktning",
-          "Under 50 nyhetspoäng"
-        ],
-        "tags": [],
-        "notes": [],
-        "special": null,
-        "at": "2026-12-21T09:37:40.916444+00:00"
-      },
-      "news_score": 20,
-      "direction": "Neutral",
-      "analysis_version": "5.0",
-      "news_type": "Extern analys",
-      "confidence": "Hög",
-      "analysis_signal": "AVVAKTA",
-      "article_status": "ok",
-      "review_v47": null,
-      "potential_v48": null,
-      "risk_v49": {
-        "version": "4.9",
-        "level": "Förhöjd",
-        "flags": [
-          {
-            "code": "loss",
-            "label": "Rapporterad rörelsemarginal under −100 %",
-            "severity": 2
-          },
-          {
-            "code": "volatility",
-            "label": "Hög volatilitet (ATR14 ≥8 %)",
-            "severity": 1
-          }
-        ],
-        "financing": {},
-        "data_quality": "Tillgängliga historiska indikatorer",
-        "forecast_hold": false,
-        "method": "Regelbaserad riskhypotes, ej kalibrerad sannolikhet"
-      },
-      "forecast_v50": {
-        "version": "5.0",
-        "phase": "initial",
-        "at": "2026-12-21T09:37:40.376458+00:00",
-        "status": "Otillräckligt historiskt underlag",
-        "horizon_minutes": 60
-      },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-21T09:37:40.772994+00:00",
-        "direction": "Neutral",
-        "horizons": {},
-        "status": "Ingen entydig riktning eller publiceringstid"
-      },
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-21T09:37:40.773018+00:00",
-        "direction": "Neutral",
-        "horizons": {},
-        "status": "Ingen entydig riktning/nyhetstid",
-        "retrospective": false
-      },
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-21T09:37:40.914258+00:00",
-        "direction": "Neutral",
-        "segment": "Mid Cap",
-        "ticker": "HNSA.ST",
-        "kind": "Strategi",
-        "expectation": null,
-        "status": "Exakt tid, ticker eller riktning saknas",
-        "n": 0,
-        "first60": {
-          "reasons": [],
-          "hold": false
-        }
-      },
-      "segment": "Mid Cap",
-      "omxs30": false,
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-21T09:37:40.773025+00:00",
-        "direction": "Neutral",
-        "status": "Ingen entydig riktning eller nyhetstid",
-        "retrospective": false,
-        "total": null,
-        "remaining": null,
-        "risk_reference": false
-      },
-      "at": "2026-12-21T09:37:40.935962+00:00",
-      "source": "first_scan"
-    },
-    "forecast_update_v50": {
-      "version": "5.0",
-      "phase": "update",
-      "at": "2026-12-21T11:02:29.972715+00:00",
-      "status": "Otillräckligt historiskt underlag",
-      "horizon_minutes": 60,
-      "quote_asof": "2026-12-21T11:55:00+01:00"
-    }
-  },
   "NEWS:9dc809007acaab4d27b55148": {
     "first_seen": "2026-12-21T10:02:32.326804+00:00",
     "item": {
@@ -222212,7 +221632,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -222246,7 +221666,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -222551,7 +221971,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:df1e6da295f894ed03ff4a02",
-      "detected_at": "2026-12-28T09:36:31.960002+00:00",
+      "detected_at": "2026-12-28T09:41:46.489592+00:00",
       "variants": [
         {
           "id": "NEWS:df1e6da295f894ed03ff4a02",
@@ -222578,7 +221998,7 @@
       "article_chars": 3600,
       "company_profile": {
         "totalRevenue": 54896001024,
-        "marketCap": 318557323264,
+        "marketCap": 318657560576,
         "operatingMargins": 0.52833,
         "totalCash": 600396988416,
         "totalDebt": 1711498985472,
@@ -222833,7 +222253,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.523890+00:00"
+        "at": "2026-12-28T09:41:55.202398+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -222883,7 +222303,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -222919,7 +222339,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -223213,7 +222633,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:028a8530817b96edadcdc20e",
-      "detected_at": "2026-12-28T09:36:31.935130+00:00",
+      "detected_at": "2026-12-28T09:41:46.461981+00:00",
       "variants": [
         {
           "id": "NEWS:028a8530817b96edadcdc20e",
@@ -223493,7 +222913,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.520079+00:00"
+        "at": "2026-12-28T09:41:55.199515+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -225737,7 +225157,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b72c2a54541287a63ab9285d",
-      "detected_at": "2026-12-28T09:36:32.109907+00:00",
+      "detected_at": "2026-12-28T09:41:46.367693+00:00",
       "variants": [
         {
           "id": "NEWS:b72c2a54541287a63ab9285d",
@@ -226020,7 +225440,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.521296+00:00"
+        "at": "2026-12-28T09:41:55.198197+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -227388,7 +226808,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:0a1119d75a288cc44ddcb5df",
-      "detected_at": "2026-12-28T09:36:32.744090+00:00",
+      "detected_at": "2026-12-28T09:41:46.913731+00:00",
       "variants": [
         {
           "id": "NEWS:0a1119d75a288cc44ddcb5df",
@@ -227700,7 +227120,7 @@
           "Order / årsomsättning 1.07 %"
         ],
         "special": null,
-        "at": "2026-12-28T09:36:43.521994+00:00"
+        "at": "2026-12-28T09:41:55.200299+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -229102,7 +228522,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e19d6ea817a0c81b8b073cf",
-      "detected_at": "2026-12-28T09:36:32.750277+00:00",
+      "detected_at": "2026-12-28T09:41:46.920660+00:00",
       "variants": [
         {
           "id": "NEWS:1e19d6ea817a0c81b8b073cf",
@@ -229445,7 +228865,7 @@
           "Order / årsomsättning 1.19 %"
         ],
         "special": null,
-        "at": "2026-12-28T09:36:43.522443+00:00"
+        "at": "2026-12-28T09:41:55.200793+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -231992,7 +231412,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:3e6efb73e1f6b31d592870e2",
-      "detected_at": "2026-12-28T09:36:32.756451+00:00",
+      "detected_at": "2026-12-28T09:41:46.927544+00:00",
       "variants": [
         {
           "id": "NEWS:3e6efb73e1f6b31d592870e2",
@@ -232319,7 +231739,7 @@
           "Order / årsomsättning 1.05 %"
         ],
         "special": null,
-        "at": "2026-12-28T09:36:43.522878+00:00"
+        "at": "2026-12-28T09:41:55.201301+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -233867,7 +233287,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
-      "detected_at": "2026-12-28T09:36:32.762508+00:00",
+      "detected_at": "2026-12-28T09:41:46.934326+00:00",
       "variants": [
         {
           "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
@@ -234208,7 +233628,7 @@
           "Order / årsomsättning 1.22 %"
         ],
         "special": null,
-        "at": "2026-12-28T09:36:43.523286+00:00"
+        "at": "2026-12-28T09:41:55.201752+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -235702,7 +235122,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:69625e2837d3d1545a218b00",
-      "detected_at": "2026-12-28T09:36:32.740809+00:00",
+      "detected_at": "2026-12-28T09:41:46.910023+00:00",
       "variants": [
         {
           "id": "NEWS:69625e2837d3d1545a218b00",
@@ -235731,7 +235151,7 @@
       "article_chars": 1009,
       "company_profile": {
         "totalRevenue": 457600000,
-        "marketCap": 7024640000,
+        "marketCap": 7040000000,
         "operatingMargins": 0.88134,
         "totalCash": 57400000,
         "totalDebt": 0,
@@ -235993,7 +235413,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.519626+00:00"
+        "at": "2026-12-28T09:41:55.197708+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -236043,7 +235463,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -236079,7 +235499,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -236373,7 +235793,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e6acc8e9357f49c930f9fa3",
-      "detected_at": "2026-12-28T09:36:32.103907+00:00",
+      "detected_at": "2026-12-28T09:41:46.357890+00:00",
       "variants": [
         {
           "id": "NEWS:1e6acc8e9357f49c930f9fa3",
@@ -236405,7 +235825,7 @@
       "article_chars": 2550,
       "company_profile": {
         "totalRevenue": 2548999936,
-        "marketCap": 8478269440,
+        "marketCap": 8497472512,
         "operatingMargins": 0.45551,
         "totalCash": 105500000,
         "totalDebt": 2183200000,
@@ -236613,7 +236033,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.518833+00:00"
+        "at": "2026-12-28T09:41:55.196618+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -236661,7 +236081,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -236697,7 +236117,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -236985,7 +236405,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:8b7778b12eddda26f33e17ad",
-      "detected_at": "2026-12-28T09:36:31.922934+00:00",
+      "detected_at": "2026-12-28T09:41:46.448628+00:00",
       "variants": [
         {
           "id": "NEWS:8b7778b12eddda26f33e17ad",
@@ -237017,7 +236437,7 @@
       "article_chars": 2453,
       "company_profile": {
         "totalRevenue": 2548999936,
-        "marketCap": 8478269440,
+        "marketCap": 8497472512,
         "operatingMargins": 0.45551,
         "totalCash": 105500000,
         "totalDebt": 2183200000,
@@ -237225,7 +236645,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.518653+00:00"
+        "at": "2026-12-28T09:41:55.196839+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -237273,7 +236693,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -237309,7 +236729,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -237597,7 +237017,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d9b74ecc1359269e0be8ef0d",
-      "detected_at": "2026-12-28T09:36:32.078087+00:00",
+      "detected_at": "2026-12-28T09:41:46.314398+00:00",
       "variants": [
         {
           "id": "NEWS:d9b74ecc1359269e0be8ef0d",
@@ -237624,7 +237044,7 @@
       "article_chars": 410,
       "company_profile": {
         "totalRevenue": 5597000192,
-        "marketCap": 1896175616,
+        "marketCap": 1895872768,
         "operatingMargins": 0.04699,
         "totalCash": 30000000,
         "totalDebt": 3539000064,
@@ -237838,7 +237258,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.512299+00:00"
+        "at": "2026-12-28T09:41:55.191176+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -237888,7 +237308,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -237924,7 +237344,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -238218,7 +237638,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ae72e2f0ceffd6c474eaa507",
-      "detected_at": "2026-12-28T09:36:32.095174+00:00",
+      "detected_at": "2026-12-28T09:41:46.342565+00:00",
       "variants": [
         {
           "id": "NEWS:ae72e2f0ceffd6c474eaa507",
@@ -238247,7 +237667,7 @@
       "article_chars": 6138,
       "company_profile": {
         "totalRevenue": 1196744960,
-        "marketCap": 33564377088,
+        "marketCap": 33582125056,
         "operatingMargins": 0.31681,
         "totalCash": 2226568960,
         "totalDebt": 87258000,
@@ -238510,7 +237930,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.513005+00:00"
+        "at": "2026-12-28T09:41:55.191967+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -238560,7 +237980,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -238598,7 +238018,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -238894,7 +238314,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f78ab5bf8aefdac89cb5e3ae",
-      "detected_at": "2026-12-28T09:36:31.914527+00:00",
+      "detected_at": "2026-12-28T09:41:46.438581+00:00",
       "variants": [
         {
           "id": "NEWS:f78ab5bf8aefdac89cb5e3ae",
@@ -238923,7 +238343,7 @@
       "article_chars": 6206,
       "company_profile": {
         "totalRevenue": 1196744960,
-        "marketCap": 33564377088,
+        "marketCap": 33582125056,
         "operatingMargins": 0.31681,
         "totalCash": 2226568960,
         "totalDebt": 87258000,
@@ -239187,7 +238607,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.512000+00:00"
+        "at": "2026-12-28T09:41:55.192822+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -239237,7 +238657,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -239275,7 +238695,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -239571,7 +238991,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:9d23f24b0f7febd433dc4a00",
-      "detected_at": "2026-12-28T09:36:31.916809+00:00",
+      "detected_at": "2026-12-28T09:41:46.441316+00:00",
       "variants": [
         {
           "id": "NEWS:9d23f24b0f7febd433dc4a00",
@@ -239598,7 +239018,7 @@
       "article_chars": 401,
       "company_profile": {
         "totalRevenue": 5597000192,
-        "marketCap": 1896175616,
+        "marketCap": 1895872768,
         "operatingMargins": 0.04699,
         "totalCash": 30000000,
         "totalDebt": 3539000064,
@@ -239810,7 +239230,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.512179+00:00"
+        "at": "2026-12-28T09:41:55.193036+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -239860,7 +239280,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -239896,7 +239316,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -240190,7 +239610,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b19bc46a6e3b39015f8e7ec0",
-      "detected_at": "2026-12-28T09:36:32.676389+00:00",
+      "detected_at": "2026-12-28T09:41:46.837709+00:00",
       "variants": [
         {
           "id": "NEWS:b19bc46a6e3b39015f8e7ec0",
@@ -240222,7 +239642,7 @@
       "article_chars": 2922,
       "company_profile": {
         "totalRevenue": 2071159040,
-        "marketCap": 162420260864,
+        "marketCap": 162455781376,
         "operatingMargins": 0.56966,
         "totalCash": 656408000,
         "totalDebt": 109306000,
@@ -240478,7 +239898,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.513392+00:00"
+        "at": "2026-12-28T09:41:55.193380+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -240526,7 +239946,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -240562,7 +239982,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -240851,7 +240271,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:04b359e6d2e26bb3de20a83f",
-      "detected_at": "2026-12-28T09:36:32.682571+00:00",
+      "detected_at": "2026-12-28T09:41:46.844779+00:00",
       "variants": [
         {
           "id": "NEWS:04b359e6d2e26bb3de20a83f",
@@ -240883,7 +240303,7 @@
       "article_chars": 2855,
       "company_profile": {
         "totalRevenue": 2071159040,
-        "marketCap": 162420260864,
+        "marketCap": 162455781376,
         "operatingMargins": 0.56966,
         "totalCash": 656408000,
         "totalDebt": 109306000,
@@ -241143,7 +240563,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.513916+00:00"
+        "at": "2026-12-28T09:41:55.193972+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -241193,7 +240613,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -241229,7 +240649,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -241523,7 +240943,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7982968d2750dea6892f8b15",
-      "detected_at": "2026-12-28T09:36:32.688991+00:00",
+      "detected_at": "2026-12-28T09:41:46.852144+00:00",
       "variants": [
         {
           "id": "NEWS:7982968d2750dea6892f8b15",
@@ -241869,7 +241289,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.516880+00:00"
+        "at": "2026-12-28T09:41:55.194715+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -243409,7 +242829,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:19dfed5c3fbc324d01a30ad0",
-      "detected_at": "2026-12-28T09:36:32.695002+00:00",
+      "detected_at": "2026-12-28T09:41:46.858982+00:00",
       "variants": [
         {
           "id": "NEWS:19dfed5c3fbc324d01a30ad0",
@@ -243765,7 +243185,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.517572+00:00"
+        "at": "2026-12-28T09:41:55.195441+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -245310,7 +244730,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c0a256a7d70e0c7631bb1163",
-      "detected_at": "2026-12-28T09:36:32.699142+00:00",
+      "detected_at": "2026-12-28T09:41:46.863672+00:00",
       "variants": [
         {
           "id": "NEWS:c0a256a7d70e0c7631bb1163",
@@ -245588,7 +245008,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.517769+00:00"
+        "at": "2026-12-28T09:41:55.195661+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -245640,7 +245060,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -245676,7 +245096,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -246008,7 +245428,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f602ce8a829412964bd430e4",
-      "detected_at": "2026-12-28T09:36:32.714946+00:00",
+      "detected_at": "2026-12-28T09:41:46.881186+00:00",
       "variants": [
         {
           "id": "NEWS:f602ce8a829412964bd430e4",
@@ -246038,7 +245458,7 @@
       "article_chars": 1644,
       "company_profile": {
         "totalRevenue": 29821999104,
-        "marketCap": 141261258752,
+        "marketCap": 141533790208,
         "operatingMargins": 0.19009,
         "totalCash": 1383000064,
         "totalDebt": 10951999488,
@@ -246298,7 +245718,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.518124+00:00"
+        "at": "2026-12-28T09:41:55.196040+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -246346,7 +245766,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -246382,7 +245802,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -246670,7 +246090,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ccd6cbeda4b75096a5c6ad94",
-      "detected_at": "2026-12-28T09:36:32.721397+00:00",
+      "detected_at": "2026-12-28T09:41:46.888356+00:00",
       "variants": [
         {
           "id": "NEWS:ccd6cbeda4b75096a5c6ad94",
@@ -246697,7 +246117,7 @@
       "article_chars": 1538,
       "company_profile": {
         "totalRevenue": 29821999104,
-        "marketCap": 141261258752,
+        "marketCap": 141533790208,
         "operatingMargins": 0.19009,
         "totalCash": 1383000064,
         "totalDebt": 10951999488,
@@ -246953,7 +246373,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.518504+00:00"
+        "at": "2026-12-28T09:41:55.196441+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -247001,7 +246421,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -247037,7 +246457,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -247325,7 +246745,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:3c6d3ffb5c0ef6788e409b2f",
-      "detected_at": "2026-12-28T09:36:32.664283+00:00",
+      "detected_at": "2026-12-28T09:41:46.823939+00:00",
       "variants": [
         {
           "id": "NEWS:3c6d3ffb5c0ef6788e409b2f",
@@ -247616,7 +247036,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.511237+00:00"
+        "at": "2026-12-28T09:41:55.190979+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -247664,7 +247084,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -247700,7 +247120,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -247988,7 +247408,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f8298d2f7bfe12d217fdecd0",
-      "detected_at": "2026-12-28T09:36:32.642728+00:00",
+      "detected_at": "2026-12-28T09:41:46.799408+00:00",
       "variants": [
         {
           "id": "NEWS:f8298d2f7bfe12d217fdecd0",
@@ -248020,7 +247440,7 @@
       "article_chars": 3274,
       "company_profile": {
         "totalRevenue": 1401122048,
-        "marketCap": 19479719936,
+        "marketCap": 19531665408,
         "operatingMargins": 0.25488,
         "totalCash": 510520992,
         "totalDebt": 10630000,
@@ -248287,7 +247707,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.510025+00:00"
+        "at": "2026-12-28T09:41:55.189578+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -248337,7 +247757,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -248373,7 +247793,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -248667,7 +248087,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ab359deccb258ae63378a344",
-      "detected_at": "2026-12-28T09:36:32.650078+00:00",
+      "detected_at": "2026-12-28T09:41:46.807701+00:00",
       "variants": [
         {
           "id": "NEWS:ab359deccb258ae63378a344",
@@ -248699,7 +248119,7 @@
       "article_chars": 3098,
       "company_profile": {
         "totalRevenue": 1401122048,
-        "marketCap": 19479719936,
+        "marketCap": 19531665408,
         "operatingMargins": 0.25488,
         "totalCash": 510520992,
         "totalDebt": 10630000,
@@ -248959,7 +248379,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.510828+00:00"
+        "at": "2026-12-28T09:41:55.190527+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -249007,7 +248427,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -249043,7 +248463,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -249333,7 +248753,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c59272596c3a437ec58f0a8b",
-      "detected_at": "2026-12-28T09:36:32.615751+00:00",
+      "detected_at": "2026-12-28T09:41:46.769423+00:00",
       "variants": [
         {
           "id": "NEWS:c59272596c3a437ec58f0a8b",
@@ -249360,7 +248780,7 @@
       "article_chars": 3290,
       "company_profile": {
         "totalRevenue": 261240000,
-        "marketCap": 1974658304,
+        "marketCap": 1982509824,
         "operatingMargins": 0.56328,
         "totalCash": 44033000,
         "totalDebt": 710000,
@@ -249591,7 +249011,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.507539+00:00"
+        "at": "2026-12-28T09:41:55.186803+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -251002,7 +250422,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:6be30c72b9292cce01a6b007",
-      "detected_at": "2026-12-28T09:36:32.622720+00:00",
+      "detected_at": "2026-12-28T09:41:46.777136+00:00",
       "variants": [
         {
           "id": "NEWS:6be30c72b9292cce01a6b007",
@@ -251287,7 +250707,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.508413+00:00"
+        "at": "2026-12-28T09:41:55.187751+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -251335,7 +250755,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -251371,7 +250791,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -251661,7 +251081,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1879ab4dd4a05523fc00f990",
-      "detected_at": "2026-12-28T09:36:32.628125+00:00",
+      "detected_at": "2026-12-28T09:41:46.782975+00:00",
       "variants": [
         {
           "id": "NEWS:1879ab4dd4a05523fc00f990",
@@ -251688,7 +251108,7 @@
       "article_chars": 3295,
       "company_profile": {
         "totalRevenue": 261240000,
-        "marketCap": 1974658304,
+        "marketCap": 1982509824,
         "operatingMargins": 0.56328,
         "totalCash": 44033000,
         "totalDebt": 710000,
@@ -251903,7 +251323,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.508595+00:00"
+        "at": "2026-12-28T09:41:55.187978+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -251953,7 +251373,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -251989,7 +251409,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -252283,7 +251703,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ee077f8e40e796f3928da5ef",
-      "detected_at": "2026-12-28T09:36:32.635261+00:00",
+      "detected_at": "2026-12-28T09:41:46.790763+00:00",
       "variants": [
         {
           "id": "NEWS:ee077f8e40e796f3928da5ef",
@@ -252574,7 +251994,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.509256+00:00"
+        "at": "2026-12-28T09:41:55.188699+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -252622,7 +252042,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -252664,7 +252084,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -252957,7 +252377,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:e5a1dd72fd06c2f7c225d955",
-      "detected_at": "2026-12-28T09:36:31.901329+00:00",
+      "detected_at": "2026-12-28T09:41:46.423050+00:00",
       "variants": [
         {
           "id": "NEWS:e5a1dd72fd06c2f7c225d955",
@@ -252988,7 +252408,7 @@
       "article_chars": 2683,
       "company_profile": {
         "totalRevenue": 230785007616,
-        "marketCap": 362917396480,
+        "marketCap": 363079073792,
         "operatingMargins": 0.14302,
         "totalCash": 58783997952,
         "totalDebt": 45333999616,
@@ -253250,7 +252670,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.506055+00:00"
+        "at": "2026-12-28T09:41:55.186044+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -253300,7 +252720,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -253336,7 +252756,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -253630,7 +253050,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f59a9421921258acb7fbdc42",
-      "detected_at": "2026-12-28T09:36:31.904173+00:00",
+      "detected_at": "2026-12-28T09:41:46.426195+00:00",
       "variants": [
         {
           "id": "NEWS:f59a9421921258acb7fbdc42",
@@ -253882,7 +253302,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.506255+00:00"
+        "at": "2026-12-28T09:41:55.186274+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -253930,7 +253350,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -253966,7 +253386,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -254261,7 +253681,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c1632643f605a17b646c096a",
-      "detected_at": "2026-12-28T09:36:32.063064+00:00",
+      "detected_at": "2026-12-28T09:41:46.297405+00:00",
       "variants": [
         {
           "id": "NEWS:c1632643f605a17b646c096a",
@@ -254293,7 +253713,7 @@
       "article_chars": 2836,
       "company_profile": {
         "totalRevenue": 230785007616,
-        "marketCap": 362917396480,
+        "marketCap": 363079073792,
         "operatingMargins": 0.14302,
         "totalCash": 58783997952,
         "totalDebt": 45333999616,
@@ -254551,7 +253971,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.506798+00:00"
+        "at": "2026-12-28T09:41:55.185177+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -254600,7 +254020,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -254636,7 +254056,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -254927,7 +254347,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7113ee870aca192c680ab293",
-      "detected_at": "2026-12-28T09:36:32.065764+00:00",
+      "detected_at": "2026-12-28T09:41:46.300547+00:00",
       "variants": [
         {
           "id": "NEWS:7113ee870aca192c680ab293",
@@ -255181,7 +254601,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.507004+00:00"
+        "at": "2026-12-28T09:41:55.185419+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -255229,7 +254649,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -255265,7 +254685,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -255560,7 +254980,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:2d4be5fb3ab8b0a6eea3fdbb",
-      "detected_at": "2026-12-28T09:36:32.600245+00:00",
+      "detected_at": "2026-12-28T09:41:46.752234+00:00",
       "variants": [
         {
           "id": "NEWS:2d4be5fb3ab8b0a6eea3fdbb",
@@ -255592,7 +255012,7 @@
       "article_chars": 1743,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10820073472,
+        "marketCap": 10848896000,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -255814,7 +255234,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.505423+00:00"
+        "at": "2026-12-28T09:41:55.184464+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -255866,7 +255286,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -255902,7 +255322,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -256203,7 +255623,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:4bdd52a75771f4ea1e18157d",
-      "detected_at": "2026-12-28T09:36:32.606429+00:00",
+      "detected_at": "2026-12-28T09:41:46.758953+00:00",
       "variants": [
         {
           "id": "NEWS:4bdd52a75771f4ea1e18157d",
@@ -256227,7 +255647,7 @@
       "article_chars": 0,
       "company_profile": {
         "totalRevenue": 8812999680,
-        "marketCap": 10820073472,
+        "marketCap": 10848896000,
         "operatingMargins": 0.055710003,
         "totalCash": 338000000,
         "totalDebt": 1040000000,
@@ -256442,7 +255862,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.505584+00:00"
+        "at": "2026-12-28T09:41:55.184659+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -256494,7 +255914,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -256530,7 +255950,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -256831,7 +256251,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:75da166a66a0ed0dff620f40",
-      "detected_at": "2026-12-28T09:36:32.595680+00:00",
+      "detected_at": "2026-12-28T09:41:46.747084+00:00",
       "variants": [
         {
           "id": "NEWS:75da166a66a0ed0dff620f40",
@@ -257080,7 +256500,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.505214+00:00"
+        "at": "2026-12-28T09:41:55.184237+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -257128,7 +256548,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -257164,7 +256584,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -257454,7 +256874,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:95a3ada23e52b6acb6da44a1",
-      "detected_at": "2026-12-28T09:36:32.581270+00:00",
+      "detected_at": "2026-12-28T09:41:46.731287+00:00",
       "variants": [
         {
           "id": "NEWS:95a3ada23e52b6acb6da44a1",
@@ -257486,7 +256906,7 @@
       "article_chars": 3413,
       "company_profile": {
         "totalRevenue": 72900000,
-        "marketCap": 1471255680,
+        "marketCap": 1468823936,
         "operatingMargins": -0.24004999,
         "totalCash": 457900000,
         "totalDebt": 2382200064,
@@ -257736,7 +257156,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.504798+00:00"
+        "at": "2026-12-28T09:41:55.183737+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -257789,7 +257209,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -257827,7 +257247,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -258150,7 +257570,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ca2a49e9fa4d303c05cab509",
-      "detected_at": "2026-12-28T09:36:32.587785+00:00",
+      "detected_at": "2026-12-28T09:41:46.738496+00:00",
       "variants": [
         {
           "id": "NEWS:ca2a49e9fa4d303c05cab509",
@@ -258182,7 +257602,7 @@
       "article_chars": 3246,
       "company_profile": {
         "totalRevenue": 72900000,
-        "marketCap": 1471255680,
+        "marketCap": 1468823936,
         "operatingMargins": -0.24004999,
         "totalCash": 457900000,
         "totalDebt": 2382200064,
@@ -258431,7 +257851,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.505012+00:00"
+        "at": "2026-12-28T09:41:55.184001+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -258484,7 +257904,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Blandad",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -258522,7 +257942,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Blandad",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -258845,7 +258265,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:c81ca77d9e8bd0d182b99587",
-      "detected_at": "2026-12-28T09:36:32.049624+00:00",
+      "detected_at": "2026-12-28T09:41:46.282102+00:00",
       "variants": [
         {
           "id": "NEWS:c81ca77d9e8bd0d182b99587",
@@ -259106,7 +258526,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.504529+00:00"
+        "at": "2026-12-28T09:41:55.183107+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -259165,7 +258585,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -259181,7 +258601,7 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T08:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259189,7 +258609,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T08:36:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259197,14 +258617,14 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T08:51:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T09:06:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259212,7 +258632,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T09:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259393,7 +258813,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1870b47b72e37095ea8cd696",
-      "detected_at": "2026-12-28T09:36:31.886855+00:00",
+      "detected_at": "2026-12-28T09:41:46.406026+00:00",
       "variants": [
         {
           "id": "NEWS:1870b47b72e37095ea8cd696",
@@ -259650,7 +259070,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.504261+00:00"
+        "at": "2026-12-28T09:41:55.183430+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -259709,7 +259129,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -259725,7 +259145,7 @@
     "observations": {
       "20": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T08:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259733,7 +259153,7 @@
       "35": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T08:36:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259741,14 +259161,14 @@
       "50": {
         "status": "För gammal kursdata",
         "age_minutes": 37.0,
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T08:51:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       },
       "65": {
         "status": "Otillräcklig historik",
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T09:06:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259756,7 +259176,7 @@
       "80": {
         "status": "För gammal kursdata",
         "age_minutes": 22.0,
-        "checked_at": "2026-12-28T09:36:47.124828+00:00",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
         "target_at": "2026-12-28T09:21:58.882814+00:00",
         "baseline_type": "publication",
         "reconstructed": true
@@ -259937,7 +259357,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:7ca8deb9ceacdc4dec18b483",
-      "detected_at": "2026-12-28T09:36:32.038647+00:00",
+      "detected_at": "2026-12-28T09:41:46.269458+00:00",
       "variants": [
         {
           "id": "NEWS:7ca8deb9ceacdc4dec18b483",
@@ -260229,7 +259649,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.504125+00:00"
+        "at": "2026-12-28T09:41:55.182948+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -260279,7 +259699,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -260315,7 +259735,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -260423,6 +259843,14 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-28T09:27:00.593896+00:00",
         "target_at": "2026-12-28T09:26:52.616851+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "80": {
+        "status": "För gammal kursdata",
+        "age_minutes": 26.9,
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
+        "target_at": "2026-12-28T09:41:52.616851+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -260592,7 +260020,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:f34647804341e5d092463fdd",
-      "detected_at": "2026-12-28T09:36:31.878793+00:00",
+      "detected_at": "2026-12-28T09:41:46.397089+00:00",
       "variants": [
         {
           "id": "NEWS:f34647804341e5d092463fdd",
@@ -260807,10 +260235,10 @@
       "forecast_v50": {
         "version": "5.0",
         "phase": "update",
-        "at": "2026-12-28T09:22:11.004690+00:00",
+        "at": "2026-12-28T09:41:57.703287+00:00",
         "status": "Avstår – hög identifierad risk",
         "horizon_minutes": 60,
-        "quote_asof": "2026-12-28T10:20:00+01:00"
+        "quote_asof": "2026-12-28T10:30:00+01:00"
       },
       "facts62": {
         "special": null,
@@ -260891,7 +260319,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.502603+00:00"
+        "at": "2026-12-28T09:41:55.181675+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -260931,7 +260359,7 @@
       },
       "forecast_update_v56": {
         "version": "5.6",
-        "at": "2026-12-28T09:22:11.004372+00:00",
+        "at": "2026-12-28T09:41:57.702713+00:00",
         "direction": "Positiv",
         "horizons": {},
         "status": "Avstår individuell prognos – hög risk",
@@ -260939,7 +260367,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Positiv",
         "status": "Hög risk – endast historisk referens, ej validerad prognos",
         "retrospective": true,
@@ -261051,34 +260479,34 @@
       },
       "forecast_update_v59": {
         "version": "5.9",
-        "at": "2026-12-28T09:22:11.003410+00:00",
+        "at": "2026-12-28T09:41:57.683915+00:00",
         "direction": "Positiv",
         "segment": "First North",
         "ticker": "DRIL.ST",
         "kind": "Order/avtal",
         "expectation": null,
         "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 15,
-        "wait": 60,
+        "n": 12,
+        "wait": 90,
         "phase": "intraday",
-        "entry_at": "2026-12-28T10:30:00+01:00",
-        "effective_n": 13.9,
+        "entry_at": "2026-12-28T11:00:00+01:00",
+        "effective_n": 11.2,
         "own_n": 0,
-        "same_kind_n": 11,
-        "companies": 13,
+        "same_kind_n": 9,
+        "companies": 11,
         "result": {
-          "max": 0.83,
-          "adverse": 3.57,
-          "close": -1.02,
-          "peak_minutes": 10.0,
+          "max": 2.28,
+          "adverse": 5.41,
+          "close": -1.18,
+          "peak_minutes": 35.0,
           "max_low": 0.0,
-          "max_high": 8.16,
-          "close_low": -10.81,
-          "close_high": 2.5,
-          "hit2": 44.5,
-          "sustained": 12.5,
-          "reversal": 23.6,
-          "priority": 26
+          "max_high": 11.11,
+          "close_low": -18.88,
+          "close_high": 2.32,
+          "hit2": 54.2,
+          "sustained": 20.1,
+          "reversal": 27.6,
+          "priority": 20
         },
         "curve": [
           {
@@ -261086,42 +260514,42 @@
             "low": 0,
             "mid": 0,
             "high": 0,
-            "n": 15
+            "n": 12
           },
           {
             "minute": 15,
-            "low": -0.85,
-            "mid": 0.0,
-            "high": 13.31,
-            "n": 11
+            "low": -11.75,
+            "mid": -0.21,
+            "high": 3.12,
+            "n": 10
           },
           {
             "minute": 30,
-            "low": -2.75,
+            "low": -7.38,
             "mid": 0.0,
-            "high": 1.59,
-            "n": 14
+            "high": 2.83,
+            "n": 9
           },
           {
             "minute": 60,
-            "low": -1.16,
-            "mid": 0.0,
-            "high": 7.65,
-            "n": 11
+            "low": -11.25,
+            "mid": -0.89,
+            "high": 2.15,
+            "n": 8
           },
           {
             "minute": 120,
-            "low": -13.51,
-            "mid": -1.68,
-            "high": 1.78,
-            "n": 7
+            "low": -8.62,
+            "mid": -2.0,
+            "high": -0.36,
+            "n": 8
           },
           {
             "minute": 240,
-            "low": -13.51,
-            "mid": -6.12,
-            "high": -0.45,
-            "n": 5
+            "low": -13.89,
+            "mid": -2.27,
+            "high": -0.78,
+            "n": 8
           }
         ]
       },
@@ -261279,10 +260707,10 @@
       },
       "forecast_v54": {
         "version": "5.4",
-        "at": "2026-12-28T09:22:11.004649+00:00",
+        "at": "2026-12-28T09:41:57.703028+00:00",
         "phase": "update",
         "direction": "Positiv",
-        "quote_asof": "2026-12-28T10:20:00+01:00",
+        "quote_asof": "2026-12-28T10:30:00+01:00",
         "horizons": {
           "60m": {
             "status": "Avstår – hög risk",
@@ -261305,7 +260733,8 @@
             "cases": 0
           }
         }
-      }
+      },
+      "ticker": "DRIL"
     },
     "observations": {
       "20": {
@@ -261356,6 +260785,23 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-28T09:22:04.254007+00:00",
         "target_at": "2026-12-28T09:21:56.111221+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-12-28T10:30:00+01:00",
+        "age_minutes": 6.9,
+        "baseline_close": 3.680000066757202,
+        "opening_price": null,
+        "close": 3.940000057220459,
+        "interval_minutes": 15,
+        "change_pct": 7.07,
+        "relative_volume": 0.32,
+        "momentum": "Negativt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
+        "target_at": "2026-12-28T09:36:56.111221+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -261602,10 +261048,10 @@
     "forecast_update_v50": {
       "version": "5.0",
       "phase": "update",
-      "at": "2026-12-28T09:22:11.004690+00:00",
+      "at": "2026-12-28T09:41:57.703287+00:00",
       "status": "Avstår – hög identifierad risk",
       "horizon_minutes": 60,
-      "quote_asof": "2026-12-28T10:20:00+01:00"
+      "quote_asof": "2026-12-28T10:30:00+01:00"
     }
   },
   "NEWS:60f8576834da55bab7e40e89": {
@@ -261623,7 +261069,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:60f8576834da55bab7e40e89",
-      "detected_at": "2026-12-28T09:36:32.032474+00:00",
+      "detected_at": "2026-12-28T09:41:46.262442+00:00",
       "variants": [
         {
           "id": "NEWS:60f8576834da55bab7e40e89",
@@ -261920,7 +261366,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.503550+00:00"
+        "at": "2026-12-28T09:41:55.181222+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -261971,7 +261417,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -262007,7 +261453,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -262098,6 +261544,14 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-28T09:22:04.254007+00:00",
         "target_at": "2026-12-28T09:21:56.111221+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "65": {
+        "status": "För gammal kursdata",
+        "age_minutes": 21.9,
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
+        "target_at": "2026-12-28T09:36:56.111221+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -262269,7 +261723,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:baf70e6e5caaddcf3065778a",
-      "detected_at": "2026-12-28T09:36:32.554060+00:00",
+      "detected_at": "2026-12-28T09:41:46.700770+00:00",
       "variants": [
         {
           "id": "NEWS:baf70e6e5caaddcf3065778a",
@@ -262466,10 +261920,10 @@
       "forecast_v50": {
         "version": "5.0",
         "phase": "update",
-        "at": "2026-12-28T09:22:11.004859+00:00",
+        "at": "2026-12-28T09:41:57.703432+00:00",
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60,
-        "quote_asof": "2026-12-28T10:15:00+01:00"
+        "quote_asof": "2026-12-28T10:30:00+01:00"
       },
       "facts62": {
         "special": null,
@@ -262530,7 +261984,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.503700+00:00"
+        "at": "2026-12-28T09:41:55.182449+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -262572,7 +262026,7 @@
       },
       "forecast_update_v56": {
         "version": "5.6",
-        "at": "2026-12-28T09:22:11.004822+00:00",
+        "at": "2026-12-28T09:41:57.703381+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning/nyhetstid",
@@ -262580,7 +262034,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -262605,7 +262059,7 @@
       },
       "forecast_update_v59": {
         "version": "5.9",
-        "at": "2026-12-28T09:22:11.004804+00:00",
+        "at": "2026-12-28T09:41:57.703347+00:00",
         "direction": "Oklar",
         "segment": "First North",
         "ticker": "WAYS.ST",
@@ -262616,7 +262070,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -262630,10 +262084,10 @@
       },
       "forecast_v54": {
         "version": "5.4",
-        "at": "2026-12-28T09:22:11.004831+00:00",
+        "at": "2026-12-28T09:41:57.703394+00:00",
         "phase": "update",
         "direction": "Oklar",
-        "quote_asof": "2026-12-28T10:15:00+01:00",
+        "quote_asof": "2026-12-28T10:30:00+01:00",
         "horizons": {
           "60m": {
             "status": "Ingen entydig riktning eller publiceringstid",
@@ -262656,7 +262110,8 @@
             "cases": 0
           }
         }
-      }
+      },
+      "ticker": "WAYS"
     },
     "observations": {
       "20": {
@@ -262707,6 +262162,23 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-28T09:22:04.254007+00:00",
         "target_at": "2026-12-28T09:21:56.111221+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "65": {
+        "status": "OK",
+        "bar_end": "2026-12-28T10:30:00+01:00",
+        "age_minutes": 6.9,
+        "baseline_close": 38.0,
+        "opening_price": null,
+        "close": 38.599998474121094,
+        "interval_minutes": 15,
+        "change_pct": 1.58,
+        "relative_volume": 0.0,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
+        "target_at": "2026-12-28T09:36:56.111221+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -262870,10 +262342,10 @@
     "forecast_update_v50": {
       "version": "5.0",
       "phase": "update",
-      "at": "2026-12-28T09:22:11.004859+00:00",
+      "at": "2026-12-28T09:41:57.703432+00:00",
       "status": "Otillräckligt historiskt underlag",
       "horizon_minutes": 60,
-      "quote_asof": "2026-12-28T10:15:00+01:00"
+      "quote_asof": "2026-12-28T10:30:00+01:00"
     }
   },
   "NEWS:93240e013038585332b5197e": {
@@ -262891,7 +262363,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:93240e013038585332b5197e",
-      "detected_at": "2026-12-28T09:36:31.861522+00:00",
+      "detected_at": "2026-12-28T09:41:46.392320+00:00",
       "variants": [
         {
           "id": "NEWS:93240e013038585332b5197e",
@@ -262923,7 +262395,7 @@
       "article_chars": 2644,
       "company_profile": {
         "totalRevenue": 138992992256,
-        "marketCap": 197807980544,
+        "marketCap": 197942476800,
         "operatingMargins": 0.13042,
         "totalCash": 6558000128,
         "totalDebt": 39236001792,
@@ -263086,10 +262558,10 @@
       "forecast_v50": {
         "version": "5.0",
         "phase": "update",
-        "at": "2026-12-28T09:27:01.098805+00:00",
+        "at": "2026-12-28T09:41:57.703521+00:00",
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60,
-        "quote_asof": "2026-12-28T10:25:00+01:00"
+        "quote_asof": "2026-12-28T10:40:00+01:00"
       },
       "facts62": {
         "special": null,
@@ -263182,7 +262654,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.501678+00:00"
+        "at": "2026-12-28T09:41:55.180730+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -263222,7 +262694,7 @@
       },
       "forecast_update_v56": {
         "version": "5.6",
-        "at": "2026-12-28T09:27:01.098730+00:00",
+        "at": "2026-12-28T09:41:57.703478+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning/nyhetstid",
@@ -263230,7 +262702,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Neutral",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -263255,7 +262727,7 @@
       },
       "forecast_update_v59": {
         "version": "5.9",
-        "at": "2026-12-28T09:27:01.098694+00:00",
+        "at": "2026-12-28T09:41:57.703460+00:00",
         "direction": "Neutral",
         "segment": "OMXS30",
         "ticker": "ESSITY-B.ST",
@@ -263266,7 +262738,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Neutral",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263280,10 +262752,10 @@
       },
       "forecast_v54": {
         "version": "5.4",
-        "at": "2026-12-28T09:27:01.098751+00:00",
+        "at": "2026-12-28T09:41:57.703488+00:00",
         "phase": "update",
         "direction": "Neutral",
-        "quote_asof": "2026-12-28T10:25:00+01:00",
+        "quote_asof": "2026-12-28T10:40:00+01:00",
         "horizons": {
           "60m": {
             "status": "Ingen entydig riktning eller publiceringstid",
@@ -263306,7 +262778,8 @@
             "cases": 0
           }
         }
-      }
+      },
+      "ticker": "ESSITY-B"
     },
     "observations": {
       "20": {
@@ -263340,6 +262813,23 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-28T09:27:00.593896+00:00",
         "target_at": "2026-12-28T09:26:54.802701+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-12-28T10:40:00+01:00",
+        "age_minutes": 1.9,
+        "baseline_close": 294.20001220703125,
+        "opening_price": null,
+        "close": 294.20001220703125,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.18,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
+        "target_at": "2026-12-28T09:41:54.802701+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -263484,10 +262974,10 @@
     "forecast_update_v50": {
       "version": "5.0",
       "phase": "update",
-      "at": "2026-12-28T09:27:01.098805+00:00",
+      "at": "2026-12-28T09:41:57.703521+00:00",
       "status": "Otillräckligt historiskt underlag",
       "horizon_minutes": 60,
-      "quote_asof": "2026-12-28T10:25:00+01:00"
+      "quote_asof": "2026-12-28T10:40:00+01:00"
     }
   },
   "NEWS:a1b26c071df05b1eef343f00": {
@@ -263505,7 +262995,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:a1b26c071df05b1eef343f00",
-      "detected_at": "2026-12-28T09:36:32.025497+00:00",
+      "detected_at": "2026-12-28T09:41:46.254786+00:00",
       "variants": [
         {
           "id": "NEWS:a1b26c071df05b1eef343f00",
@@ -263537,7 +263027,7 @@
       "article_chars": 2697,
       "company_profile": {
         "totalRevenue": 138992992256,
-        "marketCap": 197807980544,
+        "marketCap": 197942476800,
         "operatingMargins": 0.13042,
         "totalCash": 6558000128,
         "totalDebt": 39236001792,
@@ -263703,10 +263193,10 @@
       "forecast_v50": {
         "version": "5.0",
         "phase": "update",
-        "at": "2026-12-28T09:27:01.098929+00:00",
+        "at": "2026-12-28T09:41:57.703601+00:00",
         "status": "Otillräckligt historiskt underlag",
         "horizon_minutes": 60,
-        "quote_asof": "2026-12-28T10:25:00+01:00"
+        "quote_asof": "2026-12-28T10:40:00+01:00"
       },
       "facts62": {
         "special": null,
@@ -263802,7 +263292,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.502064+00:00"
+        "at": "2026-12-28T09:41:55.180256+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -263844,7 +263334,7 @@
       },
       "forecast_update_v56": {
         "version": "5.6",
-        "at": "2026-12-28T09:27:01.098870+00:00",
+        "at": "2026-12-28T09:41:57.703561+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning/nyhetstid",
@@ -263852,7 +263342,7 @@
       },
       "reaction_update_v57": {
         "version": "5.7",
-        "at": "2026-12-28T09:36:47.431638+00:00",
+        "at": "2026-12-28T09:41:57.711883+00:00",
         "direction": "Oklar",
         "status": "Ingen entydig riktning eller nyhetstid",
         "retrospective": true,
@@ -263877,7 +263367,7 @@
       },
       "forecast_update_v59": {
         "version": "5.9",
-        "at": "2026-12-28T09:27:01.098845+00:00",
+        "at": "2026-12-28T09:41:57.703545+00:00",
         "direction": "Oklar",
         "segment": "OMXS30",
         "ticker": "ESSITY-B.ST",
@@ -263888,7 +263378,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -263902,10 +263392,10 @@
       },
       "forecast_v54": {
         "version": "5.4",
-        "at": "2026-12-28T09:27:01.098883+00:00",
+        "at": "2026-12-28T09:41:57.703571+00:00",
         "phase": "update",
         "direction": "Oklar",
-        "quote_asof": "2026-12-28T10:25:00+01:00",
+        "quote_asof": "2026-12-28T10:40:00+01:00",
         "horizons": {
           "60m": {
             "status": "Ingen entydig riktning eller publiceringstid",
@@ -263928,7 +263418,8 @@
             "cases": 0
           }
         }
-      }
+      },
+      "ticker": "ESSITY-B"
     },
     "observations": {
       "20": {
@@ -263962,6 +263453,23 @@
         "reaction": "Ingen tydlig bekräftelse",
         "checked_at": "2026-12-28T09:27:00.593896+00:00",
         "target_at": "2026-12-28T09:26:54.802701+00:00",
+        "baseline_type": "publication",
+        "reconstructed": true
+      },
+      "50": {
+        "status": "OK",
+        "bar_end": "2026-12-28T10:40:00+01:00",
+        "age_minutes": 1.9,
+        "baseline_close": 294.20001220703125,
+        "opening_price": null,
+        "close": 294.20001220703125,
+        "interval_minutes": 5,
+        "change_pct": 0.0,
+        "relative_volume": 0.18,
+        "momentum": "Positivt",
+        "reaction": "Ingen tydlig bekräftelse",
+        "checked_at": "2026-12-28T09:41:56.727517+00:00",
+        "target_at": "2026-12-28T09:41:54.802701+00:00",
         "baseline_type": "publication",
         "reconstructed": true
       }
@@ -264110,10 +263618,10 @@
     "forecast_update_v50": {
       "version": "5.0",
       "phase": "update",
-      "at": "2026-12-28T09:27:01.098929+00:00",
+      "at": "2026-12-28T09:41:57.703601+00:00",
       "status": "Otillräckligt historiskt underlag",
       "horizon_minutes": 60,
-      "quote_asof": "2026-12-28T10:25:00+01:00"
+      "quote_asof": "2026-12-28T10:40:00+01:00"
     }
   },
   "NEWS:397716b8def430377d9be8d4": {
@@ -264131,7 +263639,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:397716b8def430377d9be8d4",
-      "detected_at": "2026-12-28T09:36:32.537969+00:00",
+      "detected_at": "2026-12-28T09:41:46.683032+00:00",
       "variants": [
         {
           "id": "NEWS:397716b8def430377d9be8d4",
@@ -264344,21 +263852,6 @@
         "notes": [],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T09:36:43.344913+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår – hög risk"
-      },
-      "forecast_v56": {
-        "version": "5.6",
-        "at": "2026-12-28T09:36:43.344938+00:00",
-        "direction": "Oklar",
-        "horizons": {},
-        "status": "Avstår individuell prognos – hög risk",
-        "retrospective": false
-      },
       "reaction_v57": {
         "version": "5.7",
         "at": "2026-12-28T09:36:43.344947+00:00",
@@ -264428,7 +263921,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T09:36:43.494889+00:00"
+        "at": "2026-12-28T09:41:55.172949+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -264460,12 +263953,27 @@
         "remaining": null
       },
       "first_detected_at": "2026-12-28T09:36:32.537969+00:00",
+      "forecast_v56": {
+        "version": "5.6",
+        "at": "2026-12-28T09:36:43.344938+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Avstår individuell prognos – hög risk",
+        "retrospective": false
+      },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T09:36:47.430709+00:00",
+        "at": "2026-12-28T09:41:57.710761+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
+      },
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T09:36:43.344913+00:00",
+        "direction": "Oklar",
+        "horizons": {},
+        "status": "Avstår – hög risk"
       }
     },
     "observations": {},

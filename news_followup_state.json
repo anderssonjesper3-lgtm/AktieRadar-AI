@@ -263879,7 +263879,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:ceb1026d795de6178c4e05d7",
-      "detected_at": "2026-12-28T06:31:34.500758+00:00",
+      "detected_at": "2026-12-28T06:36:54.669132+00:00",
       "variants": [
         {
           "id": "NEWS:ceb1026d795de6178c4e05d7",
@@ -264131,7 +264131,7 @@
         ],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T06:31:40.778717+00:00"
+        "at": "2026-12-28T06:36:57.628193+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -264188,7 +264188,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T06:31:47.017465+00:00",
+        "at": "2026-12-28T06:37:00.354369+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -264374,7 +264374,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:df1e6da295f894ed03ff4a02",
-      "detected_at": "2026-12-28T06:31:33.813728+00:00",
+      "detected_at": "2026-12-28T06:36:53.804696+00:00",
       "variants": [
         {
           "id": "NEWS:df1e6da295f894ed03ff4a02",
@@ -264655,7 +264655,7 @@
         "tags": [],
         "notes": [],
         "special": null,
-        "at": "2026-12-28T06:31:40.778486+00:00"
+        "at": "2026-12-28T06:36:57.627924+00:00"
       },
       "radar64": {
         "version": "6.4.1",
@@ -264712,7 +264712,7 @@
       },
       "forecast_backfill_v55": {
         "version": "5.5",
-        "at": "2026-12-28T06:31:47.017465+00:00",
+        "at": "2026-12-28T06:37:00.354369+00:00",
         "direction": "Oklar",
         "horizons": {},
         "status": "Ingen entydig riktning eller publiceringstid"
@@ -264883,7 +264883,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:028a8530817b96edadcdc20e",
-      "detected_at": "2026-12-28T06:31:33.788455+00:00",
+      "detected_at": "2026-12-28T06:36:53.775740+00:00",
       "variants": [
         {
           "id": "NEWS:028a8530817b96edadcdc20e",
@@ -265093,150 +265093,145 @@
         "notes": [],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T06:31:37.248040+00:00",
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T06:31:40.374919+00:00",
         "direction": "Positiv",
-        "horizons": {
-          "30m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 1.1683,
-            "low": -3.5849,
-            "high": 6.1728,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.45454545454545453,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "60m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.8721,
-            "low": -3.0189,
-            "high": 6.1728,
-            "direction_rate": 0.5454545454545454,
-            "hit2_rate": 0.36363636363636365,
-            "market_median": 0.5996,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "120m": {
-            "n": 6,
-            "companies": 5,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.0917,
-            "low": -2.1772,
-            "high": 1.6829,
-            "direction_rate": 0.5,
-            "hit2_rate": 0.16666666666666666,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "1d": {
-            "n": 22,
-            "companies": 22,
-            "observed_n": 22,
-            "method": "Poängnära observerade nyheter",
-            "scope": "same_type",
-            "median_close": 0.7574937442662466,
-            "low": -2.8571445677352925,
-            "high": 7.252745271923966,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.2727272727272727,
-            "market_median": 0.3593124607026821,
-            "max_favorable": 2.9645712828466175,
-            "adverse": -1.110278728396391,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "3d": {
-            "n": 104,
-            "companies": 60,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.21280723766108345,
-            "low": -7.299995422363281,
-            "high": 13.70370652940538,
-            "direction_rate": 0.4807692307692308,
-            "hit2_rate": 0.3076923076923077,
-            "market_median": -0.42398082348337196,
-            "max_favorable": 4.244767359693591,
-            "adverse": -4.687829042259073,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "5d": {
-            "n": 95,
-            "companies": 55,
-            "observed_n": 1,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.6973500994162274,
-            "low": -8.945693277022881,
-            "high": 18.762478667009198,
-            "direction_rate": 0.45263157894736844,
-            "hit2_rate": 0.4105263157894737,
-            "market_median": -0.33966436859507176,
-            "max_favorable": 5.940600253006956,
-            "adverse": -5.454545279398648,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "10d": {
-            "n": 67,
-            "companies": 45,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.1494190859216435,
-            "low": -14.475086750986444,
-            "high": 21.904758939010648,
-            "direction_rate": 0.43283582089552236,
-            "hit2_rate": 0.40298507462686567,
-            "market_median": -1.6747744884000109,
-            "max_favorable": 5.940600253006956,
-            "adverse": -7.033645234340636,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "20d": {
-            "n": 46,
-            "companies": 38,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.4080840066518496,
-            "low": -16.517856845879287,
-            "high": 25.34930369209407,
-            "direction_rate": 0.4782608695652174,
-            "hit2_rate": 0.391304347826087,
-            "market_median": -0.1994271235649825,
-            "max_favorable": 6.937710227811156,
-            "adverse": -9.262264858846724,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          }
+        "status": "Historisk modelluppskattning · ej livevaliderad",
+        "retrospective": false,
+        "total": {
+          "potential": 2.9816508314652435,
+          "range": [
+            0.3759398496240518,
+            30.95238156673514
+          ],
+          "adverse": -0.11480881271289656,
+          "adverse_p90": -3.6363639790421565,
+          "expected_close": 2.0408198571867153,
+          "sustained_rate": 0.3928559207295994,
+          "hit_first_rate": 0.6074343111660782,
+          "peak_minutes": 98,
+          "n": 37,
+          "effective_n": 31.2,
+          "same_segment_n": 4,
+          "profile": "Gradvis reaktion",
+          "scope": "Segmentviktad bred referens",
+          "quality": "Preliminärt modellunderlag"
         },
-        "status": "Preliminär historik · ej validerad"
+        "remaining": null,
+        "risk_reference": false,
+        "segment": "Small Cap",
+        "phase": "pre",
+        "anchor": "2026-12-28T09:00:00+01:00",
+        "remaining_status": "Inväntar aktuell verifierad kursobservation"
       },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "Small Cap",
+        "threshold": 75,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns",
+          "Otillräcklig jämförbar segmenthistorik",
+          "Uthållig uppgång ej styrkt av prognos"
+        ],
+        "mode": "Selektiv",
+        "reference": {}
+      },
+      "ticker": "PRIC B",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.516251+00:00",
+        "direction": "Positiv",
+        "segment": "Small Cap",
+        "ticker": "PRIC-B.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Bygger historik för entréprognosen",
+        "n": 3,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "effective_n": 3.0,
+        "own_n": 0,
+        "same_kind_n": 0,
+        "companies": 3,
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "range": {
+            "n": 23,
+            "move": 3.4,
+            "wait": 0
+          },
+          "model": {
+            "n": 17,
+            "scope": "Segmentviktad bred referens",
+            "early": 3.32,
+            "max": 2.98,
+            "max_low": 0.32,
+            "max_high": 9.28,
+            "close": -0.21,
+            "adverse": 3.42,
+            "sustained": 33,
+            "reversal": 17
+          },
+          "wait": 5,
+          "entry_at": "2026-12-28T09:05:00+01:00",
+          "priority": 40,
+          "profile": "Risk för tillbakagång",
+          "source": "historik"
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 39,
+        "entry": 40,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [],
+        "old": [
+          "Under segmentets poänggräns",
+          "Otillräcklig jämförbar segmenthistorik",
+          "Uthållig uppgång ej styrkt av prognos",
+          "Konkret händelse saknades i 5.8"
+        ],
+        "tags": [
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ]
+        ],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-28T06:36:57.588429+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 0,
+        "score": 54,
+        "entry": 40,
+        "burst": 39,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Under gränsen för stark eller explosiv signal"
+        ],
+        "penalties": {},
+        "parts": [
+          52,
+          39,
+          39,
+          74,
+          83,
+          65
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": 2.98
+      },
+      "first_detected_at": "2026-12-28T06:31:33.788455+00:00",
       "forecast_v56": {
         "version": "5.6",
         "at": "2026-12-28T06:31:37.339175+00:00",
@@ -265432,145 +265427,150 @@
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
       },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-28T06:31:40.374919+00:00",
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T06:31:37.248040+00:00",
         "direction": "Positiv",
-        "status": "Historisk modelluppskattning · ej livevaliderad",
-        "retrospective": false,
-        "total": {
-          "potential": 2.9816508314652435,
-          "range": [
-            0.3759398496240518,
-            30.95238156673514
-          ],
-          "adverse": -0.11480881271289656,
-          "adverse_p90": -3.6363639790421565,
-          "expected_close": 2.0408198571867153,
-          "sustained_rate": 0.3928559207295994,
-          "hit_first_rate": 0.6074343111660782,
-          "peak_minutes": 98,
-          "n": 37,
-          "effective_n": 31.2,
-          "same_segment_n": 4,
-          "profile": "Gradvis reaktion",
-          "scope": "Segmentviktad bred referens",
-          "quality": "Preliminärt modellunderlag"
+        "horizons": {
+          "30m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 1.1683,
+            "low": -3.5849,
+            "high": 6.1728,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.45454545454545453,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "60m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.8721,
+            "low": -3.0189,
+            "high": 6.1728,
+            "direction_rate": 0.5454545454545454,
+            "hit2_rate": 0.36363636363636365,
+            "market_median": 0.5996,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "120m": {
+            "n": 6,
+            "companies": 5,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.0917,
+            "low": -2.1772,
+            "high": 1.6829,
+            "direction_rate": 0.5,
+            "hit2_rate": 0.16666666666666666,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "1d": {
+            "n": 22,
+            "companies": 22,
+            "observed_n": 22,
+            "method": "Poängnära observerade nyheter",
+            "scope": "same_type",
+            "median_close": 0.7574937442662466,
+            "low": -2.8571445677352925,
+            "high": 7.252745271923966,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.2727272727272727,
+            "market_median": 0.3593124607026821,
+            "max_favorable": 2.9645712828466175,
+            "adverse": -1.110278728396391,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "3d": {
+            "n": 104,
+            "companies": 60,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.21280723766108345,
+            "low": -7.299995422363281,
+            "high": 13.70370652940538,
+            "direction_rate": 0.4807692307692308,
+            "hit2_rate": 0.3076923076923077,
+            "market_median": -0.42398082348337196,
+            "max_favorable": 4.244767359693591,
+            "adverse": -4.687829042259073,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "5d": {
+            "n": 95,
+            "companies": 55,
+            "observed_n": 1,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.6973500994162274,
+            "low": -8.945693277022881,
+            "high": 18.762478667009198,
+            "direction_rate": 0.45263157894736844,
+            "hit2_rate": 0.4105263157894737,
+            "market_median": -0.33966436859507176,
+            "max_favorable": 5.940600253006956,
+            "adverse": -5.454545279398648,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "10d": {
+            "n": 67,
+            "companies": 45,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.1494190859216435,
+            "low": -14.475086750986444,
+            "high": 21.904758939010648,
+            "direction_rate": 0.43283582089552236,
+            "hit2_rate": 0.40298507462686567,
+            "market_median": -1.6747744884000109,
+            "max_favorable": 5.940600253006956,
+            "adverse": -7.033645234340636,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "20d": {
+            "n": 46,
+            "companies": 38,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.4080840066518496,
+            "low": -16.517856845879287,
+            "high": 25.34930369209407,
+            "direction_rate": 0.4782608695652174,
+            "hit2_rate": 0.391304347826087,
+            "market_median": -0.1994271235649825,
+            "max_favorable": 6.937710227811156,
+            "adverse": -9.262264858846724,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          }
         },
-        "remaining": null,
-        "risk_reference": false,
-        "segment": "Small Cap",
-        "phase": "pre",
-        "anchor": "2026-12-28T09:00:00+01:00",
-        "remaining_status": "Inväntar aktuell verifierad kursobservation"
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "Small Cap",
-        "threshold": 75,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns",
-          "Otillräcklig jämförbar segmenthistorik",
-          "Uthållig uppgång ej styrkt av prognos"
-        ],
-        "mode": "Selektiv",
-        "reference": {}
-      },
-      "ticker": "PRIC B",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.516251+00:00",
-        "direction": "Positiv",
-        "segment": "Small Cap",
-        "ticker": "PRIC-B.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Bygger historik för entréprognosen",
-        "n": 3,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "effective_n": 3.0,
-        "own_n": 0,
-        "same_kind_n": 0,
-        "companies": 3,
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "range": {
-            "n": 23,
-            "move": 3.4,
-            "wait": 0
-          },
-          "model": {
-            "n": 17,
-            "scope": "Segmentviktad bred referens",
-            "early": 3.32,
-            "max": 2.98,
-            "max_low": 0.32,
-            "max_high": 9.28,
-            "close": -0.21,
-            "adverse": 3.42,
-            "sustained": 33,
-            "reversal": 17
-          },
-          "wait": 5,
-          "entry_at": "2026-12-28T09:05:00+01:00",
-          "priority": 40,
-          "profile": "Risk för tillbakagång",
-          "source": "historik"
-        }
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 39,
-        "entry": 40,
-        "routes": [],
-        "live": false,
-        "shadow": false,
-        "reasons": [],
-        "old": [
-          "Under segmentets poänggräns",
-          "Otillräcklig jämförbar segmenthistorik",
-          "Uthållig uppgång ej styrkt av prognos",
-          "Konkret händelse saknades i 5.8"
-        ],
-        "tags": [
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ]
-        ],
-        "notes": [],
-        "special": null,
-        "at": "2026-12-28T06:31:40.516245+00:00"
-      },
-      "radar64": {
-        "version": "6.4.1",
-        "entry_cost": 0,
-        "score": 54,
-        "entry": 40,
-        "burst": 39,
-        "route": "App",
-        "legacy": false,
-        "reasons": [
-          "Under gränsen för stark eller explosiv signal"
-        ],
-        "penalties": {},
-        "parts": [
-          52,
-          39,
-          39,
-          74,
-          83,
-          65
-        ],
-        "evidence": [],
-        "watch": null,
-        "remaining": 2.98
-      },
-      "first_detected_at": "2026-12-28T06:31:33.788455+00:00"
+        "status": "Preliminär historik · ej validerad"
+      }
     },
     "observations": {},
     "evaluation_first": {
@@ -266983,7 +266983,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:b72c2a54541287a63ab9285d",
-      "detected_at": "2026-12-28T06:31:33.869179+00:00",
+      "detected_at": "2026-12-28T06:36:53.937083+00:00",
       "variants": [
         {
           "id": "NEWS:b72c2a54541287a63ab9285d",
@@ -267196,150 +267196,145 @@
         "notes": [],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T06:31:40.540794+00:00",
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T06:31:40.588251+00:00",
         "direction": "Positiv",
-        "horizons": {
-          "30m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 1.1683,
-            "low": -3.5849,
-            "high": 6.1728,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.45454545454545453,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "60m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.8721,
-            "low": -3.0189,
-            "high": 6.1728,
-            "direction_rate": 0.5454545454545454,
-            "hit2_rate": 0.36363636363636365,
-            "market_median": 0.5996,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "120m": {
-            "n": 6,
-            "companies": 5,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.0917,
-            "low": -2.1772,
-            "high": 1.6829,
-            "direction_rate": 0.5,
-            "hit2_rate": 0.16666666666666666,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "1d": {
-            "n": 22,
-            "companies": 22,
-            "observed_n": 22,
-            "method": "Poängnära observerade nyheter",
-            "scope": "same_type",
-            "median_close": 0.7574937442662466,
-            "low": -2.8571445677352925,
-            "high": 7.252745271923966,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.2727272727272727,
-            "market_median": 0.3593124607026821,
-            "max_favorable": 2.9645712828466175,
-            "adverse": -1.110278728396391,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "3d": {
-            "n": 104,
-            "companies": 60,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.21280723766108345,
-            "low": -7.299995422363281,
-            "high": 13.70370652940538,
-            "direction_rate": 0.4807692307692308,
-            "hit2_rate": 0.3076923076923077,
-            "market_median": -0.42398082348337196,
-            "max_favorable": 4.244767359693591,
-            "adverse": -4.687829042259073,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "5d": {
-            "n": 95,
-            "companies": 55,
-            "observed_n": 1,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.6973500994162274,
-            "low": -8.945693277022881,
-            "high": 18.762478667009198,
-            "direction_rate": 0.45263157894736844,
-            "hit2_rate": 0.4105263157894737,
-            "market_median": -0.33966436859507176,
-            "max_favorable": 5.940600253006956,
-            "adverse": -5.454545279398648,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "10d": {
-            "n": 67,
-            "companies": 45,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.1494190859216435,
-            "low": -14.475086750986444,
-            "high": 21.904758939010648,
-            "direction_rate": 0.43283582089552236,
-            "hit2_rate": 0.40298507462686567,
-            "market_median": -1.6747744884000109,
-            "max_favorable": 5.940600253006956,
-            "adverse": -7.033645234340636,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "20d": {
-            "n": 46,
-            "companies": 38,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.4080840066518496,
-            "low": -16.517856845879287,
-            "high": 25.34930369209407,
-            "direction_rate": 0.4782608695652174,
-            "hit2_rate": 0.391304347826087,
-            "market_median": -0.1994271235649825,
-            "max_favorable": 6.937710227811156,
-            "adverse": -9.262264858846724,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          }
+        "status": "Historisk modelluppskattning · ej livevaliderad",
+        "retrospective": false,
+        "total": {
+          "potential": 2.9816508314652435,
+          "range": [
+            0.3759398496240518,
+            30.95238156673514
+          ],
+          "adverse": -0.11480881271289656,
+          "adverse_p90": -3.6363639790421565,
+          "expected_close": 2.0408198571867153,
+          "sustained_rate": 0.3928559207295994,
+          "hit_first_rate": 0.6074343111660782,
+          "peak_minutes": 98,
+          "n": 37,
+          "effective_n": 31.2,
+          "same_segment_n": 4,
+          "profile": "Gradvis reaktion",
+          "scope": "Segmentviktad bred referens",
+          "quality": "Preliminärt modellunderlag"
         },
-        "status": "Preliminär historik · ej validerad"
+        "remaining": null,
+        "risk_reference": false,
+        "segment": "Small Cap",
+        "phase": "pre",
+        "anchor": "2026-12-28T09:00:00+01:00",
+        "remaining_status": "Inväntar aktuell verifierad kursobservation"
       },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "Small Cap",
+        "threshold": 75,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns",
+          "Otillräcklig jämförbar segmenthistorik",
+          "Uthållig uppgång ej styrkt av prognos"
+        ],
+        "mode": "Selektiv",
+        "reference": {}
+      },
+      "ticker": "PRIC B",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.588691+00:00",
+        "direction": "Positiv",
+        "segment": "Small Cap",
+        "ticker": "PRIC-B.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Bygger historik för entréprognosen",
+        "n": 3,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "effective_n": 3.0,
+        "own_n": 0,
+        "same_kind_n": 0,
+        "companies": 3,
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "range": {
+            "n": 23,
+            "move": 3.4,
+            "wait": 0
+          },
+          "model": {
+            "n": 17,
+            "scope": "Segmentviktad bred referens",
+            "early": 3.32,
+            "max": 2.98,
+            "max_low": 0.32,
+            "max_high": 9.28,
+            "close": -0.21,
+            "adverse": 3.42,
+            "sustained": 33,
+            "reversal": 17
+          },
+          "wait": 5,
+          "entry_at": "2026-12-28T09:05:00+01:00",
+          "priority": 40,
+          "profile": "Risk för tillbakagång",
+          "source": "historik"
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 39,
+        "entry": 40,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [],
+        "old": [
+          "Under segmentets poänggräns",
+          "Otillräcklig jämförbar segmenthistorik",
+          "Uthållig uppgång ej styrkt av prognos",
+          "Konkret händelse saknades i 5.8"
+        ],
+        "tags": [
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ]
+        ],
+        "notes": [],
+        "special": null,
+        "at": "2026-12-28T06:36:57.619498+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 0,
+        "score": 54,
+        "entry": 40,
+        "burst": 39,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Under gränsen för stark eller explosiv signal"
+        ],
+        "penalties": {},
+        "parts": [
+          52,
+          39,
+          39,
+          74,
+          83,
+          65
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": 2.98
+      },
+      "first_detected_at": "2026-12-28T06:31:33.869179+00:00",
       "forecast_v56": {
         "version": "5.6",
         "at": "2026-12-28T06:31:40.565466+00:00",
@@ -267535,145 +267530,150 @@
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
       },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-28T06:31:40.588251+00:00",
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T06:31:40.540794+00:00",
         "direction": "Positiv",
-        "status": "Historisk modelluppskattning · ej livevaliderad",
-        "retrospective": false,
-        "total": {
-          "potential": 2.9816508314652435,
-          "range": [
-            0.3759398496240518,
-            30.95238156673514
-          ],
-          "adverse": -0.11480881271289656,
-          "adverse_p90": -3.6363639790421565,
-          "expected_close": 2.0408198571867153,
-          "sustained_rate": 0.3928559207295994,
-          "hit_first_rate": 0.6074343111660782,
-          "peak_minutes": 98,
-          "n": 37,
-          "effective_n": 31.2,
-          "same_segment_n": 4,
-          "profile": "Gradvis reaktion",
-          "scope": "Segmentviktad bred referens",
-          "quality": "Preliminärt modellunderlag"
+        "horizons": {
+          "30m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 1.1683,
+            "low": -3.5849,
+            "high": 6.1728,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.45454545454545453,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "60m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.8721,
+            "low": -3.0189,
+            "high": 6.1728,
+            "direction_rate": 0.5454545454545454,
+            "hit2_rate": 0.36363636363636365,
+            "market_median": 0.5996,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "120m": {
+            "n": 6,
+            "companies": 5,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.0917,
+            "low": -2.1772,
+            "high": 1.6829,
+            "direction_rate": 0.5,
+            "hit2_rate": 0.16666666666666666,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "1d": {
+            "n": 22,
+            "companies": 22,
+            "observed_n": 22,
+            "method": "Poängnära observerade nyheter",
+            "scope": "same_type",
+            "median_close": 0.7574937442662466,
+            "low": -2.8571445677352925,
+            "high": 7.252745271923966,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.2727272727272727,
+            "market_median": 0.3593124607026821,
+            "max_favorable": 2.9645712828466175,
+            "adverse": -1.110278728396391,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "3d": {
+            "n": 104,
+            "companies": 60,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.21280723766108345,
+            "low": -7.299995422363281,
+            "high": 13.70370652940538,
+            "direction_rate": 0.4807692307692308,
+            "hit2_rate": 0.3076923076923077,
+            "market_median": -0.42398082348337196,
+            "max_favorable": 4.244767359693591,
+            "adverse": -4.687829042259073,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "5d": {
+            "n": 95,
+            "companies": 55,
+            "observed_n": 1,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.6973500994162274,
+            "low": -8.945693277022881,
+            "high": 18.762478667009198,
+            "direction_rate": 0.45263157894736844,
+            "hit2_rate": 0.4105263157894737,
+            "market_median": -0.33966436859507176,
+            "max_favorable": 5.940600253006956,
+            "adverse": -5.454545279398648,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "10d": {
+            "n": 67,
+            "companies": 45,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.1494190859216435,
+            "low": -14.475086750986444,
+            "high": 21.904758939010648,
+            "direction_rate": 0.43283582089552236,
+            "hit2_rate": 0.40298507462686567,
+            "market_median": -1.6747744884000109,
+            "max_favorable": 5.940600253006956,
+            "adverse": -7.033645234340636,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "20d": {
+            "n": 46,
+            "companies": 38,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.4080840066518496,
+            "low": -16.517856845879287,
+            "high": 25.34930369209407,
+            "direction_rate": 0.4782608695652174,
+            "hit2_rate": 0.391304347826087,
+            "market_median": -0.1994271235649825,
+            "max_favorable": 6.937710227811156,
+            "adverse": -9.262264858846724,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          }
         },
-        "remaining": null,
-        "risk_reference": false,
-        "segment": "Small Cap",
-        "phase": "pre",
-        "anchor": "2026-12-28T09:00:00+01:00",
-        "remaining_status": "Inväntar aktuell verifierad kursobservation"
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "Small Cap",
-        "threshold": 75,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns",
-          "Otillräcklig jämförbar segmenthistorik",
-          "Uthållig uppgång ej styrkt av prognos"
-        ],
-        "mode": "Selektiv",
-        "reference": {}
-      },
-      "ticker": "PRIC B",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.588691+00:00",
-        "direction": "Positiv",
-        "segment": "Small Cap",
-        "ticker": "PRIC-B.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Bygger historik för entréprognosen",
-        "n": 3,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "effective_n": 3.0,
-        "own_n": 0,
-        "same_kind_n": 0,
-        "companies": 3,
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "range": {
-            "n": 23,
-            "move": 3.4,
-            "wait": 0
-          },
-          "model": {
-            "n": 17,
-            "scope": "Segmentviktad bred referens",
-            "early": 3.32,
-            "max": 2.98,
-            "max_low": 0.32,
-            "max_high": 9.28,
-            "close": -0.21,
-            "adverse": 3.42,
-            "sustained": 33,
-            "reversal": 17
-          },
-          "wait": 5,
-          "entry_at": "2026-12-28T09:05:00+01:00",
-          "priority": 40,
-          "profile": "Risk för tillbakagång",
-          "source": "historik"
-        }
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 39,
-        "entry": 40,
-        "routes": [],
-        "live": false,
-        "shadow": false,
-        "reasons": [],
-        "old": [
-          "Under segmentets poänggräns",
-          "Otillräcklig jämförbar segmenthistorik",
-          "Uthållig uppgång ej styrkt av prognos",
-          "Konkret händelse saknades i 5.8"
-        ],
-        "tags": [
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ]
-        ],
-        "notes": [],
-        "special": null,
-        "at": "2026-12-28T06:31:40.588687+00:00"
-      },
-      "radar64": {
-        "version": "6.4.1",
-        "entry_cost": 0,
-        "score": 54,
-        "entry": 40,
-        "burst": 39,
-        "route": "App",
-        "legacy": false,
-        "reasons": [
-          "Under gränsen för stark eller explosiv signal"
-        ],
-        "penalties": {},
-        "parts": [
-          52,
-          39,
-          39,
-          74,
-          83,
-          65
-        ],
-        "evidence": [],
-        "watch": null,
-        "remaining": 2.98
-      },
-      "first_detected_at": "2026-12-28T06:31:33.869179+00:00"
+        "status": "Preliminär historik · ej validerad"
+      }
     },
     "observations": {},
     "evaluation_first": {
@@ -268210,7 +268210,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:0a1119d75a288cc44ddcb5df",
-      "detected_at": "2026-12-28T06:31:34.478503+00:00",
+      "detected_at": "2026-12-28T06:36:54.643344+00:00",
       "variants": [
         {
           "id": "NEWS:0a1119d75a288cc44ddcb5df",
@@ -268438,150 +268438,163 @@
         ],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T06:31:40.591388+00:00",
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T06:31:40.636341+00:00",
         "direction": "Positiv",
-        "horizons": {
-          "30m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 1.1683,
-            "low": -3.5849,
-            "high": 6.1728,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.45454545454545453,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "60m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.8721,
-            "low": -3.0189,
-            "high": 6.1728,
-            "direction_rate": 0.5454545454545454,
-            "hit2_rate": 0.36363636363636365,
-            "market_median": 0.5996,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "120m": {
-            "n": 6,
-            "companies": 5,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.0917,
-            "low": -2.1772,
-            "high": 1.6829,
-            "direction_rate": 0.5,
-            "hit2_rate": 0.16666666666666666,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "1d": {
-            "n": 22,
-            "companies": 22,
-            "observed_n": 22,
-            "method": "Poängnära observerade nyheter",
-            "scope": "same_type",
-            "median_close": 0.7574937442662466,
-            "low": -2.8571445677352925,
-            "high": 7.252745271923966,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.2727272727272727,
-            "market_median": 0.3593124607026821,
-            "max_favorable": 2.9645712828466175,
-            "adverse": -1.110278728396391,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "3d": {
-            "n": 104,
-            "companies": 60,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.21280723766108345,
-            "low": -7.299995422363281,
-            "high": 13.70370652940538,
-            "direction_rate": 0.4807692307692308,
-            "hit2_rate": 0.3076923076923077,
-            "market_median": -0.42398082348337196,
-            "max_favorable": 4.244767359693591,
-            "adverse": -4.687829042259073,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "5d": {
-            "n": 95,
-            "companies": 55,
-            "observed_n": 1,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.6973500994162274,
-            "low": -8.945693277022881,
-            "high": 18.762478667009198,
-            "direction_rate": 0.45263157894736844,
-            "hit2_rate": 0.4105263157894737,
-            "market_median": -0.33966436859507176,
-            "max_favorable": 5.940600253006956,
-            "adverse": -5.454545279398648,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "10d": {
-            "n": 67,
-            "companies": 45,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.1494190859216435,
-            "low": -14.475086750986444,
-            "high": 21.904758939010648,
-            "direction_rate": 0.43283582089552236,
-            "hit2_rate": 0.40298507462686567,
-            "market_median": -1.6747744884000109,
-            "max_favorable": 5.940600253006956,
-            "adverse": -7.033645234340636,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "20d": {
-            "n": 46,
-            "companies": 38,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.4080840066518496,
-            "low": -16.517856845879287,
-            "high": 25.34930369209407,
-            "direction_rate": 0.4782608695652174,
-            "hit2_rate": 0.391304347826087,
-            "market_median": -0.1994271235649825,
-            "max_favorable": 6.937710227811156,
-            "adverse": -9.262264858846724,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          }
+        "status": "Historisk modelluppskattning · ej livevaliderad",
+        "retrospective": false,
+        "total": {
+          "potential": 6.222226884629989,
+          "range": [
+            1.2158043257392004,
+            41.150438407451695
+          ],
+          "adverse": -1.1111153496636272,
+          "adverse_p90": -5.6603748387142545,
+          "expected_close": 3.846156197421835,
+          "sustained_rate": 0.5550567722464371,
+          "hit_first_rate": 0.6548206499373637,
+          "peak_minutes": 279,
+          "n": 12,
+          "effective_n": 10.1,
+          "same_segment_n": 12,
+          "profile": "Sen reaktion",
+          "scope": "Samma segment",
+          "quality": "Litet underlag"
         },
-        "status": "Preliminär historik · ej validerad"
+        "remaining": null,
+        "risk_reference": false,
+        "segment": "First North",
+        "phase": "pre",
+        "anchor": "2026-12-28T09:00:00+01:00",
+        "remaining_status": "Inväntar aktuell verifierad kursobservation"
       },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "First North",
+        "threshold": 80,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns"
+        ],
+        "mode": "Mycket selektiv",
+        "reference": {}
+      },
+      "ticker": "FLEXQ",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.636715+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Bygger historik för entréprognosen",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 3.9,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "range": {
+            "n": 45,
+            "move": 6.32,
+            "wait": 0
+          },
+          "model": {
+            "n": 8,
+            "scope": "Samma segment",
+            "early": 3.21,
+            "max": 3.1,
+            "max_low": 0.0,
+            "max_high": 12.32,
+            "close": 2.57,
+            "adverse": 3.42,
+            "sustained": 51,
+            "reversal": 4
+          },
+          "wait": 5,
+          "entry_at": "2026-12-28T09:05:00+01:00",
+          "priority": 63,
+          "profile": "Uthållig rörelse",
+          "source": "historik"
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 63,
+        "entry": 63,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [],
+        "old": [
+          "Under segmentets poänggräns"
+        ],
+        "tags": [
+          [
+            "Order",
+            10
+          ],
+          [
+            "Belopp i rubriken",
+            10
+          ],
+          [
+            "Relativ orderstorlek",
+            1
+          ],
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
+            "Låg likviditet · högre risk",
+            4
+          ]
+        ],
+        "notes": [
+          "360 000 USD",
+          "Order / årsomsättning 1.07 %"
+        ],
+        "special": null,
+        "at": "2026-12-28T06:36:57.622081+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 15,
+        "score": 59,
+        "entry": 48,
+        "burst": 59,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Under gränsen för stark eller explosiv signal"
+        ],
+        "penalties": {},
+        "parts": [
+          50,
+          56,
+          59,
+          78,
+          96,
+          20
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": 3.1
+      },
+      "first_detected_at": "2026-12-28T06:31:34.478503+00:00",
       "forecast_v56": {
         "version": "5.6",
         "at": "2026-12-28T06:31:40.613656+00:00",
@@ -268777,163 +268790,150 @@
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
       },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-28T06:31:40.636341+00:00",
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T06:31:40.591388+00:00",
         "direction": "Positiv",
-        "status": "Historisk modelluppskattning · ej livevaliderad",
-        "retrospective": false,
-        "total": {
-          "potential": 6.222226884629989,
-          "range": [
-            1.2158043257392004,
-            41.150438407451695
-          ],
-          "adverse": -1.1111153496636272,
-          "adverse_p90": -5.6603748387142545,
-          "expected_close": 3.846156197421835,
-          "sustained_rate": 0.5550567722464371,
-          "hit_first_rate": 0.6548206499373637,
-          "peak_minutes": 279,
-          "n": 12,
-          "effective_n": 10.1,
-          "same_segment_n": 12,
-          "profile": "Sen reaktion",
-          "scope": "Samma segment",
-          "quality": "Litet underlag"
-        },
-        "remaining": null,
-        "risk_reference": false,
-        "segment": "First North",
-        "phase": "pre",
-        "anchor": "2026-12-28T09:00:00+01:00",
-        "remaining_status": "Inväntar aktuell verifierad kursobservation"
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "First North",
-        "threshold": 80,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns"
-        ],
-        "mode": "Mycket selektiv",
-        "reference": {}
-      },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.636715+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Bygger historik för entréprognosen",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 3.9,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "range": {
-            "n": 45,
-            "move": 6.32,
-            "wait": 0
+        "horizons": {
+          "30m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 1.1683,
+            "low": -3.5849,
+            "high": 6.1728,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.45454545454545453,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          "model": {
-            "n": 8,
-            "scope": "Samma segment",
-            "early": 3.21,
-            "max": 3.1,
-            "max_low": 0.0,
-            "max_high": 12.32,
-            "close": 2.57,
-            "adverse": 3.42,
-            "sustained": 51,
-            "reversal": 4
+          "60m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.8721,
+            "low": -3.0189,
+            "high": 6.1728,
+            "direction_rate": 0.5454545454545454,
+            "hit2_rate": 0.36363636363636365,
+            "market_median": 0.5996,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          "wait": 5,
-          "entry_at": "2026-12-28T09:05:00+01:00",
-          "priority": 63,
-          "profile": "Uthållig rörelse",
-          "source": "historik"
-        }
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 63,
-        "entry": 63,
-        "routes": [],
-        "live": false,
-        "shadow": false,
-        "reasons": [],
-        "old": [
-          "Under segmentets poänggräns"
-        ],
-        "tags": [
-          [
-            "Order",
-            10
-          ],
-          [
-            "Belopp i rubriken",
-            10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
-            "Låg likviditet · högre risk",
-            4
-          ]
-        ],
-        "notes": [
-          "360 000 USD",
-          "Order / årsomsättning 1.07 %"
-        ],
-        "special": null,
-        "at": "2026-12-28T06:31:40.636711+00:00"
-      },
-      "radar64": {
-        "version": "6.4.1",
-        "entry_cost": 15,
-        "score": 59,
-        "entry": 48,
-        "burst": 59,
-        "route": "App",
-        "legacy": false,
-        "reasons": [
-          "Under gränsen för stark eller explosiv signal"
-        ],
-        "penalties": {},
-        "parts": [
-          50,
-          56,
-          59,
-          78,
-          96,
-          20
-        ],
-        "evidence": [],
-        "watch": null,
-        "remaining": 3.1
-      },
-      "first_detected_at": "2026-12-28T06:31:34.478503+00:00"
+          "120m": {
+            "n": 6,
+            "companies": 5,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.0917,
+            "low": -2.1772,
+            "high": 1.6829,
+            "direction_rate": 0.5,
+            "hit2_rate": 0.16666666666666666,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
+          },
+          "1d": {
+            "n": 22,
+            "companies": 22,
+            "observed_n": 22,
+            "method": "Poängnära observerade nyheter",
+            "scope": "same_type",
+            "median_close": 0.7574937442662466,
+            "low": -2.8571445677352925,
+            "high": 7.252745271923966,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.2727272727272727,
+            "market_median": 0.3593124607026821,
+            "max_favorable": 2.9645712828466175,
+            "adverse": -1.110278728396391,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "3d": {
+            "n": 104,
+            "companies": 60,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.21280723766108345,
+            "low": -7.299995422363281,
+            "high": 13.70370652940538,
+            "direction_rate": 0.4807692307692308,
+            "hit2_rate": 0.3076923076923077,
+            "market_median": -0.42398082348337196,
+            "max_favorable": 4.244767359693591,
+            "adverse": -4.687829042259073,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "5d": {
+            "n": 95,
+            "companies": 55,
+            "observed_n": 1,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.6973500994162274,
+            "low": -8.945693277022881,
+            "high": 18.762478667009198,
+            "direction_rate": 0.45263157894736844,
+            "hit2_rate": 0.4105263157894737,
+            "market_median": -0.33966436859507176,
+            "max_favorable": 5.940600253006956,
+            "adverse": -5.454545279398648,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "10d": {
+            "n": 67,
+            "companies": 45,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.1494190859216435,
+            "low": -14.475086750986444,
+            "high": 21.904758939010648,
+            "direction_rate": 0.43283582089552236,
+            "hit2_rate": 0.40298507462686567,
+            "market_median": -1.6747744884000109,
+            "max_favorable": 5.940600253006956,
+            "adverse": -7.033645234340636,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "20d": {
+            "n": 46,
+            "companies": 38,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.4080840066518496,
+            "low": -16.517856845879287,
+            "high": 25.34930369209407,
+            "direction_rate": 0.4782608695652174,
+            "hit2_rate": 0.391304347826087,
+            "market_median": -0.1994271235649825,
+            "max_favorable": 6.937710227811156,
+            "adverse": -9.262264858846724,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          }
+        },
+        "status": "Preliminär historik · ej validerad"
+      }
     },
     "observations": {},
     "evaluation_first": {
@@ -269496,7 +269496,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:1e19d6ea817a0c81b8b073cf",
-      "detected_at": "2026-12-28T06:31:34.484761+00:00",
+      "detected_at": "2026-12-28T06:36:54.650585+00:00",
       "variants": [
         {
           "id": "NEWS:1e19d6ea817a0c81b8b073cf",
@@ -269749,150 +269749,212 @@
         ],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T06:31:40.639255+00:00",
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T06:31:40.684051+00:00",
         "direction": "Positiv",
-        "horizons": {
-          "30m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 1.1683,
-            "low": -3.5849,
-            "high": 6.1728,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.45454545454545453,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "60m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.8721,
-            "low": -3.0189,
-            "high": 6.1728,
-            "direction_rate": 0.5454545454545454,
-            "hit2_rate": 0.36363636363636365,
-            "market_median": 0.5996,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "120m": {
-            "n": 6,
-            "companies": 5,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.0917,
-            "low": -2.1772,
-            "high": 1.6829,
-            "direction_rate": 0.5,
-            "hit2_rate": 0.16666666666666666,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "1d": {
-            "n": 23,
-            "companies": 23,
-            "observed_n": 23,
-            "method": "Poängnära observerade nyheter",
-            "scope": "same_type",
-            "median_close": 0.8209330389485681,
-            "low": -2.8571445677352925,
-            "high": 7.252745271923966,
-            "direction_rate": 0.6521739130434783,
-            "hit2_rate": 0.30434782608695654,
-            "market_median": 0.6216552699828126,
-            "max_favorable": 3.061226376490178,
-            "adverse": -0.9302361066951259,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "3d": {
-            "n": 104,
-            "companies": 60,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.21280723766108345,
-            "low": -7.299995422363281,
-            "high": 13.70370652940538,
-            "direction_rate": 0.4807692307692308,
-            "hit2_rate": 0.3076923076923077,
-            "market_median": -0.42398082348337196,
-            "max_favorable": 4.244767359693591,
-            "adverse": -4.687829042259073,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "5d": {
-            "n": 95,
-            "companies": 55,
-            "observed_n": 1,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.6973500994162274,
-            "low": -8.945693277022881,
-            "high": 18.762478667009198,
-            "direction_rate": 0.45263157894736844,
-            "hit2_rate": 0.4105263157894737,
-            "market_median": -0.33966436859507176,
-            "max_favorable": 5.940600253006956,
-            "adverse": -5.454545279398648,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "10d": {
-            "n": 67,
-            "companies": 45,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.1494190859216435,
-            "low": -14.475086750986444,
-            "high": 21.904758939010648,
-            "direction_rate": 0.43283582089552236,
-            "hit2_rate": 0.40298507462686567,
-            "market_median": -1.6747744884000109,
-            "max_favorable": 5.940600253006956,
-            "adverse": -7.033645234340636,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "20d": {
-            "n": 46,
-            "companies": 38,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.4080840066518496,
-            "low": -16.517856845879287,
-            "high": 25.34930369209407,
-            "direction_rate": 0.4782608695652174,
-            "hit2_rate": 0.391304347826087,
-            "market_median": -0.1994271235649825,
-            "max_favorable": 6.937710227811156,
-            "adverse": -9.262264858846724,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          }
+        "status": "Historisk modelluppskattning · ej livevaliderad",
+        "retrospective": false,
+        "total": {
+          "potential": 6.222226884629989,
+          "range": [
+            1.2158043257392004,
+            41.150438407451695
+          ],
+          "adverse": -1.1111153496636272,
+          "adverse_p90": -5.6603748387142545,
+          "expected_close": 3.846156197421835,
+          "sustained_rate": 0.512707486493229,
+          "hit_first_rate": 0.6757258997377268,
+          "peak_minutes": 279,
+          "n": 12,
+          "effective_n": 11.4,
+          "same_segment_n": 12,
+          "profile": "Sen reaktion",
+          "scope": "Samma segment",
+          "quality": "Litet underlag"
         },
-        "status": "Preliminär historik · ej validerad"
+        "remaining": null,
+        "risk_reference": false,
+        "segment": "First North",
+        "phase": "pre",
+        "anchor": "2026-12-28T09:00:00+01:00",
+        "remaining_status": "Inväntar aktuell verifierad kursobservation"
       },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "First North",
+        "threshold": 80,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns"
+        ],
+        "mode": "Mycket selektiv",
+        "reference": {}
+      },
+      "ticker": "FLEXQ",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.684424+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 4.3,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "result": {
+          "max": 3.13,
+          "adverse": 4.31,
+          "close": 1.57,
+          "peak_minutes": 300.0,
+          "max_low": 1.06,
+          "max_high": 16.61,
+          "close_low": -13.0,
+          "close_high": 2.77,
+          "hit2": 73.3,
+          "sustained": 19.7,
+          "reversal": 14.6,
+          "priority": 50
+        },
+        "curve": [
+          {
+            "minute": 0,
+            "low": 0,
+            "mid": 0,
+            "high": 0,
+            "n": 6
+          },
+          {
+            "minute": 15,
+            "low": -1.42,
+            "mid": -0.63,
+            "high": 2.17,
+            "n": 5
+          },
+          {
+            "minute": 30,
+            "low": -1.6,
+            "mid": -0.31,
+            "high": 1.81,
+            "n": 6
+          },
+          {
+            "minute": 60,
+            "low": -2.05,
+            "mid": -0.63,
+            "high": 1.81,
+            "n": 5
+          }
+        ],
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "model": {
+            "max": 3.13,
+            "adverse": 4.31,
+            "close": 1.57,
+            "peak_minutes": 300.0,
+            "max_low": 1.06,
+            "max_high": 16.61,
+            "close_low": -13.0,
+            "close_high": 2.77,
+            "hit2": 73.3,
+            "sustained": 19.7,
+            "reversal": 14.6,
+            "priority": 50,
+            "n": 6,
+            "scope": "tidsstämplade signaler"
+          },
+          "wait": 0,
+          "entry_at": "2026-12-28T09:00:00+01:00",
+          "priority": 50,
+          "profile": "Uthållig rörelse",
+          "source": "signal"
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 80,
+        "entry": 50,
+        "routes": [
+          "Explosiv nyhet"
+        ],
+        "live": false,
+        "shadow": true,
+        "reasons": [],
+        "old": [
+          "Under segmentets poänggräns"
+        ],
+        "tags": [
+          [
+            "Order",
+            10
+          ],
+          [
+            "Följdorder",
+            12
+          ],
+          [
+            "Belopp i rubriken",
+            10
+          ],
+          [
+            "Relativ orderstorlek",
+            1
+          ],
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
+            "Låg likviditet · högre risk",
+            4
+          ]
+        ],
+        "notes": [
+          "4 200 000 SEK",
+          "Order / årsomsättning 1.19 %"
+        ],
+        "special": null,
+        "at": "2026-12-28T06:36:57.624351+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 15,
+        "score": 62,
+        "entry": 35,
+        "burst": 76,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Under gränsen för stark eller explosiv signal"
+        ],
+        "penalties": {},
+        "parts": [
+          58,
+          51,
+          76,
+          78,
+          85,
+          20
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": 3.13
+      },
+      "first_detected_at": "2026-12-28T06:31:34.484761+00:00",
       "forecast_v56": {
         "version": "5.6",
         "at": "2026-12-28T06:31:40.660559+00:00",
@@ -270108,212 +270170,150 @@
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
       },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-28T06:31:40.684051+00:00",
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T06:31:40.639255+00:00",
         "direction": "Positiv",
-        "status": "Historisk modelluppskattning · ej livevaliderad",
-        "retrospective": false,
-        "total": {
-          "potential": 6.222226884629989,
-          "range": [
-            1.2158043257392004,
-            41.150438407451695
-          ],
-          "adverse": -1.1111153496636272,
-          "adverse_p90": -5.6603748387142545,
-          "expected_close": 3.846156197421835,
-          "sustained_rate": 0.512707486493229,
-          "hit_first_rate": 0.6757258997377268,
-          "peak_minutes": 279,
-          "n": 12,
-          "effective_n": 11.4,
-          "same_segment_n": 12,
-          "profile": "Sen reaktion",
-          "scope": "Samma segment",
-          "quality": "Litet underlag"
-        },
-        "remaining": null,
-        "risk_reference": false,
-        "segment": "First North",
-        "phase": "pre",
-        "anchor": "2026-12-28T09:00:00+01:00",
-        "remaining_status": "Inväntar aktuell verifierad kursobservation"
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "First North",
-        "threshold": 80,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns"
-        ],
-        "mode": "Mycket selektiv",
-        "reference": {}
-      },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.684424+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 4.3,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "result": {
-          "max": 3.13,
-          "adverse": 4.31,
-          "close": 1.57,
-          "peak_minutes": 300.0,
-          "max_low": 1.06,
-          "max_high": 16.61,
-          "close_low": -13.0,
-          "close_high": 2.77,
-          "hit2": 73.3,
-          "sustained": 19.7,
-          "reversal": 14.6,
-          "priority": 50
-        },
-        "curve": [
-          {
-            "minute": 0,
-            "low": 0,
-            "mid": 0,
-            "high": 0,
-            "n": 6
+        "horizons": {
+          "30m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 1.1683,
+            "low": -3.5849,
+            "high": 6.1728,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.45454545454545453,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          {
-            "minute": 15,
-            "low": -1.42,
-            "mid": -0.63,
-            "high": 2.17,
-            "n": 5
+          "60m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.8721,
+            "low": -3.0189,
+            "high": 6.1728,
+            "direction_rate": 0.5454545454545454,
+            "hit2_rate": 0.36363636363636365,
+            "market_median": 0.5996,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          {
-            "minute": 30,
-            "low": -1.6,
-            "mid": -0.31,
-            "high": 1.81,
-            "n": 6
-          },
-          {
-            "minute": 60,
-            "low": -2.05,
-            "mid": -0.63,
-            "high": 1.81,
-            "n": 5
-          }
-        ],
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "model": {
-            "max": 3.13,
-            "adverse": 4.31,
-            "close": 1.57,
-            "peak_minutes": 300.0,
-            "max_low": 1.06,
-            "max_high": 16.61,
-            "close_low": -13.0,
-            "close_high": 2.77,
-            "hit2": 73.3,
-            "sustained": 19.7,
-            "reversal": 14.6,
-            "priority": 50,
+          "120m": {
             "n": 6,
-            "scope": "tidsstämplade signaler"
+            "companies": 5,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.0917,
+            "low": -2.1772,
+            "high": 1.6829,
+            "direction_rate": 0.5,
+            "hit2_rate": 0.16666666666666666,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          "wait": 0,
-          "entry_at": "2026-12-28T09:00:00+01:00",
-          "priority": 50,
-          "profile": "Uthållig rörelse",
-          "source": "signal"
-        }
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 80,
-        "entry": 50,
-        "routes": [
-          "Explosiv nyhet"
-        ],
-        "live": false,
-        "shadow": true,
-        "reasons": [],
-        "old": [
-          "Under segmentets poänggräns"
-        ],
-        "tags": [
-          [
-            "Order",
-            10
-          ],
-          [
-            "Följdorder",
-            12
-          ],
-          [
-            "Belopp i rubriken",
-            10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
-            "Låg likviditet · högre risk",
-            4
-          ]
-        ],
-        "notes": [
-          "4 200 000 SEK",
-          "Order / årsomsättning 1.19 %"
-        ],
-        "special": null,
-        "at": "2026-12-28T06:31:40.684420+00:00"
-      },
-      "radar64": {
-        "version": "6.4.1",
-        "entry_cost": 15,
-        "score": 62,
-        "entry": 35,
-        "burst": 76,
-        "route": "App",
-        "legacy": false,
-        "reasons": [
-          "Under gränsen för stark eller explosiv signal"
-        ],
-        "penalties": {},
-        "parts": [
-          58,
-          51,
-          76,
-          78,
-          85,
-          20
-        ],
-        "evidence": [],
-        "watch": null,
-        "remaining": 3.13
-      },
-      "first_detected_at": "2026-12-28T06:31:34.484761+00:00"
+          "1d": {
+            "n": 23,
+            "companies": 23,
+            "observed_n": 23,
+            "method": "Poängnära observerade nyheter",
+            "scope": "same_type",
+            "median_close": 0.8209330389485681,
+            "low": -2.8571445677352925,
+            "high": 7.252745271923966,
+            "direction_rate": 0.6521739130434783,
+            "hit2_rate": 0.30434782608695654,
+            "market_median": 0.6216552699828126,
+            "max_favorable": 3.061226376490178,
+            "adverse": -0.9302361066951259,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "3d": {
+            "n": 104,
+            "companies": 60,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.21280723766108345,
+            "low": -7.299995422363281,
+            "high": 13.70370652940538,
+            "direction_rate": 0.4807692307692308,
+            "hit2_rate": 0.3076923076923077,
+            "market_median": -0.42398082348337196,
+            "max_favorable": 4.244767359693591,
+            "adverse": -4.687829042259073,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "5d": {
+            "n": 95,
+            "companies": 55,
+            "observed_n": 1,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.6973500994162274,
+            "low": -8.945693277022881,
+            "high": 18.762478667009198,
+            "direction_rate": 0.45263157894736844,
+            "hit2_rate": 0.4105263157894737,
+            "market_median": -0.33966436859507176,
+            "max_favorable": 5.940600253006956,
+            "adverse": -5.454545279398648,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "10d": {
+            "n": 67,
+            "companies": 45,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.1494190859216435,
+            "low": -14.475086750986444,
+            "high": 21.904758939010648,
+            "direction_rate": 0.43283582089552236,
+            "hit2_rate": 0.40298507462686567,
+            "market_median": -1.6747744884000109,
+            "max_favorable": 5.940600253006956,
+            "adverse": -7.033645234340636,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "20d": {
+            "n": 46,
+            "companies": 38,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.4080840066518496,
+            "low": -16.517856845879287,
+            "high": 25.34930369209407,
+            "direction_rate": 0.4782608695652174,
+            "hit2_rate": 0.391304347826087,
+            "market_median": -0.1994271235649825,
+            "max_favorable": 6.937710227811156,
+            "adverse": -9.262264858846724,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          }
+        },
+        "status": "Preliminär historik · ej validerad"
+      }
     },
     "observations": {},
     "evaluation_first": {
@@ -271938,7 +271938,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:3e6efb73e1f6b31d592870e2",
-      "detected_at": "2026-12-28T06:31:34.490907+00:00",
+      "detected_at": "2026-12-28T06:36:54.657624+00:00",
       "variants": [
         {
           "id": "NEWS:3e6efb73e1f6b31d592870e2",
@@ -272181,150 +272181,206 @@
         ],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T06:31:40.685786+00:00",
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T06:31:40.730293+00:00",
         "direction": "Positiv",
-        "horizons": {
-          "30m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 1.1683,
-            "low": -3.5849,
-            "high": 6.1728,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.45454545454545453,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "60m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.8721,
-            "low": -3.0189,
-            "high": 6.1728,
-            "direction_rate": 0.5454545454545454,
-            "hit2_rate": 0.36363636363636365,
-            "market_median": 0.5996,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "120m": {
-            "n": 6,
-            "companies": 5,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.0917,
-            "low": -2.1772,
-            "high": 1.6829,
-            "direction_rate": 0.5,
-            "hit2_rate": 0.16666666666666666,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "1d": {
-            "n": 22,
-            "companies": 22,
-            "observed_n": 22,
-            "method": "Poängnära observerade nyheter",
-            "scope": "same_type",
-            "median_close": 0.7574937442662466,
-            "low": -2.8571445677352925,
-            "high": 7.252745271923966,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.2727272727272727,
-            "market_median": 0.3593124607026821,
-            "max_favorable": 2.9645712828466175,
-            "adverse": -1.110278728396391,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "3d": {
-            "n": 104,
-            "companies": 60,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.21280723766108345,
-            "low": -7.299995422363281,
-            "high": 13.70370652940538,
-            "direction_rate": 0.4807692307692308,
-            "hit2_rate": 0.3076923076923077,
-            "market_median": -0.42398082348337196,
-            "max_favorable": 4.244767359693591,
-            "adverse": -4.687829042259073,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "5d": {
-            "n": 95,
-            "companies": 55,
-            "observed_n": 1,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.6973500994162274,
-            "low": -8.945693277022881,
-            "high": 18.762478667009198,
-            "direction_rate": 0.45263157894736844,
-            "hit2_rate": 0.4105263157894737,
-            "market_median": -0.33966436859507176,
-            "max_favorable": 5.940600253006956,
-            "adverse": -5.454545279398648,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "10d": {
-            "n": 67,
-            "companies": 45,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.1494190859216435,
-            "low": -14.475086750986444,
-            "high": 21.904758939010648,
-            "direction_rate": 0.43283582089552236,
-            "hit2_rate": 0.40298507462686567,
-            "market_median": -1.6747744884000109,
-            "max_favorable": 5.940600253006956,
-            "adverse": -7.033645234340636,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "20d": {
-            "n": 46,
-            "companies": 38,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.4080840066518496,
-            "low": -16.517856845879287,
-            "high": 25.34930369209407,
-            "direction_rate": 0.4782608695652174,
-            "hit2_rate": 0.391304347826087,
-            "market_median": -0.1994271235649825,
-            "max_favorable": 6.937710227811156,
-            "adverse": -9.262264858846724,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          }
+        "status": "Historisk modelluppskattning · ej livevaliderad",
+        "retrospective": false,
+        "total": {
+          "potential": 6.222226884629989,
+          "range": [
+            1.2158043257392004,
+            41.150438407451695
+          ],
+          "adverse": -1.1111153496636272,
+          "adverse_p90": -5.6603748387142545,
+          "expected_close": 3.846156197421835,
+          "sustained_rate": 0.5284676793738687,
+          "hit_first_rate": 0.6619667908445269,
+          "peak_minutes": 279,
+          "n": 12,
+          "effective_n": 11.1,
+          "same_segment_n": 12,
+          "profile": "Sen reaktion",
+          "scope": "Samma segment",
+          "quality": "Litet underlag"
         },
-        "status": "Preliminär historik · ej validerad"
+        "remaining": null,
+        "risk_reference": false,
+        "segment": "First North",
+        "phase": "pre",
+        "anchor": "2026-12-28T09:00:00+01:00",
+        "remaining_status": "Inväntar aktuell verifierad kursobservation"
       },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "First North",
+        "threshold": 80,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns"
+        ],
+        "mode": "Mycket selektiv",
+        "reference": {}
+      },
+      "ticker": "FLEXQ",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.730662+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 4.2,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "result": {
+          "max": 3.13,
+          "adverse": 4.31,
+          "close": 1.57,
+          "peak_minutes": 300.0,
+          "max_low": 1.06,
+          "max_high": 16.61,
+          "close_low": -13.0,
+          "close_high": 2.77,
+          "hit2": 74.4,
+          "sustained": 19.4,
+          "reversal": 14.9,
+          "priority": 50
+        },
+        "curve": [
+          {
+            "minute": 0,
+            "low": 0,
+            "mid": 0,
+            "high": 0,
+            "n": 6
+          },
+          {
+            "minute": 15,
+            "low": -1.42,
+            "mid": -0.63,
+            "high": 2.17,
+            "n": 5
+          },
+          {
+            "minute": 30,
+            "low": -1.6,
+            "mid": -0.31,
+            "high": 1.81,
+            "n": 6
+          },
+          {
+            "minute": 60,
+            "low": -2.05,
+            "mid": -0.63,
+            "high": 1.81,
+            "n": 5
+          }
+        ],
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "model": {
+            "max": 3.13,
+            "adverse": 4.31,
+            "close": 1.57,
+            "peak_minutes": 300.0,
+            "max_low": 1.06,
+            "max_high": 16.61,
+            "close_low": -13.0,
+            "close_high": 2.77,
+            "hit2": 74.4,
+            "sustained": 19.4,
+            "reversal": 14.9,
+            "priority": 50,
+            "n": 6,
+            "scope": "tidsstämplade signaler"
+          },
+          "wait": 0,
+          "entry_at": "2026-12-28T09:00:00+01:00",
+          "priority": 50,
+          "profile": "Uthållig rörelse",
+          "source": "signal"
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 66,
+        "entry": 50,
+        "routes": [],
+        "live": false,
+        "shadow": false,
+        "reasons": [],
+        "old": [
+          "Under segmentets poänggräns"
+        ],
+        "tags": [
+          [
+            "Order",
+            10
+          ],
+          [
+            "Belopp i rubriken",
+            10
+          ],
+          [
+            "Relativ orderstorlek",
+            1
+          ],
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
+            "Låg likviditet · högre risk",
+            4
+          ]
+        ],
+        "notes": [
+          "3 700 000 SEK",
+          "Order / årsomsättning 1.05 %"
+        ],
+        "special": null,
+        "at": "2026-12-28T06:36:57.625535+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 15,
+        "score": 59,
+        "entry": 35,
+        "burst": 62,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Under gränsen för stark eller explosiv signal"
+        ],
+        "penalties": {},
+        "parts": [
+          55,
+          53,
+          62,
+          78,
+          85,
+          20
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": 3.13
+      },
+      "first_detected_at": "2026-12-28T06:31:34.490907+00:00",
       "forecast_v56": {
         "version": "5.6",
         "at": "2026-12-28T06:31:40.706658+00:00",
@@ -272540,206 +272596,150 @@
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
       },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-28T06:31:40.730293+00:00",
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T06:31:40.685786+00:00",
         "direction": "Positiv",
-        "status": "Historisk modelluppskattning · ej livevaliderad",
-        "retrospective": false,
-        "total": {
-          "potential": 6.222226884629989,
-          "range": [
-            1.2158043257392004,
-            41.150438407451695
-          ],
-          "adverse": -1.1111153496636272,
-          "adverse_p90": -5.6603748387142545,
-          "expected_close": 3.846156197421835,
-          "sustained_rate": 0.5284676793738687,
-          "hit_first_rate": 0.6619667908445269,
-          "peak_minutes": 279,
-          "n": 12,
-          "effective_n": 11.1,
-          "same_segment_n": 12,
-          "profile": "Sen reaktion",
-          "scope": "Samma segment",
-          "quality": "Litet underlag"
-        },
-        "remaining": null,
-        "risk_reference": false,
-        "segment": "First North",
-        "phase": "pre",
-        "anchor": "2026-12-28T09:00:00+01:00",
-        "remaining_status": "Inväntar aktuell verifierad kursobservation"
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "First North",
-        "threshold": 80,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns"
-        ],
-        "mode": "Mycket selektiv",
-        "reference": {}
-      },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.730662+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 4.2,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "result": {
-          "max": 3.13,
-          "adverse": 4.31,
-          "close": 1.57,
-          "peak_minutes": 300.0,
-          "max_low": 1.06,
-          "max_high": 16.61,
-          "close_low": -13.0,
-          "close_high": 2.77,
-          "hit2": 74.4,
-          "sustained": 19.4,
-          "reversal": 14.9,
-          "priority": 50
-        },
-        "curve": [
-          {
-            "minute": 0,
-            "low": 0,
-            "mid": 0,
-            "high": 0,
-            "n": 6
+        "horizons": {
+          "30m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 1.1683,
+            "low": -3.5849,
+            "high": 6.1728,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.45454545454545453,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          {
-            "minute": 15,
-            "low": -1.42,
-            "mid": -0.63,
-            "high": 2.17,
-            "n": 5
+          "60m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.8721,
+            "low": -3.0189,
+            "high": 6.1728,
+            "direction_rate": 0.5454545454545454,
+            "hit2_rate": 0.36363636363636365,
+            "market_median": 0.5996,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          {
-            "minute": 30,
-            "low": -1.6,
-            "mid": -0.31,
-            "high": 1.81,
-            "n": 6
-          },
-          {
-            "minute": 60,
-            "low": -2.05,
-            "mid": -0.63,
-            "high": 1.81,
-            "n": 5
-          }
-        ],
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "model": {
-            "max": 3.13,
-            "adverse": 4.31,
-            "close": 1.57,
-            "peak_minutes": 300.0,
-            "max_low": 1.06,
-            "max_high": 16.61,
-            "close_low": -13.0,
-            "close_high": 2.77,
-            "hit2": 74.4,
-            "sustained": 19.4,
-            "reversal": 14.9,
-            "priority": 50,
+          "120m": {
             "n": 6,
-            "scope": "tidsstämplade signaler"
+            "companies": 5,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.0917,
+            "low": -2.1772,
+            "high": 1.6829,
+            "direction_rate": 0.5,
+            "hit2_rate": 0.16666666666666666,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          "wait": 0,
-          "entry_at": "2026-12-28T09:00:00+01:00",
-          "priority": 50,
-          "profile": "Uthållig rörelse",
-          "source": "signal"
-        }
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 66,
-        "entry": 50,
-        "routes": [],
-        "live": false,
-        "shadow": false,
-        "reasons": [],
-        "old": [
-          "Under segmentets poänggräns"
-        ],
-        "tags": [
-          [
-            "Order",
-            10
-          ],
-          [
-            "Belopp i rubriken",
-            10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
-            "Låg likviditet · högre risk",
-            4
-          ]
-        ],
-        "notes": [
-          "3 700 000 SEK",
-          "Order / årsomsättning 1.05 %"
-        ],
-        "special": null,
-        "at": "2026-12-28T06:31:40.730659+00:00"
-      },
-      "radar64": {
-        "version": "6.4.1",
-        "entry_cost": 15,
-        "score": 59,
-        "entry": 35,
-        "burst": 62,
-        "route": "App",
-        "legacy": false,
-        "reasons": [
-          "Under gränsen för stark eller explosiv signal"
-        ],
-        "penalties": {},
-        "parts": [
-          55,
-          53,
-          62,
-          78,
-          85,
-          20
-        ],
-        "evidence": [],
-        "watch": null,
-        "remaining": 3.13
-      },
-      "first_detected_at": "2026-12-28T06:31:34.490907+00:00"
+          "1d": {
+            "n": 22,
+            "companies": 22,
+            "observed_n": 22,
+            "method": "Poängnära observerade nyheter",
+            "scope": "same_type",
+            "median_close": 0.7574937442662466,
+            "low": -2.8571445677352925,
+            "high": 7.252745271923966,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.2727272727272727,
+            "market_median": 0.3593124607026821,
+            "max_favorable": 2.9645712828466175,
+            "adverse": -1.110278728396391,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "3d": {
+            "n": 104,
+            "companies": 60,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.21280723766108345,
+            "low": -7.299995422363281,
+            "high": 13.70370652940538,
+            "direction_rate": 0.4807692307692308,
+            "hit2_rate": 0.3076923076923077,
+            "market_median": -0.42398082348337196,
+            "max_favorable": 4.244767359693591,
+            "adverse": -4.687829042259073,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "5d": {
+            "n": 95,
+            "companies": 55,
+            "observed_n": 1,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.6973500994162274,
+            "low": -8.945693277022881,
+            "high": 18.762478667009198,
+            "direction_rate": 0.45263157894736844,
+            "hit2_rate": 0.4105263157894737,
+            "market_median": -0.33966436859507176,
+            "max_favorable": 5.940600253006956,
+            "adverse": -5.454545279398648,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "10d": {
+            "n": 67,
+            "companies": 45,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.1494190859216435,
+            "low": -14.475086750986444,
+            "high": 21.904758939010648,
+            "direction_rate": 0.43283582089552236,
+            "hit2_rate": 0.40298507462686567,
+            "market_median": -1.6747744884000109,
+            "max_favorable": 5.940600253006956,
+            "adverse": -7.033645234340636,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "20d": {
+            "n": 46,
+            "companies": 38,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.4080840066518496,
+            "low": -16.517856845879287,
+            "high": 25.34930369209407,
+            "direction_rate": 0.4782608695652174,
+            "hit2_rate": 0.391304347826087,
+            "market_median": -0.1994271235649825,
+            "max_favorable": 6.937710227811156,
+            "adverse": -9.262264858846724,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          }
+        },
+        "status": "Preliminär historik · ej validerad"
+      }
     },
     "observations": {},
     "evaluation_first": {
@@ -273365,7 +273365,7 @@
       "segment_verified": true,
       "publication_precision": "exact",
       "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
-      "detected_at": "2026-12-28T06:31:34.496807+00:00",
+      "detected_at": "2026-12-28T06:36:54.664496+00:00",
       "variants": [
         {
           "id": "NEWS:d0a6cecf5f79ca7d59e593ae",
@@ -273616,150 +273616,212 @@
         ],
         "flags": []
       },
-      "forecast_v55": {
-        "version": "5.5",
-        "at": "2026-12-28T06:31:40.731933+00:00",
+      "reaction_v57": {
+        "version": "5.7",
+        "at": "2026-12-28T06:31:40.776346+00:00",
         "direction": "Positiv",
-        "horizons": {
-          "30m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 1.1683,
-            "low": -3.5849,
-            "high": 6.1728,
-            "direction_rate": 0.6363636363636364,
-            "hit2_rate": 0.45454545454545453,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "60m": {
-            "n": 11,
-            "companies": 10,
-            "observed_n": 11,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.8721,
-            "low": -3.0189,
-            "high": 6.1728,
-            "direction_rate": 0.5454545454545454,
-            "hit2_rate": 0.36363636363636365,
-            "market_median": 0.5996,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "120m": {
-            "n": 6,
-            "companies": 5,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": 0.0917,
-            "low": -2.1772,
-            "high": 1.6829,
-            "direction_rate": 0.5,
-            "hit2_rate": 0.16666666666666666,
-            "market_median": null,
-            "max_favorable": null,
-            "adverse": null,
-            "basis": "Nästa 5-minutersöppning efter första upptäckt",
-            "status": "Litet underlag · preliminär"
-          },
-          "1d": {
-            "n": 23,
-            "companies": 23,
-            "observed_n": 23,
-            "method": "Poängnära observerade nyheter",
-            "scope": "same_type",
-            "median_close": 0.8209330389485681,
-            "low": -2.8571445677352925,
-            "high": 7.252745271923966,
-            "direction_rate": 0.6521739130434783,
-            "hit2_rate": 0.30434782608695654,
-            "market_median": 0.6216552699828126,
-            "max_favorable": 3.061226376490178,
-            "adverse": -0.9302361066951259,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "3d": {
-            "n": 104,
-            "companies": 60,
-            "observed_n": 6,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.21280723766108345,
-            "low": -7.299995422363281,
-            "high": 13.70370652940538,
-            "direction_rate": 0.4807692307692308,
-            "hit2_rate": 0.3076923076923077,
-            "market_median": -0.42398082348337196,
-            "max_favorable": 4.244767359693591,
-            "adverse": -4.687829042259073,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "5d": {
-            "n": 95,
-            "companies": 55,
-            "observed_n": 1,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -0.6973500994162274,
-            "low": -8.945693277022881,
-            "high": 18.762478667009198,
-            "direction_rate": 0.45263157894736844,
-            "hit2_rate": 0.4105263157894737,
-            "market_median": -0.33966436859507176,
-            "max_favorable": 5.940600253006956,
-            "adverse": -5.454545279398648,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "10d": {
-            "n": 67,
-            "companies": 45,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.1494190859216435,
-            "low": -14.475086750986444,
-            "high": 21.904758939010648,
-            "direction_rate": 0.43283582089552236,
-            "hit2_rate": 0.40298507462686567,
-            "market_median": -1.6747744884000109,
-            "max_favorable": 5.940600253006956,
-            "adverse": -7.033645234340636,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          },
-          "20d": {
-            "n": 46,
-            "companies": 38,
-            "observed_n": 0,
-            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
-            "scope": "same_type",
-            "median_close": -1.4080840066518496,
-            "low": -16.517856845879287,
-            "high": 25.34930369209407,
-            "direction_rate": 0.4782608695652174,
-            "hit2_rate": 0.391304347826087,
-            "market_median": -0.1994271235649825,
-            "max_favorable": 6.937710227811156,
-            "adverse": -9.262264858846724,
-            "basis": "Nästa handelsdags öppning",
-            "status": "Historisk jämförelse · ej validerad"
-          }
+        "status": "Historisk modelluppskattning · ej livevaliderad",
+        "retrospective": false,
+        "total": {
+          "potential": 6.222226884629989,
+          "range": [
+            1.2158043257392004,
+            41.150438407451695
+          ],
+          "adverse": -1.1111153496636272,
+          "adverse_p90": -5.6603748387142545,
+          "expected_close": 3.846156197421835,
+          "sustained_rate": 0.512707486493229,
+          "hit_first_rate": 0.6757258997377268,
+          "peak_minutes": 279,
+          "n": 12,
+          "effective_n": 11.4,
+          "same_segment_n": 12,
+          "profile": "Sen reaktion",
+          "scope": "Samma segment",
+          "quality": "Litet underlag"
         },
-        "status": "Preliminär historik · ej validerad"
+        "remaining": null,
+        "risk_reference": false,
+        "segment": "First North",
+        "phase": "pre",
+        "anchor": "2026-12-28T09:00:00+01:00",
+        "remaining_status": "Inväntar aktuell verifierad kursobservation"
       },
+      "segment_policy_v58": {
+        "version": "5.8",
+        "segment": "First North",
+        "threshold": 80,
+        "allowed": false,
+        "reasons": [
+          "Under segmentets poänggräns"
+        ],
+        "mode": "Mycket selektiv",
+        "reference": {}
+      },
+      "ticker": "FLEXQ",
+      "forecast_v59": {
+        "version": "5.9",
+        "at": "2026-12-28T06:31:40.776725+00:00",
+        "direction": "Positiv",
+        "segment": "First North",
+        "ticker": "FLEXQ.ST",
+        "kind": "Order/avtal",
+        "expectation": null,
+        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
+        "n": 6,
+        "wait": 0,
+        "phase": "pre",
+        "entry_at": "2026-12-28T09:00:00+01:00",
+        "scored_company_reference": {
+          "n": 2,
+          "peak_median": 293.0
+        },
+        "effective_n": 4.3,
+        "own_n": 1,
+        "same_kind_n": 5,
+        "companies": 6,
+        "result": {
+          "max": 3.13,
+          "adverse": 4.31,
+          "close": 1.57,
+          "peak_minutes": 300.0,
+          "max_low": 1.06,
+          "max_high": 16.61,
+          "close_low": -13.0,
+          "close_high": 2.77,
+          "hit2": 73.3,
+          "sustained": 19.7,
+          "reversal": 14.6,
+          "priority": 50
+        },
+        "curve": [
+          {
+            "minute": 0,
+            "low": 0,
+            "mid": 0,
+            "high": 0,
+            "n": 6
+          },
+          {
+            "minute": 15,
+            "low": -1.42,
+            "mid": -0.63,
+            "high": 2.17,
+            "n": 5
+          },
+          {
+            "minute": 30,
+            "low": -1.6,
+            "mid": -0.31,
+            "high": 1.81,
+            "n": 6
+          },
+          {
+            "minute": 60,
+            "low": -2.05,
+            "mid": -0.63,
+            "high": 1.81,
+            "n": 5
+          }
+        ],
+        "first60": {
+          "reasons": [],
+          "hold": false,
+          "model": {
+            "max": 3.13,
+            "adverse": 4.31,
+            "close": 1.57,
+            "peak_minutes": 300.0,
+            "max_low": 1.06,
+            "max_high": 16.61,
+            "close_low": -13.0,
+            "close_high": 2.77,
+            "hit2": 73.3,
+            "sustained": 19.7,
+            "reversal": 14.6,
+            "priority": 50,
+            "n": 6,
+            "scope": "tidsstämplade signaler"
+          },
+          "wait": 0,
+          "entry_at": "2026-12-28T09:00:00+01:00",
+          "priority": 50,
+          "profile": "Uthållig rörelse",
+          "source": "signal"
+        }
+      },
+      "radar62": {
+        "version": "6.2",
+        "burst": 80,
+        "entry": 50,
+        "routes": [
+          "Explosiv nyhet"
+        ],
+        "live": false,
+        "shadow": true,
+        "reasons": [],
+        "old": [
+          "Under segmentets poänggräns"
+        ],
+        "tags": [
+          [
+            "Order",
+            10
+          ],
+          [
+            "Följdorder",
+            12
+          ],
+          [
+            "Belopp i rubriken",
+            10
+          ],
+          [
+            "Relativ orderstorlek",
+            1
+          ],
+          [
+            "Börsvärde under 1 mdkr",
+            8
+          ],
+          [
+            "Låg likviditet · högre risk",
+            4
+          ]
+        ],
+        "notes": [
+          "410 000 USD",
+          "Order / årsomsättning 1.22 %"
+        ],
+        "special": null,
+        "at": "2026-12-28T06:36:57.626621+00:00"
+      },
+      "radar64": {
+        "version": "6.4.1",
+        "entry_cost": 15,
+        "score": 62,
+        "entry": 35,
+        "burst": 76,
+        "route": "App",
+        "legacy": false,
+        "reasons": [
+          "Under gränsen för stark eller explosiv signal"
+        ],
+        "penalties": {},
+        "parts": [
+          58,
+          51,
+          76,
+          78,
+          85,
+          20
+        ],
+        "evidence": [],
+        "watch": null,
+        "remaining": 3.13
+      },
+      "first_detected_at": "2026-12-28T06:31:34.496807+00:00",
       "forecast_v56": {
         "version": "5.6",
         "at": "2026-12-28T06:31:40.753005+00:00",
@@ -273955,212 +274017,150 @@
         "status": "Individuell modelluppskattning · preliminär",
         "retrospective": false
       },
-      "reaction_v57": {
-        "version": "5.7",
-        "at": "2026-12-28T06:31:40.776346+00:00",
+      "forecast_v55": {
+        "version": "5.5",
+        "at": "2026-12-28T06:31:40.731933+00:00",
         "direction": "Positiv",
-        "status": "Historisk modelluppskattning · ej livevaliderad",
-        "retrospective": false,
-        "total": {
-          "potential": 6.222226884629989,
-          "range": [
-            1.2158043257392004,
-            41.150438407451695
-          ],
-          "adverse": -1.1111153496636272,
-          "adverse_p90": -5.6603748387142545,
-          "expected_close": 3.846156197421835,
-          "sustained_rate": 0.512707486493229,
-          "hit_first_rate": 0.6757258997377268,
-          "peak_minutes": 279,
-          "n": 12,
-          "effective_n": 11.4,
-          "same_segment_n": 12,
-          "profile": "Sen reaktion",
-          "scope": "Samma segment",
-          "quality": "Litet underlag"
-        },
-        "remaining": null,
-        "risk_reference": false,
-        "segment": "First North",
-        "phase": "pre",
-        "anchor": "2026-12-28T09:00:00+01:00",
-        "remaining_status": "Inväntar aktuell verifierad kursobservation"
-      },
-      "segment_policy_v58": {
-        "version": "5.8",
-        "segment": "First North",
-        "threshold": 80,
-        "allowed": false,
-        "reasons": [
-          "Under segmentets poänggräns"
-        ],
-        "mode": "Mycket selektiv",
-        "reference": {}
-      },
-      "ticker": "FLEXQ",
-      "forecast_v59": {
-        "version": "5.9",
-        "at": "2026-12-28T06:31:40.776725+00:00",
-        "direction": "Positiv",
-        "segment": "First North",
-        "ticker": "FLEXQ.ST",
-        "kind": "Order/avtal",
-        "expectation": null,
-        "status": "Historisk entrémodell · ännu ej framåtvaliderad",
-        "n": 6,
-        "wait": 0,
-        "phase": "pre",
-        "entry_at": "2026-12-28T09:00:00+01:00",
-        "scored_company_reference": {
-          "n": 2,
-          "peak_median": 293.0
-        },
-        "effective_n": 4.3,
-        "own_n": 1,
-        "same_kind_n": 5,
-        "companies": 6,
-        "result": {
-          "max": 3.13,
-          "adverse": 4.31,
-          "close": 1.57,
-          "peak_minutes": 300.0,
-          "max_low": 1.06,
-          "max_high": 16.61,
-          "close_low": -13.0,
-          "close_high": 2.77,
-          "hit2": 73.3,
-          "sustained": 19.7,
-          "reversal": 14.6,
-          "priority": 50
-        },
-        "curve": [
-          {
-            "minute": 0,
-            "low": 0,
-            "mid": 0,
-            "high": 0,
-            "n": 6
+        "horizons": {
+          "30m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 1.1683,
+            "low": -3.5849,
+            "high": 6.1728,
+            "direction_rate": 0.6363636363636364,
+            "hit2_rate": 0.45454545454545453,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          {
-            "minute": 15,
-            "low": -1.42,
-            "mid": -0.63,
-            "high": 2.17,
-            "n": 5
+          "60m": {
+            "n": 11,
+            "companies": 10,
+            "observed_n": 11,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.8721,
+            "low": -3.0189,
+            "high": 6.1728,
+            "direction_rate": 0.5454545454545454,
+            "hit2_rate": 0.36363636363636365,
+            "market_median": 0.5996,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          {
-            "minute": 30,
-            "low": -1.6,
-            "mid": -0.31,
-            "high": 1.81,
-            "n": 6
-          },
-          {
-            "minute": 60,
-            "low": -2.05,
-            "mid": -0.63,
-            "high": 1.81,
-            "n": 5
-          }
-        ],
-        "first60": {
-          "reasons": [],
-          "hold": false,
-          "model": {
-            "max": 3.13,
-            "adverse": 4.31,
-            "close": 1.57,
-            "peak_minutes": 300.0,
-            "max_low": 1.06,
-            "max_high": 16.61,
-            "close_low": -13.0,
-            "close_high": 2.77,
-            "hit2": 73.3,
-            "sustained": 19.7,
-            "reversal": 14.6,
-            "priority": 50,
+          "120m": {
             "n": 6,
-            "scope": "tidsstämplade signaler"
+            "companies": 5,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": 0.0917,
+            "low": -2.1772,
+            "high": 1.6829,
+            "direction_rate": 0.5,
+            "hit2_rate": 0.16666666666666666,
+            "market_median": null,
+            "max_favorable": null,
+            "adverse": null,
+            "basis": "Nästa 5-minutersöppning efter första upptäckt",
+            "status": "Litet underlag · preliminär"
           },
-          "wait": 0,
-          "entry_at": "2026-12-28T09:00:00+01:00",
-          "priority": 50,
-          "profile": "Uthållig rörelse",
-          "source": "signal"
-        }
-      },
-      "radar62": {
-        "version": "6.2",
-        "burst": 80,
-        "entry": 50,
-        "routes": [
-          "Explosiv nyhet"
-        ],
-        "live": false,
-        "shadow": true,
-        "reasons": [],
-        "old": [
-          "Under segmentets poänggräns"
-        ],
-        "tags": [
-          [
-            "Order",
-            10
-          ],
-          [
-            "Följdorder",
-            12
-          ],
-          [
-            "Belopp i rubriken",
-            10
-          ],
-          [
-            "Relativ orderstorlek",
-            1
-          ],
-          [
-            "Börsvärde under 1 mdkr",
-            8
-          ],
-          [
-            "Låg likviditet · högre risk",
-            4
-          ]
-        ],
-        "notes": [
-          "410 000 USD",
-          "Order / årsomsättning 1.22 %"
-        ],
-        "special": null,
-        "at": "2026-12-28T06:31:40.776720+00:00"
-      },
-      "radar64": {
-        "version": "6.4.1",
-        "entry_cost": 15,
-        "score": 62,
-        "entry": 35,
-        "burst": 76,
-        "route": "App",
-        "legacy": false,
-        "reasons": [
-          "Under gränsen för stark eller explosiv signal"
-        ],
-        "penalties": {},
-        "parts": [
-          58,
-          51,
-          76,
-          78,
-          85,
-          20
-        ],
-        "evidence": [],
-        "watch": null,
-        "remaining": 3.13
-      },
-      "first_detected_at": "2026-12-28T06:31:34.496807+00:00"
+          "1d": {
+            "n": 23,
+            "companies": 23,
+            "observed_n": 23,
+            "method": "Poängnära observerade nyheter",
+            "scope": "same_type",
+            "median_close": 0.8209330389485681,
+            "low": -2.8571445677352925,
+            "high": 7.252745271923966,
+            "direction_rate": 0.6521739130434783,
+            "hit2_rate": 0.30434782608695654,
+            "market_median": 0.6216552699828126,
+            "max_favorable": 3.061226376490178,
+            "adverse": -0.9302361066951259,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "3d": {
+            "n": 104,
+            "companies": 60,
+            "observed_n": 6,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.21280723766108345,
+            "low": -7.299995422363281,
+            "high": 13.70370652940538,
+            "direction_rate": 0.4807692307692308,
+            "hit2_rate": 0.3076923076923077,
+            "market_median": -0.42398082348337196,
+            "max_favorable": 4.244767359693591,
+            "adverse": -4.687829042259073,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "5d": {
+            "n": 95,
+            "companies": 55,
+            "observed_n": 1,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -0.6973500994162274,
+            "low": -8.945693277022881,
+            "high": 18.762478667009198,
+            "direction_rate": 0.45263157894736844,
+            "hit2_rate": 0.4105263157894737,
+            "market_median": -0.33966436859507176,
+            "max_favorable": 5.940600253006956,
+            "adverse": -5.454545279398648,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "10d": {
+            "n": 67,
+            "companies": 45,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.1494190859216435,
+            "low": -14.475086750986444,
+            "high": 21.904758939010648,
+            "direction_rate": 0.43283582089552236,
+            "hit2_rate": 0.40298507462686567,
+            "market_median": -1.6747744884000109,
+            "max_favorable": 5.940600253006956,
+            "adverse": -7.033645234340636,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          },
+          "20d": {
+            "n": 46,
+            "companies": 38,
+            "observed_n": 0,
+            "method": "Samma nyhetstyp och riktning (ej poängkalibrerad)",
+            "scope": "same_type",
+            "median_close": -1.4080840066518496,
+            "low": -16.517856845879287,
+            "high": 25.34930369209407,
+            "direction_rate": 0.4782608695652174,
+            "hit2_rate": 0.391304347826087,
+            "market_median": -0.1994271235649825,
+            "max_favorable": 6.937710227811156,
+            "adverse": -9.262264858846724,
+            "basis": "Nästa handelsdags öppning",
+            "status": "Historisk jämförelse · ej validerad"
+          }
+        },
+        "status": "Preliminär historik · ej validerad"
+      }
     },
     "observations": {},
     "evaluation_first": {

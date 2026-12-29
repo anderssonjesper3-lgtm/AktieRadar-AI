@@ -125,6 +125,10 @@ def render():
             st.subheader('Temavikter – grov klassificering')
             st.bar_chart(pd.DataFrame(rows).groupby('Tema')['Värde SEK'].sum())
             st.caption('Temavikter är inte genomlysta underliggande innehav; överlapp behöver verifieras i fondrapporter.')
+            for theme,group in pd.DataFrame(rows).groupby('Tema'):
+                if len(group)>1:
+                    st.write(f'Möjligt temaöverlapp: {theme} – {", ".join(group["Innehav"].tolist())}')
+            st.caption('Gemensamt tema innebär inte att underliggande aktier är identiska.')
         ids=[k for k in s['assets'] if k!=BENCH]
         if ids:
             selected=st.selectbox('Fördjupa innehav',ids,format_func=lambda k:s['assets'][k]['name'],key='pr_detail')
@@ -209,6 +213,22 @@ def render():
             if st.form_submit_button('Registrera insättning i alla fyra portföljer'):
                 try: deposit(s,amount,day.isoformat()); st.rerun()
                 except ValueError as e: st.error(str(e))
+        with st.expander('Testa omfördelning – ekonomisk jämförelse'):
+            if len(ids)>1:
+                from_id=st.selectbox('Från befintligt innehav',ids,format_func=lambda k:s['assets'][k]['name'],key='pr_from')
+                to_id=st.selectbox('Till befintligt innehav',ids,format_func=lambda k:s['assets'][k]['name'],key='pr_to')
+                amount=st.number_input('Kapital att flytta, SEK',min_value=0.,value=1000.,key='pr_move_amount')
+                fees=st.number_input('Sammanlagda handelskostnader, SEK',min_value=0.,value=0.,key='pr_move_fee')
+                a=st.number_input('Eget scenario: totalavkastning nuvarande innehav %',value=0.,step=1.,key='pr_return_from')
+                b=st.number_input('Eget scenario: totalavkastning nytt innehav %',value=0.,step=1.,key='pr_return_to')
+                if from_id==to_id: st.info('Välj två olika innehav.')
+                elif amount>s['books']['actual']['positions'].get(from_id,0)*s['marks'][from_id]['price']: st.warning('Beloppet överstiger innehavets nuvarande värde.')
+                elif fees>amount or min(a,b)<-100: st.warning('Ogiltigt scenario.')
+                else:
+                    keep=amount*(1+a/100); moved=(amount-fees)*(1+b/100)
+                    st.metric('Scenario: extra ekonomiskt värde',kr(moved-keep))
+                    st.caption('Hypotetiska, egna antaganden i samma tidshorisont; ingen automatisk prognos. Hela portföljens risk och exponering måste också bedömas.')
+            else: st.info('Minst två instrument krävs.')
         st.caption('Skugga och index köper fraktioner utan kostnad som teoretisk jämförelse. Registrera nya flöden på rätt datum innan affärer. Utdelningar registreras manuellt; använd rätt innehav vid utdelningstillfället.')
         st.dataframe(pd.DataFrame(s['journal']),hide_index=True,use_container_width=True)
     with tabs[2]:

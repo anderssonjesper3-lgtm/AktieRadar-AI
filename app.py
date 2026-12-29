@@ -57,10 +57,15 @@ def open_archive():
 def open_live():
     st.session_state['radar_mode']='Telegram-signaler'
 
-mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','Framtidsradarn 7.1','Dagsprognos 7.0','Intradag 6.9','Bevakning 6.8','Historikkort','Historik 6.8','Prognostest 6.6','Utvärdering 6.4','Simulerade affärer','Filtertest 6.2','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'],key='radar_mode')
+mode=st.sidebar.selectbox('Vy', ['Telegram-signaler','PortföljRadar AI','Framtidsradarn 7.1','Dagsprognos 7.0','Intradag 6.9','Bevakning 6.8','Historikkort','Historik 6.8','Prognostest 6.6','Utvärdering 6.4','Simulerade affärer','Filtertest 6.2','Alla nyheter','📈 Trendradar','🛡 Smart Exit','📊 Motorutvärdering'],key='radar_mode')
 def open68(view):
     st.session_state['radar_mode']=view
 
+if mode=='PortföljRadar AI':
+    st.button('← Telegram-signaler',on_click=open_live)
+    from portfolio_ui import render as render_portfolio
+    render_portfolio()
+    st.stop()
 if mode=='Framtidsradarn 7.1':
     st.button('← Telegram-signaler',on_click=open_live)
     from ui_v71 import render
@@ -94,6 +99,7 @@ if mode=='Historikkort':
     render_archive()
     st.stop()
 if mode=='Telegram-signaler':
+    st.button('💼 PortföljRadar AI',type='primary',on_click=open68,args=('PortföljRadar AI',))
     st.button('📈 Dagsprognos 7.0 · mönster och utfall',type='primary',on_click=open68,args=('Dagsprognos 7.0',))
     st.button('Intradag 6.9 · köp- och säljlägen',on_click=open68,args=('Intradag 6.9',))
     st.button('📅 Framtidsradarn 7.1 · kommande besked',on_click=open68,args=('Framtidsradarn 7.1',))

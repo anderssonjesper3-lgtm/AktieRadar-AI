@@ -70,6 +70,8 @@ div[data-testid="stBaseButton-secondary"],div[data-testid="stBaseButton-primary"
 .stApp div[data-testid="stAlert"] a { color: #125a83 !important; }
 </style>''',unsafe_allow_html=True)
 st.title('📡 AktieRadar AI 6.0')
+if st.button('💼 Öppna PortföljRadar AI',key='open_portfoljradar'):
+    st.switch_page('pages/PortfoljRadar.py')
 if st.button('₿ Öppna KryptoRadar – Bitcoin, Ethereum och Solana', key='open_kryptoradar'):
     st.switch_page('pages/KryptoRadar.py')
 st.caption('10 AKTIER · AVANZA MED UPP TILL 20 MIN FÖRDRÖJNING · MOMENTUM · NYHETER · SIGNALJOURNAL')

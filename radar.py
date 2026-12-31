@@ -1,7 +1,8 @@
-"""AktieRadar 8.0.2 — read-only research pilot. Python 3.11+ and curl."""
+"""AktieRadar 8.2 — read-only research pilot. Python 3.11+ and curl."""
 
 import datetime as dt
 import valuation
+import review
 import json, math, re, subprocess, time, sys
 from pathlib import Path
 from statistics import median
@@ -421,6 +422,7 @@ def report(folder):
         if a["issues"]:
             a.pop("sensitivity", None)
         a["valuation"] = valuation.assess(a)
+        a["review"] = review.resilience(a)
         result[name] = a
     top = rank(result)
     lines = [
@@ -487,6 +489,7 @@ def report(folder):
         "Granska kundberoende, konkurrenter, kapitalbehov, ledningens prognoshistorik, räntestress och vad som skulle kullkasta tesen. Inga kvalitativa poäng har antagits.",
     ]
     lines.extend(valuation.section(result))
+    lines.extend(review.section(result))
     print("\n".join(lines))
     (folder / "report.md").write_text("\n".join(lines))
     (folder / "analysis.json").write_text(

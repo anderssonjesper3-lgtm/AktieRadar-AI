@@ -1,5 +1,6 @@
-# AktieRadar 8.1 · pilot för bolagsanalys
+# AktieRadar 8.2 · pilot för bolagsanalys
 
+[Senaste pilotrapporten · 8.2](PILOT82.md)
 [Första körningen](PILOT.md) · [Metodstudie](FAS-1.md)
 
 I GitHub Actions väljer du **AktieRadar pilot → Run workflow** för att hämta nya data och visa rapporten under Summary. En push kör endast tester. Ingen timer eller handel. Kör lokalt för att behålla hela underlaget (Python 3.11+, curl, engelska månadsnamn).
@@ -36,3 +37,13 @@ Det nya stresstestet ligger efter det ursprungliga urvalet. Ett högt urvalsresu
 - Separat kursövning för 3, 5 och 10 år antar samma tillväxt för FCF per aktie som i scenarierna, därefter 2 %. Slutlig P/FCF antas halvvägs mellan dagens multipel och 12,75. Detta är varken totalavkastning eller prognos.
 - För bank beräknas indikativt uthålligt ROE-krav som g + P/B × (avkastningskrav − g). Inget köpbetyg. Investmentbolag inväntar verifierat substansvärde per aktie.
 - Förutom tidigare kontroller granskas periodmatchning, summan operativt kassaflöde mot summan nettovinst, terminalandel och hypotetisk ränteökning. Avvikande siffror kräver primärkällor. Rapporten är ett forskningsunderlag.
+
+## 8.2 · Pröva vad som kan kullkasta tesen
+
+Den första rangordningen är oförändrad. Granska kontrollpunkterna för varje bolag innan poängen tolkas. Analysen i review.py är en fristående kontroll. I analysis.json finns resultat per bolag under review.
+
+- Fem helår ger fyra tillväxtintervall. Vi jämför senaste EBIT-marginal med föregående fyra års median. En ökning över fem eller minskning över två procentenheter utlöser en fråga om uthållighet. Redovisad FoU divideras med omsättningen. Det mäter insats, inte innovationsförmåga.
+- Avkastning på tillkommande kapital uppskattas som förändringen i EBIT efter 25 % schablonskatt dividerad med förändringen i kapital (eget kapital plus skuld minus kassa). Vi jämför de två senaste årens medel med de två första årens. Vid icke-positiv start eller högst 10 % kapitalökning utelämnas måttet. Förvärv och återköp kan förvränga resultatet.
+- Räntetäckning stresstestas separat med 10 % omsättningstapp, tre procentenheter lägre EBIT-marginal och två procentenheter högre ränta på hela skulden. Färre än tre gånger utlöser kontroll av finansieringen. Saknad FCF-avkastning hindrar värdering men inte denna beräkning.
+- I ett räkneexempel växer FCFF i historisk omsättningstakt begränsad till −5 till +12 % i fem år. Nästa kolumn ändrar endast WACC med +2 procentenheter. Försiktigt fall använder dessutom högst 5 % tillväxt och den lägre av aktuell och normaliserad kassaflödesbas. Negativt modellvärde innebär att beräknat företagsvärde inte täcker bryggan till eget kapital.
+- Trösklarna är oprövade hypoteser. Räntestress är en simulering. Kundkoncentration, produktframgångar, ledning och konkurrensfördelar kräver fortsatt källgranskning. Ingen automatiserad handel eller ändring av portföljen.

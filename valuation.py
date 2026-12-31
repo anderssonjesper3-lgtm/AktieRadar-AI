@@ -110,7 +110,7 @@ def calculate(a):
                 prices[k][h] = (end*exit_multiple/m["pfcf"])**(1/h)-1
     return dict(period=str(periods[0]), wacc=wacc, cost_equity=ke, cost_debt=kd,
                 debt_weight=weight, cash_conversion=cash/profits if profits>0 else None,
-                fcff_yield=y, normalized=alt, required_growth=implied(y,wacc),
+                fcff_yield=y, normalized_yield=normalized, normalized=alt, required_growth=implied(y,wacc),
                 scenarios=cases, price_cagr=prices, checks=checks)
 
 

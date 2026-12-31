@@ -1,4 +1,4 @@
-# AktieRadar 8 · pilot för bolagsanalys
+# AktieRadar 8.1 · pilot för bolagsanalys
 
 [Första körningen](PILOT.md) · [Metodstudie](FAS-1.md)
 
@@ -25,3 +25,14 @@ Känslighetsanalysen använder FCF/pris som förenklad ägarkassaflödesproxy, 1
 ## Återstår före investeringsbruk
 
 Kvalitativ rapportläsning, ledning och konkurrensfördelar, makro, estimatrevideringar, nyheter, sektorspecifik värdering, full QMJ, historiska publiceringstidpunkter, valutor, utdelningar och validering mot index är öppna frågor. Fem års aktuella serier kan innehålla efterhandskorrigeringar. Använd dem inte som historiskt blindtest. Ingen privat ekonomisk information ska läggas in här.
+
+## [8.1 · Fördjupning och resultat](PILOT81.md)
+
+Det nya stresstestet ligger efter det ursprungliga urvalet. Ett högt urvalsresultat kan sammanfalla med en spärrad värdering. De äldre beräkningarna under sensitivity finns kvar som jämförelse. Se valuation i analysis.json för den nya modellen.
+
+- FCFF kommer från leverantörens unleveredFCF. För att undvika att blanda valutor härleds EV i rapportvaluta via EBIT gånger EV/EBIT. Kvoten EV/börsvärde används för att räkna om till eget kapital. EV-bryggan antas oförändrad.
+- Förenklad WACC väger 10 % antaget eget avkastningskrav med aktuell bokförd skuld till historisk räntekostnad/skuld efter effektiv skatt. Individuella riskpremier och marknadsräntor saknas. Fem års stress, bas och starkt scenario har −5, +5 och +12 % årlig FCFF-tillväxt och WACC-justering +2, 0 och −1 procentenhet. Evig tillväxt 2 %. Ingen sannolikhetsviktning.
+- Säkerhetsmarginal = 1 − pris/värde. Negativa tal är inte prognoser om kursfall. Omvänd DCF söker tillväxt mellan −80 och +100 %. Historik testar median FCFF/EBIT från positiva EBIT-år med dagens EBIT. Utanför 0,33–3 gånger medianen spärras värderingen. Gränser är arbetshypoteser.
+- Separat kursövning för 3, 5 och 10 år antar samma tillväxt för FCF per aktie som i scenarierna, därefter 2 %. Slutlig P/FCF antas halvvägs mellan dagens multipel och 12,75. Detta är varken totalavkastning eller prognos.
+- För bank beräknas indikativt uthålligt ROE-krav som g + P/B × (avkastningskrav − g). Inget köpbetyg. Investmentbolag inväntar verifierat substansvärde per aktie.
+- Förutom tidigare kontroller granskas periodmatchning, summan operativt kassaflöde mot summan nettovinst, terminalandel och hypotetisk ränteökning. Avvikande siffror kräver primärkällor. Rapporten är ett forskningsunderlag.

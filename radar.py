@@ -1,6 +1,7 @@
 """AktieRadar 8.0.2 — read-only research pilot. Python 3.11+ and curl."""
 
 import datetime as dt
+import valuation
 import json, math, re, subprocess, time, sys
 from pathlib import Path
 from statistics import median
@@ -266,6 +267,7 @@ def analyse(name, folder):
     else:
         out["flags"].append("Ingen oberoende kontroll")
     metrics = out["metrics"]
+    out["ttm"] = {k:v for page in PAGES[:3] for k,v in pages.get(page,{}).get("TTM",{}).items()}
     market = pages.get("ratios", {}).get("TTM", {})
     meta = out["source"].get("ratios", {})
     try:
@@ -274,7 +276,7 @@ def analyse(name, folder):
             issues.append("inaktiv kurs")
     except (KeyError, ValueError):
         issues.append("kursdatum saknas")
-    for k in ["pe", "pb", "roe", "roic", "evebit", "pegRatio", "pfcf", "netdebtebitda"]:
+    for k in ["pe", "pb", "roe", "roic", "evebit", "ev", "marketcap", "pegRatio", "pfcf", "netdebtebitda"]:
         metrics[k] = market.get(k)
     if kind != "standard":
         issues.append(
@@ -418,6 +420,7 @@ def report(folder):
             a["issues"].append("gammal kvartalsrapport")
         if a["issues"]:
             a.pop("sensitivity", None)
+        a["valuation"] = valuation.assess(a)
         result[name] = a
     top = rank(result)
     lines = [
@@ -483,6 +486,7 @@ def report(folder):
         "",
         "Granska kundberoende, konkurrenter, kapitalbehov, ledningens prognoshistorik, räntestress och vad som skulle kullkasta tesen. Inga kvalitativa poäng har antagits.",
     ]
+    lines.extend(valuation.section(result))
     print("\n".join(lines))
     (folder / "report.md").write_text("\n".join(lines))
     (folder / "analysis.json").write_text(

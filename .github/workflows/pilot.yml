@@ -2,7 +2,7 @@ name: AktieRadar pilot
 on:
   workflow_dispatch:
   push:
-    paths: ['radar.py', 'test_radar.py', '.github/workflows/pilot.yml']
+    paths: ['*.py', '.github/workflows/pilot.yml']
 permissions:
   contents: read
 jobs:

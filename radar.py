@@ -1,8 +1,9 @@
-"""AktieRadar 8.2 — read-only research pilot. Python 3.11+ and curl."""
+"""AktieRadar 8.3 — read-only research pilot. Python 3.11+ and curl."""
 
 import datetime as dt
 import valuation
 import review
+import sectors
 import json, math, re, subprocess, time, sys
 from pathlib import Path
 from statistics import median
@@ -28,6 +29,8 @@ def urls(path, cik):
     links["prices"] = f"https://stockanalysis.com/{path}/history/"
     if cik:
         links["sec"] = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
+    if path in sectors.SOURCES:
+        links["release"] = sectors.SOURCES[path][1]
     return links
 
 
@@ -266,7 +269,7 @@ def analyse(name, folder):
         except (OSError, KeyError, ValueError) as e:
             issues.append(str(e))
     else:
-        out["flags"].append("Ingen oberoende kontroll")
+        out["flags"].append("Ingen SEC-kontroll")
     metrics = out["metrics"]
     out["ttm"] = {k:v for page in PAGES[:3] for k,v in pages.get(page,{}).get("TTM",{}).items()}
     market = pages.get("ratios", {}).get("TTM", {})
@@ -280,11 +283,6 @@ def analyse(name, folder):
     for k in ["pe", "pb", "roe", "roic", "evebit", "ev", "marketcap", "pegRatio", "pfcf", "netdebtebitda"]:
         metrics[k] = market.get(k)
     if kind != "standard":
-        issues.append(
-            "kräver CET1 och kreditförluster"
-            if kind == "bank"
-            else "kräver substansvärde och substansrabatt"
-        )
         return out
     sig = signals(a, b, c)
     out["signals"] = sig
@@ -372,16 +370,20 @@ def extra(name, folder, out):
         if 'ticker:"' + symbol + '"' not in s:
             raise ValueError()
         data = []
+        closes = {}
         for row in re.findall("<tr[^>]*>(.*?)</tr>", s, re.S):
             v = re.findall("<td[^>]*>(.*?)</td>", row, re.S)
             if len(v) != 8:
                 continue
             d = dt.datetime.strptime(v[0], "%b %d, %Y").date()
             if d <= dt.date.today():
+                closes[str(d)] = float(v[4].replace(",", ""))
                 data.append((str(d), float(v[5].replace(",", ""))))
         if len(data) < 21 or data != sorted(data, reverse=True):
             raise ValueError()
         out["source"]["prices"] = {"retrieved": file.stat().st_mtime}
+        if ">Close</th>" in s:
+            out["close"] = (data[0][0], closes[data[0][0]])
         out["adjusted_prices"] = data
         out["metrics"]["return20"] = data[0][1] / data[20][1] - 1
     except (ValueError, OSError, ZeroDivisionError):
@@ -419,6 +421,10 @@ def report(folder):
             and (dt.date.today() - dt.date.fromisoformat(max(a["quarters"]))).days > 180
         ):
             a["issues"].append("gammal kvartalsrapport")
+        path = PILOT[name][0]
+        if path in sectors.SOURCES:
+            a["sector"] = sectors.run(a, folder/(name+"-release"), path, dt.date.today())
+            a["issues"].append("Separat sektormodell, se 8.3")
         if a["issues"]:
             a.pop("sensitivity", None)
         a["valuation"] = valuation.assess(a)
@@ -490,6 +496,7 @@ def report(folder):
     ]
     lines.extend(valuation.section(result))
     lines.extend(review.section(result))
+    lines.extend(sectors.section(result))
     print("\n".join(lines))
     (folder / "report.md").write_text("\n".join(lines))
     (folder / "analysis.json").write_text(

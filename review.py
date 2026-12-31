@@ -98,6 +98,8 @@ def section(result):
              "", "### Frågor inför granskning", ""]
     for name,a in result.items():
         r = a["review"]
+        if "sector" in a:
+            continue
         if "blocked" in r:
             notes.append(f"- **{name}** · Analys spärrad. {r['blocked']}")
             continue

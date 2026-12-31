@@ -39,6 +39,8 @@ def scenario(y, ev_to_equity, rate, growth):
 
 
 def assess(a):
+    if "sector" in a:
+        return {"blocked": "Separat sektormodell, se 8.3"}
     if a["kind"] == "bank" and a["metrics"].get("pb") and a["metrics"]["pb"]>0:
         return {"blocked":"Kontrollera CET1, kreditförluster och uthållig ROE",
                 "required_roe": TERMINAL + a["metrics"]["pb"]*(.10-TERMINAL)}

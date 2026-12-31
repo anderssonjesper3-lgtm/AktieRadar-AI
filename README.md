@@ -1,6 +1,7 @@
-# AktieRadar 8.2 · pilot för bolagsanalys
+# AktieRadar 8.3 · pilot för bolagsanalys
 
-[Senaste pilotrapporten · 8.2](PILOT82.md)
+[Senaste pilotrapporten · 8.3](PILOT83.md)
+[Föregående pilotrapport · 8.2](PILOT82.md)
 [Första körningen](PILOT.md) · [Metodstudie](FAS-1.md)
 
 I GitHub Actions väljer du **AktieRadar pilot → Run workflow** för att hämta nya data och visa rapporten under Summary. En push kör endast tester. Ingen timer eller handel. Kör lokalt för att behålla hela underlaget (Python 3.11+, curl, engelska månadsnamn).
@@ -47,3 +48,11 @@ Den första rangordningen är oförändrad. Granska kontrollpunkterna för varje
 - Räntetäckning stresstestas separat med 10 % omsättningstapp, tre procentenheter lägre EBIT-marginal och två procentenheter högre ränta på hela skulden. Färre än tre gånger utlöser kontroll av finansieringen. Saknad FCF-avkastning hindrar värdering men inte denna beräkning.
 - I ett räkneexempel växer FCFF i historisk omsättningstakt begränsad till −5 till +12 % i fem år. Nästa kolumn ändrar endast WACC med +2 procentenheter. Försiktigt fall använder dessutom högst 5 % tillväxt och den lägre av aktuell och normaliserad kassaflödesbas. Negativt modellvärde innebär att beräknat företagsvärde inte täcker bryggan till eget kapital.
 - Trösklarna är oprövade hypoteser. Räntestress är en simulering. Kundkoncentration, produktframgångar, ledning och konkurrensfördelar kräver fortsatt källgranskning. Ingen automatiserad handel eller ändring av portföljen.
+
+## 8.3 · Sektorsanalys
+
+Två versionsbundna läsare hämtar Investors och Handelsbankens rapportmeddelanden för tredje kvartalet 2026 under fetch. Kör med en ny katalog. Äldre lokala underlag utan rapportfiler ger spärr. Resultaten finns i rapporten och i sector i analysis.json. Bolagen står utanför den generella poänglistan.
+
+- Investor A jämförs med justerad substans per aktie vid kvartalsslutet i tre scenarier. Premie = ojusterad stängningskurs / antagen substans − 1. Ingen uppdaterad portföljvärdering mellan kvartalen.
+- Handelsbanken A jämförs med uthållighetskravet g + P/B × (avkastningskrav − g) vid konstant tillväxt 2 %. P/B kommer från Stock Analysis. Kvartalets räntabilitet är en separat observation. Kapitalstressen drar två procentenheter från CET1 vid oförändrat krav.
+- Rapportlänkar och läsare i sectors.py måste granskas och uppdateras varje kvartal. Ny rapportperiod, underlag äldre än 125 dagar, inkonsekventa kursdatum och oförenliga kapitaluppgifter stoppar beräkningarna. Källformat kan ändras. Ingen automatisk hämtning av nya rapportlänkar.

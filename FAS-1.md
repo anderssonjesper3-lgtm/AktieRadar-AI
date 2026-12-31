@@ -83,3 +83,13 @@ Använd samma månatliga kassaflöde, köpbara universum och informationsdatum. 
 Jämför en portfölj där bara nysparandet omfördelas med en som också byter befintliga innehav. Vid varje tänkt byte, följ en parallell oförändrad position i SEK inklusive utdelningar, avgifter, valuta och relevant skatt. Mät efter 12, 36 och 60 månader när data finns. Håll bruten investeringstes separat från byten där ett annat bolag bara rankas högre. [Odean (1999)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=219248) motiverar försiktighet med omsättning.
 
 Skilj mellan att uppdatera en analys med nya rapporter och att ändra metoden. Spara tidigare bedömningar. Ändra inga vikter automatiskt efter enskilda affärer. Inga köpgränser eller säljregler är fastställda.
+
+## Månadens fördelning av hela nysparandet
+
+Utgångspunkt per månad är 9 000 kr till basen med globalfond som största del och 1 000 kr till aktiva val. Det gäller insättningarna. Målvikter för innehaven återstår att bestämma.
+
+Bedöm vilka basfonder och ETF:er som mest förbättrar helheten. Visa nuvarande vikt, mål, köpbelopp och vikt efter köp samt överlapp med direktägda aktier. Redovisa skäl och osäkerhet. Enskilda aktieköp räknas preliminärt till den aktiva delen.
+
+Pröva i fas 7 fast fördelning, påfyllning av undervikter och en begränsad värderingsjustering inom förutbestämda riskgränser. Håll aktiva köp lika mellan alternativen. Jämför nettoresultat, koncentration och största nedgång.
+
+Underlag från [Investor.gov om ombalansering via insättningar](https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset) och [Vanguard om tidshorisont och värdering](https://advisors.vanguard.com/insights/article/drivers-of-short-versus-long-term-global-returns).

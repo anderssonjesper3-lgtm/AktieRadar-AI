@@ -62,3 +62,24 @@ För ETF:er granskas underliggande exponering, överlapp och produktvillkor. Fö
 ### Förhandsplan för fas 7
 
 Jämför samma insättningar i SEK i ett globalt index, direktköp av valda bolag, köp vid värderingsrabatt och samma rabatt med extra krav på kursfall. Behåll även uteblivna köp i resultatet. Testa därefter försäljningsregler på identiska ingångar. Använd då kända rapporter, även avnoterade bolag, utdelningar, ränta på kassa, handelskostnader och valutaväxling. Lås regler före en orörd testperiod. Redovisa nettoförmögenhet, största nedgång och beroende av enskilda vinnare. Ett svagt eller osäkert resultat får vara ett giltigt utfall.
+
+## Fördjupning · Nästa 1 000 kr och beslutet att byta innehav
+
+Månadsinsättningen är beslutstillfället. Inget krav på kursfall. Alternativen är att öka, öppna en position, välja jämförelsealternativet eller låta pengar stå kvar om handel inte är praktiskt möjlig. Kontrollera även indirekt exponering genom fonder. Redovisa bästa analyskandidat separat från genomförbart köp med hela andelar och kostnader.
+
+| Studie | Vad den kan bidra med | Vad den inte avgör |
+|---|---|---|
+| [Piotroski (2000)](https://www.ivey.uwo.ca/media/3775523/value_investing_the_use_of_historical_financial_statement_information.pdf) | Nio signaler om lönsamhet, finansiering och effektivitet hos lågt värderade bolag relativt bokfört eget kapital. Störst historisk nytta i mindre, svagt bevakade bolag. | Om högst poäng är bästa köp bland stora, välbevakade företag. |
+| [Novy-Marx](https://www.nber.org/papers/w15940) | Bruttovinst dividerad med totala tillgångar ger en annan bild än bruttomarginal. | Hur mycket som blir kvar efter utvecklingskostnader, övriga utgifter och investeringar. |
+| [Asness, Frazzini och Pedersen](https://link.springer.com/article/10.1007/s11142-018-9470-2) | Lönsamhet, tillväxt och finansiell trygghet. Priset på kvalitet varierar. | En portfölj som köper kvalitet och blankar svaga företag skiljer sig från ett köp i månaden. |
+| [Asness, Moskowitz och Pedersen](https://www.aqr.com/insights/research/journal-article/value-and-momentum-everywhere) | Värde och prismomentum har historiskt kompletterat varandra. | Om krav på positiv kursutveckling förbättrar just vårt urval. |
+
+Undvik dubbelräkning. Pröva vad varje mått tillför utöver en enkel bas med pris och lönsamhet. Håll finansiell förbättring separat från kursutveckling. Spara källa, publiceringsdatum och osäkerhet. Låt saknade uppgifter förbli okända.
+
+### Förslag till jämförelse i fas 7
+
+Använd samma månatliga kassaflöde, köpbara universum och informationsdatum. Jämför förstahandsvalet mot en spridd grupp av högt rankade bolag i en separat analys, därefter mot ett genomförbart sparande med 1 000 kr och mot globalt index. Inkludera outnyttjad kassa. Granska om enskilda vinnare avgör resultatet.
+
+Jämför en portfölj där bara nysparandet omfördelas med en som också byter befintliga innehav. Vid varje tänkt byte, följ en parallell oförändrad position i SEK inklusive utdelningar, avgifter, valuta och relevant skatt. Mät efter 12, 36 och 60 månader när data finns. Håll bruten investeringstes separat från byten där ett annat bolag bara rankas högre. [Odean (1999)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=219248) motiverar försiktighet med omsättning.
+
+Skilj mellan att uppdatera en analys med nya rapporter och att ändra metoden. Spara tidigare bedömningar. Ändra inga vikter automatiskt efter enskilda affärer. Inga köpgränser eller säljregler är fastställda.

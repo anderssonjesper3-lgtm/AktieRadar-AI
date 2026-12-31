@@ -39,3 +39,26 @@ För ETF:er granskas underliggande exponering, överlapp och produktvillkor. Fö
 - [Fidelity om bland andra Peter Lynch](https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/learning-center/Presentation_Investing%20legends.pdf), en sekundärkälla.
 - [Aswath Damodaran, Valuation](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/val.html) om normaliserade vinster.
 - [FINRA 10-51](https://www.finra.org/sites/default/files/NoticeDocument/p122289.pdf) om terminsbaserade råvaruprodukter.
+
+## Forskningsgenomgång · 31 december 2026
+
+**Slutsats.** Prioritera uthållig lönsamhet i förhållande till pris. Behandla väntan på en nedgång och försäljning vid hög värdering som två separata, obevisade hypoteser. En historisk avkastningspremie i en bred portfölj säger lite om en enda affär.
+
+### Vad de fyra övriga perspektiven tillför
+
+- [Munger enligt Buffett](https://www.berkshirehathaway.com/2023ar/2023ar.pdf) prioriterar starka verksamheter till rimliga priser. Pröva om konkurrensfördelen syns i avkastningen på nytt kapital. Höga historiska marginaler kan locka konkurrenter.
+- [Fisher, sekundär sammanfattning](https://www.plindia.com/samplereports/acumenphilipfisher.pdf) inspirerar till kontroll av produktutveckling och försäljning mot oberoende källor. Redovisa även kunder och konkurrenter som motsäger ledningens bild. Enstaka omdömen är svaga bevis.
+- [Greenblatt, metodöversikt](https://images.forbes.com/media/pdfs/2010/04/Joel_Greenblatt_Briefing_Book.pdf) kombinerar rörelseresultat i förhållande till företagsvärde med avkastning på kapital. Bra jämförelsemetod för urval. En tillfällig vinsttopp kan blåsa upp båda måtten samtidigt.
+- [Marks](https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf) inspirerar till förberedelser inför ogynnsamma scenarier. Utred bolagets överlevnad vid kreditåtstramning utan att förutsätta att vi kan datera nästa lågkonjunktur.
+
+### Evidens och begränsningar
+
+1. [Novy-Marx](https://www.nber.org/papers/w15940) finner att bruttovinst relativt tillgångar historiskt skilt aktier med olika genomsnittlig avkastning åt. Det prövar inte exakt Greenblatts nyckeltal. [Fama och French](https://academic.oup.com/raps/article-abstract/11/1/105/6033665) finner lägre realiserad amerikansk värdepremie under senare halvan av 1963–2019, med stor statistisk osäkerhet.
+2. [Frazzini, Kabiller och Pedersen](https://www.nber.org/papers/w19681) kopplar Berkshires resultat till relativt billiga, stabila kvalitetsaktier och hävstång. Att välja liknande bolag återskapar inte finansieringsvillkoren.
+3. [AQR](https://www.aqr.com/Insights/Research/Alternative-Thinking/Hold-the-Dip) ger skäl att ifrågasätta generella dippköp. Förvaltarens marknadsstudie avgör inte om enskilda felprissättningar går att identifiera.
+4. [Bessembinder](https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills) visar hur få amerikanska aktier som stått för en stor del av förmögenhetsskapandet. Koncentration och tidig försäljning kan kosta mycket. Studien ger ingen exakt säljregel.
+5. [Gorton, Hayashi och Rouwenhorst](https://www.nber.org/papers/w13249) knyter råvaruterminers riskpremier till fysiska lager. Pröva terminskurva och ägandekostnader separat.
+
+### Förhandsplan för fas 7
+
+Jämför samma insättningar i SEK i ett globalt index, direktköp av valda bolag, köp vid värderingsrabatt och samma rabatt med extra krav på kursfall. Behåll även uteblivna köp i resultatet. Testa därefter försäljningsregler på identiska ingångar. Använd då kända rapporter, även avnoterade bolag, utdelningar, ränta på kassa, handelskostnader och valutaväxling. Lås regler före en orörd testperiod. Redovisa nettoförmögenhet, största nedgång och beroende av enskilda vinnare. Ett svagt eller osäkert resultat får vara ett giltigt utfall.

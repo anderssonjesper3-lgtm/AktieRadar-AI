@@ -1,0 +1,25 @@
+name: AktieRadar pilot
+on:
+  workflow_dispatch:
+  push:
+    paths: ['radar.py', 'test_radar.py', '.github/workflows/pilot.yml']
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - name: Hämta offentliga underlag
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 radar.py fetch raw
+      - name: Beräkna pilot
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 radar.py report raw
+      - name: Visa sammanfattning
+        if: always() && github.event_name == 'workflow_dispatch'
+        run: test ! -f raw/report.md || cat raw/report.md >> "$GITHUB_STEP_SUMMARY"

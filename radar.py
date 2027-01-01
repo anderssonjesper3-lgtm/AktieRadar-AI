@@ -1,9 +1,9 @@
-"""AktieRadar 8.3 — read-only research pilot. Python 3.11+ and curl."""
+"""AktieRadar · samlad pilot — read-only research pilot. Python 3.11+ and curl."""
 
 import datetime as dt
 import valuation
 import review
-import sectors
+import sectors, peers, research, context_data
 import json, math, re, subprocess, time, sys
 from pathlib import Path
 from statistics import median
@@ -60,6 +60,8 @@ def download(folder):
 
 if __name__ == "__main__" and sys.argv[1:2] == ["fetch"]:
     download(Path(sys.argv[2]))
+    peers.fetch(Path(sys.argv[2]))
+    context_data.fetch(Path(sys.argv[2]))
     sys.exit()
 
 
@@ -431,6 +433,7 @@ def report(folder):
         a["review"] = review.resilience(a)
         result[name] = a
     top = rank(result)
+    research.analyse(folder,result,parse,FACTORS)
     lines = [
         "# AktieRadar · forskningspilot " + str(dt.date.today()),
         "",
@@ -494,6 +497,8 @@ def report(folder):
         "",
         "Granska kundberoende, konkurrenter, kapitalbehov, ledningens prognoshistorik, räntestress och vad som skulle kullkasta tesen. Inga kvalitativa poäng har antagits.",
     ]
+    lines.extend(research.section(result))
+    lines.extend(context_data.section(folder))
     lines.extend(valuation.section(result))
     lines.extend(review.section(result))
     lines.extend(sectors.section(result))
@@ -507,6 +512,13 @@ def report(folder):
             indent=2,
         )
     )
+    if top:
+        signal = dict(date=str(dt.date.today()), ranking=top)
+        file=folder/"signal.txt"
+        if not file.exists():
+            with file.open("x") as f:json.dump(signal,f)
+        elif json.loads(file.read_text())!=signal:
+            raise ValueError("Avvikande tidigare signal. Använd ny katalog.")
     if not top:
         sys.exit(2)
 

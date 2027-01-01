@@ -1,6 +1,8 @@
-# AktieRadar 8.3 · pilot för bolagsanalys
+# AktieRadar · forskningspilot
 
-[Senaste pilotrapporten · 8.3](PILOT83.md)
+[Samlad testkörning](SAMTEST.md) · [Metod och testplan](TESTPLAN.md)
+
+[Äldre pilotrapport · 8.3](PILOT83.md)
 [Föregående pilotrapport · 8.2](PILOT82.md)
 [Första körningen](PILOT.md) · [Metodstudie](FAS-1.md)
 
@@ -12,7 +14,7 @@ python3 radar.py fetch raw
 python3 radar.py report raw
 ```
 
-Använd en ny katalog varje gång. Rapporten och analysis.json innehåller utfall, källadresser, bolag, års- och kvartalsserier, SEC-kontroller och antagandebaserade scenarier. Spara katalogen privat för revision. Actions sparar endast sammanfattning och körlogg. Dagens datum avgör färskhet. Felkod 2 betyder för få godkända bolag. Externa webbformat kan ändras. Kontrollera datavillkor innan schemaläggning eller större urval.
+Använd en ny katalog varje gång. Rapporten och analysis.json innehåller utfall, källadresser, bolag, års- och kvartalsserier, SEC-kontroller och antagandebaserade scenarier. Spara katalogen privat för revision. Vid manuell körning sparar Actions också rapport och urval som artefakt i upp till 90 dagar. Dagens datum avgör färskhet. Felkod 2 betyder för få godkända bolag. Externa webbformat kan ändras. Kontrollera datavillkor innan schemaläggning eller större urval.
 
 ## Vad beräknas?
 

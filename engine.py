@@ -13,6 +13,15 @@ from pathlib import Path
 from statistics import median
 
 import radar
+import entry
+
+radar.PILOT.update({
+    "Coca-Cola": ("stocks/ko", "standard", 21344),
+    "Essity B": ("quote/sto/ESSITY.B", "standard", 0),
+    "ASSA ABLOY B": ("quote/sto/ASSA.B", "standard", 0),
+    **{symbol.upper(): ("stocks/"+symbol, "standard", 0)
+       for symbol in "pep cl pg wdfc chd v ma cost mcd".split()}
+})
 
 CORE = radar.PILOT.copy()
 LISTS = {"SE": "nasdaq-stockholm", "US": "nasdaq-100-stocks"}
@@ -263,6 +272,27 @@ def dividend_section(rows, cards):
     return lines
 
 
+def entry_section(rows):
+    lines = ["", "## Oberoende kontroll av köpgränsen", "",
+             "Median av tre helårs fria kassaflöden per utspädd aktie. Tio år med 5 % tillväxt, 9 % avkastningskrav och 2 % därefter. Alternativet sänker kravet till 7 %. Ingen extra utdelning adderas. Avvikelse mot huvudmodellen kräver granskning av engångsposter och antaganden. Detta test är separat från rangordningen.",
+             "", "|Bolag|Kurs|Basvärde|Marginal|Limit 20 %|Limit vid 7 % krav|",
+             "|---|---|---|---|---|---|"]
+    for n,a in rows.items():
+        path = radar.PILOT[n][0]
+        quote = "USD" if path.startswith("stocks/") else ("DKK" if "/cph/" in path else "SEK")
+        try:
+            day, price = a["close"]
+            if radar.stale(dt.date.fromisoformat(day)) or price<=0 or a["issues"]:
+                raise ValueError()
+            values = entry.crosscheck(a,quote)
+            base = values["Bas"]
+            a["entry_check"] = values
+            lines.append(f"|{n}|{price:.2f} {quote}|{base:.2f}|{1-price/base:.1%}|{base*(1-MARGIN):.2f}|{values['Lägre krav']*(1-MARGIN):.2f}|")
+        except (ValueError, KeyError, TypeError, ArithmeticError):
+            lines.append(f"|{n}|Kontroll krävs|–|–|–|–|")
+    return lines
+
+
 def finish(folder):
     rows = json.loads((folder / "analysis.json").read_text())["companies"]
     audit = json.loads((folder / "coverage.json").read_text())
@@ -329,6 +359,7 @@ def finish(folder):
             f"- [{n}]({a['urls']['income-statement']}) · senaste kvartalets försäljning mot föregående år {growth}. "
             + " · ".join(c["checks"] + a["flags"] + a["review"]["questions"])
         )
+    lines.extend(entry_section(rows))
     lines.extend(dividend_section(rows, cards))
     analysis = folder / "analysis.json"
     payload = json.loads(analysis.read_text())

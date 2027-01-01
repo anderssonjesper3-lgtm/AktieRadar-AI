@@ -1,4 +1,4 @@
-# AktieRadar · forskningspilot
+# AktieRadar · månadsanalys
 
 [Samlad testkörning](SAMTEST.md) · [Metod och testplan](TESTPLAN.md)
 
@@ -6,15 +6,22 @@
 [Föregående pilotrapport · 8.2](PILOT82.md)
 [Första körningen](PILOT.md) · [Metodstudie](FAS-1.md)
 
-I GitHub Actions väljer du **AktieRadar pilot → Run workflow** för att hämta nya data och visa rapporten under Summary. En push kör endast tester. Ingen timer eller handel. Kör lokalt för att behålla hela underlaget (Python 3.11+, curl, engelska månadsnamn).
+GitHub Actions kör **AktieRadar månadsanalys** den 21:a varje månad kl. 04.17 UTC. Manuellt startas samma flöde med **Run workflow**. Kodändringar kör tester och en ändring märkt `[full-run]` kör hela kedjan. Inga order läggs. Lokalt krävs Python 3.11+, curl, engelska månadsnamn och en ny katalog.
 
 ```sh
 python3 -m unittest -v
-python3 radar.py fetch raw
-python3 radar.py report raw
+python3 engine.py raw
 ```
 
-Använd en ny katalog varje gång. Rapporten och analysis.json innehåller utfall, källadresser, bolag, års- och kvartalsserier, SEC-kontroller och antagandebaserade scenarier. Spara katalogen privat för revision. Vid manuell körning sparar Actions också rapport och urval som artefakt i upp till 90 dagar. Dagens datum avgör färskhet. Felkod 2 betyder för få godkända bolag. Externa webbformat kan ändras. Kontrollera datavillkor innan schemaläggning eller större urval.
+## Läs rapporten
+
+Öppna körningens sammanfattning eller hämta artefakten **research** (90 dagar). Spara underlagen för längre uppföljning. Schemat och webbkällorna kan fallera. Kontrollera datum, status och faktisk täckning varje gång.
+
+1. `coverage.json` visar vilka rader som gick att testa från de synliga listorna hos Stock Analysis över Stockholm och Nasdaq-100. Urvalet kan inkludera mindre bolag. Dubbletter tas bort efter namn inom respektive lista. Sektorspärren använder namn och kräver manuell kontroll.
+2. Förtestet kräver positiv ROIC i tre år och i nuläget, positiv P/E, P/FCF och EV/EBIT samt nettoskuld/EBITDA på högst 3. Poängen summerar lägsta av aktuell ROIC, treårsmedianen och 30 %, plus EBIT/EV och FCF/pris begränsade till 15 % vardera. Högst 15 per lista går vidare utöver tio fasta bolag. Det kan missgynna investeringsintensiva bolag. Se `universe.json`.
+3. `analysis.json` innehåller beräkningar och källor. `report.md` visar högst fem fall med giltig modell och matchande kursdatum. Faktorrankningen längre ned är ett separat jämförelsemått.
+4. `signal.txt` har en granskningslista i watch. ranking är den del som dessutom har minst 20 % marginal mot det lägre av basvärde och normaliserat värde och klarar kontrollerna i engine.assess. Godkända fall visas först, sedan sorteras varje grupp på marginal, färre varningar och faktorpoäng. Tom ranking är ett giltigt utfall. Marginalen är 1 − pris/värde. Den kan bli lägre än −100 % och är ingen prognos för kursförlust. Gränserna är experimentella.
+5. Kontrollera rapporter, nyheter, konjunktur, sektormodell, konkurrenter och investeringskedjor separat före beslut. De två svenska specialmodellerna måste uppdateras vid nya rapporter. Privata portföljer och beslutsdagböcker ska hållas utanför GitHub.
 
 ## Vad beräknas?
 

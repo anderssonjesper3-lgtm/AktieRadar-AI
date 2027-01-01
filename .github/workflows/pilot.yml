@@ -1,4 +1,4 @@
-name: AktieRadar pilot
+name: AktieRadar månadsanalys
 on:
   schedule:
     - cron: '17 4 21 * *'
@@ -10,26 +10,27 @@ permissions:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: python3 -m unittest -v
-      - name: Hämta offentliga underlag
-        if: (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
-        run: python3 radar.py fetch raw
-      - name: Beräkna pilot
-        if: (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
-        run: python3 radar.py report raw
+      - name: Marknadsurval och värdering
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[full-run]')
+        id: scan
+        run: python3 -u engine.py raw
       - name: Visa sammanfattning
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        if: always() && steps.scan.outcome != 'skipped'
         run: test ! -f raw/report.md || cat raw/report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
-        if: success() && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        if: always() && steps.scan.outcome != 'skipped'
         with:
           name: research
           path: |
             raw/signal.txt
             raw/report.md
+            raw/coverage.json
+            raw/universe.json
+            raw/analysis.json
           retention-days: 90

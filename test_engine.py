@@ -74,3 +74,28 @@ class TestMonth(unittest.TestCase):
 
     def test_sector(self):
         self.assertIn("error", quick(("stocks/example", "Demo Bank")))
+
+
+class DividendTests(unittest.TestCase):
+    def test_one_payment(self):
+        for reinvest in (True,False):
+            self.assertAlmostEqual(total_cagr(.05,.06,1,reinvest),.11)
+
+    def test_reinvestment(self):
+        self.assertAlmostEqual(total_cagr(0,.05,5,True),.05)
+        self.assertAlmostEqual(total_cagr(0,.05,5),1.25**.2-1)
+
+    def test_missing(self):
+        self.assertNotIn("yield",dividend_case({}, "USD"))
+
+    def test_currency(self):
+        a = dict(ttm=dict(dps=4),annual={},currency="EUR",kind="standard")
+        self.assertNotIn("yield",dividend_case(a,"USD"))
+
+    def test_unsustainable(self):
+        a = row()
+        a.update(ttm=dict(dps=5,epsdil=4,fcfps=3),annual={},currency="SEK",kind="standard")
+        d = dividend_case(a,"SEK")
+        self.assertEqual(d["yield"],.05)
+        self.assertEqual(len(d["notes"]),2)
+        self.assertFalse(d["scenarios"])

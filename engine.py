@@ -181,6 +181,88 @@ def shortlist(rows):
     )
 
 
+def total_cagr(price_cagr, initial_yield, years, reinvest=False):
+    """Annual DPS held flat, paid at year end. Smooth unadjusted price path."""
+    if price_cagr <= -1 or initial_yield < 0 or years < 1:
+        raise ValueError("Invalid scenario")
+    units, cash = 1.0, 0.0
+    for t in range(1, years + 1):
+        price = (1 + price_cagr) ** t
+        cash += units * initial_yield
+        if reinvest:
+            units += cash / price
+            cash = 0
+    return (units * price + cash) ** (1 / years) - 1
+
+
+def dividend_case(a, quote):
+    t = a.get("ttm", {})
+    dps = t.get("dps")
+    notes = []
+    out = dict(currency=a.get("currency"), notes=notes, scenarios={})
+    if dps is None or dps < 0:
+        notes.append("Uppgift saknas, ej bekräftad nollutdelning")
+        return out
+    out["dps"] = dps
+    dates = sorted(a["annual"])[-5:]
+    series = [a["annual"][d].get("dps") for d in dates]
+    if len(series) == 5 and all(x and x > 0 for x in series) and all(
+        350 <= (dt.date.fromisoformat(y)-dt.date.fromisoformat(x)).days <= 380
+        for x,y in zip(dates, dates[1:])
+    ):
+        out["growth"] = (series[-1]/series[0])**.25 - 1
+        if any(y < x for x,y in zip(series,series[1:])):
+            notes.append("Historisk sänkning")
+    for field,key in [("epsdil","profit"),("fcfps","fcf")]:
+        if key == "fcf" and a["kind"] != "standard":
+            continue
+        base = t.get(field)
+        if base and base > 0:
+            out[key] = dps/base
+            if dps > base:
+                notes.append("Över " + ("vinst" if key=="profit" else "FCF"))
+        elif dps:
+            notes.append("Kontrollera " + field)
+    if quote != out["currency"]:
+        notes.append("Verifiera valuta och aktiekvot")
+        return out
+    day, price = a.get("close") or (None,None)
+    if not day or not price or price <= 0 or radar.stale(dt.date.fromisoformat(day)):
+        notes.append("Aktuell kurs saknas")
+        return out
+    out.update(day=day,price=price)
+    out["yield"] = dps/price
+    if notes or a["issues"] or not assess(a):
+        return out
+    for case, path in a["valuation"].get("price_cagr",{}).items():
+        out["scenarios"][case] = {
+            str(h):dict(price=g, cash=total_cagr(g,dps/price,int(h)),
+                        reinvested=total_cagr(g,dps/price,int(h),True))
+            for h,g in path.items() if g > -1
+        }
+    return out
+
+
+def dividend_section(rows, cards):
+    lines = ["", "## Utdelning och totalavkastning", "",
+        "Senaste tolv rapporterade månaderna. Kontrollera extrautdelningar, beslut och aktieslag separat. Tillväxt per år över fyra intervall. Streck betyder otillräckligt underlag eller spärr.",
+        "", "Basfallet visar årlig kursförändring och totalavkastning med årlig återinvestering över fem år. Konstant utdelning per aktie, jämn kursbana, före skatt, avgifter och valutaeffekt. Räkneexempel. Ingen utdelning läggs till DCF-värdet eller justerade kurser.",
+        "", "|Bolag|Per aktie|Kursdatum|Direktavk.|Tillväxt|Andel vinst|Andel FCF|Kurs/år|Totalt/år|Kontroll|",
+        "|---|---|---|---|---|---|---|---|---|---|"]
+    for n in dict.fromkeys([*cards,*rows]):
+        a = rows[n]
+        path = radar.PILOT[n][0]
+        quote = "USD" if path.startswith("stocks/") else ("DKK" if "/cph/" in path else "SEK")
+        d = a["dividends"] = dividend_case(a,quote)
+        base = d["scenarios"].get("Bas",{}).get("5",{})
+        vals = [d.get(k) for k in ("yield","growth","profit","fcf")]
+        vals.extend([base.get("price"),base.get("reinvested")])
+        amount = f"{d['dps']:g} {d['currency']}" if "dps" in d else "–"
+        lines.append("|"+"|".join([n,amount,d.get("day","–"),
+            *map(radar.valuation.pct,vals),", ".join(d["notes"]) or "–"])+"|")
+    return lines
+
+
 def finish(folder):
     rows = json.loads((folder / "analysis.json").read_text())["companies"]
     audit = json.loads((folder / "coverage.json").read_text())
@@ -247,6 +329,11 @@ def finish(folder):
             f"- [{n}]({a['urls']['income-statement']}) · senaste kvartalets försäljning mot föregående år {growth}. "
             + " · ".join(c["checks"] + a["flags"] + a["review"]["questions"])
         )
+    lines.extend(dividend_section(rows, cards))
+    analysis = folder / "analysis.json"
+    payload = json.loads(analysis.read_text())
+    payload["companies"] = rows
+    analysis.write_text(json.dumps(payload, ensure_ascii=False, allow_nan=False, indent=2))
     report = folder / "report.md"
     report.write_text(
         "\n".join(lines)

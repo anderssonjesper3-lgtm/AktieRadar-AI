@@ -14,6 +14,7 @@ from statistics import median
 
 import radar
 import entry
+import margin
 
 radar.PILOT.update({
     "Coca-Cola": ("stocks/ko", "standard", 21344),
@@ -152,8 +153,14 @@ def assess(a):
         low = min(values[1], v["normalized"]["value_price"])
         if low <= 0 or not all(map(math.isfinite, values + [low])):
             return None
-        gap = 1 - 1 / low
         checks = list(v["checks"])
+        guard = a.get("margin_check", {})
+        checks.extend(guard.get("flags", []))
+        if "basis" in guard:
+            if max(low*price, guard["basis"])/min(low*price, guard["basis"]) > 1.35:
+                checks.append("Modellerna skiljer över 35 %")
+            low = min(low, guard["basis"]/price)
+        gap = 1 - 1 / low
         if (r["coverage"] or 0) < 3 or r["margin_floor"] <= 0:
             checks.append("svag eller okänd motståndskraft")
         if a["metrics"]["roic"] <= v["wacc"]:
@@ -165,7 +172,7 @@ def assess(a):
             price=price,
             values=[round(price * x, 2) for x in values],
             margin=gap,
-            threshold=price * low * (1 - MARGIN),
+            threshold=math.floor(price * low * (1 - MARGIN)*100+1e-8)/100,
             checks=checks,
             passes=gap + 1e-10 >= MARGIN and not checks,
             quality=a["score"],
@@ -296,6 +303,7 @@ def entry_section(rows):
 def finish(folder):
     rows = json.loads((folder / "analysis.json").read_text())["companies"]
     audit = json.loads((folder / "coverage.json").read_text())
+    diagnostics = margin.apply(rows,radar.PILOT,dt.date.today(),MARGIN)
     cards = shortlist(rows)
     day = str(dt.date.today())
     signal = dict(
@@ -305,7 +313,7 @@ def finish(folder):
     lines = [
         "# Månadens analys · " + day,
         "",
-        "För gemensam granskning. Prisfilter kräver minst 20 % marginal mot det lägre av bas och normaliserat värde samt godkända stresstester. Modellantaganden, ingen köporder.",
+        "För gemensam granskning. Prisfilter kräver minst 20 % marginal mot lägsta värdet i huvudmodell och kompletterande kontroll samt godkända stresstester. Modellantaganden, ingen köporder.",
         "",
         f"{len(rows)} fördjupningar inklusive grundurvalet. {len(signal['ranking'])} klarar prisfiltret.",
         "",
@@ -317,7 +325,7 @@ def finish(folder):
         )
     lines += [
         "",
-        "|Bolag|Kontroll|Kurs och datum|Stress / bas / stark|Marginal|Pris vid 20 %|",
+        "|Bolag|Kontroll|Kurs och datum|Huvudmodell stress / bas / stark|Samlad marginal|Pris vid 20 %|",
         "|---|---|---|---|---|---|",
     ]
     names = {
@@ -359,6 +367,7 @@ def finish(folder):
             f"- [{n}]({a['urls']['income-statement']}) · senaste kvartalets försäljning mot föregående år {growth}. "
             + " · ".join(c["checks"] + a["flags"] + a["review"]["questions"])
         )
+    lines.extend(diagnostics)
     lines.extend(entry_section(rows))
     lines.extend(dividend_section(rows, cards))
     analysis = folder / "analysis.json"
